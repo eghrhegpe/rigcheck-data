@@ -1,9 +1,0 @@
-intake 进门分析: C:\Users\zhujieling11\Downloads\莲-水手服2.fbx
-============================================================
-⚠ FBX 纯 Python 读不了 (docs/114), 快速层跳过。深检命令:
-  blender -b --factory-startup --python-expr "import bpy;bpy.ops.import_scene.fbx(filepath=r'C:\Users\zhujieling11\Downloads\莲-水手服2.fbx')"
-  教训121: zip/FBX 里可能藏着 mesh+UV+贴图+动作, 先开一眼再定性
-
-深检命令(需要时):
-  python _rigcheck/run.py shots --glb C:\Users\zhujieling11\Downloads\莲-水手服2.fbx
-  python _rigcheck/run.py rigfit C:\Users\zhujieling11\Downloads\莲-水手服2.fbx

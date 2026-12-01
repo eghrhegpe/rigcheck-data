@@ -1,7 +1,0 @@
-intake 进门分析: 战舰少女-独角兽/战舰少女-独角兽-动作.zip
-============================================================
-[zip内 tripo_convert_1e3d4ede-70a3-412c-a261-04780fd9f826.fbx] ⚠ FBX 纯Python读不了(114), 深检: blender -b --python-expr import_scene.fbx 后跑 stageb 预检; 教训121: FBX 里可能藏着 mesh+UV+贴图+动作, 别按文件名定性
-
-深检命令(需要时):
-  python _rigcheck/run.py shots --glb 战舰少女-独角兽/战舰少女-独角兽-动作.zip
-  python _rigcheck/run.py rigfit 战舰少女-独角兽/战舰少女-独角兽-动作.zip
