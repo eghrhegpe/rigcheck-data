@@ -1,9 +1,15 @@
 {
- "file": "千恋万花-鞍马小春/obj原始模型（混元3d-3.1）/鞍马小春-和服.obj",
+ "file": "千恋万花-鞍马小春/生成源（混元3d-3.1）/原始/鞍马小春-和服.obj",
+ "src_sha": "2de46a1273b45e2e",
+ "tool_rev": 1,
  "mb": 3.77,
  "verts": 29923,
  "faces": 59906,
  "raw_components": 2,
+ "shells": 2,
+ "shell_merges": 0,
+ "shell_merged_parts": 0,
+ "up_axis": "Y",
  "parts": [
   {
    "root": 13970,
@@ -14,6 +20,11 @@
    "flip_edges": 0,
    "sheet": 0,
    "neg_vol": 0,
+   "vol_na": 0,
+   "boundary_loops": 0,
+   "chi": -32,
+   "nm_verts": 0,
+   "shells": 1,
    "volume": 0.021359,
    "bbox": [
     -0.346,
@@ -23,11 +34,12 @@
     -0.158,
     0.132
    ],
+   "topo": "closed_messy",
+   "topo_odd": 0,
    "hole_ratio": 0.0,
    "nm_ratio": 0.0,
    "suspect": "",
-   "y_band": 0.5,
-   "vol_na": 0
+   "y_band": 0.5
   },
   {
    "root": 29906,
@@ -38,6 +50,11 @@
    "flip_edges": 0,
    "sheet": 0,
    "neg_vol": 0,
+   "vol_na": 0,
+   "boundary_loops": 0,
+   "chi": 2,
+   "nm_verts": 0,
+   "shells": 1,
    "volume": 2e-06,
    "bbox": [
     0.12,
@@ -47,11 +64,12 @@
     -0.158,
     -0.138
    ],
+   "topo": "closed",
+   "topo_odd": 0,
    "hole_ratio": 0.0,
    "nm_ratio": 0.0,
    "suspect": "",
-   "y_band": 0.62,
-   "vol_na": 0
+   "y_band": 0.62
   }
  ]
 }

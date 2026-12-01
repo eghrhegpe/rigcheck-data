@@ -1,9 +1,15 @@
 {
- "file": "碧蓝航线-独角兽/obj智能拓扑模型（tripo3d-p2）/独角兽-幸福乐章2.obj",
+ "file": "碧蓝航线-独角兽/生成源（tripo3d-p2）/智能网格/独角兽-幸福乐章2.obj",
+ "src_sha": "51add2ac9e63b012",
+ "tool_rev": 1,
  "mb": 3.75,
  "verts": 39705,
  "faces": 31539,
  "raw_components": 78,
+ "shells": 78,
+ "shell_merges": 0,
+ "shell_merged_parts": 0,
+ "up_axis": "Y",
  "parts": [
   {
    "root": 33722,
@@ -14,6 +20,11 @@
    "flip_edges": 6,
    "sheet": 0,
    "neg_vol": 0,
+   "vol_na": 1,
+   "boundary_loops": 32,
+   "chi": -28,
+   "nm_verts": 17,
+   "shells": 1,
    "volume": 0.008024,
    "bbox": [
     -0.016,
@@ -23,11 +34,12 @@
     -0.21,
     0.289
    ],
+   "topo": "multi",
+   "topo_odd": 0,
    "hole_ratio": 0.09,
    "nm_ratio": 0.019,
    "suspect": "",
-   "y_band": 0.71,
-   "vol_na": 1
+   "y_band": 0.71
   },
   {
    "root": 35358,
@@ -38,6 +50,11 @@
    "flip_edges": 92,
    "sheet": 0,
    "neg_vol": 0,
+   "vol_na": 1,
+   "boundary_loops": 46,
+   "chi": -27,
+   "nm_verts": 17,
+   "shells": 1,
    "volume": 0.025584,
    "bbox": [
     -0.118,
@@ -47,11 +64,12 @@
     -0.219,
     0.228
    ],
+   "topo": "multi",
+   "topo_odd": 1,
    "hole_ratio": 0.17,
    "nm_ratio": 0.083,
    "suspect": "非流形8%",
-   "y_band": 0.37,
-   "vol_na": 1
+   "y_band": 0.37
   },
   {
    "root": 39705,
@@ -62,6 +80,11 @@
    "flip_edges": 2,
    "sheet": 0,
    "neg_vol": 0,
+   "vol_na": 1,
+   "boundary_loops": 11,
+   "chi": -11,
+   "nm_verts": 2,
+   "shells": 1,
    "volume": 0.003936,
    "bbox": [
     -0.242,
@@ -71,11 +94,12 @@
     -0.289,
     -0.013
    ],
+   "topo": "multi",
+   "topo_odd": 0,
    "hole_ratio": 0.06,
    "nm_ratio": 0.005,
    "suspect": "",
-   "y_band": 0.8,
-   "vol_na": 1
+   "y_band": 0.8
   },
   {
    "root": 30779,
@@ -86,6 +110,11 @@
    "flip_edges": 0,
    "sheet": 0,
    "neg_vol": 0,
+   "vol_na": 1,
+   "boundary_loops": 7,
+   "chi": -5,
+   "nm_verts": 0,
+   "shells": 1,
    "volume": 0.00259,
    "bbox": [
     0.031,
@@ -95,11 +124,12 @@
     -0.056,
     0.135
    ],
+   "topo": "multi",
+   "topo_odd": 0,
    "hole_ratio": 0.08,
    "nm_ratio": 0.0,
    "suspect": "",
-   "y_band": 0.31,
-   "vol_na": 1
+   "y_band": 0.31
   },
   {
    "root": 26489,
@@ -110,6 +140,11 @@
    "flip_edges": 0,
    "sheet": 0,
    "neg_vol": 0,
+   "vol_na": 1,
+   "boundary_loops": 3,
+   "chi": 0,
+   "nm_verts": 0,
+   "shells": 1,
    "volume": 0.000334,
    "bbox": [
     0.038,
@@ -119,11 +154,12 @@
     -0.003,
     0.082
    ],
+   "topo": "multi",
+   "topo_odd": 1,
    "hole_ratio": 0.29,
    "nm_ratio": 0.005,
    "suspect": "",
-   "y_band": 0.75,
-   "vol_na": 1
+   "y_band": 0.75
   },
   {
    "root": 14933,
@@ -134,6 +170,11 @@
    "flip_edges": 0,
    "sheet": 0,
    "neg_vol": 0,
+   "vol_na": 1,
+   "boundary_loops": 1,
+   "chi": 1,
+   "nm_verts": 0,
+   "shells": 1,
    "volume": 2e-05,
    "bbox": [
     0.029,
@@ -143,11 +184,12 @@
     0.048,
     0.094
    ],
+   "topo": "disc",
+   "topo_odd": 0,
    "hole_ratio": 0.09,
    "nm_ratio": 0.0,
    "suspect": "",
-   "y_band": 0.05,
-   "vol_na": 1
+   "y_band": 0.05
   },
   {
    "root": 28409,
@@ -158,6 +200,11 @@
    "flip_edges": 0,
    "sheet": 0,
    "neg_vol": 0,
+   "vol_na": 1,
+   "boundary_loops": 1,
+   "chi": 1,
+   "nm_verts": 0,
+   "shells": 1,
    "volume": 1.8e-05,
    "bbox": [
     0.029,
@@ -167,11 +214,12 @@
     -0.015,
     0.031
    ],
+   "topo": "disc",
+   "topo_odd": 0,
    "hole_ratio": 0.09,
    "nm_ratio": 0.0,
    "suspect": "",
-   "y_band": 0.05,
-   "vol_na": 1
+   "y_band": 0.05
   },
   {
    "root": 18088,
@@ -182,6 +230,11 @@
    "flip_edges": 0,
    "sheet": 0,
    "neg_vol": 0,
+   "vol_na": 0,
+   "boundary_loops": 0,
+   "chi": 2,
+   "nm_verts": 0,
+   "shells": 1,
    "volume": 1e-06,
    "bbox": [
     0.062,
@@ -191,11 +244,12 @@
     0.23,
     0.244
    ],
+   "topo": "closed",
+   "topo_odd": 0,
    "hole_ratio": 0.0,
    "nm_ratio": 0.0,
    "suspect": "",
-   "y_band": 0.54,
-   "vol_na": 0
+   "y_band": 0.54
   },
   {
    "root": 26494,
@@ -206,6 +260,11 @@
    "flip_edges": 0,
    "sheet": 0,
    "neg_vol": 0,
+   "vol_na": 1,
+   "boundary_loops": 2,
+   "chi": 0,
+   "nm_verts": 0,
+   "shells": 1,
    "volume": 0.000126,
    "bbox": [
     0.043,
@@ -215,11 +274,12 @@
     0.014,
     0.065
    ],
+   "topo": "tube",
+   "topo_odd": 0,
    "hole_ratio": 0.41,
    "nm_ratio": 0.0,
    "suspect": "",
-   "y_band": 0.77,
-   "vol_na": 1
+   "y_band": 0.77
   },
   {
    "root": 32715,
@@ -230,6 +290,11 @@
    "flip_edges": 0,
    "sheet": 0,
    "neg_vol": 0,
+   "vol_na": 0,
+   "boundary_loops": 0,
+   "chi": 2,
+   "nm_verts": 0,
+   "shells": 1,
    "volume": 1e-06,
    "bbox": [
     0.062,
@@ -239,11 +304,12 @@
     -0.164,
     -0.15
    ],
+   "topo": "closed",
+   "topo_odd": 0,
    "hole_ratio": 0.0,
    "nm_ratio": 0.0,
    "suspect": "",
-   "y_band": 0.54,
-   "vol_na": 0
+   "y_band": 0.54
   },
   {
    "root": 21963,
@@ -254,6 +320,11 @@
    "flip_edges": 0,
    "sheet": 0,
    "neg_vol": 0,
+   "vol_na": 0,
+   "boundary_loops": 0,
+   "chi": 3,
+   "nm_verts": 0,
+   "shells": 1,
    "volume": 1e-06,
    "bbox": [
     0.04,
@@ -263,11 +334,12 @@
     0.026,
     0.055
    ],
+   "topo": "closed_messy",
+   "topo_odd": 1,
    "hole_ratio": 0.0,
    "nm_ratio": 0.046,
    "suspect": "非流形5%",
-   "y_band": 0.61,
-   "vol_na": 0
+   "y_band": 0.61
   },
   {
    "root": 27444,
@@ -278,6 +350,11 @@
    "flip_edges": 0,
    "sheet": 0,
    "neg_vol": 0,
+   "vol_na": 0,
+   "boundary_loops": 0,
+   "chi": 2,
+   "nm_verts": 0,
+   "shells": 1,
    "volume": 2e-06,
    "bbox": [
     0.002,
@@ -287,11 +364,12 @@
     0.096,
     0.117
    ],
+   "topo": "closed",
+   "topo_odd": 0,
    "hole_ratio": 0.0,
    "nm_ratio": 0.0,
    "suspect": "",
-   "y_band": 0.88,
-   "vol_na": 0
+   "y_band": 0.88
   },
   {
    "root": 34074,
@@ -302,6 +380,11 @@
    "flip_edges": 10,
    "sheet": 0,
    "neg_vol": 0,
+   "vol_na": 1,
+   "boundary_loops": 1,
+   "chi": 3,
+   "nm_verts": 3,
+   "shells": 1,
    "volume": 0.001791,
    "bbox": [
     -0.008,
@@ -311,11 +394,12 @@
     -0.106,
     0.024
    ],
+   "topo": "disc",
+   "topo_odd": 0,
    "hole_ratio": 0.8,
    "nm_ratio": 0.121,
-   "suspect": "碎80% 非流形12%",
-   "y_band": 0.95,
-   "vol_na": 1
+   "suspect": "非流形12%",
+   "y_band": 0.95
   },
   {
    "root": 33618,
@@ -326,6 +410,11 @@
    "flip_edges": 0,
    "sheet": 0,
    "neg_vol": 0,
+   "vol_na": 0,
+   "boundary_loops": 0,
+   "chi": 3,
+   "nm_verts": 0,
+   "shells": 1,
    "volume": 1e-06,
    "bbox": [
     0.082,
@@ -335,11 +424,12 @@
     -0.035,
     -0.015
    ],
+   "topo": "closed_messy",
+   "topo_odd": 1,
    "hole_ratio": 0.0,
    "nm_ratio": 0.051,
    "suspect": "非流形5%",
-   "y_band": 0.9,
-   "vol_na": 0
+   "y_band": 0.9
   },
   {
    "root": 15036,
@@ -350,6 +440,11 @@
    "flip_edges": 0,
    "sheet": 0,
    "neg_vol": 0,
+   "vol_na": 0,
+   "boundary_loops": 0,
+   "chi": 3,
+   "nm_verts": 1,
+   "shells": 1,
    "volume": 1e-06,
    "bbox": [
     0.118,
@@ -359,11 +454,12 @@
     0.001,
     0.023
    ],
+   "topo": "closed_messy",
+   "topo_odd": 1,
    "hole_ratio": 0.0,
    "nm_ratio": 0.0,
    "suspect": "",
-   "y_band": 0.02,
-   "vol_na": 0
+   "y_band": 0.02
   },
   {
    "root": 25206,
@@ -374,6 +470,11 @@
    "flip_edges": 0,
    "sheet": 0,
    "neg_vol": 0,
+   "vol_na": 1,
+   "boundary_loops": 2,
+   "chi": 2,
+   "nm_verts": 0,
+   "shells": 1,
    "volume": 0.0,
    "bbox": [
     0.088,
@@ -383,11 +484,12 @@
     0.031,
     0.048
    ],
+   "topo": "multi",
+   "topo_odd": 0,
    "hole_ratio": 0.01,
    "nm_ratio": 0.083,
    "suspect": "非流形8%",
-   "y_band": 0.76,
-   "vol_na": 1
+   "y_band": 0.76
   },
   {
    "root": 39649,
@@ -398,6 +500,11 @@
    "flip_edges": 0,
    "sheet": 0,
    "neg_vol": 0,
+   "vol_na": 0,
+   "boundary_loops": 0,
+   "chi": 2,
+   "nm_verts": 0,
+   "shells": 1,
    "volume": 1e-06,
    "bbox": [
     -0.166,
@@ -407,11 +514,12 @@
     -0.275,
     -0.264
    ],
+   "topo": "closed",
+   "topo_odd": 0,
    "hole_ratio": 0.0,
    "nm_ratio": 0.0,
    "suspect": "",
-   "y_band": 0.82,
-   "vol_na": 0
+   "y_band": 0.82
   },
   {
    "root": 19900,
@@ -422,6 +530,11 @@
    "flip_edges": 0,
    "sheet": 0,
    "neg_vol": 0,
+   "vol_na": 1,
+   "boundary_loops": 2,
+   "chi": 0,
+   "nm_verts": 1,
+   "shells": 1,
    "volume": 2e-06,
    "bbox": [
     0.145,
@@ -431,11 +544,12 @@
     0.028,
     0.052
    ],
+   "topo": "tube",
+   "topo_odd": 0,
    "hole_ratio": 0.03,
    "nm_ratio": 0.072,
    "suspect": "非流形7%",
-   "y_band": 0.69,
-   "vol_na": 1
+   "y_band": 0.69
   },
   {
    "root": 38818,
@@ -446,6 +560,11 @@
    "flip_edges": 0,
    "sheet": 0,
    "neg_vol": 0,
+   "vol_na": 0,
+   "boundary_loops": 0,
+   "chi": 2,
+   "nm_verts": 0,
+   "shells": 1,
    "volume": 1e-06,
    "bbox": [
     -0.192,
@@ -455,11 +574,12 @@
     -0.171,
     -0.152
    ],
+   "topo": "closed",
+   "topo_odd": 0,
    "hole_ratio": 0.0,
    "nm_ratio": 0.0,
    "suspect": "",
-   "y_band": 0.85,
-   "vol_na": 0
+   "y_band": 0.85
   },
   {
    "root": 37720,
@@ -470,6 +590,11 @@
    "flip_edges": 0,
    "sheet": 0,
    "neg_vol": 0,
+   "vol_na": 1,
+   "boundary_loops": 2,
+   "chi": 1,
+   "nm_verts": 0,
+   "shells": 1,
    "volume": 2e-06,
    "bbox": [
     -0.064,
@@ -479,11 +604,12 @@
     -0.218,
     -0.189
    ],
+   "topo": "multi",
+   "topo_odd": 1,
    "hole_ratio": 0.02,
    "nm_ratio": 0.014,
    "suspect": "",
-   "y_band": 0.85,
-   "vol_na": 1
+   "y_band": 0.85
   },
   {
    "root": 38398,
@@ -494,6 +620,11 @@
    "flip_edges": 0,
    "sheet": 0,
    "neg_vol": 0,
+   "vol_na": 1,
+   "boundary_loops": 1,
+   "chi": 1,
+   "nm_verts": 0,
+   "shells": 1,
    "volume": 0.0,
    "bbox": [
     -0.171,
@@ -503,11 +634,12 @@
     -0.144,
     -0.127
    ],
+   "topo": "disc",
+   "topo_odd": 0,
    "hole_ratio": 0.01,
    "nm_ratio": 0.043,
    "suspect": "非流形4%",
-   "y_band": 0.83,
-   "vol_na": 1
+   "y_band": 0.83
   },
   {
    "root": 14889,
@@ -518,6 +650,11 @@
    "flip_edges": 0,
    "sheet": 0,
    "neg_vol": 0,
+   "vol_na": 0,
+   "boundary_loops": 0,
+   "chi": 2,
+   "nm_verts": 0,
+   "shells": 1,
    "volume": 1e-06,
    "bbox": [
     0.118,
@@ -527,11 +664,12 @@
     0.057,
     0.078
    ],
+   "topo": "closed",
+   "topo_odd": 0,
    "hole_ratio": 0.0,
    "nm_ratio": 0.0,
    "suspect": "",
-   "y_band": 0.02,
-   "vol_na": 0
+   "y_band": 0.02
   },
   {
    "root": 39380,
@@ -542,6 +680,11 @@
    "flip_edges": 0,
    "sheet": 0,
    "neg_vol": 0,
+   "vol_na": 0,
+   "boundary_loops": 0,
+   "chi": 2,
+   "nm_verts": 0,
+   "shells": 1,
    "volume": 1e-06,
    "bbox": [
     -0.07,
@@ -551,11 +694,12 @@
     -0.253,
     -0.234
    ],
+   "topo": "closed",
+   "topo_odd": 0,
    "hole_ratio": 0.0,
    "nm_ratio": 0.0,
    "suspect": "",
-   "y_band": 0.82,
-   "vol_na": 0
+   "y_band": 0.82
   },
   {
    "root": 23813,
@@ -566,6 +710,11 @@
    "flip_edges": 0,
    "sheet": 0,
    "neg_vol": 0,
+   "vol_na": 0,
+   "boundary_loops": 0,
+   "chi": 2,
+   "nm_verts": 0,
+   "shells": 1,
    "volume": 1e-06,
    "bbox": [
     0.071,
@@ -575,11 +724,12 @@
     0.118,
     0.129
    ],
+   "topo": "closed",
+   "topo_odd": 0,
    "hole_ratio": 0.0,
    "nm_ratio": 0.0,
    "suspect": "",
-   "y_band": 0.87,
-   "vol_na": 0
+   "y_band": 0.87
   },
   {
    "root": 6808,
@@ -590,6 +740,11 @@
    "flip_edges": 0,
    "sheet": 0,
    "neg_vol": 0,
+   "vol_na": 0,
+   "boundary_loops": 0,
+   "chi": 2,
+   "nm_verts": 0,
+   "shells": 1,
    "volume": 1e-06,
    "bbox": [
     0.111,
@@ -599,11 +754,12 @@
     0.094,
     0.113
    ],
+   "topo": "closed",
+   "topo_odd": 0,
    "hole_ratio": 0.0,
    "nm_ratio": 0.0,
    "suspect": "",
-   "y_band": 0.88,
-   "vol_na": 0
+   "y_band": 0.88
   },
   {
    "root": 37351,
@@ -614,6 +770,11 @@
    "flip_edges": 0,
    "sheet": 0,
    "neg_vol": 0,
+   "vol_na": 1,
+   "boundary_loops": 1,
+   "chi": 2,
+   "nm_verts": 0,
+   "shells": 1,
    "volume": 0.0,
    "bbox": [
     -0.051,
@@ -623,11 +784,12 @@
     -0.169,
     -0.15
    ],
+   "topo": "disc",
+   "topo_odd": 1,
    "hole_ratio": 0.01,
    "nm_ratio": 0.034,
    "suspect": "非流形3%",
-   "y_band": 0.83,
-   "vol_na": 1
+   "y_band": 0.83
   },
   {
    "root": 27270,
@@ -638,6 +800,11 @@
    "flip_edges": 0,
    "sheet": 0,
    "neg_vol": 0,
+   "vol_na": 0,
+   "boundary_loops": 0,
+   "chi": 2,
+   "nm_verts": 0,
+   "shells": 1,
    "volume": 1e-06,
    "bbox": [
     0.056,
@@ -647,11 +814,12 @@
     0.101,
     0.114
    ],
+   "topo": "closed",
+   "topo_odd": 0,
    "hole_ratio": 0.0,
    "nm_ratio": 0.0,
    "suspect": "",
-   "y_band": 0.91,
-   "vol_na": 0
+   "y_band": 0.91
   },
   {
    "root": 36397,
@@ -662,6 +830,11 @@
    "flip_edges": 0,
    "sheet": 0,
    "neg_vol": 0,
+   "vol_na": 0,
+   "boundary_loops": 0,
+   "chi": 2,
+   "nm_verts": 0,
+   "shells": 1,
    "volume": 1e-06,
    "bbox": [
     -0.161,
@@ -671,11 +844,12 @@
     -0.216,
     -0.206
    ],
+   "topo": "closed",
+   "topo_odd": 0,
    "hole_ratio": 0.0,
    "nm_ratio": 0.0,
    "suspect": "",
-   "y_band": 0.7,
-   "vol_na": 0
+   "y_band": 0.7
   },
   {
    "root": 18723,
@@ -686,6 +860,11 @@
    "flip_edges": 0,
    "sheet": 0,
    "neg_vol": 0,
+   "vol_na": 0,
+   "boundary_loops": 0,
+   "chi": 2,
+   "nm_verts": 0,
+   "shells": 1,
    "volume": 1e-06,
    "bbox": [
     0.129,
@@ -695,11 +874,12 @@
     0.077,
     0.093
    ],
+   "topo": "closed",
+   "topo_odd": 0,
    "hole_ratio": 0.0,
    "nm_ratio": 0.0,
    "suspect": "",
-   "y_band": 0.62,
-   "vol_na": 0
+   "y_band": 0.62
   },
   {
    "root": 30328,
@@ -710,6 +890,11 @@
    "flip_edges": 0,
    "sheet": 0,
    "neg_vol": 0,
+   "vol_na": 0,
+   "boundary_loops": 0,
+   "chi": 2,
+   "nm_verts": 0,
+   "shells": 1,
    "volume": 1e-06,
    "bbox": [
     0.129,
@@ -719,11 +904,12 @@
     -0.013,
     0.003
    ],
+   "topo": "closed",
+   "topo_odd": 0,
    "hole_ratio": 0.0,
    "nm_ratio": 0.0,
    "suspect": "",
-   "y_band": 0.62,
-   "vol_na": 0
+   "y_band": 0.62
   },
   {
    "root": 20696,
@@ -734,6 +920,11 @@
    "flip_edges": 0,
    "sheet": 0,
    "neg_vol": 0,
+   "vol_na": 0,
+   "boundary_loops": 0,
+   "chi": 1,
+   "nm_verts": 0,
+   "shells": 1,
    "volume": 8e-06,
    "bbox": [
     0.021,
@@ -743,11 +934,12 @@
     0.041,
     0.1
    ],
+   "topo": "closed_messy",
+   "topo_odd": 1,
    "hole_ratio": 0.0,
    "nm_ratio": 0.054,
    "suspect": "非流形5%",
-   "y_band": 0.6,
-   "vol_na": 0
+   "y_band": 0.6
   },
   {
    "root": 10923,
@@ -758,6 +950,11 @@
    "flip_edges": 0,
    "sheet": 0,
    "neg_vol": 0,
+   "vol_na": 0,
+   "boundary_loops": 0,
+   "chi": 2,
+   "nm_verts": 0,
+   "shells": 1,
    "volume": 4e-06,
    "bbox": [
     0.047,
@@ -767,11 +964,12 @@
     -0.037,
     -0.016
    ],
+   "topo": "closed",
+   "topo_odd": 0,
    "hole_ratio": 0.0,
    "nm_ratio": 0.0,
    "suspect": "",
-   "y_band": 0.92,
-   "vol_na": 0
+   "y_band": 0.92
   },
   {
    "root": 27070,
@@ -782,6 +980,11 @@
    "flip_edges": 0,
    "sheet": 0,
    "neg_vol": 0,
+   "vol_na": 0,
+   "boundary_loops": 0,
+   "chi": 2,
+   "nm_verts": 0,
+   "shells": 1,
    "volume": 5e-06,
    "bbox": [
     0.071,
@@ -791,11 +994,12 @@
     0.095,
     0.115
    ],
+   "topo": "closed",
+   "topo_odd": 0,
    "hole_ratio": 0.0,
    "nm_ratio": 0.0,
    "suspect": "",
-   "y_band": 0.92,
-   "vol_na": 0
+   "y_band": 0.92
   },
   {
    "root": 9696,
@@ -806,6 +1010,11 @@
    "flip_edges": 0,
    "sheet": 0,
    "neg_vol": 0,
+   "vol_na": 0,
+   "boundary_loops": 0,
+   "chi": 2,
+   "nm_verts": 0,
+   "shells": 1,
    "volume": 2.5e-05,
    "bbox": [
     0.023,
@@ -815,11 +1024,12 @@
     -0.031,
     0.111
    ],
+   "topo": "closed",
+   "topo_odd": 0,
    "hole_ratio": 0.0,
    "nm_ratio": 0.0,
    "suspect": "",
-   "y_band": 0.65,
-   "vol_na": 0
+   "y_band": 0.65
   },
   {
    "root": 7793,
@@ -830,6 +1040,11 @@
    "flip_edges": 0,
    "sheet": 0,
    "neg_vol": 0,
+   "vol_na": 0,
+   "boundary_loops": 0,
+   "chi": 2,
+   "nm_verts": 0,
+   "shells": 1,
    "volume": 3e-06,
    "bbox": [
     0.049,
@@ -839,11 +1054,12 @@
     -0.036,
     -0.011
    ],
+   "topo": "closed",
+   "topo_odd": 0,
    "hole_ratio": 0.0,
    "nm_ratio": 0.0,
    "suspect": "",
-   "y_band": 0.08,
-   "vol_na": 0
+   "y_band": 0.08
   },
   {
    "root": 14768,
@@ -854,6 +1070,11 @@
    "flip_edges": 0,
    "sheet": 0,
    "neg_vol": 0,
+   "vol_na": 0,
+   "boundary_loops": 0,
+   "chi": 2,
+   "nm_verts": 0,
+   "shells": 1,
    "volume": 3e-06,
    "bbox": [
     0.049,
@@ -863,11 +1084,12 @@
     0.09,
     0.116
    ],
+   "topo": "closed",
+   "topo_odd": 0,
    "hole_ratio": 0.0,
    "nm_ratio": 0.0,
    "suspect": "",
-   "y_band": 0.08,
-   "vol_na": 0
+   "y_band": 0.08
   },
   {
    "root": 650,
@@ -878,6 +1100,11 @@
    "flip_edges": 0,
    "sheet": 0,
    "neg_vol": 0,
+   "vol_na": 0,
+   "boundary_loops": 0,
+   "chi": 2,
+   "nm_verts": 0,
+   "shells": 1,
    "volume": 2e-06,
    "bbox": [
     0.024,
@@ -887,11 +1114,12 @@
     0.09,
     0.121
    ],
+   "topo": "closed",
+   "topo_odd": 0,
    "hole_ratio": 0.0,
    "nm_ratio": 0.0,
    "suspect": "",
-   "y_band": 0.09,
-   "vol_na": 0
+   "y_band": 0.09
   },
   {
    "root": 7802,
@@ -902,6 +1130,11 @@
    "flip_edges": 0,
    "sheet": 0,
    "neg_vol": 0,
+   "vol_na": 0,
+   "boundary_loops": 0,
+   "chi": 2,
+   "nm_verts": 0,
+   "shells": 1,
    "volume": 2e-06,
    "bbox": [
     0.024,
@@ -911,11 +1144,12 @@
     -0.041,
     -0.01
    ],
+   "topo": "closed",
+   "topo_odd": 0,
    "hole_ratio": 0.0,
    "nm_ratio": 0.0,
    "suspect": "",
-   "y_band": 0.09,
-   "vol_na": 0
+   "y_band": 0.09
   },
   {
    "root": 19868,
@@ -926,6 +1160,11 @@
    "flip_edges": 0,
    "sheet": 0,
    "neg_vol": 0,
+   "vol_na": 1,
+   "boundary_loops": 1,
+   "chi": 1,
+   "nm_verts": 0,
+   "shells": 1,
    "volume": 1e-06,
    "bbox": [
     0.141,
@@ -935,11 +1174,12 @@
     0.035,
     0.044
    ],
+   "topo": "disc",
+   "topo_odd": 0,
    "hole_ratio": 0.04,
    "nm_ratio": 0.0,
    "suspect": "",
-   "y_band": 0.69,
-   "vol_na": 1
+   "y_band": 0.69
   },
   {
    "root": 21424,
@@ -950,6 +1190,11 @@
    "flip_edges": 0,
    "sheet": 0,
    "neg_vol": 0,
+   "vol_na": 0,
+   "boundary_loops": 0,
+   "chi": 2,
+   "nm_verts": 0,
+   "shells": 1,
    "volume": 0.0,
    "bbox": [
     0.066,
@@ -959,11 +1204,12 @@
     0.115,
     0.121
    ],
+   "topo": "closed",
+   "topo_odd": 0,
    "hole_ratio": 0.0,
    "nm_ratio": 0.0,
    "suspect": "",
-   "y_band": 0.75,
-   "vol_na": 1
+   "y_band": 0.75
   },
   {
    "root": 33545,
@@ -974,6 +1220,11 @@
    "flip_edges": 0,
    "sheet": 0,
    "neg_vol": 0,
+   "vol_na": 0,
+   "boundary_loops": 0,
+   "chi": 2,
+   "nm_verts": 0,
+   "shells": 1,
    "volume": 2e-06,
    "bbox": [
     0.065,
@@ -983,11 +1234,12 @@
     -0.033,
     -0.019
    ],
+   "topo": "closed",
+   "topo_odd": 0,
    "hole_ratio": 0.0,
    "nm_ratio": 0.0,
    "suspect": "",
-   "y_band": 0.91,
-   "vol_na": 0
+   "y_band": 0.91
   },
   {
    "root": 25665,
@@ -998,6 +1250,11 @@
    "flip_edges": 0,
    "sheet": 0,
    "neg_vol": 0,
+   "vol_na": 1,
+   "boundary_loops": 1,
+   "chi": 1,
+   "nm_verts": 0,
+   "shells": 1,
    "volume": 2e-06,
    "bbox": [
     0.113,
@@ -1007,11 +1264,12 @@
     0.057,
     0.074
    ],
+   "topo": "disc",
+   "topo_odd": 0,
    "hole_ratio": 0.44,
    "nm_ratio": 0.0,
    "suspect": "",
-   "y_band": 0.84,
-   "vol_na": 1
+   "y_band": 0.84
   },
   {
    "root": 25984,
@@ -1022,6 +1280,11 @@
    "flip_edges": 0,
    "sheet": 0,
    "neg_vol": 0,
+   "vol_na": 1,
+   "boundary_loops": 1,
+   "chi": 1,
+   "nm_verts": 0,
+   "shells": 1,
    "volume": 1e-06,
    "bbox": [
     0.113,
@@ -1031,11 +1294,12 @@
     0.005,
     0.022
    ],
+   "topo": "disc",
+   "topo_odd": 0,
    "hole_ratio": 0.44,
    "nm_ratio": 0.0,
    "suspect": "",
-   "y_band": 0.84,
-   "vol_na": 1
+   "y_band": 0.84
   },
   {
    "root": 33935,
@@ -1046,6 +1310,11 @@
    "flip_edges": 0,
    "sheet": 0,
    "neg_vol": 0,
+   "vol_na": 0,
+   "boundary_loops": 0,
+   "chi": 2,
+   "nm_verts": 0,
+   "shells": 1,
    "volume": 2e-06,
    "bbox": [
     0.027,
@@ -1055,11 +1324,12 @@
     -0.028,
     -0.011
    ],
+   "topo": "closed",
+   "topo_odd": 0,
    "hole_ratio": 0.0,
    "nm_ratio": 0.0,
    "suspect": "",
-   "y_band": 0.93,
-   "vol_na": 0
+   "y_band": 0.93
   },
   {
    "root": 11592,
@@ -1070,6 +1340,11 @@
    "flip_edges": 0,
    "sheet": 0,
    "neg_vol": 0,
+   "vol_na": 0,
+   "boundary_loops": 0,
+   "chi": 2,
+   "nm_verts": 0,
+   "shells": 1,
    "volume": 2e-06,
    "bbox": [
     -0.021,
@@ -1079,11 +1354,12 @@
     -0.079,
     0.038
    ],
+   "topo": "closed",
+   "topo_odd": 0,
    "hole_ratio": 0.0,
    "nm_ratio": 0.0,
    "suspect": "",
-   "y_band": 0.65,
-   "vol_na": 0
+   "y_band": 0.65
   },
   {
    "root": 33655,
@@ -1094,6 +1370,11 @@
    "flip_edges": 0,
    "sheet": 0,
    "neg_vol": 0,
+   "vol_na": 1,
+   "boundary_loops": 1,
+   "chi": 2,
+   "nm_verts": 0,
+   "shells": 1,
    "volume": 0.000372,
    "bbox": [
     0.068,
@@ -1103,11 +1384,12 @@
     -0.028,
     0.003
    ],
+   "topo": "disc",
+   "topo_odd": 1,
    "hole_ratio": 0.55,
    "nm_ratio": 0.235,
-   "suspect": "碎55% 非流形24%",
-   "y_band": 0.95,
-   "vol_na": 1
+   "suspect": "非流形24%",
+   "y_band": 0.95
   },
   {
    "root": 24246,
@@ -1118,6 +1400,11 @@
    "flip_edges": 0,
    "sheet": 0,
    "neg_vol": 0,
+   "vol_na": 1,
+   "boundary_loops": 1,
+   "chi": 1,
+   "nm_verts": 0,
+   "shells": 1,
    "volume": 2e-06,
    "bbox": [
     0.117,
@@ -1127,11 +1414,12 @@
     0.053,
     0.083
    ],
+   "topo": "disc",
+   "topo_odd": 0,
    "hole_ratio": 0.97,
    "nm_ratio": 0.0,
-   "suspect": "碎97%",
-   "y_band": 0.86,
-   "vol_na": 1
+   "suspect": "",
+   "y_band": 0.86
   },
   {
    "root": 27238,
@@ -1142,6 +1430,11 @@
    "flip_edges": 0,
    "sheet": 0,
    "neg_vol": 0,
+   "vol_na": 1,
+   "boundary_loops": 1,
+   "chi": 1,
+   "nm_verts": 0,
+   "shells": 1,
    "volume": -5e-06,
    "bbox": [
     0.092,
@@ -1151,11 +1444,12 @@
     0.066,
     0.094
    ],
+   "topo": "disc",
+   "topo_odd": 0,
    "hole_ratio": 0.97,
    "nm_ratio": 0.0,
-   "suspect": "碎97%",
-   "y_band": 0.95,
-   "vol_na": 1
+   "suspect": "",
+   "y_band": 0.95
   },
   {
    "root": 33003,
@@ -1166,6 +1460,11 @@
    "flip_edges": 0,
    "sheet": 0,
    "neg_vol": 0,
+   "vol_na": 1,
+   "boundary_loops": 1,
+   "chi": 1,
+   "nm_verts": 0,
+   "shells": 1,
    "volume": 1e-06,
    "bbox": [
     0.117,
@@ -1175,11 +1474,12 @@
     -0.004,
     0.027
    ],
+   "topo": "disc",
+   "topo_odd": 0,
    "hole_ratio": 0.97,
    "nm_ratio": 0.0,
-   "suspect": "碎97%",
-   "y_band": 0.86,
-   "vol_na": 1
+   "suspect": "",
+   "y_band": 0.86
   },
   {
    "root": 18805,
@@ -1190,6 +1490,11 @@
    "flip_edges": 0,
    "sheet": 0,
    "neg_vol": 0,
+   "vol_na": 0,
+   "boundary_loops": 0,
+   "chi": 2,
+   "nm_verts": 0,
+   "shells": 1,
    "volume": 3e-06,
    "bbox": [
     0.133,
@@ -1199,11 +1504,12 @@
     0.062,
     0.08
    ],
+   "topo": "closed",
+   "topo_odd": 0,
    "hole_ratio": 0.0,
    "nm_ratio": 0.0,
    "suspect": "",
-   "y_band": 0.62,
-   "vol_na": 0
+   "y_band": 0.62
   },
   {
    "root": 19538,
@@ -1214,6 +1520,11 @@
    "flip_edges": 0,
    "sheet": 0,
    "neg_vol": 0,
+   "vol_na": 0,
+   "boundary_loops": 0,
+   "chi": 2,
+   "nm_verts": 0,
+   "shells": 1,
    "volume": 3e-06,
    "bbox": [
     0.133,
@@ -1223,11 +1534,12 @@
     -0.001,
     0.018
    ],
+   "topo": "closed",
+   "topo_odd": 0,
    "hole_ratio": 0.0,
    "nm_ratio": 0.0,
    "suspect": "",
-   "y_band": 0.62,
-   "vol_na": 0
+   "y_band": 0.62
   },
   {
    "root": 19993,
@@ -1238,6 +1550,11 @@
    "flip_edges": 0,
    "sheet": 0,
    "neg_vol": 0,
+   "vol_na": 0,
+   "boundary_loops": 0,
+   "chi": 2,
+   "nm_verts": 0,
+   "shells": 1,
    "volume": 3e-06,
    "bbox": [
     0.115,
@@ -1247,11 +1564,12 @@
     0.078,
     0.105
    ],
+   "topo": "closed",
+   "topo_odd": 0,
    "hole_ratio": 0.0,
    "nm_ratio": 0.0,
    "suspect": "",
-   "y_band": 0.62,
-   "vol_na": 0
+   "y_band": 0.62
   },
   {
    "root": 30838,
@@ -1262,6 +1580,11 @@
    "flip_edges": 0,
    "sheet": 0,
    "neg_vol": 0,
+   "vol_na": 0,
+   "boundary_loops": 0,
+   "chi": 2,
+   "nm_verts": 0,
+   "shells": 1,
    "volume": 3e-06,
    "bbox": [
     0.115,
@@ -1271,11 +1594,12 @@
     -0.025,
     0.002
    ],
+   "topo": "closed",
+   "topo_odd": 0,
    "hole_ratio": 0.0,
    "nm_ratio": 0.0,
    "suspect": "",
-   "y_band": 0.62,
-   "vol_na": 0
+   "y_band": 0.62
   },
   {
    "root": 30410,
@@ -1286,6 +1610,11 @@
    "flip_edges": 0,
    "sheet": 0,
    "neg_vol": 0,
+   "vol_na": 0,
+   "boundary_loops": 0,
+   "chi": 2,
+   "nm_verts": 0,
+   "shells": 1,
    "volume": 3e-06,
    "bbox": [
     0.121,
@@ -1295,11 +1624,12 @@
     -0.014,
     0.004
    ],
+   "topo": "closed",
+   "topo_odd": 0,
    "hole_ratio": 0.0,
    "nm_ratio": 0.0,
    "suspect": "",
-   "y_band": 0.64,
-   "vol_na": 0
+   "y_band": 0.64
   },
   {
    "root": 18611,
@@ -1310,6 +1640,11 @@
    "flip_edges": 0,
    "sheet": 0,
    "neg_vol": 0,
+   "vol_na": 0,
+   "boundary_loops": 0,
+   "chi": 2,
+   "nm_verts": 0,
+   "shells": 1,
    "volume": 3e-06,
    "bbox": [
     0.129,
@@ -1319,11 +1654,12 @@
     0.072,
     0.088
    ],
+   "topo": "closed",
+   "topo_odd": 0,
    "hole_ratio": 0.0,
    "nm_ratio": 0.0,
    "suspect": "",
-   "y_band": 0.61,
-   "vol_na": 0
+   "y_band": 0.61
   },
   {
    "root": 19115,
@@ -1334,6 +1670,11 @@
    "flip_edges": 0,
    "sheet": 0,
    "neg_vol": 0,
+   "vol_na": 0,
+   "boundary_loops": 0,
+   "chi": 2,
+   "nm_verts": 0,
+   "shells": 1,
    "volume": 3e-06,
    "bbox": [
     0.121,
@@ -1343,11 +1684,12 @@
     0.075,
     0.094
    ],
+   "topo": "closed",
+   "topo_odd": 0,
    "hole_ratio": 0.0,
    "nm_ratio": 0.0,
    "suspect": "",
-   "y_band": 0.64,
-   "vol_na": 0
+   "y_band": 0.64
   },
   {
    "root": 30234,
@@ -1358,6 +1700,11 @@
    "flip_edges": 0,
    "sheet": 0,
    "neg_vol": 0,
+   "vol_na": 0,
+   "boundary_loops": 0,
+   "chi": 2,
+   "nm_verts": 0,
+   "shells": 1,
    "volume": 3e-06,
    "bbox": [
     0.129,
@@ -1367,11 +1714,12 @@
     -0.009,
     0.008
    ],
+   "topo": "closed",
+   "topo_odd": 0,
    "hole_ratio": 0.0,
    "nm_ratio": 0.0,
    "suspect": "",
-   "y_band": 0.61,
-   "vol_na": 0
+   "y_band": 0.61
   },
   {
    "root": 20954,
@@ -1382,6 +1730,11 @@
    "flip_edges": 0,
    "sheet": 0,
    "neg_vol": 0,
+   "vol_na": 1,
+   "boundary_loops": 1,
+   "chi": 1,
+   "nm_verts": 0,
+   "shells": 1,
    "volume": -0.0,
    "bbox": [
     0.039,
@@ -1391,11 +1744,12 @@
     0.037,
     0.043
    ],
+   "topo": "disc",
+   "topo_odd": 0,
    "hole_ratio": 0.29,
    "nm_ratio": 0.0,
    "suspect": "",
-   "y_band": 0.61,
-   "vol_na": 1
+   "y_band": 0.61
   },
   {
    "root": 26010,
@@ -1406,6 +1760,11 @@
    "flip_edges": 0,
    "sheet": 0,
    "neg_vol": 0,
+   "vol_na": 1,
+   "boundary_loops": 1,
+   "chi": 1,
+   "nm_verts": 1,
+   "shells": 1,
    "volume": -2e-06,
    "bbox": [
     0.118,
@@ -1415,11 +1774,12 @@
     0.002,
     0.027
    ],
+   "topo": "disc",
+   "topo_odd": 0,
    "hole_ratio": 0.97,
    "nm_ratio": 0.0,
-   "suspect": "碎97%",
-   "y_band": 0.85,
-   "vol_na": 1
+   "suspect": "",
+   "y_band": 0.85
   },
   {
    "root": 18644,
@@ -1430,6 +1790,11 @@
    "flip_edges": 0,
    "sheet": 0,
    "neg_vol": 0,
+   "vol_na": 0,
+   "boundary_loops": 0,
+   "chi": 2,
+   "nm_verts": 0,
+   "shells": 1,
    "volume": 0.0,
    "bbox": [
     0.136,
@@ -1439,11 +1804,12 @@
     0.085,
     0.091
    ],
+   "topo": "closed",
+   "topo_odd": 0,
    "hole_ratio": 0.0,
    "nm_ratio": 0.0,
    "suspect": "",
-   "y_band": 0.62,
-   "vol_na": 1
+   "y_band": 0.62
   },
   {
    "root": 19716,
@@ -1454,6 +1820,11 @@
    "flip_edges": 0,
    "sheet": 0,
    "neg_vol": 0,
+   "vol_na": 0,
+   "boundary_loops": 0,
+   "chi": 2,
+   "nm_verts": 0,
+   "shells": 1,
    "volume": 0.0,
    "bbox": [
     0.152,
@@ -1463,11 +1834,12 @@
     0.038,
     0.042
    ],
+   "topo": "closed",
+   "topo_odd": 0,
    "hole_ratio": 0.0,
    "nm_ratio": 0.0,
    "suspect": "",
-   "y_band": 0.69,
-   "vol_na": 1
+   "y_band": 0.69
   },
   {
    "root": 30355,
@@ -1478,6 +1850,11 @@
    "flip_edges": 0,
    "sheet": 0,
    "neg_vol": 0,
+   "vol_na": 0,
+   "boundary_loops": 0,
+   "chi": 2,
+   "nm_verts": 0,
+   "shells": 1,
    "volume": 0.0,
    "bbox": [
     0.136,
@@ -1487,11 +1864,12 @@
     -0.011,
     -0.005
    ],
+   "topo": "closed",
+   "topo_odd": 0,
    "hole_ratio": 0.0,
    "nm_ratio": 0.0,
    "suspect": "",
-   "y_band": 0.62,
-   "vol_na": 1
+   "y_band": 0.62
   },
   {
    "root": 6220,
@@ -1502,6 +1880,11 @@
    "flip_edges": 0,
    "sheet": 0,
    "neg_vol": 0,
+   "vol_na": 1,
+   "boundary_loops": 1,
+   "chi": 1,
+   "nm_verts": 1,
+   "shells": 1,
    "volume": -2e-06,
    "bbox": [
     0.118,
@@ -1511,11 +1894,12 @@
     0.052,
     0.077
    ],
+   "topo": "disc",
+   "topo_odd": 0,
    "hole_ratio": 0.97,
    "nm_ratio": 0.0,
-   "suspect": "碎97%",
-   "y_band": 0.85,
-   "vol_na": 1
+   "suspect": "",
+   "y_band": 0.85
   },
   {
    "root": 25057,
@@ -1526,6 +1910,11 @@
    "flip_edges": 0,
    "sheet": 0,
    "neg_vol": 0,
+   "vol_na": 0,
+   "boundary_loops": 0,
+   "chi": 2,
+   "nm_verts": 0,
+   "shells": 1,
    "volume": 0.0,
    "bbox": [
     0.092,
@@ -1535,11 +1924,12 @@
     0.038,
     0.042
    ],
+   "topo": "closed",
+   "topo_odd": 0,
    "hole_ratio": 0.0,
    "nm_ratio": 0.0,
    "suspect": "",
-   "y_band": 0.76,
-   "vol_na": 1
+   "y_band": 0.76
   },
   {
    "root": 33632,
@@ -1550,6 +1940,11 @@
    "flip_edges": 0,
    "sheet": 0,
    "neg_vol": 0,
+   "vol_na": 1,
+   "boundary_loops": 1,
+   "chi": 1,
+   "nm_verts": 0,
+   "shells": 1,
    "volume": 0.000119,
    "bbox": [
     0.031,
@@ -1559,11 +1954,12 @@
     -0.042,
     -0.019
    ],
+   "topo": "disc",
+   "topo_odd": 0,
    "hole_ratio": 0.96,
    "nm_ratio": 0.0,
-   "suspect": "碎96%",
-   "y_band": 0.88,
-   "vol_na": 1
+   "suspect": "",
+   "y_band": 0.88
   },
   {
    "root": 12006,
@@ -1574,6 +1970,11 @@
    "flip_edges": 0,
    "sheet": 0,
    "neg_vol": 0,
+   "vol_na": 1,
+   "boundary_loops": 1,
+   "chi": 1,
+   "nm_verts": 0,
+   "shells": 1,
    "volume": 0.000239,
    "bbox": [
     -0.016,
@@ -1583,11 +1984,12 @@
     -0.052,
     -0.012
    ],
+   "topo": "disc",
+   "topo_odd": 0,
    "hole_ratio": 0.97,
    "nm_ratio": 0.0,
-   "suspect": "碎97%",
-   "y_band": 0.96,
-   "vol_na": 1
+   "suspect": "",
+   "y_band": 0.96
   },
   {
    "root": 14457,
@@ -1598,6 +2000,11 @@
    "flip_edges": 0,
    "sheet": 0,
    "neg_vol": 0,
+   "vol_na": 0,
+   "boundary_loops": 0,
+   "chi": 2,
+   "nm_verts": 0,
+   "shells": 1,
    "volume": 0.0,
    "bbox": [
     0.123,
@@ -1607,11 +2014,12 @@
     0.067,
     0.071
    ],
+   "topo": "closed",
+   "topo_odd": 0,
    "hole_ratio": 0.0,
    "nm_ratio": 0.0,
    "suspect": "",
-   "y_band": 0.02,
-   "vol_na": 1
+   "y_band": 0.02
   },
   {
    "root": 14297,
@@ -1622,6 +2030,11 @@
    "flip_edges": 0,
    "sheet": 0,
    "neg_vol": 0,
+   "vol_na": 0,
+   "boundary_loops": 0,
+   "chi": 2,
+   "nm_verts": 0,
+   "shells": 1,
    "volume": 0.0,
    "bbox": [
     0.128,
@@ -1631,11 +2044,12 @@
     0.01,
     0.013
    ],
+   "topo": "closed",
+   "topo_odd": 0,
    "hole_ratio": 0.0,
    "nm_ratio": 0.0,
    "suspect": "",
-   "y_band": 0.02,
-   "vol_na": 1
+   "y_band": 0.02
   },
   {
    "root": 17887,
@@ -1646,6 +2060,11 @@
    "flip_edges": 0,
    "sheet": 0,
    "neg_vol": 0,
+   "vol_na": 1,
+   "boundary_loops": 1,
+   "chi": 1,
+   "nm_verts": 0,
+   "shells": 1,
    "volume": 5e-06,
    "bbox": [
     0.073,
@@ -1655,11 +2074,12 @@
     0.236,
     0.24
    ],
+   "topo": "disc",
+   "topo_odd": 0,
    "hole_ratio": 0.33,
    "nm_ratio": 0.0,
    "suspect": "",
-   "y_band": 0.54,
-   "vol_na": 1
+   "y_band": 0.54
   },
   {
    "root": 10214,
@@ -1670,6 +2090,11 @@
    "flip_edges": 0,
    "sheet": 0,
    "neg_vol": 0,
+   "vol_na": 1,
+   "boundary_loops": 1,
+   "chi": 1,
+   "nm_verts": 0,
+   "shells": 1,
    "volume": 5e-06,
    "bbox": [
     0.073,
@@ -1679,11 +2104,12 @@
     -0.161,
     -0.156
    ],
+   "topo": "disc",
+   "topo_odd": 0,
    "hole_ratio": 0.33,
    "nm_ratio": 0.0,
    "suspect": "",
-   "y_band": 0.54,
-   "vol_na": 1
+   "y_band": 0.54
   },
   {
    "root": 14004,
@@ -1694,6 +2120,11 @@
    "flip_edges": 0,
    "sheet": 0,
    "neg_vol": 0,
+   "vol_na": 0,
+   "boundary_loops": 0,
+   "chi": 2,
+   "nm_verts": 0,
+   "shells": 1,
    "volume": 0.0,
    "bbox": [
     0.128,
@@ -1703,11 +2134,12 @@
     0.066,
     0.07
    ],
+   "topo": "closed",
+   "topo_odd": 0,
    "hole_ratio": 0.0,
    "nm_ratio": 0.0,
    "suspect": "",
-   "y_band": 0.02,
-   "vol_na": 1
+   "y_band": 0.02
   },
   {
    "root": 37681,
@@ -1718,6 +2150,11 @@
    "flip_edges": 0,
    "sheet": 0,
    "neg_vol": 0,
+   "vol_na": 1,
+   "boundary_loops": 1,
+   "chi": 1,
+   "nm_verts": 0,
+   "shells": 1,
    "volume": 1e-06,
    "bbox": [
     -0.058,
@@ -1727,11 +2164,12 @@
     -0.206,
     -0.201
    ],
+   "topo": "disc",
+   "topo_odd": 0,
    "hole_ratio": 0.52,
    "nm_ratio": 0.0,
-   "suspect": "开壳52%",
-   "y_band": 0.85,
-   "vol_na": 1
+   "suspect": "",
+   "y_band": 0.85
   },
   {
    "root": 5397,
@@ -1742,6 +2180,11 @@
    "flip_edges": 0,
    "sheet": 0,
    "neg_vol": 0,
+   "vol_na": 1,
+   "boundary_loops": 1,
+   "chi": 1,
+   "nm_verts": 0,
+   "shells": 1,
    "volume": 0.0,
    "bbox": [
     0.115,
@@ -1751,11 +2194,12 @@
     0.059,
     0.064
    ],
+   "topo": "disc",
+   "topo_odd": 0,
    "hole_ratio": 0.95,
    "nm_ratio": 0.0,
-   "suspect": "开壳95%",
-   "y_band": 0.84,
-   "vol_na": 1
+   "suspect": "",
+   "y_band": 0.84
   },
   {
    "root": 6363,
@@ -1766,6 +2210,11 @@
    "flip_edges": 0,
    "sheet": 1,
    "neg_vol": 0,
+   "vol_na": 1,
+   "boundary_loops": 1,
+   "chi": 1,
+   "nm_verts": 0,
+   "shells": 1,
    "volume": -0.0,
    "bbox": [
     0.115,
@@ -1775,11 +2224,12 @@
     0.007,
     0.012
    ],
+   "topo": "disc",
+   "topo_odd": 0,
    "hole_ratio": 0.95,
    "nm_ratio": 0.0,
-   "suspect": "薄壳 开壳95%",
-   "y_band": 0.84,
-   "vol_na": 1
+   "suspect": "薄壳",
+   "y_band": 0.84
   },
   {
    "root": 6264,
@@ -1790,6 +2240,11 @@
    "flip_edges": 0,
    "sheet": 0,
    "neg_vol": 0,
+   "vol_na": 1,
+   "boundary_loops": 1,
+   "chi": 1,
+   "nm_verts": 0,
+   "shells": 1,
    "volume": -0.0,
    "bbox": [
     0.117,
@@ -1799,11 +2254,12 @@
     0.018,
     0.022
    ],
+   "topo": "disc",
+   "topo_odd": 0,
    "hole_ratio": 0.95,
    "nm_ratio": 0.0,
-   "suspect": "开壳95%",
-   "y_band": 0.84,
-   "vol_na": 1
+   "suspect": "",
+   "y_band": 0.84
   },
   {
    "root": 5357,
@@ -1814,6 +2270,11 @@
    "flip_edges": 0,
    "sheet": 0,
    "neg_vol": 0,
+   "vol_na": 1,
+   "boundary_loops": 1,
+   "chi": 1,
+   "nm_verts": 0,
+   "shells": 1,
    "volume": 0.0,
    "bbox": [
     0.115,
@@ -1823,11 +2284,12 @@
     0.07,
     0.074
    ],
+   "topo": "disc",
+   "topo_odd": 0,
    "hole_ratio": 0.95,
    "nm_ratio": 0.0,
-   "suspect": "开壳95%",
-   "y_band": 0.84,
-   "vol_na": 1
+   "suspect": "",
+   "y_band": 0.84
   },
   {
    "root": 6347,
@@ -1838,6 +2300,11 @@
    "flip_edges": 0,
    "sheet": 0,
    "neg_vol": 0,
+   "vol_na": 1,
+   "boundary_loops": 1,
+   "chi": 1,
+   "nm_verts": 0,
+   "shells": 1,
    "volume": -0.0,
    "bbox": [
     0.114,
@@ -1847,11 +2314,12 @@
     0.011,
     0.013
    ],
+   "topo": "disc",
+   "topo_odd": 0,
    "hole_ratio": 0.92,
    "nm_ratio": 0.0,
-   "suspect": "开壳92%",
-   "y_band": 0.84,
-   "vol_na": 1
+   "suspect": "",
+   "y_band": 0.84
   },
   {
    "root": 5408,
@@ -1862,6 +2330,11 @@
    "flip_edges": 0,
    "sheet": 0,
    "neg_vol": 0,
+   "vol_na": 1,
+   "boundary_loops": 1,
+   "chi": 1,
+   "nm_verts": 0,
+   "shells": 1,
    "volume": -0.0,
    "bbox": [
     0.115,
@@ -1871,11 +2344,12 @@
     0.063,
     0.064
    ],
+   "topo": "disc",
+   "topo_odd": 0,
    "hole_ratio": 0.91,
    "nm_ratio": 0.0,
-   "suspect": "开壳91%",
-   "y_band": 0.84,
-   "vol_na": 1
+   "suspect": "",
+   "y_band": 0.84
   }
  ]
 }

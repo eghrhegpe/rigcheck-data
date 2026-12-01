@@ -1,0 +1,209 @@
+{
+ "schema": 2,
+ "asset": "战舰少女-独角兽",
+ "level": "topology",
+ "freshness_tally": {
+  "fresh": 6,
+  "stale": 0,
+  "missing": 0,
+  "unpinned": 0,
+  "rev_skew": 0
+ },
+ "warn": [],
+ "metrics": [
+  {
+   "key": "n_suspect",
+   "label": "可疑件",
+   "lower_better": true
+  },
+  {
+   "key": "nonmanifold",
+   "label": "非流形边",
+   "lower_better": true
+  },
+  {
+   "key": "flip",
+   "label": "绕向冲突边",
+   "lower_better": true
+  },
+  {
+   "key": "components",
+   "label": "焊后块",
+   "lower_better": true
+  },
+  {
+   "key": "boundary",
+   "label": "边界边",
+   "lower_better": true
+  }
+ ],
+ "order": [
+  "nonmanifold",
+  "flip",
+  "n_suspect",
+  "components"
+ ],
+ "tie_break": [
+  "boundary",
+  "name"
+ ],
+ "caveat": "同批互比，不对其他资产外推；碎≠碎，可疑件多为发丝/裙褶薄壳（docs/712）。基准版 = 当前批次加工起点，非最终版、非最优版，可替换（docs/717）。名次带 freshness 标注：stale/missing/unpinned/rev_skew 的读数不参与「可信冠军」口径（docs/720）。",
+ "variants": [
+  {
+   "name": "智能网格/独角兽1.obj",
+   "group": "战舰少女-独角兽/生成源（tripo3d-p2）",
+   "source": "/_rigcheck/reports/part/战舰少女-独角兽/独角兽1_parts.json",
+   "metrics": {
+    "parts": 256,
+    "n_suspect": 59,
+    "nonmanifold": 1282,
+    "flip": 90,
+    "boundary": 9795,
+    "components": 256,
+    "verts": 38415,
+    "faces": 29827
+   },
+   "freshness": "fresh",
+   "freshness_note": "",
+   "dup_n": 1,
+   "dup_of": "独角兽1",
+   "rank": 5,
+   "is_baseline": false,
+   "rank_trusted": 5,
+   "trusted": true,
+   "registered_baseline": "",
+   "pointer_matches": false,
+   "basis": "按 docs/119 §五.2 焊接健康次序：非流形→绕向→碎裂率→焊后块（同批互比，无质量分）"
+  },
+  {
+   "name": "智能网格/独角兽2.obj",
+   "group": "战舰少女-独角兽/生成源（tripo3d-p2）",
+   "source": "/_rigcheck/reports/part/战舰少女-独角兽/独角兽2_parts.json",
+   "metrics": {
+    "parts": 254,
+    "n_suspect": 11,
+    "nonmanifold": 469,
+    "flip": 68,
+    "boundary": 10836,
+    "components": 254,
+    "verts": 38490,
+    "faces": 29154
+   },
+   "freshness": "fresh",
+   "freshness_note": "",
+   "dup_n": 1,
+   "dup_of": "独角兽2",
+   "rank": 2,
+   "is_baseline": false,
+   "rank_trusted": 2,
+   "trusted": true,
+   "registered_baseline": "",
+   "pointer_matches": false,
+   "basis": "按 docs/119 §五.2 焊接健康次序：非流形→绕向→碎裂率→焊后块（同批互比，无质量分）"
+  },
+  {
+   "name": "智能网格/独角兽3.obj",
+   "group": "战舰少女-独角兽/生成源（tripo3d-p2）",
+   "source": "/_rigcheck/reports/part/战舰少女-独角兽/独角兽3_parts.json",
+   "metrics": {
+    "parts": 332,
+    "n_suspect": 23,
+    "nonmanifold": 320,
+    "flip": 108,
+    "boundary": 9534,
+    "components": 332,
+    "verts": 39180,
+    "faces": 29607
+   },
+   "freshness": "fresh",
+   "freshness_note": "",
+   "dup_n": 1,
+   "dup_of": "独角兽3",
+   "rank": 1,
+   "is_baseline": true,
+   "rank_trusted": 1,
+   "trusted": true,
+   "registered_baseline": "",
+   "pointer_matches": false,
+   "basis": "按 docs/119 §五.2 焊接健康次序：非流形→绕向→碎裂率→焊后块（同批互比，无质量分）"
+  },
+  {
+   "name": "智能网格/独角兽4.obj",
+   "group": "战舰少女-独角兽/生成源（tripo3d-p2）",
+   "source": "/_rigcheck/reports/part/战舰少女-独角兽/独角兽4_parts.json",
+   "metrics": {
+    "parts": 312,
+    "n_suspect": 32,
+    "nonmanifold": 502,
+    "flip": 90,
+    "boundary": 13398,
+    "components": 312,
+    "verts": 36737,
+    "faces": 29198
+   },
+   "freshness": "fresh",
+   "freshness_note": "",
+   "dup_n": 1,
+   "dup_of": "独角兽4",
+   "rank": 3,
+   "is_baseline": false,
+   "rank_trusted": 3,
+   "trusted": true,
+   "registered_baseline": "",
+   "pointer_matches": false,
+   "basis": "按 docs/119 §五.2 焊接健康次序：非流形→绕向→碎裂率→焊后块（同批互比，无质量分）"
+  },
+  {
+   "name": "高精度/unicorn_girl.glb",
+   "group": "战舰少女-独角兽/生成源（tripo3d-p2）",
+   "source": "/_rigcheck/reports/part/战舰少女-独角兽/unicorn_girl_parts.json",
+   "metrics": {
+    "parts": 3,
+    "n_suspect": 0,
+    "nonmanifold": 1184,
+    "flip": 4,
+    "boundary": 6,
+    "components": 3,
+    "verts": 762268,
+    "faces": 1431104
+   },
+   "freshness": "fresh",
+   "freshness_note": "",
+   "dup_n": 1,
+   "dup_of": "unicorn_girl",
+   "rank": 4,
+   "is_baseline": false,
+   "rank_trusted": 4,
+   "trusted": true,
+   "registered_baseline": "",
+   "pointer_matches": false,
+   "basis": "按 docs/119 §五.2 焊接健康次序：非流形→绕向→碎裂率→焊后块（同批互比，无质量分）"
+  },
+  {
+   "name": "原始/独角兽-常服-混元v1.obj",
+   "group": "战舰少女-独角兽/生成源（混元3d-3.1）",
+   "source": "/_rigcheck/reports/part/战舰少女-独角兽/独角兽-常服-混元v1_parts.json",
+   "metrics": {
+    "parts": 5,
+    "n_suspect": 0,
+    "nonmanifold": 0,
+    "flip": 0,
+    "boundary": 0,
+    "components": 5,
+    "verts": 29127,
+    "faces": 59518
+   },
+   "freshness": "fresh",
+   "freshness_note": "",
+   "dup_n": 1,
+   "dup_of": "独角兽-常服-混元v1",
+   "rank": 1,
+   "is_baseline": true,
+   "rank_trusted": 1,
+   "trusted": true,
+   "registered_baseline": "",
+   "pointer_matches": false,
+   "basis": "按 docs/119 §五.2 焊接健康次序：非流形→绕向→碎裂率→焊后块（同批互比，无质量分）"
+  }
+ ]
+}

@@ -1,0 +1,47 @@
+{
+ "file": "千恋万花-朝武芳乃/私服/生成源（tripo3d-p2）/智能网格/v2/朝武芳乃-私服-v2.obj",
+ "edge_margin": 0.0001,
+ "verts": 34495,
+ "tris": 51984,
+ "parts": 79,
+ "bbox_span": [
+  0.307,
+  1.0,
+  0.747
+ ],
+ "candidate_pairs": 258616,
+ "selfint_pairs": 6648,
+ "depth_ge_0p5mm": 6240,
+ "depth_ge_2mm": 3522,
+ "depth_ge_10mm": 706,
+ "depth_max_mm": 59.2,
+ "angle_median_deg": 33.0,
+ "same_part": 2056,
+ "cross_part": 4592,
+ "rate_per_1k_tris": 127.89,
+ "worst_parts": [
+  {
+   "part": 0,
+   "verts": 4693,
+   "same_part_of": 1,
+   "topo": "multi",
+   "hits": 1137
+  },
+  {
+   "part": 4,
+   "verts": 1656,
+   "same_part_of": 1,
+   "topo": "multi",
+   "hits": 1104
+  },
+  {
+   "part": 2,
+   "verts": 3040,
+   "same_part_of": 1,
+   "topo": "annulus",
+   "hits": 986
+  }
+ ],
+ "sec": 59.0,
+ "audit_rows": []
+}

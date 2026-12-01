@@ -1,0 +1,235 @@
+{
+ "schema": 2,
+ "asset": "闪耀星骑士-静羽-心愿",
+ "level": "topology",
+ "freshness_tally": {
+  "fresh": 7,
+  "stale": 0,
+  "missing": 0,
+  "unpinned": 0,
+  "rev_skew": 0
+ },
+ "warn": [],
+ "metrics": [
+  {
+   "key": "n_suspect",
+   "label": "可疑件",
+   "lower_better": true
+  },
+  {
+   "key": "nonmanifold",
+   "label": "非流形边",
+   "lower_better": true
+  },
+  {
+   "key": "flip",
+   "label": "绕向冲突边",
+   "lower_better": true
+  },
+  {
+   "key": "components",
+   "label": "焊后块",
+   "lower_better": true
+  },
+  {
+   "key": "boundary",
+   "label": "边界边",
+   "lower_better": true
+  }
+ ],
+ "order": [
+  "nonmanifold",
+  "flip",
+  "n_suspect",
+  "components"
+ ],
+ "tie_break": [
+  "boundary",
+  "name"
+ ],
+ "caveat": "同批互比，不对其他资产外推；碎≠碎，可疑件多为发丝/裙褶薄壳（docs/712）。基准版 = 当前批次加工起点，非最终版、非最优版，可替换（docs/717）。名次带 freshness 标注：stale/missing/unpinned/rev_skew 的读数不参与「可信冠军」口径（docs/720）。",
+ "variants": [
+  {
+   "name": "局部重绘/静羽-心愿-v1-局部重绘1.obj",
+   "group": "闪耀星骑士-静羽-心愿/生成源（tripo3d-p2）",
+   "source": "/_rigcheck/reports/part/闪耀星骑士-静羽-心愿/静羽-心愿-v1-局部重绘1_parts.json",
+   "metrics": {
+    "parts": 55,
+    "n_suspect": 6,
+    "nonmanifold": 504,
+    "flip": 1094,
+    "boundary": 5951,
+    "components": 55,
+    "verts": 27508,
+    "faces": 49297
+   },
+   "freshness": "fresh",
+   "freshness_note": "",
+   "dup_n": 1,
+   "dup_of": "静羽-心愿-v1-局部重绘1",
+   "rank": 1,
+   "is_baseline": true,
+   "rank_trusted": 1,
+   "trusted": true,
+   "registered_baseline": "",
+   "pointer_matches": false,
+   "basis": "按 docs/119 §五.2 焊接健康次序：非流形→绕向→碎裂率→焊后块（同批互比，无质量分）"
+  },
+  {
+   "name": "局部重绘/静羽-心愿-v2-局部重绘1.obj",
+   "group": "闪耀星骑士-静羽-心愿/生成源（tripo3d-p2）",
+   "source": "/_rigcheck/reports/part/闪耀星骑士-静羽-心愿/静羽-心愿-v2-局部重绘1_parts.json",
+   "metrics": {
+    "parts": 106,
+    "n_suspect": 8,
+    "nonmanifold": 2018,
+    "flip": 260,
+    "boundary": 5272,
+    "components": 106,
+    "verts": 28732,
+    "faces": 53048
+   },
+   "freshness": "fresh",
+   "freshness_note": "",
+   "dup_n": 1,
+   "dup_of": "静羽-心愿-v2-局部重绘1",
+   "rank": 6,
+   "is_baseline": false,
+   "rank_trusted": 6,
+   "trusted": true,
+   "registered_baseline": "",
+   "pointer_matches": false,
+   "basis": "按 docs/119 §五.2 焊接健康次序：非流形→绕向→碎裂率→焊后块（同批互比，无质量分）"
+  },
+  {
+   "name": "智能网格/静羽-心愿-v1.obj",
+   "group": "闪耀星骑士-静羽-心愿/生成源（tripo3d-p2）",
+   "source": "/_rigcheck/reports/part/闪耀星骑士-静羽-心愿/静羽-心愿-v1_parts.json",
+   "metrics": {
+    "parts": 69,
+    "n_suspect": 9,
+    "nonmanifold": 509,
+    "flip": 184,
+    "boundary": 5366,
+    "components": 69,
+    "verts": 28007,
+    "faces": 50839
+   },
+   "freshness": "fresh",
+   "freshness_note": "",
+   "dup_n": 1,
+   "dup_of": "静羽-心愿-v1",
+   "rank": 2,
+   "is_baseline": false,
+   "rank_trusted": 2,
+   "trusted": true,
+   "registered_baseline": "",
+   "pointer_matches": false,
+   "basis": "按 docs/119 §五.2 焊接健康次序：非流形→绕向→碎裂率→焊后块（同批互比，无质量分）"
+  },
+  {
+   "name": "智能网格/静羽-心愿-v2.obj",
+   "group": "闪耀星骑士-静羽-心愿/生成源（tripo3d-p2）",
+   "source": "/_rigcheck/reports/part/闪耀星骑士-静羽-心愿/静羽-心愿-v2_parts.json",
+   "metrics": {
+    "parts": 88,
+    "n_suspect": 5,
+    "nonmanifold": 629,
+    "flip": 166,
+    "boundary": 4268,
+    "components": 88,
+    "verts": 27406,
+    "faces": 50735
+   },
+   "freshness": "fresh",
+   "freshness_note": "",
+   "dup_n": 1,
+   "dup_of": "静羽-心愿-v2",
+   "rank": 3,
+   "is_baseline": false,
+   "rank_trusted": 3,
+   "trusted": true,
+   "registered_baseline": "",
+   "pointer_matches": false,
+   "basis": "按 docs/119 §五.2 焊接健康次序：非流形→绕向→碎裂率→焊后块（同批互比，无质量分）"
+  },
+  {
+   "name": "智能网格/静羽-心愿-v3.obj",
+   "group": "闪耀星骑士-静羽-心愿/生成源（tripo3d-p2）",
+   "source": "/_rigcheck/reports/part/闪耀星骑士-静羽-心愿/静羽-心愿-v3_parts.json",
+   "metrics": {
+    "parts": 74,
+    "n_suspect": 8,
+    "nonmanifold": 837,
+    "flip": 108,
+    "boundary": 2249,
+    "components": 74,
+    "verts": 28217,
+    "faces": 54554
+   },
+   "freshness": "fresh",
+   "freshness_note": "",
+   "dup_n": 1,
+   "dup_of": "静羽-心愿-v3",
+   "rank": 4,
+   "is_baseline": false,
+   "rank_trusted": 4,
+   "trusted": true,
+   "registered_baseline": "",
+   "pointer_matches": false,
+   "basis": "按 docs/119 §五.2 焊接健康次序：非流形→绕向→碎裂率→焊后块（同批互比，无质量分）"
+  },
+  {
+   "name": "智能网格/静羽-心愿-v4.obj",
+   "group": "闪耀星骑士-静羽-心愿/生成源（tripo3d-p2）",
+   "source": "/_rigcheck/reports/part/闪耀星骑士-静羽-心愿/静羽-心愿-v4_parts.json",
+   "metrics": {
+    "parts": 95,
+    "n_suspect": 8,
+    "nonmanifold": 989,
+    "flip": 146,
+    "boundary": 2127,
+    "components": 95,
+    "verts": 28188,
+    "faces": 54648
+   },
+   "freshness": "fresh",
+   "freshness_note": "",
+   "dup_n": 1,
+   "dup_of": "静羽-心愿-v4",
+   "rank": 5,
+   "is_baseline": false,
+   "rank_trusted": 5,
+   "trusted": true,
+   "registered_baseline": "",
+   "pointer_matches": false,
+   "basis": "按 docs/119 §五.2 焊接健康次序：非流形→绕向→碎裂率→焊后块（同批互比，无质量分）"
+  },
+  {
+   "name": "静羽-混元v1.obj",
+   "group": "闪耀星骑士-静羽-心愿/生成源（混元3d-3.0）",
+   "source": "/_rigcheck/reports/part/闪耀星骑士-静羽-心愿/静羽-混元v1_parts.json",
+   "metrics": {
+    "parts": 1,
+    "n_suspect": 0,
+    "nonmanifold": 0,
+    "flip": 0,
+    "boundary": 0,
+    "components": 1,
+    "verts": 28690,
+    "faces": 59832
+   },
+   "freshness": "fresh",
+   "freshness_note": "",
+   "dup_n": 1,
+   "dup_of": "静羽-混元v1",
+   "rank": 1,
+   "is_baseline": true,
+   "rank_trusted": 1,
+   "trusted": true,
+   "registered_baseline": "",
+   "pointer_matches": false,
+   "basis": "按 docs/119 §五.2 焊接健康次序：非流形→绕向→碎裂率→焊后块（同批互比，无质量分）"
+  }
+ ]
+}

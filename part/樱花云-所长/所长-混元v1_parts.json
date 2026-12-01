@@ -1,9 +1,15 @@
 {
- "file": "樱花云-所长/obj原始模型（混元3d-3.0）/所长-混元v1.obj",
+ "file": "樱花云-所长/生成源（混元3d-3.0）/所长-混元v1.obj",
+ "src_sha": "f45985279316ee43",
+ "tool_rev": 1,
  "mb": 3.84,
  "verts": 29725,
  "faces": 59938,
  "raw_components": 1,
+ "shells": 1,
+ "shell_merges": 0,
+ "shell_merged_parts": 0,
+ "up_axis": "Y",
  "parts": [
   {
    "root": 28223,
@@ -14,6 +20,11 @@
    "flip_edges": 2,
    "sheet": 0,
    "neg_vol": 0,
+   "vol_na": 0,
+   "boundary_loops": 0,
+   "chi": -242,
+   "nm_verts": 0,
+   "shells": 1,
    "volume": 0.028977,
    "bbox": [
     -0.411,
@@ -23,11 +34,12 @@
     -0.23,
     0.248
    ],
+   "topo": "closed_messy",
+   "topo_odd": 0,
    "hole_ratio": 0.0,
    "nm_ratio": 0.0,
    "suspect": "",
-   "y_band": 0.5,
-   "vol_na": 0
+   "y_band": 0.5
   }
  ]
 }
