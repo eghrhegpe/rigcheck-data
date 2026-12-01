@@ -1,0 +1,130 @@
+{
+ "a": "常陆茉子-休闲服-v3_4K.obj",
+ "b": "常陆茉子-休闲服-v1su_4K.obj",
+ "metrics": [
+  {
+   "key": "verts",
+   "label": "顶点",
+   "a": 36374,
+   "b": 36608,
+   "delta": 234,
+   "direction": 0,
+   "worse": false
+  },
+  {
+   "key": "faces",
+   "label": "面数",
+   "a": 26489,
+   "b": 28262,
+   "delta": 1773,
+   "direction": 0,
+   "worse": false
+  },
+  {
+   "key": "tri_equiv",
+   "label": "三角≈",
+   "a": 48895,
+   "b": 51355,
+   "delta": 2460,
+   "direction": -1,
+   "worse": true
+  },
+  {
+   "key": "components",
+   "label": "连通块",
+   "a": 1568,
+   "b": 1408,
+   "delta": -160,
+   "direction": -1,
+   "worse": false
+  },
+  {
+   "key": "weld_components",
+   "label": "焊后块数",
+   "a": 42,
+   "b": 26,
+   "delta": -16,
+   "direction": -1,
+   "worse": false
+  },
+  {
+   "key": "dup_verts",
+   "label": "重合顶点",
+   "a": 10845,
+   "b": 10258,
+   "delta": -587,
+   "direction": -1,
+   "worse": false
+  },
+  {
+   "key": "boundary_edges",
+   "label": "边界边",
+   "a": 22337,
+   "b": 21157,
+   "delta": -1180,
+   "direction": -1,
+   "worse": false
+  },
+  {
+   "key": "weld_boundary_edges",
+   "label": "焊后边界边",
+   "a": 2250,
+   "b": 1694,
+   "delta": -556,
+   "direction": -1,
+   "worse": false
+  },
+  {
+   "key": "nonmanifold_edges",
+   "label": "非流形边",
+   "a": 0,
+   "b": 0,
+   "delta": 0,
+   "direction": -1,
+   "worse": false
+  },
+  {
+   "key": "flip_edges",
+   "label": "绕向冲突边",
+   "a": 24,
+   "b": 19,
+   "delta": -5,
+   "direction": -1,
+   "worse": false
+  },
+  {
+   "key": "sheet_comps",
+   "label": "薄片块",
+   "a": 1,
+   "b": 0,
+   "delta": -1,
+   "direction": -1,
+   "worse": false
+  },
+  {
+   "key": "uv",
+   "label": "vt 条数",
+   "a": 30680,
+   "b": 29858,
+   "delta": -822,
+   "direction": 1,
+   "worse": true
+  }
+ ],
+ "size_m_a": [
+  0.222,
+  1.0,
+  0.764
+ ],
+ "size_m_b": [
+  0.209,
+  1.0,
+  0.757
+ ],
+ "axes_swapped": false,
+ "mb_a": 4.93,
+ "mb_b": 5.06,
+ "mtllib_a": true,
+ "mtllib_b": true,
+ "same_topology": false
+}

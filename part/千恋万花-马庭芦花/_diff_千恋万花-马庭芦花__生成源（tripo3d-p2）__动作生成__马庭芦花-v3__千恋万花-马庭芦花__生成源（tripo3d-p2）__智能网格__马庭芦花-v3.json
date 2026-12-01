@@ -1,0 +1,130 @@
+{
+ "a": "马庭芦花-v3.obj",
+ "b": "马庭芦花-v3.obj",
+ "metrics": [
+  {
+   "key": "verts",
+   "label": "顶点",
+   "a": 27356,
+   "b": 38185,
+   "delta": 10829,
+   "direction": 0,
+   "worse": false
+  },
+  {
+   "key": "faces",
+   "label": "面数",
+   "a": 52594,
+   "b": 31647,
+   "delta": -20947,
+   "direction": 0,
+   "worse": false
+  },
+  {
+   "key": "tri_equiv",
+   "label": "三角≈",
+   "a": 52594,
+   "b": 52618,
+   "delta": 24,
+   "direction": -1,
+   "worse": true
+  },
+  {
+   "key": "components",
+   "label": "连通块",
+   "a": 63,
+   "b": 995,
+   "delta": 932,
+   "direction": -1,
+   "worse": true
+  },
+  {
+   "key": "weld_components",
+   "label": "焊后块数",
+   "a": 63,
+   "b": 63,
+   "delta": 0,
+   "direction": -1,
+   "worse": false
+  },
+  {
+   "key": "dup_verts",
+   "label": "重合顶点",
+   "a": 0,
+   "b": 10829,
+   "delta": 10829,
+   "direction": -1,
+   "worse": true
+  },
+  {
+   "key": "boundary_edges",
+   "label": "边界边",
+   "a": 2644,
+   "b": 25869,
+   "delta": 23225,
+   "direction": -1,
+   "worse": true
+  },
+  {
+   "key": "weld_boundary_edges",
+   "label": "焊后边界边",
+   "a": 2644,
+   "b": 2640,
+   "delta": -4,
+   "direction": -1,
+   "worse": false
+  },
+  {
+   "key": "nonmanifold_edges",
+   "label": "非流形边",
+   "a": 269,
+   "b": 99,
+   "delta": -170,
+   "direction": -1,
+   "worse": false
+  },
+  {
+   "key": "flip_edges",
+   "label": "绕向冲突边",
+   "a": 129,
+   "b": 129,
+   "delta": 0,
+   "direction": -1,
+   "worse": false
+  },
+  {
+   "key": "sheet_comps",
+   "label": "薄片块",
+   "a": 2,
+   "b": 2,
+   "delta": 0,
+   "direction": -1,
+   "worse": false
+  },
+  {
+   "key": "uv",
+   "label": "vt 条数",
+   "a": 35571,
+   "b": 0,
+   "delta": -35571,
+   "direction": 1,
+   "worse": true
+  }
+ ],
+ "size_m_a": [
+  0.234,
+  1.0,
+  0.695
+ ],
+ "size_m_b": [
+  0.234,
+  1.0,
+  0.695
+ ],
+ "axes_swapped": false,
+ "mb_a": 4.82,
+ "mb_b": 3.72,
+ "mtllib_a": true,
+ "mtllib_b": true,
+ "same_topology": false
+}

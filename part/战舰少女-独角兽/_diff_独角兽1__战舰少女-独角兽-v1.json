@@ -1,0 +1,130 @@
+{
+ "a": "独角兽1.obj",
+ "b": "战舰少女-独角兽-v1.obj",
+ "metrics": [
+  {
+   "key": "verts",
+   "label": "顶点",
+   "a": 38415,
+   "b": 137472,
+   "delta": 99057,
+   "direction": 0,
+   "worse": false
+  },
+  {
+   "key": "faces",
+   "label": "面数",
+   "a": 29827,
+   "b": 45824,
+   "delta": 15997,
+   "direction": 0,
+   "worse": false
+  },
+  {
+   "key": "tri_equiv",
+   "label": "三角≈",
+   "a": 44065,
+   "b": 45824,
+   "delta": 1759,
+   "direction": -1,
+   "worse": true
+  },
+  {
+   "key": "components",
+   "label": "连通块",
+   "a": 1448,
+   "b": 45824,
+   "delta": 44376,
+   "direction": -1,
+   "worse": true
+  },
+  {
+   "key": "weld_components",
+   "label": "焊后块数",
+   "a": 256,
+   "b": 332,
+   "delta": 76,
+   "direction": -1,
+   "worse": true
+  },
+  {
+   "key": "dup_verts",
+   "label": "重合顶点",
+   "a": 11482,
+   "b": 109515,
+   "delta": 98033,
+   "direction": -1,
+   "worse": true
+  },
+  {
+   "key": "boundary_edges",
+   "label": "边界边",
+   "a": 32992,
+   "b": 137472,
+   "delta": 104480,
+   "direction": -1,
+   "worse": true
+  },
+  {
+   "key": "weld_boundary_edges",
+   "label": "焊后边界边",
+   "a": 9795,
+   "b": 9535,
+   "delta": -260,
+   "direction": -1,
+   "worse": false
+  },
+  {
+   "key": "nonmanifold_edges",
+   "label": "非流形边",
+   "a": 170,
+   "b": 0,
+   "delta": -170,
+   "direction": -1,
+   "worse": false
+  },
+  {
+   "key": "flip_edges",
+   "label": "绕向冲突边",
+   "a": 45,
+   "b": 53,
+   "delta": 8,
+   "direction": -1,
+   "worse": true
+  },
+  {
+   "key": "sheet_comps",
+   "label": "薄片块",
+   "a": 1,
+   "b": 11,
+   "delta": 10,
+   "direction": -1,
+   "worse": true
+  },
+  {
+   "key": "uv",
+   "label": "vt 条数",
+   "a": 0,
+   "b": 33117,
+   "delta": 33117,
+   "direction": 1,
+   "worse": false
+  }
+ ],
+ "size_m_a": [
+  0.321,
+  1.0,
+  0.535
+ ],
+ "size_m_b": [
+  0.304,
+  1.0,
+  0.534
+ ],
+ "axes_swapped": false,
+ "mb_a": 3.54,
+ "mb_b": 9.26,
+ "mtllib_a": true,
+ "mtllib_b": true,
+ "same_topology": false
+}

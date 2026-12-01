@@ -1,0 +1,130 @@
+{
+ "a": "朝武芳乃-v1.obj",
+ "b": "千恋万花-朝武芳乃-v1.obj",
+ "metrics": [
+  {
+   "key": "verts",
+   "label": "顶点",
+   "a": 34950,
+   "b": 149499,
+   "delta": 114549,
+   "direction": 0,
+   "worse": false
+  },
+  {
+   "key": "faces",
+   "label": "面数",
+   "a": 29423,
+   "b": 49833,
+   "delta": 20410,
+   "direction": 0,
+   "worse": false
+  },
+  {
+   "key": "tri_equiv",
+   "label": "三角≈",
+   "a": 52334,
+   "b": 49833,
+   "delta": -2501,
+   "direction": -1,
+   "worse": false
+  },
+  {
+   "key": "components",
+   "label": "连通块",
+   "a": 929,
+   "b": 49833,
+   "delta": 48904,
+   "direction": -1,
+   "worse": true
+  },
+  {
+   "key": "weld_components",
+   "label": "焊后块数",
+   "a": 41,
+   "b": 56,
+   "delta": 15,
+   "direction": -1,
+   "worse": true
+  },
+  {
+   "key": "dup_verts",
+   "label": "重合顶点",
+   "a": 7859,
+   "b": 122949,
+   "delta": 115090,
+   "direction": -1,
+   "worse": true
+  },
+  {
+   "key": "boundary_edges",
+   "label": "边界边",
+   "a": 19235,
+   "b": 149499,
+   "delta": 130264,
+   "direction": -1,
+   "worse": true
+  },
+  {
+   "key": "weld_boundary_edges",
+   "label": "焊后边界边",
+   "a": 2763,
+   "b": 3858,
+   "delta": 1095,
+   "direction": -1,
+   "worse": true
+  },
+  {
+   "key": "nonmanifold_edges",
+   "label": "非流形边",
+   "a": 263,
+   "b": 0,
+   "delta": -263,
+   "direction": -1,
+   "worse": false
+  },
+  {
+   "key": "flip_edges",
+   "label": "绕向冲突边",
+   "a": 159,
+   "b": 234,
+   "delta": 75,
+   "direction": -1,
+   "worse": true
+  },
+  {
+   "key": "sheet_comps",
+   "label": "薄片块",
+   "a": 1,
+   "b": 1,
+   "delta": 0,
+   "direction": -1,
+   "worse": false
+  },
+  {
+   "key": "uv",
+   "label": "vt 条数",
+   "a": 0,
+   "b": 51828,
+   "delta": 51828,
+   "direction": 1,
+   "worse": false
+  }
+ ],
+ "size_m_a": [
+  0.305,
+  1.0,
+  0.666
+ ],
+ "size_m_b": [
+  0.319,
+  1.0,
+  0.667
+ ],
+ "axes_swapped": false,
+ "mb_a": 3.53,
+ "mb_b": 10.55,
+ "mtllib_a": true,
+ "mtllib_b": true,
+ "same_topology": false
+}

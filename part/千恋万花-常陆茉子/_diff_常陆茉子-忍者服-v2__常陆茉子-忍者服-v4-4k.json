@@ -1,0 +1,130 @@
+{
+ "a": "常陆茉子-忍者服-v2.obj",
+ "b": "常陆茉子-忍者服-v4-4k.obj",
+ "metrics": [
+  {
+   "key": "verts",
+   "label": "顶点",
+   "a": 24430,
+   "b": 36980,
+   "delta": 12550,
+   "direction": 0,
+   "worse": false
+  },
+  {
+   "key": "faces",
+   "label": "面数",
+   "a": 24117,
+   "b": 26370,
+   "delta": 2253,
+   "direction": 0,
+   "worse": false
+  },
+  {
+   "key": "tri_equiv",
+   "label": "三角≈",
+   "a": 44349,
+   "b": 47806,
+   "delta": 3457,
+   "direction": -1,
+   "worse": true
+  },
+  {
+   "key": "components",
+   "label": "连通块",
+   "a": 75,
+   "b": 1726,
+   "delta": 1651,
+   "direction": -1,
+   "worse": true
+  },
+  {
+   "key": "weld_components",
+   "label": "焊后块数",
+   "a": 75,
+   "b": 47,
+   "delta": -28,
+   "direction": -1,
+   "worse": false
+  },
+  {
+   "key": "dup_verts",
+   "label": "重合顶点",
+   "a": 0,
+   "b": 12083,
+   "delta": 12083,
+   "direction": -1,
+   "worse": true
+  },
+  {
+   "key": "boundary_edges",
+   "label": "边界边",
+   "a": 4825,
+   "b": 23926,
+   "delta": 19101,
+   "direction": -1,
+   "worse": true
+  },
+  {
+   "key": "weld_boundary_edges",
+   "label": "焊后边界边",
+   "a": 4825,
+   "b": 2308,
+   "delta": -2517,
+   "direction": -1,
+   "worse": false
+  },
+  {
+   "key": "nonmanifold_edges",
+   "label": "非流形边",
+   "a": 215,
+   "b": 0,
+   "delta": -215,
+   "direction": -1,
+   "worse": false
+  },
+  {
+   "key": "flip_edges",
+   "label": "绕向冲突边",
+   "a": 20,
+   "b": 36,
+   "delta": 16,
+   "direction": -1,
+   "worse": true
+  },
+  {
+   "key": "sheet_comps",
+   "label": "薄片块",
+   "a": 0,
+   "b": 2,
+   "delta": 2,
+   "direction": -1,
+   "worse": true
+  },
+  {
+   "key": "uv",
+   "label": "vt 条数",
+   "a": 0,
+   "b": 30611,
+   "delta": 30611,
+   "direction": 1,
+   "worse": false
+  }
+ ],
+ "size_m_a": [
+  0.326,
+  1.0,
+  0.688
+ ],
+ "size_m_b": [
+  0.324,
+  1.0,
+  0.688
+ ],
+ "axes_swapped": false,
+ "mb_a": 1.22,
+ "mb_b": 4.91,
+ "mtllib_a": false,
+ "mtllib_b": true,
+ "same_topology": false
+}

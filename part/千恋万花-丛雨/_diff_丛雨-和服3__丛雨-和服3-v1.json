@@ -1,0 +1,130 @@
+{
+ "a": "丛雨-和服3.obj",
+ "b": "丛雨-和服3-v1.obj",
+ "metrics": [
+  {
+   "key": "verts",
+   "label": "顶点",
+   "a": 32070,
+   "b": 152868,
+   "delta": 120798,
+   "direction": 0,
+   "worse": false
+  },
+  {
+   "key": "faces",
+   "label": "面数",
+   "a": 27706,
+   "b": 50956,
+   "delta": 23250,
+   "direction": 0,
+   "worse": false
+  },
+  {
+   "key": "tri_equiv",
+   "label": "三角≈",
+   "a": 50969,
+   "b": 50956,
+   "delta": -13,
+   "direction": -1,
+   "worse": false
+  },
+  {
+   "key": "components",
+   "label": "连通块",
+   "a": 775,
+   "b": 50956,
+   "delta": 50181,
+   "direction": -1,
+   "worse": true
+  },
+  {
+   "key": "weld_components",
+   "label": "焊后块数",
+   "a": 46,
+   "b": 46,
+   "delta": 0,
+   "direction": -1,
+   "worse": false
+  },
+  {
+   "key": "dup_verts",
+   "label": "重合顶点",
+   "a": 5726,
+   "b": 126524,
+   "delta": 120798,
+   "direction": -1,
+   "worse": true
+  },
+  {
+   "key": "boundary_edges",
+   "label": "边界边",
+   "a": 14329,
+   "b": 152868,
+   "delta": 138539,
+   "direction": -1,
+   "worse": true
+  },
+  {
+   "key": "weld_boundary_edges",
+   "label": "焊后边界边",
+   "a": 2478,
+   "b": 2483,
+   "delta": 5,
+   "direction": -1,
+   "worse": true
+  },
+  {
+   "key": "nonmanifold_edges",
+   "label": "非流形边",
+   "a": 182,
+   "b": 0,
+   "delta": -182,
+   "direction": -1,
+   "worse": false
+  },
+  {
+   "key": "flip_edges",
+   "label": "绕向冲突边",
+   "a": 187,
+   "b": 185,
+   "delta": -2,
+   "direction": -1,
+   "worse": false
+  },
+  {
+   "key": "sheet_comps",
+   "label": "薄片块",
+   "a": 0,
+   "b": 0,
+   "delta": 0,
+   "direction": -1,
+   "worse": false
+  },
+  {
+   "key": "uv",
+   "label": "vt 条数",
+   "a": 0,
+   "b": 32681,
+   "delta": 32681,
+   "direction": 1,
+   "worse": false
+  }
+ ],
+ "size_m_a": [
+  0.333,
+  1.0,
+  0.78
+ ],
+ "size_m_b": [
+  0.333,
+  1.0,
+  0.78
+ ],
+ "axes_swapped": false,
+ "mb_a": 3.35,
+ "mb_b": 10.03,
+ "mtllib_a": true,
+ "mtllib_b": true,
+ "same_topology": false
+}

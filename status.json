@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-02T02:08:07+08:00",
+ "generated": "2026-12-02T04:26:39+08:00",
  "root": ".",
  "assets": [
   {
@@ -309,7 +309,7 @@
    ],
    "uv_reports": 2,
    "texture_reports": 0,
-   "obj_count": 18,
+   "obj_count": 19,
    "model_dirs": [
     {
      "dir": "千恋万花-丛雨/和服/生成源（tripo3d-p2）",
@@ -317,7 +317,8 @@
       "智能网格/丛雨-和服1.obj",
       "智能网格/丛雨-和服2.obj",
       "智能网格/丛雨-和服3.obj",
-      "智能网格/丛雨-和服4.obj"
+      "智能网格/丛雨-和服4.obj",
+      "贴图生成（2Kpbr）/丛雨-和服3-v1.obj"
      ],
      "glbs": []
     },
@@ -434,365 +435,8 @@
     "verdict": "PASS",
     "findings": []
    },
-   "seam_slip": {
-    "file": "congyu_seam_v2.json",
-    "source": "千恋万花-丛雨/.work/congyu_rigged_v2.glb",
-    "source_basename": "congyu_rigged_v2.glb",
-    "pointer_match": false,
-    "generated": "2026-11-28T10:09:11+08:00",
-    "mtime": "2026-12-02T01:08:48+08:00",
-    "deg": 45.0,
-    "gate_mm": 9.0,
-    "tol_mm": 6.0,
-    "over_gate": 232,
-    "poses": 438,
-    "worst": [
-     {
-      "bone": "DEF-spine",
-      "axis": "X",
-      "deg": 45.0,
-      "max_mm": 423.73,
-      "p95_mm": 413.97,
-      "over": 1085,
-      "in_mm": 423.73,
-      "cross_mm": 0.0,
-      "in_over": 1085,
-      "cross_over": 0,
-      "same_mesh": true,
-      "pair": [
-       "congyu_body",
-       "congyu_body"
-      ]
-     },
-     {
-      "bone": "DEF-spine",
-      "axis": "X",
-      "deg": -45.0,
-      "max_mm": 423.73,
-      "p95_mm": 413.97,
-      "over": 1085,
-      "in_mm": 423.73,
-      "cross_mm": 0.0,
-      "in_over": 1085,
-      "cross_over": 0,
-      "same_mesh": true,
-      "pair": [
-       "congyu_body",
-       "congyu_body"
-      ]
-     },
-     {
-      "bone": "DEF-spine",
-      "axis": "Z",
-      "deg": 45.0,
-      "max_mm": 413.63,
-      "p95_mm": 404.31,
-      "over": 1077,
-      "in_mm": 413.63,
-      "cross_mm": 0.0,
-      "in_over": 1077,
-      "cross_over": 0,
-      "same_mesh": true,
-      "pair": [
-       "congyu_body",
-       "congyu_body"
-      ]
-     },
-     {
-      "bone": "DEF-spine",
-      "axis": "Z",
-      "deg": -45.0,
-      "max_mm": 413.63,
-      "p95_mm": 404.31,
-      "over": 1077,
-      "in_mm": 413.63,
-      "cross_mm": 0.0,
-      "in_over": 1077,
-      "cross_over": 0,
-      "same_mesh": true,
-      "pair": [
-       "congyu_body",
-       "congyu_body"
-      ]
-     },
-     {
-      "bone": "DEF-spine.001",
-      "axis": "X",
-      "deg": 45.0,
-      "max_mm": 362.78,
-      "p95_mm": 353.24,
-      "over": 979,
-      "in_mm": 362.78,
-      "cross_mm": 0.0,
-      "in_over": 979,
-      "cross_over": 0,
-      "same_mesh": true,
-      "pair": [
-       "congyu_body",
-       "congyu_body"
-      ]
-     },
-     {
-      "bone": "DEF-spine.001",
-      "axis": "X",
-      "deg": -45.0,
-      "max_mm": 362.78,
-      "p95_mm": 353.24,
-      "over": 979,
-      "in_mm": 362.78,
-      "cross_mm": 0.0,
-      "in_over": 979,
-      "cross_over": 0,
-      "same_mesh": true,
-      "pair": [
-       "congyu_body",
-       "congyu_body"
-      ]
-     },
-     {
-      "bone": "DEF-spine.001",
-      "axis": "Z",
-      "deg": 45.0,
-      "max_mm": 358.18,
-      "p95_mm": 349.81,
-      "over": 963,
-      "in_mm": 358.18,
-      "cross_mm": 0.0,
-      "in_over": 963,
-      "cross_over": 0,
-      "same_mesh": true,
-      "pair": [
-       "congyu_body",
-       "congyu_body"
-      ]
-     },
-     {
-      "bone": "DEF-spine.001",
-      "axis": "Z",
-      "deg": -45.0,
-      "max_mm": 358.18,
-      "p95_mm": 349.81,
-      "over": 963,
-      "in_mm": 358.18,
-      "cross_mm": 0.0,
-      "in_over": 963,
-      "cross_over": 0,
-      "same_mesh": true,
-      "pair": [
-       "congyu_body",
-       "congyu_body"
-      ]
-     },
-     {
-      "bone": "DEF-thumb.01.R",
-      "axis": "X",
-      "deg": 45.0,
-      "max_mm": 343.47,
-      "p95_mm": 0.0,
-      "over": 18,
-      "in_mm": 343.47,
-      "cross_mm": 0.0,
-      "in_over": 18,
-      "cross_over": 0,
-      "same_mesh": true,
-      "pair": [
-       "congyu_body",
-       "congyu_body"
-      ]
-     },
-     {
-      "bone": "DEF-thumb.01.R",
-      "axis": "X",
-      "deg": -45.0,
-      "max_mm": 343.47,
-      "p95_mm": 0.0,
-      "over": 18,
-      "in_mm": 343.47,
-      "cross_mm": 0.0,
-      "in_over": 18,
-      "cross_over": 0,
-      "same_mesh": true,
-      "pair": [
-       "congyu_body",
-       "congyu_body"
-      ]
-     },
-     {
-      "bone": "DEF-hand.R",
-      "axis": "X",
-      "deg": 45.0,
-      "max_mm": 326.3,
-      "p95_mm": 0.0,
-      "over": 21,
-      "in_mm": 326.3,
-      "cross_mm": 0.0,
-      "in_over": 21,
-      "cross_over": 0,
-      "same_mesh": true,
-      "pair": [
-       "congyu_body",
-       "congyu_body"
-      ]
-     },
-     {
-      "bone": "DEF-hand.R",
-      "axis": "X",
-      "deg": -45.0,
-      "max_mm": 326.3,
-      "p95_mm": 0.0,
-      "over": 21,
-      "in_mm": 326.3,
-      "cross_mm": 0.0,
-      "in_over": 21,
-      "cross_over": 0,
-      "same_mesh": true,
-      "pair": [
-       "congyu_body",
-       "congyu_body"
-      ]
-     },
-     {
-      "bone": "DEF-thumb.01.R",
-      "axis": "Z",
-      "deg": 45.0,
-      "max_mm": 324.23,
-      "p95_mm": 0.0,
-      "over": 21,
-      "in_mm": 324.23,
-      "cross_mm": 0.0,
-      "in_over": 21,
-      "cross_over": 0,
-      "same_mesh": true,
-      "pair": [
-       "congyu_body",
-       "congyu_body"
-      ]
-     },
-     {
-      "bone": "DEF-thumb.01.R",
-      "axis": "Z",
-      "deg": -45.0,
-      "max_mm": 324.23,
-      "p95_mm": 0.0,
-      "over": 21,
-      "in_mm": 324.23,
-      "cross_mm": 0.0,
-      "in_over": 21,
-      "cross_over": 0,
-      "same_mesh": true,
-      "pair": [
-       "congyu_body",
-       "congyu_body"
-      ]
-     },
-     {
-      "bone": "DEF-hand.R",
-      "axis": "Z",
-      "deg": 45.0,
-      "max_mm": 320.44,
-      "p95_mm": 0.0,
-      "over": 21,
-      "in_mm": 320.44,
-      "cross_mm": 0.0,
-      "in_over": 21,
-      "cross_over": 0,
-      "same_mesh": true,
-      "pair": [
-       "congyu_body",
-       "congyu_body"
-      ]
-     },
-     {
-      "bone": "DEF-hand.R",
-      "axis": "Z",
-      "deg": -45.0,
-      "max_mm": 320.44,
-      "p95_mm": 0.0,
-      "over": 21,
-      "in_mm": 320.44,
-      "cross_mm": 0.0,
-      "in_over": 21,
-      "cross_over": 0,
-      "same_mesh": true,
-      "pair": [
-       "congyu_body",
-       "congyu_body"
-      ]
-     },
-     {
-      "bone": "DEF-spine.002",
-      "axis": "X",
-      "deg": 45.0,
-      "max_mm": 309.61,
-      "p95_mm": 300.27,
-      "over": 876,
-      "in_mm": 309.61,
-      "cross_mm": 0.0,
-      "in_over": 876,
-      "cross_over": 0,
-      "same_mesh": true,
-      "pair": [
-       "congyu_body",
-       "congyu_body"
-      ]
-     },
-     {
-      "bone": "DEF-spine.002",
-      "axis": "X",
-      "deg": -45.0,
-      "max_mm": 309.61,
-      "p95_mm": 300.27,
-      "over": 876,
-      "in_mm": 309.61,
-      "cross_mm": 0.0,
-      "in_over": 876,
-      "cross_over": 0,
-      "same_mesh": true,
-      "pair": [
-       "congyu_body",
-       "congyu_body"
-      ]
-     },
-     {
-      "bone": "DEF-spine.002",
-      "axis": "Z",
-      "deg": 45.0,
-      "max_mm": 309.55,
-      "p95_mm": 300.15,
-      "over": 854,
-      "in_mm": 309.55,
-      "cross_mm": 0.0,
-      "in_over": 854,
-      "cross_over": 0,
-      "same_mesh": true,
-      "pair": [
-       "congyu_body",
-       "congyu_body"
-      ]
-     },
-     {
-      "bone": "DEF-spine.002",
-      "axis": "Z",
-      "deg": -45.0,
-      "max_mm": 309.55,
-      "p95_mm": 300.15,
-      "over": 854,
-      "in_mm": 309.55,
-      "cross_mm": 0.0,
-      "in_over": 854,
-      "cross_over": 0,
-      "same_mesh": true,
-      "pair": [
-       "congyu_body",
-       "congyu_body"
-      ]
-     }
-    ]
-   },
-   "seam_slip_all": [
-    "congyu_seam_v3.json",
-    "ch_congyu_seam_slip.json"
-   ],
+   "seam_slip": null,
+   "seam_slip_all": null,
    "renders": [
     {
      "stage": "S0",
@@ -807,72 +451,30 @@
      "stage": "S1",
      "role": "cover",
      "label": "3D 分色正面（封面主图）",
-     "path": "_rigcheck/reports/千恋万花-丛雨_parts/丛雨-和服1_p_front.png",
-     "url": "/_rigcheck/reports/千恋万花-丛雨_parts/丛雨-和服1_p_front.png",
-     "available": true,
-     "note": null,
-     "views": [
-      {
-       "tag": "丛雨-和服1_p",
-       "view": "front",
-       "path": "_rigcheck/reports/千恋万花-丛雨_parts/丛雨-和服1_p_front.png"
-      },
-      {
-       "tag": "丛雨-和服1_p",
-       "view": "q34",
-       "path": "_rigcheck/reports/千恋万花-丛雨_parts/丛雨-和服1_p_q34.png"
-      },
-      {
-       "tag": "丛雨-和服1_p",
-       "view": "right",
-       "path": "_rigcheck/reports/千恋万花-丛雨_parts/丛雨-和服1_p_right.png"
-      },
-      {
-       "tag": "丛雨-和服1_p",
-       "view": "back",
-       "path": "_rigcheck/reports/千恋万花-丛雨_parts/丛雨-和服1_p_back.png"
-      },
-      {
-       "tag": "丛雨-和服2_p",
-       "view": "front",
-       "path": "_rigcheck/reports/千恋万花-丛雨_parts/丛雨-和服2_p_front.png"
-      },
-      {
-       "tag": "丛雨-和服2_p",
-       "view": "q34",
-       "path": "_rigcheck/reports/千恋万花-丛雨_parts/丛雨-和服2_p_q34.png"
-      },
-      {
-       "tag": "丛雨-和服2_p",
-       "view": "right",
-       "path": "_rigcheck/reports/千恋万花-丛雨_parts/丛雨-和服2_p_right.png"
-      },
-      {
-       "tag": "丛雨-和服2_p",
-       "view": "back",
-       "path": "_rigcheck/reports/千恋万花-丛雨_parts/丛雨-和服2_p_back.png"
-      }
-     ]
+     "path": null,
+     "url": null,
+     "available": false,
+     "note": "无 part_color 分色图：变体页点「渲这版」生成（需 Blender）",
+     "views": []
     },
     {
      "stage": "S1-S2",
      "role": "part",
      "label": "分件读数 JSON",
-     "path": "_rigcheck/reports/part/千恋万花-丛雨/丛雨-和服1_parts.json",
-     "url": "/_rigcheck/reports/part/千恋万花-丛雨/丛雨-和服1_parts.json",
+     "path": "_rigcheck/reports/part/千恋万花-丛雨/丛雨-和服-混元v1_parts.json",
+     "url": "/_rigcheck/reports/part/千恋万花-丛雨/丛雨-和服-混元v1_parts.json",
      "available": true,
      "note": null,
-     "count": 4
+     "count": 19
     },
     {
      "stage": "S2-S3",
      "role": "defect",
      "label": "形变读数 JSON",
-     "path": "_rigcheck/reports/defect/千恋万花-丛雨/defect_congyu_quad.json",
-     "url": "/_rigcheck/reports/defect/千恋万花-丛雨/defect_congyu_quad.json",
-     "available": true,
-     "note": null,
-     "count": 3
+     "path": null,
+     "url": null,
+     "available": false,
+     "note": "无 defect 读数：defect 目录为空"
     },
     {
      "stage": "S5",
@@ -958,7 +560,7 @@
      "name": "和服·tripo3d-p2",
      "dir": "千恋万花-丛雨/和服/生成源（tripo3d-p2）",
      "outfit": "和服",
-     "obj_count": 4
+     "obj_count": 5
     },
     {
      "name": "和服·混元3d-3.1",
@@ -1034,7 +636,13 @@
       }
      },
      "私服": {
-      "character_art": "私服/参考图/原始立绘/常陆茉子-私服-原始立绘.png"
+      "character_art": "私服/参考图/原始立绘/常陆茉子-私服-原始立绘.png",
+      "views": {
+       "front": "私服/参考图/views/front.png",
+       "back": "私服/参考图/views/back.png",
+       "left": "私服/参考图/views/left.png",
+       "sheet": "私服/参考图/views/常陆茉子-私服-三视图.png"
+      }
      }
     }
    },
@@ -1062,11 +670,134 @@
      "sha_src": "stamped",
      "stale_baseline": "freeze"
     },
-    "outfits": {}
+    "outfits": {
+     "忍者服": {
+      "blend": {
+       "raw": "千恋万花-常陆茉子/绑定成品/matsuri_ninja_v4_rigged.blend",
+       "exists": true,
+       "mb": 1.9,
+       "mtime": "2026-12-02T04:18:08+08:00",
+       "path": "千恋万花-常陆茉子/绑定成品/matsuri_ninja_v4_rigged.blend",
+       "stale": null,
+       "freeze_sha": "9bde1eaff17293260315c0464b6c5a6429ecff4b3ea11ad22f898c32c1ca20da",
+       "sha_src": "freeze",
+       "stale_baseline": "freeze"
+      },
+      "glb": {
+       "raw": "千恋万花-常陆茉子/绑定成品/matsuri_ninja_v4_rigged.glb",
+       "exists": true,
+       "mb": 18.5,
+       "mtime": "2026-12-02T04:18:08+08:00",
+       "path": "千恋万花-常陆茉子/绑定成品/matsuri_ninja_v4_rigged.glb",
+       "stale": null,
+       "freeze_sha": "e05a604591bdaa512c61814fa8620d77386231cc2dda4fc3946aba6ace4b398a",
+       "sha_src": "freeze",
+       "stale_baseline": "freeze"
+      }
+     },
+     "休闲服": {
+      "blend": {
+       "raw": "千恋万花-常陆茉子/绑定成品/matsuri_casual_tripo.blend",
+       "exists": true,
+       "mb": 2.0,
+       "mtime": "2026-12-02T04:18:29+08:00",
+       "path": "千恋万花-常陆茉子/绑定成品/matsuri_casual_tripo.blend",
+       "stale": null,
+       "freeze_sha": "4c65379e3e402c498af99abec5289efcbf6826736429a375b4da8ddbd4304ccc",
+       "sha_src": "freeze",
+       "stale_baseline": "freeze"
+      },
+      "glb": {
+       "raw": "千恋万花-常陆茉子/绑定成品/matsuri_casual_tripo.glb",
+       "exists": true,
+       "mb": 14.0,
+       "mtime": "2026-12-02T04:18:29+08:00",
+       "path": "千恋万花-常陆茉子/绑定成品/matsuri_casual_tripo.glb",
+       "stale": null,
+       "freeze_sha": "c82d30e8742321984603c955ca052aa64766a787c8c6f9cc94e84d660259b8a2",
+       "sha_src": "freeze",
+       "stale_baseline": "freeze"
+      }
+     }
+    }
    },
-   "outfit_files": {},
-   "outfit_limits_n": {},
+   "outfit_files": {
+    "忍者服": {
+     "blend": {
+      "raw": "千恋万花-常陆茉子/绑定成品/matsuri_ninja_v4_rigged.blend",
+      "exists": true,
+      "mb": 1.9,
+      "mtime": "2026-12-02T04:18:08+08:00",
+      "path": "千恋万花-常陆茉子/绑定成品/matsuri_ninja_v4_rigged.blend",
+      "stale": null,
+      "freeze_sha": "9bde1eaff17293260315c0464b6c5a6429ecff4b3ea11ad22f898c32c1ca20da",
+      "sha_src": "freeze",
+      "stale_baseline": "freeze"
+     },
+     "glb": {
+      "raw": "千恋万花-常陆茉子/绑定成品/matsuri_ninja_v4_rigged.glb",
+      "exists": true,
+      "mb": 18.5,
+      "mtime": "2026-12-02T04:18:08+08:00",
+      "path": "千恋万花-常陆茉子/绑定成品/matsuri_ninja_v4_rigged.glb",
+      "stale": null,
+      "freeze_sha": "e05a604591bdaa512c61814fa8620d77386231cc2dda4fc3946aba6ace4b398a",
+      "sha_src": "freeze",
+      "stale_baseline": "freeze"
+     }
+    },
+    "休闲服": {
+     "blend": {
+      "raw": "千恋万花-常陆茉子/绑定成品/matsuri_casual_tripo.blend",
+      "exists": true,
+      "mb": 2.0,
+      "mtime": "2026-12-02T04:18:29+08:00",
+      "path": "千恋万花-常陆茉子/绑定成品/matsuri_casual_tripo.blend",
+      "stale": null,
+      "freeze_sha": "4c65379e3e402c498af99abec5289efcbf6826736429a375b4da8ddbd4304ccc",
+      "sha_src": "freeze",
+      "stale_baseline": "freeze"
+     },
+     "glb": {
+      "raw": "千恋万花-常陆茉子/绑定成品/matsuri_casual_tripo.glb",
+      "exists": true,
+      "mb": 14.0,
+      "mtime": "2026-12-02T04:18:29+08:00",
+      "path": "千恋万花-常陆茉子/绑定成品/matsuri_casual_tripo.glb",
+      "stale": null,
+      "freeze_sha": "c82d30e8742321984603c955ca052aa64766a787c8c6f9cc94e84d660259b8a2",
+      "sha_src": "freeze",
+      "stale_baseline": "freeze"
+     }
+    }
+   },
+   "outfit_limits_n": {
+    "忍者服": 2,
+    "休闲服": 1
+   },
    "versions": [
+    {
+     "name": "matsuri_casual_tripo",
+     "stage": 0,
+     "exts": [
+      ".blend",
+      ".glb"
+     ],
+     "referenced": false,
+     "outfit": "校服",
+     "dir": "千恋万花-常陆茉子/绑定成品"
+    },
+    {
+     "name": "matsuri_ninja_v4_rigged",
+     "stage": 2,
+     "exts": [
+      ".blend",
+      ".glb"
+     ],
+     "referenced": false,
+     "outfit": "校服",
+     "dir": "千恋万花-常陆茉子/绑定成品"
+    },
     {
      "name": "matsuri_rigged_v4",
      "stage": 2,
@@ -1134,9 +865,9 @@
      "dir": "千恋万花-常陆茉子/绑定成品"
     }
    ],
-   "uv_reports": 1,
+   "uv_reports": 2,
    "texture_reports": 0,
-   "obj_count": 13,
+   "obj_count": 22,
    "model_dirs": [
     {
      "dir": "千恋万花-常陆茉子/休闲服/生成源（tripo3d-p2）",
@@ -1144,7 +875,10 @@
       "智能网格/常陆茉子-休闲服-v1.obj",
       "智能网格/常陆茉子-休闲服-v2.obj",
       "智能网格/常陆茉子-休闲服-v3.obj",
-      "智能网格/常陆茉子-休闲服-v4.obj"
+      "智能网格/常陆茉子-休闲服-v4.obj",
+      "贴图修复（沟槽padding）/常陆茉子-休闲服-v3_4K.obj",
+      "贴图生成（4Kpbr-v1su）/常陆茉子-休闲服-v1su_4K.obj",
+      "贴图生成（4Kpbr）/常陆茉子-休闲服-v3_4K.obj"
      ],
      "glbs": []
     },
@@ -1154,7 +888,8 @@
       "智能网格/常陆茉子-忍者服-v1.obj",
       "智能网格/常陆茉子-忍者服-v2.obj",
       "智能网格/常陆茉子-忍者服-v3.obj",
-      "智能网格/常陆茉子-忍者服-v4.obj"
+      "智能网格/常陆茉子-忍者服-v4.obj",
+      "贴图生成（4Kpbr）/常陆茉子-忍者服-v4-4k.obj"
      ],
      "glbs": []
     },
@@ -1164,7 +899,8 @@
       "智能网格/常陆茉子-校服1.obj",
       "智能网格/常陆茉子-校服2.obj",
       "智能网格/常陆茉子-校服3.obj",
-      "智能网格/常陆茉子-校服4.obj"
+      "智能网格/常陆茉子-校服4.obj",
+      "贴图生成（8Kpbr）/常陆茉子-校服4-v1.obj"
      ],
      "glbs": []
     },
@@ -1172,6 +908,16 @@
      "dir": "千恋万花-常陆茉子/校服/生成源（混元3d-3.1）",
      "objs": [
       "原始/常陆茉子-校服-混元v1.obj"
+     ],
+     "glbs": []
+    },
+    {
+     "dir": "千恋万花-常陆茉子/私服/生成源（tripo3d-p2）",
+     "objs": [
+      "智能网格/常陆茉子-私服-v1.obj",
+      "智能网格/常陆茉子-私服-v2.obj",
+      "智能网格/常陆茉子-私服-v3.obj",
+      "智能网格/常陆茉子-私服-v4.obj"
      ],
      "glbs": []
     }
@@ -1274,361 +1020,7 @@
     "verdict": "PASS",
     "findings": []
    },
-   "seam_slip": {
-    "file": "ch_matsuri_seam.json",
-    "source": "千恋万花-常陆茉子/绑定成品/matsuri_rigged_v4.glb",
-    "source_basename": "matsuri_rigged_v4.glb",
-    "pointer_match": false,
-    "generated": "2026-11-28T03:32:51+08:00",
-    "mtime": "2026-12-02T01:08:47+08:00",
-    "deg": 45.0,
-    "gate_mm": 9.0,
-    "tol_mm": 6.0,
-    "over_gate": 286,
-    "poses": 960,
-    "worst": [
-     {
-      "bone": "DEF-spine",
-      "axis": "X",
-      "deg": 45.0,
-      "max_mm": 286.61,
-      "p95_mm": 134.34,
-      "over": 9012,
-      "in_mm": 286.61,
-      "cross_mm": 0.0,
-      "in_over": 9012,
-      "cross_over": 0,
-      "same_mesh": true,
-      "pair": [
-       "Matsuri_Body",
-       "Matsuri_Body"
-      ]
-     },
-     {
-      "bone": "DEF-spine",
-      "axis": "X",
-      "deg": -45.0,
-      "max_mm": 286.61,
-      "p95_mm": 134.34,
-      "over": 9012,
-      "in_mm": 286.61,
-      "cross_mm": 0.0,
-      "in_over": 9012,
-      "cross_over": 0,
-      "same_mesh": true,
-      "pair": [
-       "Matsuri_Body",
-       "Matsuri_Body"
-      ]
-     },
-     {
-      "bone": "DEF-spine",
-      "axis": "Z",
-      "deg": 45.0,
-      "max_mm": 281.76,
-      "p95_mm": 133.64,
-      "over": 8890,
-      "in_mm": 281.76,
-      "cross_mm": 0.0,
-      "in_over": 8890,
-      "cross_over": 0,
-      "same_mesh": true,
-      "pair": [
-       "Matsuri_Body",
-       "Matsuri_Body"
-      ]
-     },
-     {
-      "bone": "DEF-spine",
-      "axis": "Z",
-      "deg": -45.0,
-      "max_mm": 281.76,
-      "p95_mm": 133.64,
-      "over": 8890,
-      "in_mm": 281.76,
-      "cross_mm": 0.0,
-      "in_over": 8890,
-      "cross_over": 0,
-      "same_mesh": true,
-      "pair": [
-       "Matsuri_Body",
-       "Matsuri_Body"
-      ]
-     },
-     {
-      "bone": "DEF-spine.001",
-      "axis": "X",
-      "deg": 45.0,
-      "max_mm": 257.58,
-      "p95_mm": 118.12,
-      "over": 8741,
-      "in_mm": 257.58,
-      "cross_mm": 0.0,
-      "in_over": 8741,
-      "cross_over": 0,
-      "same_mesh": true,
-      "pair": [
-       "Matsuri_Body",
-       "Matsuri_Body"
-      ]
-     },
-     {
-      "bone": "DEF-spine.001",
-      "axis": "X",
-      "deg": -45.0,
-      "max_mm": 257.58,
-      "p95_mm": 118.12,
-      "over": 8741,
-      "in_mm": 257.58,
-      "cross_mm": 0.0,
-      "in_over": 8741,
-      "cross_over": 0,
-      "same_mesh": true,
-      "pair": [
-       "Matsuri_Body",
-       "Matsuri_Body"
-      ]
-     },
-     {
-      "bone": "DEF-spine.001",
-      "axis": "Z",
-      "deg": 45.0,
-      "max_mm": 252.18,
-      "p95_mm": 117.93,
-      "over": 8709,
-      "in_mm": 252.18,
-      "cross_mm": 0.0,
-      "in_over": 8709,
-      "cross_over": 0,
-      "same_mesh": true,
-      "pair": [
-       "Matsuri_Body",
-       "Matsuri_Body"
-      ]
-     },
-     {
-      "bone": "DEF-spine.001",
-      "axis": "Z",
-      "deg": -45.0,
-      "max_mm": 252.18,
-      "p95_mm": 117.93,
-      "over": 8709,
-      "in_mm": 252.18,
-      "cross_mm": 0.0,
-      "in_over": 8709,
-      "cross_over": 0,
-      "same_mesh": true,
-      "pair": [
-       "Matsuri_Body",
-       "Matsuri_Body"
-      ]
-     },
-     {
-      "bone": "DEF-spine.002",
-      "axis": "X",
-      "deg": 45.0,
-      "max_mm": 228.7,
-      "p95_mm": 102.69,
-      "over": 8502,
-      "in_mm": 228.7,
-      "cross_mm": 0.0,
-      "in_over": 8502,
-      "cross_over": 0,
-      "same_mesh": true,
-      "pair": [
-       "Matsuri_Body",
-       "Matsuri_Body"
-      ]
-     },
-     {
-      "bone": "DEF-spine.002",
-      "axis": "X",
-      "deg": -45.0,
-      "max_mm": 228.7,
-      "p95_mm": 102.69,
-      "over": 8502,
-      "in_mm": 228.7,
-      "cross_mm": 0.0,
-      "in_over": 8502,
-      "cross_over": 0,
-      "same_mesh": true,
-      "pair": [
-       "Matsuri_Body",
-       "Matsuri_Body"
-      ]
-     },
-     {
-      "bone": "DEF-spine.002",
-      "axis": "Z",
-      "deg": 45.0,
-      "max_mm": 225.92,
-      "p95_mm": 102.78,
-      "over": 8458,
-      "in_mm": 225.92,
-      "cross_mm": 0.0,
-      "in_over": 8458,
-      "cross_over": 0,
-      "same_mesh": true,
-      "pair": [
-       "Matsuri_Body",
-       "Matsuri_Body"
-      ]
-     },
-     {
-      "bone": "DEF-spine.002",
-      "axis": "Z",
-      "deg": -45.0,
-      "max_mm": 225.92,
-      "p95_mm": 102.78,
-      "over": 8458,
-      "in_mm": 225.92,
-      "cross_mm": 0.0,
-      "in_over": 8458,
-      "cross_over": 0,
-      "same_mesh": true,
-      "pair": [
-       "Matsuri_Body",
-       "Matsuri_Body"
-      ]
-     },
-     {
-      "bone": "DEF-spine.003",
-      "axis": "Z",
-      "deg": 45.0,
-      "max_mm": 199.77,
-      "p95_mm": 87.59,
-      "over": 7870,
-      "in_mm": 199.77,
-      "cross_mm": 0.0,
-      "in_over": 7870,
-      "cross_over": 0,
-      "same_mesh": true,
-      "pair": [
-       "Matsuri_Body",
-       "Matsuri_Body"
-      ]
-     },
-     {
-      "bone": "DEF-spine.003",
-      "axis": "Z",
-      "deg": -45.0,
-      "max_mm": 199.77,
-      "p95_mm": 87.59,
-      "over": 7870,
-      "in_mm": 199.77,
-      "cross_mm": 0.0,
-      "in_over": 7870,
-      "cross_over": 0,
-      "same_mesh": true,
-      "pair": [
-       "Matsuri_Body",
-       "Matsuri_Body"
-      ]
-     },
-     {
-      "bone": "DEF-spine.003",
-      "axis": "X",
-      "deg": 45.0,
-      "max_mm": 199.74,
-      "p95_mm": 86.18,
-      "over": 7956,
-      "in_mm": 199.74,
-      "cross_mm": 0.0,
-      "in_over": 7956,
-      "cross_over": 0,
-      "same_mesh": true,
-      "pair": [
-       "Matsuri_Body",
-       "Matsuri_Body"
-      ]
-     },
-     {
-      "bone": "DEF-spine.003",
-      "axis": "X",
-      "deg": -45.0,
-      "max_mm": 199.74,
-      "p95_mm": 86.18,
-      "over": 7956,
-      "in_mm": 199.74,
-      "cross_mm": 0.0,
-      "in_over": 7956,
-      "cross_over": 0,
-      "same_mesh": true,
-      "pair": [
-       "Matsuri_Body",
-       "Matsuri_Body"
-      ]
-     },
-     {
-      "bone": "DEF-spine.004",
-      "axis": "X",
-      "deg": 45.0,
-      "max_mm": 170.25,
-      "p95_mm": 69.79,
-      "over": 7213,
-      "in_mm": 170.25,
-      "cross_mm": 0.0,
-      "in_over": 7213,
-      "cross_over": 0,
-      "same_mesh": true,
-      "pair": [
-       "Matsuri_Body",
-       "Matsuri_Body"
-      ]
-     },
-     {
-      "bone": "DEF-spine.004",
-      "axis": "X",
-      "deg": -45.0,
-      "max_mm": 170.25,
-      "p95_mm": 69.79,
-      "over": 7213,
-      "in_mm": 170.25,
-      "cross_mm": 0.0,
-      "in_over": 7213,
-      "cross_over": 0,
-      "same_mesh": true,
-      "pair": [
-       "Matsuri_Body",
-       "Matsuri_Body"
-      ]
-     },
-     {
-      "bone": "DEF-spine.004",
-      "axis": "Z",
-      "deg": 45.0,
-      "max_mm": 170.06,
-      "p95_mm": 71.71,
-      "over": 7214,
-      "in_mm": 170.06,
-      "cross_mm": 0.0,
-      "in_over": 7214,
-      "cross_over": 0,
-      "same_mesh": true,
-      "pair": [
-       "Matsuri_Body",
-       "Matsuri_Body"
-      ]
-     },
-     {
-      "bone": "DEF-spine.004",
-      "axis": "Z",
-      "deg": -45.0,
-      "max_mm": 170.06,
-      "p95_mm": 71.71,
-      "over": 7214,
-      "in_mm": 170.06,
-      "cross_mm": 0.0,
-      "in_over": 7214,
-      "cross_over": 0,
-      "same_mesh": true,
-      "pair": [
-       "Matsuri_Body",
-       "Matsuri_Body"
-      ]
-     }
-    ]
-   },
+   "seam_slip": null,
    "seam_slip_all": null,
    "renders": [
     {
@@ -1644,52 +1036,30 @@
      "stage": "S1",
      "role": "cover",
      "label": "3D 分色正面（封面主图）",
-     "path": "_rigcheck/reports/千恋万花-常陆茉子_parts/常陆茉子-校服1_p_front.png",
-     "url": "/_rigcheck/reports/千恋万花-常陆茉子_parts/常陆茉子-校服1_p_front.png",
-     "available": true,
-     "note": null,
-     "views": [
-      {
-       "tag": "常陆茉子-校服1_p",
-       "view": "front",
-       "path": "_rigcheck/reports/千恋万花-常陆茉子_parts/常陆茉子-校服1_p_front.png"
-      },
-      {
-       "tag": "常陆茉子-校服1_p",
-       "view": "q34",
-       "path": "_rigcheck/reports/千恋万花-常陆茉子_parts/常陆茉子-校服1_p_q34.png"
-      },
-      {
-       "tag": "常陆茉子-校服1_p",
-       "view": "right",
-       "path": "_rigcheck/reports/千恋万花-常陆茉子_parts/常陆茉子-校服1_p_right.png"
-      },
-      {
-       "tag": "常陆茉子-校服1_p",
-       "view": "back",
-       "path": "_rigcheck/reports/千恋万花-常陆茉子_parts/常陆茉子-校服1_p_back.png"
-      }
-     ]
+     "path": null,
+     "url": null,
+     "available": false,
+     "note": "无 part_color 分色图：变体页点「渲这版」生成（需 Blender）",
+     "views": []
     },
     {
      "stage": "S1-S2",
      "role": "part",
      "label": "分件读数 JSON",
-     "path": "_rigcheck/reports/part/千恋万花-常陆茉子/常陆茉子-休闲服-v1_parts.json",
-     "url": "/_rigcheck/reports/part/千恋万花-常陆茉子/常陆茉子-休闲服-v1_parts.json",
+     "path": "_rigcheck/reports/part/千恋万花-常陆茉子/千恋万花-常陆茉子__休闲服__生成源（tripo3d-p2）__贴图修复（沟槽padding）__常陆茉子-休闲服-v3_4K_parts.json",
+     "url": "/_rigcheck/reports/part/千恋万花-常陆茉子/千恋万花-常陆茉子__休闲服__生成源（tripo3d-p2）__贴图修复（沟槽padding）__常陆茉子-休闲服-v3_4K_parts.json",
      "available": true,
      "note": null,
-     "count": 13
+     "count": 22
     },
     {
      "stage": "S2-S3",
      "role": "defect",
      "label": "形变读数 JSON",
-     "path": "_rigcheck/reports/defect/千恋万花-常陆茉子/defect_matsuri_tri.json",
-     "url": "/_rigcheck/reports/defect/千恋万花-常陆茉子/defect_matsuri_tri.json",
-     "available": true,
-     "note": null,
-     "count": 1
+     "path": null,
+     "url": null,
+     "available": false,
+     "note": "无 defect 读数：defect 目录为空"
     },
     {
      "stage": "S5",
@@ -1699,7 +1069,7 @@
      "url": "/_rigcheck/reports/uv/千恋万花-常陆茉子/matsuri_tripo_animated_uv.json",
      "available": true,
      "note": null,
-     "count": 1
+     "count": 2
     },
     {
      "stage": "S4",
@@ -1735,7 +1105,7 @@
      "art": "休闲服/参考图/原始立绘/常陆茉子-休闲服-原始立绘.png",
      "url": "/千恋万花-常陆茉子/休闲服/参考图/原始立绘/常陆茉子-休闲服-原始立绘.png",
      "has_art": true,
-     "delivered": false,
+     "delivered": true,
      "source": "derived:refs"
     },
     {
@@ -1743,7 +1113,7 @@
      "art": "忍者服/参考图/原始立绘/常陆茉子-忍者服-原始立绘.png",
      "url": "/千恋万花-常陆茉子/忍者服/参考图/原始立绘/常陆茉子-忍者服-原始立绘.png",
      "has_art": true,
-     "delivered": false,
+     "delivered": true,
      "source": "derived:refs"
     },
     {
@@ -1760,25 +1130,31 @@
      "name": "休闲服·tripo3d-p2",
      "dir": "千恋万花-常陆茉子/休闲服/生成源（tripo3d-p2）",
      "outfit": "休闲服",
-     "obj_count": 4
+     "obj_count": 7
     },
     {
      "name": "忍者服·tripo3d-p2",
      "dir": "千恋万花-常陆茉子/忍者服/生成源（tripo3d-p2）",
      "outfit": "忍者服",
-     "obj_count": 4
+     "obj_count": 5
     },
     {
      "name": "校服·tripo3d-p2",
      "dir": "千恋万花-常陆茉子/校服/生成源（tripo3d-p2）",
      "outfit": "校服",
-     "obj_count": 4
+     "obj_count": 5
     },
     {
      "name": "校服·混元3d-3.1",
      "dir": "千恋万花-常陆茉子/校服/生成源（混元3d-3.1）",
      "outfit": "校服",
      "obj_count": 1
+    },
+    {
+     "name": "私服·tripo3d-p2",
+     "dir": "千恋万花-常陆茉子/私服/生成源（tripo3d-p2）",
+     "outfit": "私服",
+     "obj_count": 4
     }
    ]
   },
@@ -2042,7 +1418,7 @@
    ],
    "uv_reports": 3,
    "texture_reports": 0,
-   "obj_count": 23,
+   "obj_count": 24,
    "model_dirs": [
     {
      "dir": "千恋万花-朝武芳乃/居家服/生成源（tripo3d-p2）",
@@ -2069,7 +1445,8 @@
       "智能网格/朝武芳乃-v1.obj",
       "智能网格/朝武芳乃-v2.obj",
       "智能网格/朝武芳乃-v3.obj",
-      "智能网格/朝武芳乃-v4.obj"
+      "智能网格/朝武芳乃-v4.obj",
+      "贴图生成（2Kpbr）/千恋万花-朝武芳乃-v1.obj"
      ],
      "glbs": []
     },
@@ -2221,7 +1598,7 @@
     "source_basename": "fangnai_sym_animated.glb",
     "pointer_match": true,
     "generated": "2026-11-29T19:34:36+08:00",
-    "mtime": "2026-12-02T01:08:47+08:00",
+    "mtime": "2026-12-02T03:40:29+08:00",
     "deg": 45.0,
     "gate_mm": 9.01,
     "tol_mm": 6.0,
@@ -2585,32 +1962,11 @@
      "stage": "S1",
      "role": "cover",
      "label": "3D 分色正面（封面主图）",
-     "path": "_rigcheck/reports/千恋万花-朝武芳乃_parts/朝武芳乃-v1_p_front.png",
-     "url": "/_rigcheck/reports/千恋万花-朝武芳乃_parts/朝武芳乃-v1_p_front.png",
-     "available": true,
-     "note": null,
-     "views": [
-      {
-       "tag": "朝武芳乃-v1_p",
-       "view": "front",
-       "path": "_rigcheck/reports/千恋万花-朝武芳乃_parts/朝武芳乃-v1_p_front.png"
-      },
-      {
-       "tag": "朝武芳乃-v1_p",
-       "view": "q34",
-       "path": "_rigcheck/reports/千恋万花-朝武芳乃_parts/朝武芳乃-v1_p_q34.png"
-      },
-      {
-       "tag": "朝武芳乃-v1_p",
-       "view": "right",
-       "path": "_rigcheck/reports/千恋万花-朝武芳乃_parts/朝武芳乃-v1_p_right.png"
-      },
-      {
-       "tag": "朝武芳乃-v1_p",
-       "view": "back",
-       "path": "_rigcheck/reports/千恋万花-朝武芳乃_parts/朝武芳乃-v1_p_back.png"
-      }
-     ]
+     "path": null,
+     "url": null,
+     "available": false,
+     "note": "无 part_color 分色图：变体页点「渲这版」生成（需 Blender）",
+     "views": []
     },
     {
      "stage": "S1-S2",
@@ -2620,17 +1976,16 @@
      "url": "/_rigcheck/reports/part/千恋万花-朝武芳乃/fangnai_plain.obj_parts.json",
      "available": true,
      "note": null,
-     "count": 15
+     "count": 25
     },
     {
      "stage": "S2-S3",
      "role": "defect",
      "label": "形变读数 JSON",
-     "path": "_rigcheck/reports/defect/千恋万花-朝武芳乃/defect_fangnai_obj.json",
-     "url": "/_rigcheck/reports/defect/千恋万花-朝武芳乃/defect_fangnai_obj.json",
-     "available": true,
-     "note": null,
-     "count": 2
+     "path": null,
+     "url": null,
+     "available": false,
+     "note": "无 defect 读数：defect 目录为空"
     },
     {
      "stage": "S5",
@@ -2705,7 +2060,7 @@
      "name": "校服·tripo3d-p2",
      "dir": "千恋万花-朝武芳乃/校服/生成源（tripo3d-p2）",
      "outfit": "校服",
-     "obj_count": 4
+     "obj_count": 5
     },
     {
      "name": "校服·混元3d-3.1",
@@ -2987,7 +2342,7 @@
     }
    ],
    "uv_reports": 2,
-   "texture_reports": 2,
+   "texture_reports": 0,
    "obj_count": 1,
    "model_dirs": [
     {
@@ -3103,361 +2458,7 @@
     "verdict": "PASS",
     "findings": []
    },
-   "seam_slip": {
-    "file": "koharu_seam_v2.json",
-    "source": "千恋万花-鞍马小春/.work/koharu_rigged_v2.glb",
-    "source_basename": "koharu_rigged_v2.glb",
-    "pointer_match": false,
-    "generated": "2026-11-28T02:18:49+08:00",
-    "mtime": "2026-12-02T01:08:48+08:00",
-    "deg": 45.0,
-    "gate_mm": 10.53,
-    "tol_mm": 6.0,
-    "over_gate": 110,
-    "poses": 438,
-    "worst": [
-     {
-      "bone": "DEF-spine",
-      "axis": "Z",
-      "deg": 45.0,
-      "max_mm": 65.97,
-      "p95_mm": 14.13,
-      "over": 1785,
-      "in_mm": 65.97,
-      "cross_mm": 0.0,
-      "in_over": 1785,
-      "cross_over": 0,
-      "same_mesh": true,
-      "pair": [
-       "koharu_body",
-       "koharu_body"
-      ]
-     },
-     {
-      "bone": "DEF-spine",
-      "axis": "Z",
-      "deg": -45.0,
-      "max_mm": 65.97,
-      "p95_mm": 14.13,
-      "over": 1785,
-      "in_mm": 65.97,
-      "cross_mm": 0.0,
-      "in_over": 1785,
-      "cross_over": 0,
-      "same_mesh": true,
-      "pair": [
-       "koharu_body",
-       "koharu_body"
-      ]
-     },
-     {
-      "bone": "DEF-spine",
-      "axis": "X",
-      "deg": 45.0,
-      "max_mm": 65.86,
-      "p95_mm": 14.42,
-      "over": 1910,
-      "in_mm": 65.86,
-      "cross_mm": 0.0,
-      "in_over": 1910,
-      "cross_over": 0,
-      "same_mesh": true,
-      "pair": [
-       "koharu_body",
-       "koharu_body"
-      ]
-     },
-     {
-      "bone": "DEF-spine",
-      "axis": "X",
-      "deg": -45.0,
-      "max_mm": 65.86,
-      "p95_mm": 14.42,
-      "over": 1910,
-      "in_mm": 65.86,
-      "cross_mm": 0.0,
-      "in_over": 1910,
-      "cross_over": 0,
-      "same_mesh": true,
-      "pair": [
-       "koharu_body",
-       "koharu_body"
-      ]
-     },
-     {
-      "bone": "DEF-spine.001",
-      "axis": "Z",
-      "deg": 45.0,
-      "max_mm": 54.41,
-      "p95_mm": 11.33,
-      "over": 1156,
-      "in_mm": 54.41,
-      "cross_mm": 0.0,
-      "in_over": 1156,
-      "cross_over": 0,
-      "same_mesh": true,
-      "pair": [
-       "koharu_body",
-       "koharu_body"
-      ]
-     },
-     {
-      "bone": "DEF-spine.001",
-      "axis": "Z",
-      "deg": -45.0,
-      "max_mm": 54.41,
-      "p95_mm": 11.33,
-      "over": 1156,
-      "in_mm": 54.41,
-      "cross_mm": 0.0,
-      "in_over": 1156,
-      "cross_over": 0,
-      "same_mesh": true,
-      "pair": [
-       "koharu_body",
-       "koharu_body"
-      ]
-     },
-     {
-      "bone": "DEF-spine.001",
-      "axis": "X",
-      "deg": 45.0,
-      "max_mm": 52.29,
-      "p95_mm": 11.0,
-      "over": 1112,
-      "in_mm": 52.29,
-      "cross_mm": 0.0,
-      "in_over": 1112,
-      "cross_over": 0,
-      "same_mesh": true,
-      "pair": [
-       "koharu_body",
-       "koharu_body"
-      ]
-     },
-     {
-      "bone": "DEF-spine.001",
-      "axis": "X",
-      "deg": -45.0,
-      "max_mm": 52.29,
-      "p95_mm": 11.0,
-      "over": 1112,
-      "in_mm": 52.29,
-      "cross_mm": 0.0,
-      "in_over": 1112,
-      "cross_over": 0,
-      "same_mesh": true,
-      "pair": [
-       "koharu_body",
-       "koharu_body"
-      ]
-     },
-     {
-      "bone": "DEF-spine.002",
-      "axis": "Z",
-      "deg": 45.0,
-      "max_mm": 41.21,
-      "p95_mm": 7.66,
-      "over": 442,
-      "in_mm": 41.21,
-      "cross_mm": 0.0,
-      "in_over": 442,
-      "cross_over": 0,
-      "same_mesh": true,
-      "pair": [
-       "koharu_body",
-       "koharu_body"
-      ]
-     },
-     {
-      "bone": "DEF-spine.002",
-      "axis": "Z",
-      "deg": -45.0,
-      "max_mm": 41.21,
-      "p95_mm": 7.66,
-      "over": 442,
-      "in_mm": 41.21,
-      "cross_mm": 0.0,
-      "in_over": 442,
-      "cross_over": 0,
-      "same_mesh": true,
-      "pair": [
-       "koharu_body",
-       "koharu_body"
-      ]
-     },
-     {
-      "bone": "DEF-shoulder.L",
-      "axis": "Z",
-      "deg": 45.0,
-      "max_mm": 39.42,
-      "p95_mm": 4.01,
-      "over": 173,
-      "in_mm": 39.42,
-      "cross_mm": 0.0,
-      "in_over": 173,
-      "cross_over": 0,
-      "same_mesh": true,
-      "pair": [
-       "koharu_body",
-       "koharu_body"
-      ]
-     },
-     {
-      "bone": "DEF-shoulder.L",
-      "axis": "Z",
-      "deg": -45.0,
-      "max_mm": 39.42,
-      "p95_mm": 4.01,
-      "over": 173,
-      "in_mm": 39.42,
-      "cross_mm": 0.0,
-      "in_over": 173,
-      "cross_over": 0,
-      "same_mesh": true,
-      "pair": [
-       "koharu_body",
-       "koharu_body"
-      ]
-     },
-     {
-      "bone": "DEF-shoulder.L",
-      "axis": "X",
-      "deg": 45.0,
-      "max_mm": 39.39,
-      "p95_mm": 3.94,
-      "over": 93,
-      "in_mm": 39.39,
-      "cross_mm": 0.0,
-      "in_over": 93,
-      "cross_over": 0,
-      "same_mesh": true,
-      "pair": [
-       "koharu_body",
-       "koharu_body"
-      ]
-     },
-     {
-      "bone": "DEF-shoulder.L",
-      "axis": "X",
-      "deg": -45.0,
-      "max_mm": 39.39,
-      "p95_mm": 3.94,
-      "over": 93,
-      "in_mm": 39.39,
-      "cross_mm": 0.0,
-      "in_over": 93,
-      "cross_over": 0,
-      "same_mesh": true,
-      "pair": [
-       "koharu_body",
-       "koharu_body"
-      ]
-     },
-     {
-      "bone": "DEF-spine.002",
-      "axis": "X",
-      "deg": 45.0,
-      "max_mm": 37.3,
-      "p95_mm": 7.43,
-      "over": 349,
-      "in_mm": 37.3,
-      "cross_mm": 0.0,
-      "in_over": 349,
-      "cross_over": 0,
-      "same_mesh": true,
-      "pair": [
-       "koharu_body",
-       "koharu_body"
-      ]
-     },
-     {
-      "bone": "DEF-spine.002",
-      "axis": "X",
-      "deg": -45.0,
-      "max_mm": 37.3,
-      "p95_mm": 7.43,
-      "over": 349,
-      "in_mm": 37.3,
-      "cross_mm": 0.0,
-      "in_over": 349,
-      "cross_over": 0,
-      "same_mesh": true,
-      "pair": [
-       "koharu_body",
-       "koharu_body"
-      ]
-     },
-     {
-      "bone": "DEF-spine.003",
-      "axis": "Z",
-      "deg": 45.0,
-      "max_mm": 28.33,
-      "p95_mm": 4.86,
-      "over": 178,
-      "in_mm": 28.33,
-      "cross_mm": 0.0,
-      "in_over": 178,
-      "cross_over": 0,
-      "same_mesh": true,
-      "pair": [
-       "koharu_body",
-       "koharu_body"
-      ]
-     },
-     {
-      "bone": "DEF-spine.003",
-      "axis": "Z",
-      "deg": -45.0,
-      "max_mm": 28.33,
-      "p95_mm": 4.86,
-      "over": 178,
-      "in_mm": 28.33,
-      "cross_mm": 0.0,
-      "in_over": 178,
-      "cross_over": 0,
-      "same_mesh": true,
-      "pair": [
-       "koharu_body",
-       "koharu_body"
-      ]
-     },
-     {
-      "bone": "DEF-spine",
-      "axis": "Y",
-      "deg": 45.0,
-      "max_mm": 25.91,
-      "p95_mm": 4.79,
-      "over": 184,
-      "in_mm": 25.91,
-      "cross_mm": 0.0,
-      "in_over": 184,
-      "cross_over": 0,
-      "same_mesh": true,
-      "pair": [
-       "koharu_body",
-       "koharu_body"
-      ]
-     },
-     {
-      "bone": "DEF-spine",
-      "axis": "Y",
-      "deg": -45.0,
-      "max_mm": 25.91,
-      "p95_mm": 4.79,
-      "over": 184,
-      "in_mm": 25.91,
-      "cross_mm": 0.0,
-      "in_over": 184,
-      "cross_over": 0,
-      "same_mesh": true,
-      "pair": [
-       "koharu_body",
-       "koharu_body"
-      ]
-     }
-    ]
-   },
+   "seam_slip": null,
    "seam_slip_all": null,
    "renders": [
     {
@@ -3487,17 +2488,16 @@
      "url": "/_rigcheck/reports/part/千恋万花-鞍马小春/鞍马小春-和服_parts.json",
      "available": true,
      "note": null,
-     "count": 1
+     "count": 2
     },
     {
      "stage": "S2-S3",
      "role": "defect",
      "label": "形变读数 JSON",
-     "path": "_rigcheck/reports/defect/千恋万花-鞍马小春/defect_koharu_sym.json",
-     "url": "/_rigcheck/reports/defect/千恋万花-鞍马小春/defect_koharu_sym.json",
-     "available": true,
-     "note": null,
-     "count": 1
+     "path": null,
+     "url": null,
+     "available": false,
+     "note": "无 defect 读数：defect 目录为空"
     },
     {
      "stage": "S5",
@@ -3712,15 +2712,17 @@
    ],
    "uv_reports": 6,
    "texture_reports": 0,
-   "obj_count": 5,
+   "obj_count": 7,
    "model_dirs": [
     {
      "dir": "千恋万花-马庭芦花/生成源（tripo3d-p2）",
      "objs": [
+      "动作生成/马庭芦花-v3.obj",
       "智能网格/马庭芦花-v1.obj",
       "智能网格/马庭芦花-v2.obj",
       "智能网格/马庭芦花-v3.obj",
-      "智能网格/马庭芦花-v4.obj"
+      "智能网格/马庭芦花-v4.obj",
+      "贴图生成（8Kpbr）/马庭芦花v3-v1.obj"
      ],
      "glbs": []
     },
@@ -3806,361 +2808,7 @@
     "verdict": "PASS",
     "findings": []
    },
-   "seam_slip": {
-    "file": "ch_luhua_seam.json",
-    "source": "千恋万花-马庭芦花/.work/luhua_rigged_v1.glb",
-    "source_basename": "luhua_rigged_v1.glb",
-    "pointer_match": false,
-    "generated": "2026-11-28T02:40:51+08:00",
-    "mtime": "2026-12-02T01:08:47+08:00",
-    "deg": 45.0,
-    "gate_mm": 9.0,
-    "tol_mm": 6.0,
-    "over_gate": 790,
-    "poses": 948,
-    "worst": [
-     {
-      "bone": "DEF-spine.005",
-      "axis": "X",
-      "deg": 45.0,
-      "max_mm": 1042.04,
-      "p95_mm": 809.75,
-      "over": 41919,
-      "in_mm": 1042.04,
-      "cross_mm": 0.0,
-      "in_over": 41919,
-      "cross_over": 0,
-      "same_mesh": true,
-      "pair": [
-       "马庭芦花-v4",
-       "马庭芦花-v4"
-      ]
-     },
-     {
-      "bone": "DEF-spine.005",
-      "axis": "X",
-      "deg": -45.0,
-      "max_mm": 1042.04,
-      "p95_mm": 809.75,
-      "over": 41919,
-      "in_mm": 1042.04,
-      "cross_mm": 0.0,
-      "in_over": 41919,
-      "cross_over": 0,
-      "same_mesh": true,
-      "pair": [
-       "马庭芦花-v4",
-       "马庭芦花-v4"
-      ]
-     },
-     {
-      "bone": "DEF-spine.005",
-      "axis": "Z",
-      "deg": 45.0,
-      "max_mm": 1021.87,
-      "p95_mm": 792.93,
-      "over": 41919,
-      "in_mm": 1021.87,
-      "cross_mm": 0.0,
-      "in_over": 41919,
-      "cross_over": 0,
-      "same_mesh": true,
-      "pair": [
-       "马庭芦花-v4",
-       "马庭芦花-v4"
-      ]
-     },
-     {
-      "bone": "DEF-spine.005",
-      "axis": "Z",
-      "deg": -45.0,
-      "max_mm": 1021.87,
-      "p95_mm": 792.93,
-      "over": 41919,
-      "in_mm": 1021.87,
-      "cross_mm": 0.0,
-      "in_over": 41919,
-      "cross_over": 0,
-      "same_mesh": true,
-      "pair": [
-       "马庭芦花-v4",
-       "马庭芦花-v4"
-      ]
-     },
-     {
-      "bone": "DEF-spine.004",
-      "axis": "X",
-      "deg": 45.0,
-      "max_mm": 921.92,
-      "p95_mm": 718.48,
-      "over": 41803,
-      "in_mm": 921.92,
-      "cross_mm": 0.0,
-      "in_over": 41803,
-      "cross_over": 0,
-      "same_mesh": true,
-      "pair": [
-       "马庭芦花-v4",
-       "马庭芦花-v4"
-      ]
-     },
-     {
-      "bone": "DEF-spine.004",
-      "axis": "X",
-      "deg": -45.0,
-      "max_mm": 921.92,
-      "p95_mm": 718.48,
-      "over": 41803,
-      "in_mm": 921.92,
-      "cross_mm": 0.0,
-      "in_over": 41803,
-      "cross_over": 0,
-      "same_mesh": true,
-      "pair": [
-       "马庭芦花-v4",
-       "马庭芦花-v4"
-      ]
-     },
-     {
-      "bone": "DEF-spine.004",
-      "axis": "Z",
-      "deg": 45.0,
-      "max_mm": 913.49,
-      "p95_mm": 711.39,
-      "over": 41809,
-      "in_mm": 913.49,
-      "cross_mm": 0.0,
-      "in_over": 41809,
-      "cross_over": 0,
-      "same_mesh": true,
-      "pair": [
-       "马庭芦花-v4",
-       "马庭芦花-v4"
-      ]
-     },
-     {
-      "bone": "DEF-spine.004",
-      "axis": "Z",
-      "deg": -45.0,
-      "max_mm": 913.49,
-      "p95_mm": 711.39,
-      "over": 41809,
-      "in_mm": 913.49,
-      "cross_mm": 0.0,
-      "in_over": 41809,
-      "cross_over": 0,
-      "same_mesh": true,
-      "pair": [
-       "马庭芦花-v4",
-       "马庭芦花-v4"
-      ]
-     },
-     {
-      "bone": "DEF-spine.003",
-      "axis": "X",
-      "deg": 45.0,
-      "max_mm": 901.47,
-      "p95_mm": 702.89,
-      "over": 41769,
-      "in_mm": 901.47,
-      "cross_mm": 0.0,
-      "in_over": 41769,
-      "cross_over": 0,
-      "same_mesh": true,
-      "pair": [
-       "马庭芦花-v4",
-       "马庭芦花-v4"
-      ]
-     },
-     {
-      "bone": "DEF-spine.003",
-      "axis": "X",
-      "deg": -45.0,
-      "max_mm": 901.47,
-      "p95_mm": 702.89,
-      "over": 41769,
-      "in_mm": 901.47,
-      "cross_mm": 0.0,
-      "in_over": 41769,
-      "cross_over": 0,
-      "same_mesh": true,
-      "pair": [
-       "马庭芦花-v4",
-       "马庭芦花-v4"
-      ]
-     },
-     {
-      "bone": "DEF-spine.003",
-      "axis": "Z",
-      "deg": 45.0,
-      "max_mm": 895.28,
-      "p95_mm": 698.07,
-      "over": 41776,
-      "in_mm": 895.28,
-      "cross_mm": 0.0,
-      "in_over": 41776,
-      "cross_over": 0,
-      "same_mesh": true,
-      "pair": [
-       "马庭芦花-v4",
-       "马庭芦花-v4"
-      ]
-     },
-     {
-      "bone": "DEF-spine.003",
-      "axis": "Z",
-      "deg": -45.0,
-      "max_mm": 895.28,
-      "p95_mm": 698.07,
-      "over": 41776,
-      "in_mm": 895.28,
-      "cross_mm": 0.0,
-      "in_over": 41776,
-      "cross_over": 0,
-      "same_mesh": true,
-      "pair": [
-       "马庭芦花-v4",
-       "马庭芦花-v4"
-      ]
-     },
-     {
-      "bone": "DEF-spine.002",
-      "axis": "Z",
-      "deg": 45.0,
-      "max_mm": 806.3,
-      "p95_mm": 630.3,
-      "over": 41700,
-      "in_mm": 806.3,
-      "cross_mm": 0.0,
-      "in_over": 41700,
-      "cross_over": 0,
-      "same_mesh": true,
-      "pair": [
-       "马庭芦花-v4",
-       "马庭芦花-v4"
-      ]
-     },
-     {
-      "bone": "DEF-spine.002",
-      "axis": "Z",
-      "deg": -45.0,
-      "max_mm": 806.3,
-      "p95_mm": 630.3,
-      "over": 41700,
-      "in_mm": 806.3,
-      "cross_mm": 0.0,
-      "in_over": 41700,
-      "cross_over": 0,
-      "same_mesh": true,
-      "pair": [
-       "马庭芦花-v4",
-       "马庭芦花-v4"
-      ]
-     },
-     {
-      "bone": "DEF-spine.002",
-      "axis": "X",
-      "deg": 45.0,
-      "max_mm": 805.64,
-      "p95_mm": 629.95,
-      "over": 41686,
-      "in_mm": 805.64,
-      "cross_mm": 0.0,
-      "in_over": 41686,
-      "cross_over": 0,
-      "same_mesh": true,
-      "pair": [
-       "马庭芦花-v4",
-       "马庭芦花-v4"
-      ]
-     },
-     {
-      "bone": "DEF-spine.002",
-      "axis": "X",
-      "deg": -45.0,
-      "max_mm": 805.64,
-      "p95_mm": 629.95,
-      "over": 41686,
-      "in_mm": 805.64,
-      "cross_mm": 0.0,
-      "in_over": 41686,
-      "cross_over": 0,
-      "same_mesh": true,
-      "pair": [
-       "马庭芦花-v4",
-       "马庭芦花-v4"
-      ]
-     },
-     {
-      "bone": "DEF-spine.001",
-      "axis": "X",
-      "deg": 45.0,
-      "max_mm": 730.82,
-      "p95_mm": 573.42,
-      "over": 41668,
-      "in_mm": 730.82,
-      "cross_mm": 0.0,
-      "in_over": 41668,
-      "cross_over": 0,
-      "same_mesh": true,
-      "pair": [
-       "马庭芦花-v4",
-       "马庭芦花-v4"
-      ]
-     },
-     {
-      "bone": "DEF-spine.001",
-      "axis": "X",
-      "deg": -45.0,
-      "max_mm": 730.82,
-      "p95_mm": 573.42,
-      "over": 41668,
-      "in_mm": 730.82,
-      "cross_mm": 0.0,
-      "in_over": 41668,
-      "cross_over": 0,
-      "same_mesh": true,
-      "pair": [
-       "马庭芦花-v4",
-       "马庭芦花-v4"
-      ]
-     },
-     {
-      "bone": "DEF-spine.001",
-      "axis": "Z",
-      "deg": 45.0,
-      "max_mm": 721.86,
-      "p95_mm": 565.03,
-      "over": 41645,
-      "in_mm": 721.86,
-      "cross_mm": 0.0,
-      "in_over": 41645,
-      "cross_over": 0,
-      "same_mesh": true,
-      "pair": [
-       "马庭芦花-v4",
-       "马庭芦花-v4"
-      ]
-     },
-     {
-      "bone": "DEF-spine.001",
-      "axis": "Z",
-      "deg": -45.0,
-      "max_mm": 721.86,
-      "p95_mm": 565.03,
-      "over": 41645,
-      "in_mm": 721.86,
-      "cross_mm": 0.0,
-      "in_over": 41645,
-      "cross_over": 0,
-      "same_mesh": true,
-      "pair": [
-       "马庭芦花-v4",
-       "马庭芦花-v4"
-      ]
-     }
-    ]
-   },
+   "seam_slip": null,
    "seam_slip_all": null,
    "renders": [
     {
@@ -4186,21 +2834,20 @@
      "stage": "S1-S2",
      "role": "part",
      "label": "分件读数 JSON",
-     "path": "_rigcheck/reports/part/千恋万花-马庭芦花/马庭芦花-v1_parts.json",
-     "url": "/_rigcheck/reports/part/千恋万花-马庭芦花/马庭芦花-v1_parts.json",
+     "path": "_rigcheck/reports/part/千恋万花-马庭芦花/千恋万花-马庭芦花__生成源（tripo3d-p2）__动作生成__马庭芦花-v3_parts.json",
+     "url": "/_rigcheck/reports/part/千恋万花-马庭芦花/千恋万花-马庭芦花__生成源（tripo3d-p2）__动作生成__马庭芦花-v3_parts.json",
      "available": true,
      "note": null,
-     "count": 4
+     "count": 8
     },
     {
      "stage": "S2-S3",
      "role": "defect",
      "label": "形变读数 JSON",
-     "path": "_rigcheck/reports/defect/千恋万花-马庭芦花/defect_luhua_sym.json",
-     "url": "/_rigcheck/reports/defect/千恋万花-马庭芦花/defect_luhua_sym.json",
-     "available": true,
-     "note": null,
-     "count": 1
+     "path": null,
+     "url": null,
+     "available": false,
+     "note": "无 defect 读数：defect 目录为空"
     },
     {
      "stage": "S5",
@@ -4246,7 +2893,7 @@
      "name": "tripo3d-p2",
      "dir": "千恋万花-马庭芦花/生成源（tripo3d-p2）",
      "outfit": null,
-     "obj_count": 4
+     "obj_count": 6
     },
     {
      "name": "混元3d-3.1",
@@ -4356,7 +3003,7 @@
    ],
    "uv_reports": 1,
    "texture_reports": 0,
-   "obj_count": 5,
+   "obj_count": 6,
    "model_dirs": [
     {
      "dir": "战舰少女-独角兽/生成源（tripo3d-p2）",
@@ -4364,7 +3011,8 @@
       "智能网格/独角兽1.obj",
       "智能网格/独角兽2.obj",
       "智能网格/独角兽3.obj",
-      "智能网格/独角兽4.obj"
+      "智能网格/独角兽4.obj",
+      "贴图生成（4Kpbr）/战舰少女-独角兽-v1.obj"
      ],
      "glbs": [
       "高精度/unicorn_girl.glb"
@@ -4469,361 +3117,7 @@
     "verdict": "PASS",
     "findings": []
    },
-   "seam_slip": {
-    "file": "ch_unicorn_seam_slip.json",
-    "source": "战舰少女-独角兽/3d模型/unicorn_girl_rigged.blend",
-    "source_basename": "unicorn_girl_rigged.blend",
-    "pointer_match": false,
-    "generated": "2026-11-27T20:38:03+08:00",
-    "mtime": "2026-12-02T01:08:48+08:00",
-    "deg": 45.0,
-    "gate_mm": 9.0,
-    "tol_mm": 6.0,
-    "over_gate": 40,
-    "poses": 126,
-    "worst": [
-     {
-      "bone": "Chest",
-      "axis": "Y",
-      "deg": 45.0,
-      "max_mm": 37.66,
-      "p95_mm": 8.61,
-      "over": 2238,
-      "in_mm": 37.66,
-      "cross_mm": 0.0,
-      "in_over": 2238,
-      "cross_over": 0,
-      "same_mesh": true,
-      "pair": [
-       "UnicornBody",
-       "UnicornBody"
-      ]
-     },
-     {
-      "bone": "Chest",
-      "axis": "Y",
-      "deg": -45.0,
-      "max_mm": 37.66,
-      "p95_mm": 8.61,
-      "over": 2238,
-      "in_mm": 37.66,
-      "cross_mm": 0.0,
-      "in_over": 2238,
-      "cross_over": 0,
-      "same_mesh": true,
-      "pair": [
-       "UnicornBody",
-       "UnicornBody"
-      ]
-     },
-     {
-      "bone": "Chest",
-      "axis": "X",
-      "deg": 45.0,
-      "max_mm": 37.29,
-      "p95_mm": 8.02,
-      "over": 2093,
-      "in_mm": 37.29,
-      "cross_mm": 0.0,
-      "in_over": 2093,
-      "cross_over": 0,
-      "same_mesh": true,
-      "pair": [
-       "UnicornBody",
-       "UnicornBody"
-      ]
-     },
-     {
-      "bone": "Chest",
-      "axis": "X",
-      "deg": -45.0,
-      "max_mm": 37.29,
-      "p95_mm": 8.02,
-      "over": 2093,
-      "in_mm": 37.29,
-      "cross_mm": 0.0,
-      "in_over": 2093,
-      "cross_over": 0,
-      "same_mesh": true,
-      "pair": [
-       "UnicornBody",
-       "UnicornBody"
-      ]
-     },
-     {
-      "bone": "Neck",
-      "axis": "X",
-      "deg": 45.0,
-      "max_mm": 33.36,
-      "p95_mm": 5.69,
-      "over": 1185,
-      "in_mm": 33.36,
-      "cross_mm": 0.0,
-      "in_over": 1185,
-      "cross_over": 0,
-      "same_mesh": true,
-      "pair": [
-       "UnicornBody",
-       "UnicornBody"
-      ]
-     },
-     {
-      "bone": "Neck",
-      "axis": "X",
-      "deg": -45.0,
-      "max_mm": 33.36,
-      "p95_mm": 5.69,
-      "over": 1185,
-      "in_mm": 33.36,
-      "cross_mm": 0.0,
-      "in_over": 1185,
-      "cross_over": 0,
-      "same_mesh": true,
-      "pair": [
-       "UnicornBody",
-       "UnicornBody"
-      ]
-     },
-     {
-      "bone": "Neck",
-      "axis": "Z",
-      "deg": 45.0,
-      "max_mm": 29.41,
-      "p95_mm": 5.14,
-      "over": 991,
-      "in_mm": 29.41,
-      "cross_mm": 0.0,
-      "in_over": 991,
-      "cross_over": 0,
-      "same_mesh": true,
-      "pair": [
-       "UnicornBody",
-       "UnicornBody"
-      ]
-     },
-     {
-      "bone": "Neck",
-      "axis": "Z",
-      "deg": -45.0,
-      "max_mm": 29.41,
-      "p95_mm": 5.14,
-      "over": 991,
-      "in_mm": 29.41,
-      "cross_mm": 0.0,
-      "in_over": 991,
-      "cross_over": 0,
-      "same_mesh": true,
-      "pair": [
-       "UnicornBody",
-       "UnicornBody"
-      ]
-     },
-     {
-      "bone": "Spine",
-      "axis": "X",
-      "deg": 45.0,
-      "max_mm": 27.67,
-      "p95_mm": 5.86,
-      "over": 645,
-      "in_mm": 27.67,
-      "cross_mm": 0.0,
-      "in_over": 645,
-      "cross_over": 0,
-      "same_mesh": true,
-      "pair": [
-       "UnicornBody",
-       "UnicornBody"
-      ]
-     },
-     {
-      "bone": "Spine",
-      "axis": "X",
-      "deg": -45.0,
-      "max_mm": 27.67,
-      "p95_mm": 5.86,
-      "over": 645,
-      "in_mm": 27.67,
-      "cross_mm": 0.0,
-      "in_over": 645,
-      "cross_over": 0,
-      "same_mesh": true,
-      "pair": [
-       "UnicornBody",
-       "UnicornBody"
-      ]
-     },
-     {
-      "bone": "Spine",
-      "axis": "Y",
-      "deg": 45.0,
-      "max_mm": 26.32,
-      "p95_mm": 5.57,
-      "over": 573,
-      "in_mm": 26.32,
-      "cross_mm": 0.0,
-      "in_over": 573,
-      "cross_over": 0,
-      "same_mesh": true,
-      "pair": [
-       "UnicornBody",
-       "UnicornBody"
-      ]
-     },
-     {
-      "bone": "Spine",
-      "axis": "Y",
-      "deg": -45.0,
-      "max_mm": 26.32,
-      "p95_mm": 5.57,
-      "over": 573,
-      "in_mm": 26.32,
-      "cross_mm": 0.0,
-      "in_over": 573,
-      "cross_over": 0,
-      "same_mesh": true,
-      "pair": [
-       "UnicornBody",
-       "UnicornBody"
-      ]
-     },
-     {
-      "bone": "Shoulder.R",
-      "axis": "X",
-      "deg": 45.0,
-      "max_mm": 23.65,
-      "p95_mm": 3.59,
-      "over": 405,
-      "in_mm": 23.65,
-      "cross_mm": 0.0,
-      "in_over": 405,
-      "cross_over": 0,
-      "same_mesh": true,
-      "pair": [
-       "UnicornBody",
-       "UnicornBody"
-      ]
-     },
-     {
-      "bone": "Shoulder.R",
-      "axis": "X",
-      "deg": -45.0,
-      "max_mm": 23.65,
-      "p95_mm": 3.59,
-      "over": 405,
-      "in_mm": 23.65,
-      "cross_mm": 0.0,
-      "in_over": 405,
-      "cross_over": 0,
-      "same_mesh": true,
-      "pair": [
-       "UnicornBody",
-       "UnicornBody"
-      ]
-     },
-     {
-      "bone": "Head",
-      "axis": "X",
-      "deg": 45.0,
-      "max_mm": 22.76,
-      "p95_mm": 3.92,
-      "over": 453,
-      "in_mm": 22.76,
-      "cross_mm": 0.0,
-      "in_over": 453,
-      "cross_over": 0,
-      "same_mesh": true,
-      "pair": [
-       "UnicornBody",
-       "UnicornBody"
-      ]
-     },
-     {
-      "bone": "Head",
-      "axis": "X",
-      "deg": -45.0,
-      "max_mm": 22.76,
-      "p95_mm": 3.92,
-      "over": 453,
-      "in_mm": 22.76,
-      "cross_mm": 0.0,
-      "in_over": 453,
-      "cross_over": 0,
-      "same_mesh": true,
-      "pair": [
-       "UnicornBody",
-       "UnicornBody"
-      ]
-     },
-     {
-      "bone": "Shoulder.L",
-      "axis": "X",
-      "deg": 45.0,
-      "max_mm": 20.39,
-      "p95_mm": 3.57,
-      "over": 350,
-      "in_mm": 20.39,
-      "cross_mm": 0.0,
-      "in_over": 350,
-      "cross_over": 0,
-      "same_mesh": true,
-      "pair": [
-       "UnicornBody",
-       "UnicornBody"
-      ]
-     },
-     {
-      "bone": "Shoulder.L",
-      "axis": "X",
-      "deg": -45.0,
-      "max_mm": 20.39,
-      "p95_mm": 3.57,
-      "over": 350,
-      "in_mm": 20.39,
-      "cross_mm": 0.0,
-      "in_over": 350,
-      "cross_over": 0,
-      "same_mesh": true,
-      "pair": [
-       "UnicornBody",
-       "UnicornBody"
-      ]
-     },
-     {
-      "bone": "Chest",
-      "axis": "Z",
-      "deg": 45.0,
-      "max_mm": 20.32,
-      "p95_mm": 4.79,
-      "over": 473,
-      "in_mm": 20.32,
-      "cross_mm": 0.0,
-      "in_over": 473,
-      "cross_over": 0,
-      "same_mesh": true,
-      "pair": [
-       "UnicornBody",
-       "UnicornBody"
-      ]
-     },
-     {
-      "bone": "Chest",
-      "axis": "Z",
-      "deg": -45.0,
-      "max_mm": 20.32,
-      "p95_mm": 4.79,
-      "over": 473,
-      "in_mm": 20.32,
-      "cross_mm": 0.0,
-      "in_over": 473,
-      "cross_over": 0,
-      "same_mesh": true,
-      "pair": [
-       "UnicornBody",
-       "UnicornBody"
-      ]
-     }
-    ]
-   },
+   "seam_slip": null,
    "seam_slip_all": null,
    "renders": [
     {
@@ -4849,21 +3143,20 @@
      "stage": "S1-S2",
      "role": "part",
      "label": "分件读数 JSON",
-     "path": "_rigcheck/reports/part/战舰少女-独角兽/独角兽1_parts.json",
-     "url": "/_rigcheck/reports/part/战舰少女-独角兽/独角兽1_parts.json",
+     "path": "_rigcheck/reports/part/战舰少女-独角兽/unicorn_girl_parts.json",
+     "url": "/_rigcheck/reports/part/战舰少女-独角兽/unicorn_girl_parts.json",
      "available": true,
      "note": null,
-     "count": 4
+     "count": 7
     },
     {
      "stage": "S2-S3",
      "role": "defect",
      "label": "形变读数 JSON",
-     "path": "_rigcheck/reports/defect/战舰少女-独角兽/defect_unicorn_tripo.json",
-     "url": "/_rigcheck/reports/defect/战舰少女-独角兽/defect_unicorn_tripo.json",
-     "available": true,
-     "note": null,
-     "count": 3
+     "path": null,
+     "url": null,
+     "available": false,
+     "note": "无 defect 读数：defect 目录为空"
     },
     {
      "stage": "S5",
@@ -4910,7 +3203,7 @@
      "name": "tripo3d-p2",
      "dir": "战舰少女-独角兽/生成源（tripo3d-p2）",
      "outfit": null,
-     "obj_count": 4
+     "obj_count": 5
     },
     {
      "name": "混元3d-3.1",
@@ -5289,7 +3582,7 @@
     "source_basename": "lian_tri_animated.glb",
     "pointer_match": true,
     "generated": "2026-11-29T01:52:57+08:00",
-    "mtime": "2026-12-02T01:08:49+08:00",
+    "mtime": "2026-12-02T03:40:30+08:00",
     "deg": 45.0,
     "gate_mm": 9.0,
     "tol_mm": 6.0,
@@ -5638,9 +3931,7 @@
      }
     ]
    },
-   "seam_slip_all": [
-    "ch_lian_seam_slip.json"
-   ],
+   "seam_slip_all": null,
    "renders": [
     {
      "stage": "S0",
@@ -5665,20 +3956,20 @@
      "stage": "S1-S2",
      "role": "part",
      "label": "分件读数 JSON",
-     "path": null,
-     "url": null,
-     "available": false,
-     "note": "无 part 读数：part 目录为空"
+     "path": "_rigcheck/reports/part/永不枯萎的世界与终焉之花-莲/永不枯萎的世界与终焉之花-莲__生成源（tripo3d-p2）__智能网格__2-智能拓扑重生成-前一个与后一个哪个好__莲-水手服2 (1)_parts.json",
+     "url": "/_rigcheck/reports/part/永不枯萎的世界与终焉之花-莲/永不枯萎的世界与终焉之花-莲__生成源（tripo3d-p2）__智能网格__2-智能拓扑重生成-前一个与后一个哪个好__莲-水手服2 (1)_parts.json",
+     "available": true,
+     "note": null,
+     "count": 6
     },
     {
      "stage": "S2-S3",
      "role": "defect",
      "label": "形变读数 JSON",
-     "path": "_rigcheck/reports/defect/永不枯萎的世界与终焉之花-莲/defect_lian_tri.json",
-     "url": "/_rigcheck/reports/defect/永不枯萎的世界与终焉之花-莲/defect_lian_tri.json",
-     "available": true,
-     "note": null,
-     "count": 1
+     "path": null,
+     "url": null,
+     "available": false,
+     "note": "无 defect 读数：defect 目录为空"
     },
     {
      "stage": "S5",
@@ -5797,7 +4088,7 @@
    ],
    "uv_reports": 1,
    "texture_reports": 0,
-   "obj_count": 4,
+   "obj_count": 5,
    "model_dirs": [
     {
      "dir": "碧蓝航线-独角兽/生成源（tripo3d-h3.1）",
@@ -5812,7 +4103,8 @@
       "智能网格/独角兽-幸福乐章1.obj",
       "智能网格/独角兽-幸福乐章2.obj",
       "智能网格/独角兽-幸福乐章3.obj",
-      "智能网格/独角兽-幸福乐章4.obj"
+      "智能网格/独角兽-幸福乐章4.obj",
+      "贴图生成（4Kpbr）/独角兽-幸福乐章3-v1.obj"
      ],
      "glbs": []
     }
@@ -5938,17 +4230,16 @@
      "url": "/_rigcheck/reports/part/碧蓝航线-独角兽/独角兽-幸福乐章1_parts.json",
      "available": true,
      "note": null,
-     "count": 4
+     "count": 6
     },
     {
      "stage": "S2-S3",
      "role": "defect",
      "label": "形变读数 JSON",
-     "path": "_rigcheck/reports/defect/碧蓝航线-独角兽/defect_unicorn.json",
-     "url": "/_rigcheck/reports/defect/碧蓝航线-独角兽/defect_unicorn.json",
-     "available": true,
-     "note": null,
-     "count": 2
+     "path": null,
+     "url": null,
+     "available": false,
+     "note": "无 defect 读数：defect 目录为空"
     },
     {
      "stage": "S5",
@@ -6001,7 +4292,7 @@
      "name": "tripo3d-p2",
      "dir": "碧蓝航线-独角兽/生成源（tripo3d-p2）",
      "outfit": null,
-     "obj_count": 4
+     "obj_count": 5
     }
    ]
   },
@@ -6268,62 +4559,21 @@
      "stage": "S1",
      "role": "cover",
      "label": "3D 分色正面（封面主图）",
-     "path": "_rigcheck/reports/闪耀星骑士-静羽-心愿_parts/静羽-心愿-v1_p_front.png",
-     "url": "/_rigcheck/reports/闪耀星骑士-静羽-心愿_parts/静羽-心愿-v1_p_front.png",
-     "available": true,
-     "note": null,
-     "views": [
-      {
-       "tag": "静羽-心愿-v1_p",
-       "view": "front",
-       "path": "_rigcheck/reports/闪耀星骑士-静羽-心愿_parts/静羽-心愿-v1_p_front.png"
-      },
-      {
-       "tag": "静羽-心愿-v1_p",
-       "view": "q34",
-       "path": "_rigcheck/reports/闪耀星骑士-静羽-心愿_parts/静羽-心愿-v1_p_q34.png"
-      },
-      {
-       "tag": "静羽-心愿-v1_p",
-       "view": "right",
-       "path": "_rigcheck/reports/闪耀星骑士-静羽-心愿_parts/静羽-心愿-v1_p_right.png"
-      },
-      {
-       "tag": "静羽-心愿-v1_p",
-       "view": "back",
-       "path": "_rigcheck/reports/闪耀星骑士-静羽-心愿_parts/静羽-心愿-v1_p_back.png"
-      },
-      {
-       "tag": "静羽-心愿-v2-局部重绘1_p",
-       "view": "front",
-       "path": "_rigcheck/reports/闪耀星骑士-静羽-心愿_parts/静羽-心愿-v2-局部重绘1_p_front.png"
-      },
-      {
-       "tag": "静羽-心愿-v2-局部重绘1_p",
-       "view": "q34",
-       "path": "_rigcheck/reports/闪耀星骑士-静羽-心愿_parts/静羽-心愿-v2-局部重绘1_p_q34.png"
-      },
-      {
-       "tag": "静羽-心愿-v2-局部重绘1_p",
-       "view": "right",
-       "path": "_rigcheck/reports/闪耀星骑士-静羽-心愿_parts/静羽-心愿-v2-局部重绘1_p_right.png"
-      },
-      {
-       "tag": "静羽-心愿-v2-局部重绘1_p",
-       "view": "back",
-       "path": "_rigcheck/reports/闪耀星骑士-静羽-心愿_parts/静羽-心愿-v2-局部重绘1_p_back.png"
-      }
-     ]
+     "path": null,
+     "url": null,
+     "available": false,
+     "note": "无 part_color 分色图：变体页点「渲这版」生成（需 Blender）",
+     "views": []
     },
     {
      "stage": "S1-S2",
      "role": "part",
      "label": "分件读数 JSON",
-     "path": "_rigcheck/reports/part/闪耀星骑士-静羽-心愿/静羽-心愿-v1_parts.json",
-     "url": "/_rigcheck/reports/part/闪耀星骑士-静羽-心愿/静羽-心愿-v1_parts.json",
+     "path": "_rigcheck/reports/part/闪耀星骑士-静羽-心愿/静羽-心愿-v1-局部重绘1_parts.json",
+     "url": "/_rigcheck/reports/part/闪耀星骑士-静羽-心愿/静羽-心愿-v1-局部重绘1_parts.json",
      "available": true,
      "note": null,
-     "count": 7
+     "count": 8
     },
     {
      "stage": "S2-S3",

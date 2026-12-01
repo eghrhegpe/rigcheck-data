@@ -1,0 +1,22 @@
+{
+ "schema": 1,
+ "asset": "碧蓝航线-独角兽",
+ "batches": {
+  "碧蓝航线-独角兽/生成源（tripo3d-p2）/贴图生成（4Kpbr）": {
+   "updated": "2026-12-02T04:05:58",
+   "variants": {
+    "v1::独角兽-幸福乐章3.zip::独角兽-幸福乐章3.obj": {
+     "tag": "v1",
+     "tag_src": "auto",
+     "order": 1,
+     "origin": "独角兽-幸福乐章3.zip",
+     "member": "独角兽-幸福乐章3.obj",
+     "obj": "碧蓝航线-独角兽/生成源（tripo3d-p2）/贴图生成（4Kpbr）/独角兽-幸福乐章3-v1.obj",
+     "fbx": "",
+     "sha16": "d9bc549ccfe3cfc9"
+    }
+   }
+  }
+ },
+ "note": "genintake 入库溯源（docs/720）：tag_src=name 表示 -vN 抄自下载文件名，auto 表示按 --zip 自然序补号；order = 本次 --zip 的源序号；sha16 是入库后网格件指纹，与 *_parts.json 的 src_sha 同口径"
+}

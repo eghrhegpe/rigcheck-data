@@ -1,0 +1,22 @@
+{
+ "schema": 1,
+ "asset": "千恋万花-丛雨",
+ "batches": {
+  "千恋万花-丛雨/和服/生成源（tripo3d-p2）/贴图生成（2Kpbr）": {
+   "updated": "2026-12-02T04:08:06",
+   "variants": {
+    "v1::丛雨-和服3.zip::丛雨-和服3.obj": {
+     "tag": "v1",
+     "tag_src": "auto",
+     "order": 1,
+     "origin": "丛雨-和服3.zip",
+     "member": "丛雨-和服3.obj",
+     "obj": "千恋万花-丛雨/和服/生成源（tripo3d-p2）/贴图生成（2Kpbr）/丛雨-和服3-v1.obj",
+     "fbx": "",
+     "sha16": "4982a0542dea511a"
+    }
+   }
+  }
+ },
+ "note": "genintake 入库溯源（docs/720）：tag_src=name 表示 -vN 抄自下载文件名，auto 表示按 --zip 自然序补号；order = 本次 --zip 的源序号；sha16 是入库后网格件指纹，与 *_parts.json 的 src_sha 同口径"
+}
