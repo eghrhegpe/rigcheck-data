@@ -1,0 +1,47 @@
+{
+ "file": "千恋万花-丛雨/绑定成品/congyu_sym_animated.glb",
+ "edge_margin": 0.0001,
+ "verts": 31878,
+ "tris": 49777,
+ "parts": 48,
+ "bbox_span": [
+  0.427,
+  1.012,
+  0.401
+ ],
+ "candidate_pairs": 229288,
+ "selfint_pairs": 9463,
+ "depth_ge_0p5mm": 9071,
+ "depth_ge_2mm": 6609,
+ "depth_ge_10mm": 1331,
+ "depth_max_mm": 52.8,
+ "angle_median_deg": 33.4,
+ "same_part": 4690,
+ "cross_part": 4773,
+ "rate_per_1k_tris": 190.11,
+ "worst_parts": [
+  {
+   "part": 1,
+   "verts": 4007,
+   "same_part_of": 1,
+   "topo": "multi",
+   "hits": 3002
+  },
+  {
+   "part": 0,
+   "verts": 5546,
+   "same_part_of": 1,
+   "topo": "multi",
+   "hits": 1489
+  },
+  {
+   "part": 2,
+   "verts": 2573,
+   "same_part_of": 1,
+   "topo": "annulus",
+   "hits": 1134
+  }
+ ],
+ "sec": 49.1,
+ "audit_rows": []
+}

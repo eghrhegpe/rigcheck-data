@@ -1,0 +1,57 @@
+{
+ "generated": "2026-11-28T18:30:28+08:00",
+ "root": "千恋万花-丛雨/.work/voxel/congyu-voxel/character/congyu_v2.glb",
+ "counts": {
+  "PASS": 1,
+  "WARN": 0,
+  "FAIL": 0
+ },
+ "records": [
+  {
+   "file": "千恋万花-丛雨/.work/voxel/congyu-voxel/character/congyu_v2.glb",
+   "findings": [
+    {
+     "level": "INFO",
+     "code": "STATIC_ONLY",
+     "msg": "无 skin：静态网格"
+    }
+   ],
+   "bytes": 81648,
+   "meshes": 20,
+   "primitives": 20,
+   "materials": 1,
+   "images": 0,
+   "skins": 0,
+   "joints": 0,
+   "animations": [],
+   "extensionsUsed": [],
+   "vertices": 1476,
+   "triangles": 738,
+   "morph_targets": 0,
+   "has_JOINTS_0": false,
+   "has_WEIGHTS_0": false,
+   "has_JOINTS_1": false,
+   "max_influences": 0,
+   "joint_index_max": -1,
+   "bbox": {
+    "min": [
+     -0.494,
+     0,
+     -0.546
+    ],
+    "max": [
+     0.494,
+     2.028,
+     0.39
+    ]
+   },
+   "height": 2.028,
+   "up_extent": [
+    0.988,
+    2.028,
+    0.936
+   ],
+   "verdict": "PASS"
+  }
+ ]
+}

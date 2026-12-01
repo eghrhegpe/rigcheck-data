@@ -1,0 +1,63 @@
+{
+ "generated": "2026-11-27T19:50:30+08:00",
+ "root": "_rigcheck/reports/_tmp1.glb",
+ "counts": {
+  "PASS": 1,
+  "WARN": 0,
+  "FAIL": 0
+ },
+ "records": [
+  {
+   "file": "_rigcheck/reports/_tmp1.glb",
+   "findings": [
+    {
+     "level": "INFO",
+     "code": "NO_ANIM",
+     "msg": "有骨架但无动画（静态绑定交付，正常）"
+    }
+   ],
+   "bytes": 858524,
+   "meshes": 1,
+   "primitives": 20,
+   "materials": 20,
+   "images": 0,
+   "skins": 1,
+   "joints": 230,
+   "animations": [],
+   "extensionsUsed": [],
+   "vertices": 6888,
+   "triangles": 8868,
+   "morph_targets": 200,
+   "has_JOINTS_0": true,
+   "has_WEIGHTS_0": true,
+   "has_JOINTS_1": false,
+   "max_influences": 3,
+   "joint_index_max": 219,
+   "weight_sum_range": [
+    1.0,
+    1.0
+   ],
+   "weight_sum_bad_rows": 0,
+   "unweighted_vertices": 0,
+   "bbox": {
+    "min": [
+     -0.458,
+     0.0003,
+     -0.1342
+    ],
+    "max": [
+     0.458,
+     1.523,
+     0.1179
+    ]
+   },
+   "height": 1.5226,
+   "up_extent": [
+    0.916,
+    1.5226,
+    0.2521
+   ],
+   "verdict": "PASS"
+  }
+ ]
+}

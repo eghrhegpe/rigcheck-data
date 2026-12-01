@@ -1,0 +1,971 @@
+{
+ "glb": "千恋万花-朝武芳乃/绑定成品/fangnai_sym_animated.glb",
+ "mid_x": 0.0125,
+ "bones": [
+  {
+   "name": "DEF-thigh.L",
+   "label": "L",
+   "head": [
+    0.0362,
+    -0.0008,
+    0.581
+   ],
+   "geo_side": "R",
+   "weight_side": "R",
+   "weight_sum": 1718.88
+  },
+  {
+   "name": "DEF-thigh.L.001",
+   "label": "-",
+   "head": [
+    0.0205,
+    0.0052,
+    0.432
+   ],
+   "geo_side": "R",
+   "weight_side": "R",
+   "weight_sum": 427.42
+  },
+  {
+   "name": "DEF-shin.L",
+   "label": "L",
+   "head": [
+    0.0049,
+    0.0113,
+    0.2831
+   ],
+   "geo_side": "L",
+   "weight_side": "L",
+   "weight_sum": 101.54
+  },
+  {
+   "name": "DEF-shin.L.001",
+   "label": "-",
+   "head": [
+    -0.0047,
+    -0.0125,
+    0.1727
+   ],
+   "geo_side": "L",
+   "weight_side": "L",
+   "weight_sum": 16.13
+  },
+  {
+   "name": "DEF-foot.L",
+   "label": "L",
+   "head": [
+    -0.0142,
+    -0.0362,
+    0.0624
+   ],
+   "geo_side": "L",
+   "weight_side": "L",
+   "weight_sum": 640.26
+  },
+  {
+   "name": "DEF-toe.L",
+   "label": "L",
+   "head": [
+    -0.0142,
+    0.0218,
+    -0.0034
+   ],
+   "geo_side": "L",
+   "weight_side": "L",
+   "weight_sum": 42.89
+  },
+  {
+   "name": "DEF-thigh.R",
+   "label": "R",
+   "head": [
+    -0.0362,
+    -0.0008,
+    0.5809
+   ],
+   "geo_side": "L",
+   "weight_side": "L",
+   "weight_sum": 1682.3
+  },
+  {
+   "name": "DEF-thigh.R.001",
+   "label": "-",
+   "head": [
+    -0.0205,
+    0.0052,
+    0.432
+   ],
+   "geo_side": "L",
+   "weight_side": "L",
+   "weight_sum": 210.65
+  },
+  {
+   "name": "DEF-shin.R",
+   "label": "R",
+   "head": [
+    -0.0049,
+    0.0113,
+    0.2831
+   ],
+   "geo_side": "L",
+   "weight_side": "L",
+   "weight_sum": 95.98
+  },
+  {
+   "name": "DEF-shin.R.001",
+   "label": "-",
+   "head": [
+    0.0047,
+    -0.0125,
+    0.1727
+   ],
+   "geo_side": "L",
+   "weight_side": "R",
+   "weight_sum": 1249.21
+  },
+  {
+   "name": "DEF-foot.R",
+   "label": "R",
+   "head": [
+    0.0142,
+    -0.0362,
+    0.0624
+   ],
+   "geo_side": "R",
+   "weight_side": "R",
+   "weight_sum": 4844.72
+  },
+  {
+   "name": "DEF-toe.R",
+   "label": "R",
+   "head": [
+    0.0142,
+    0.0218,
+    -0.0034
+   ],
+   "geo_side": "R",
+   "weight_side": "R",
+   "weight_sum": 1174.4
+  },
+  {
+   "name": "DEF-pelvis.L",
+   "label": "L",
+   "head": [
+    0.0125,
+    -0.0008,
+    0.581
+   ],
+   "geo_side": "R",
+   "weight_side": "R",
+   "weight_sum": 1351.95
+  },
+  {
+   "name": "DEF-pelvis.R",
+   "label": "R",
+   "head": [
+    0.0125,
+    -0.0008,
+    0.581
+   ],
+   "geo_side": "R",
+   "weight_side": "L",
+   "weight_sum": 1847.47
+  },
+  {
+   "name": "DEF-breast.L",
+   "label": "L",
+   "head": [
+    0.0353,
+    0.0719,
+    0.6814
+   ],
+   "geo_side": "R",
+   "weight_side": "R",
+   "weight_sum": 2311.12
+  },
+  {
+   "name": "DEF-breast.R",
+   "label": "R",
+   "head": [
+    -0.0353,
+    0.0719,
+    0.6814
+   ],
+   "geo_side": "L",
+   "weight_side": "L",
+   "weight_sum": 2020.37
+  },
+  {
+   "name": "DEF-shoulder.L",
+   "label": "L",
+   "head": [
+    0.0319,
+    0.0138,
+    0.7394
+   ],
+   "geo_side": "R",
+   "weight_side": "R",
+   "weight_sum": 397.16
+  },
+  {
+   "name": "DEF-upper_arm.L",
+   "label": "L",
+   "head": [
+    0.0544,
+    0.0138,
+    0.7442
+   ],
+   "geo_side": "R",
+   "weight_side": "R",
+   "weight_sum": 1218.37
+  },
+  {
+   "name": "DEF-upper_arm.L.001",
+   "label": "-",
+   "head": [
+    0.0701,
+    0.0059,
+    0.7197
+   ],
+   "geo_side": "R",
+   "weight_side": "R",
+   "weight_sum": 389.92
+  },
+  {
+   "name": "DEF-forearm.L",
+   "label": "L",
+   "head": [
+    0.0858,
+    -0.002,
+    0.6951
+   ],
+   "geo_side": "R",
+   "weight_side": "R",
+   "weight_sum": 3207.09
+  },
+  {
+   "name": "DEF-forearm.L.001",
+   "label": "-",
+   "head": [
+    0.0779,
+    -0.0426,
+    0.5636
+   ],
+   "geo_side": "R",
+   "weight_side": "R",
+   "weight_sum": 2320.41
+  },
+  {
+   "name": "DEF-hand.L",
+   "label": "L",
+   "head": [
+    0.0699,
+    -0.0832,
+    0.4321
+   ],
+   "geo_side": "R",
+   "weight_side": "R",
+   "weight_sum": 119.21
+  },
+  {
+   "name": "DEF-f_index.01.L",
+   "label": "L",
+   "head": [
+    0.0625,
+    -0.1233,
+    0.4014
+   ],
+   "geo_side": "R",
+   "weight_side": "R",
+   "weight_sum": 21.96
+  },
+  {
+   "name": "DEF-f_index.02.L",
+   "label": "L",
+   "head": [
+    0.0522,
+    -0.1332,
+    0.387
+   ],
+   "geo_side": "R",
+   "weight_side": "-",
+   "weight_sum": 0.0
+  },
+  {
+   "name": "DEF-f_index.03.L",
+   "label": "L",
+   "head": [
+    0.0441,
+    -0.1385,
+    0.3787
+   ],
+   "geo_side": "R",
+   "weight_side": "-",
+   "weight_sum": 0.0
+  },
+  {
+   "name": "DEF-palm.01.L",
+   "label": "L",
+   "head": [
+    0.0686,
+    -0.1019,
+    0.4235
+   ],
+   "geo_side": "R",
+   "weight_side": "R",
+   "weight_sum": 28.01
+  },
+  {
+   "name": "DEF-thumb.01.L",
+   "label": "L",
+   "head": [
+    0.0586,
+    -0.0991,
+    0.4288
+   ],
+   "geo_side": "R",
+   "weight_side": "R",
+   "weight_sum": 106.24
+  },
+  {
+   "name": "DEF-thumb.02.L",
+   "label": "L",
+   "head": [
+    0.0477,
+    -0.1129,
+    0.4222
+   ],
+   "geo_side": "R",
+   "weight_side": "R",
+   "weight_sum": 85.32
+  },
+  {
+   "name": "DEF-thumb.03.L",
+   "label": "L",
+   "head": [
+    0.0408,
+    -0.122,
+    0.4124
+   ],
+   "geo_side": "R",
+   "weight_side": "L",
+   "weight_sum": 15.33
+  },
+  {
+   "name": "DEF-f_middle.01.L",
+   "label": "L",
+   "head": [
+    0.0639,
+    -0.1155,
+    0.3945
+   ],
+   "geo_side": "R",
+   "weight_side": "-",
+   "weight_sum": 0.0
+  },
+  {
+   "name": "DEF-f_middle.02.L",
+   "label": "L",
+   "head": [
+    0.0511,
+    -0.1259,
+    0.3796
+   ],
+   "geo_side": "R",
+   "weight_side": "-",
+   "weight_sum": 0.0
+  },
+  {
+   "name": "DEF-f_middle.03.L",
+   "label": "L",
+   "head": [
+    0.0401,
+    -0.131,
+    0.3716
+   ],
+   "geo_side": "R",
+   "weight_side": "-",
+   "weight_sum": 0.0
+  },
+  {
+   "name": "DEF-palm.02.L",
+   "label": "L",
+   "head": [
+    0.0695,
+    -0.0965,
+    0.418
+   ],
+   "geo_side": "R",
+   "weight_side": "-",
+   "weight_sum": 0.0
+  },
+  {
+   "name": "DEF-f_ring.01.L",
+   "label": "L",
+   "head": [
+    0.0644,
+    -0.1065,
+    0.3883
+   ],
+   "geo_side": "R",
+   "weight_side": "-",
+   "weight_sum": 0.0
+  },
+  {
+   "name": "DEF-f_ring.02.L",
+   "label": "L",
+   "head": [
+    0.0509,
+    -0.1145,
+    0.3756
+   ],
+   "geo_side": "R",
+   "weight_side": "-",
+   "weight_sum": 0.0
+  },
+  {
+   "name": "DEF-f_ring.03.L",
+   "label": "L",
+   "head": [
+    0.0399,
+    -0.1189,
+    0.3676
+   ],
+   "geo_side": "R",
+   "weight_side": "-",
+   "weight_sum": 0.0
+  },
+  {
+   "name": "DEF-palm.03.L",
+   "label": "L",
+   "head": [
+    0.0694,
+    -0.0903,
+    0.4147
+   ],
+   "geo_side": "R",
+   "weight_side": "-",
+   "weight_sum": 0.0
+  },
+  {
+   "name": "DEF-f_pinky.01.L",
+   "label": "L",
+   "head": [
+    0.0622,
+    -0.0972,
+    0.3824
+   ],
+   "geo_side": "R",
+   "weight_side": "R",
+   "weight_sum": 92.82
+  },
+  {
+   "name": "DEF-f_pinky.02.L",
+   "label": "L",
+   "head": [
+    0.0523,
+    -0.1007,
+    0.3755
+   ],
+   "geo_side": "R",
+   "weight_side": "-",
+   "weight_sum": 0.0
+  },
+  {
+   "name": "DEF-f_pinky.03.L",
+   "label": "L",
+   "head": [
+    0.0437,
+    -0.1031,
+    0.3706
+   ],
+   "geo_side": "R",
+   "weight_side": "R",
+   "weight_sum": 16.85
+  },
+  {
+   "name": "DEF-palm.04.L",
+   "label": "L",
+   "head": [
+    0.0688,
+    -0.0837,
+    0.4125
+   ],
+   "geo_side": "R",
+   "weight_side": "R",
+   "weight_sum": 86.34
+  },
+  {
+   "name": "DEF-shoulder.R",
+   "label": "R",
+   "head": [
+    -0.0068,
+    0.0138,
+    0.7394
+   ],
+   "geo_side": "L",
+   "weight_side": "L",
+   "weight_sum": 576.81
+  },
+  {
+   "name": "DEF-upper_arm.R",
+   "label": "R",
+   "head": [
+    -0.0544,
+    0.0138,
+    0.7442
+   ],
+   "geo_side": "L",
+   "weight_side": "L",
+   "weight_sum": 349.58
+  },
+  {
+   "name": "DEF-upper_arm.R.001",
+   "label": "-",
+   "head": [
+    -0.0701,
+    0.0059,
+    0.7197
+   ],
+   "geo_side": "L",
+   "weight_side": "L",
+   "weight_sum": 142.58
+  },
+  {
+   "name": "DEF-forearm.R",
+   "label": "R",
+   "head": [
+    -0.0858,
+    -0.002,
+    0.6951
+   ],
+   "geo_side": "L",
+   "weight_side": "L",
+   "weight_sum": 1552.25
+  },
+  {
+   "name": "DEF-forearm.R.001",
+   "label": "-",
+   "head": [
+    -0.0779,
+    -0.0426,
+    0.5636
+   ],
+   "geo_side": "L",
+   "weight_side": "L",
+   "weight_sum": 1397.96
+  },
+  {
+   "name": "DEF-hand.R",
+   "label": "R",
+   "head": [
+    -0.0699,
+    -0.0832,
+    0.4321
+   ],
+   "geo_side": "L",
+   "weight_side": "L",
+   "weight_sum": 7.77
+  },
+  {
+   "name": "DEF-f_index.01.R",
+   "label": "R",
+   "head": [
+    -0.0625,
+    -0.1233,
+    0.4014
+   ],
+   "geo_side": "L",
+   "weight_side": "-",
+   "weight_sum": 0.0
+  },
+  {
+   "name": "DEF-f_index.02.R",
+   "label": "R",
+   "head": [
+    -0.0522,
+    -0.1332,
+    0.387
+   ],
+   "geo_side": "L",
+   "weight_side": "-",
+   "weight_sum": 0.0
+  },
+  {
+   "name": "DEF-f_index.03.R",
+   "label": "R",
+   "head": [
+    -0.0441,
+    -0.1385,
+    0.3787
+   ],
+   "geo_side": "L",
+   "weight_side": "-",
+   "weight_sum": 0.0
+  },
+  {
+   "name": "DEF-palm.01.R",
+   "label": "R",
+   "head": [
+    -0.0686,
+    -0.1019,
+    0.4235
+   ],
+   "geo_side": "L",
+   "weight_side": "L",
+   "weight_sum": 2.64
+  },
+  {
+   "name": "DEF-thumb.01.R",
+   "label": "R",
+   "head": [
+    -0.0586,
+    -0.0991,
+    0.4288
+   ],
+   "geo_side": "L",
+   "weight_side": "-",
+   "weight_sum": 0.0
+  },
+  {
+   "name": "DEF-thumb.02.R",
+   "label": "R",
+   "head": [
+    -0.0477,
+    -0.1129,
+    0.4222
+   ],
+   "geo_side": "L",
+   "weight_side": "L",
+   "weight_sum": 110.04
+  },
+  {
+   "name": "DEF-thumb.03.R",
+   "label": "R",
+   "head": [
+    -0.0408,
+    -0.122,
+    0.4124
+   ],
+   "geo_side": "L",
+   "weight_side": "-",
+   "weight_sum": 0.0
+  },
+  {
+   "name": "DEF-f_middle.01.R",
+   "label": "R",
+   "head": [
+    -0.0639,
+    -0.1155,
+    0.3945
+   ],
+   "geo_side": "L",
+   "weight_side": "-",
+   "weight_sum": 0.0
+  },
+  {
+   "name": "DEF-f_middle.02.R",
+   "label": "R",
+   "head": [
+    -0.0511,
+    -0.1259,
+    0.3796
+   ],
+   "geo_side": "L",
+   "weight_side": "-",
+   "weight_sum": 0.0
+  },
+  {
+   "name": "DEF-f_middle.03.R",
+   "label": "R",
+   "head": [
+    -0.0401,
+    -0.131,
+    0.3716
+   ],
+   "geo_side": "L",
+   "weight_side": "-",
+   "weight_sum": 0.0
+  },
+  {
+   "name": "DEF-palm.02.R",
+   "label": "R",
+   "head": [
+    -0.0695,
+    -0.0965,
+    0.418
+   ],
+   "geo_side": "L",
+   "weight_side": "-",
+   "weight_sum": 0.0
+  },
+  {
+   "name": "DEF-f_ring.01.R",
+   "label": "R",
+   "head": [
+    -0.0644,
+    -0.1065,
+    0.3883
+   ],
+   "geo_side": "L",
+   "weight_side": "-",
+   "weight_sum": 0.0
+  },
+  {
+   "name": "DEF-f_ring.02.R",
+   "label": "R",
+   "head": [
+    -0.0509,
+    -0.1145,
+    0.3756
+   ],
+   "geo_side": "L",
+   "weight_side": "-",
+   "weight_sum": 0.0
+  },
+  {
+   "name": "DEF-f_ring.03.R",
+   "label": "R",
+   "head": [
+    -0.0399,
+    -0.1189,
+    0.3676
+   ],
+   "geo_side": "L",
+   "weight_side": "-",
+   "weight_sum": 0.0
+  },
+  {
+   "name": "DEF-palm.03.R",
+   "label": "R",
+   "head": [
+    -0.0694,
+    -0.0903,
+    0.4147
+   ],
+   "geo_side": "L",
+   "weight_side": "-",
+   "weight_sum": 0.0
+  },
+  {
+   "name": "DEF-f_pinky.01.R",
+   "label": "R",
+   "head": [
+    -0.0622,
+    -0.0972,
+    0.3824
+   ],
+   "geo_side": "L",
+   "weight_side": "-",
+   "weight_sum": 0.0
+  },
+  {
+   "name": "DEF-f_pinky.02.R",
+   "label": "R",
+   "head": [
+    -0.0523,
+    -0.1007,
+    0.3755
+   ],
+   "geo_side": "L",
+   "weight_side": "-",
+   "weight_sum": 0.0
+  },
+  {
+   "name": "DEF-f_pinky.03.R",
+   "label": "R",
+   "head": [
+    -0.0437,
+    -0.1031,
+    0.3706
+   ],
+   "geo_side": "L",
+   "weight_side": "-",
+   "weight_sum": 0.0
+  },
+  {
+   "name": "DEF-palm.04.R",
+   "label": "R",
+   "head": [
+    -0.0688,
+    -0.0837,
+    0.4125
+   ],
+   "geo_side": "L",
+   "weight_side": "L",
+   "weight_sum": 0.27
+  },
+  {
+   "name": "DEF-spine",
+   "label": "-",
+   "head": [
+    0.0125,
+    -0.0008,
+    0.581
+   ],
+   "geo_side": "R",
+   "weight_side": "L",
+   "weight_sum": 383.09
+  },
+  {
+   "name": "DEF-spine.001",
+   "label": "-",
+   "head": [
+    0.0125,
+    0.0028,
+    0.6218
+   ],
+   "geo_side": "R",
+   "weight_side": "L",
+   "weight_sum": 688.8
+  },
+  {
+   "name": "DEF-spine.002",
+   "label": "-",
+   "head": [
+    0.0125,
+    0.0065,
+    0.6626
+   ],
+   "geo_side": "R",
+   "weight_side": "L",
+   "weight_sum": 213.02
+  },
+  {
+   "name": "DEF-spine.003",
+   "label": "-",
+   "head": [
+    0.0125,
+    0.0102,
+    0.7034
+   ],
+   "geo_side": "R",
+   "weight_side": "R",
+   "weight_sum": 96.36
+  },
+  {
+   "name": "DEF-spine.004",
+   "label": "-",
+   "head": [
+    0.0125,
+    0.0138,
+    0.7442
+   ],
+   "geo_side": "R",
+   "weight_side": "L",
+   "weight_sum": 830.4
+  },
+  {
+   "name": "DEF-spine.005",
+   "label": "-",
+   "head": [
+    0.0119,
+    0.0154,
+    0.774
+   ],
+   "geo_side": "L",
+   "weight_side": "R",
+   "weight_sum": 4972.92
+  },
+  {
+   "name": "DEF-spine.006",
+   "label": "-",
+   "head": [
+    0.0179,
+    0.0011,
+    0.8596
+   ],
+   "geo_side": "R",
+   "weight_side": "R",
+   "weight_sum": 10875.17
+  }
+ ],
+ "label_vs_weight_mismatch": [
+  "DEF-thigh.L",
+  "DEF-thigh.R",
+  "DEF-shin.R",
+  "DEF-pelvis.L",
+  "DEF-pelvis.R",
+  "DEF-breast.L",
+  "DEF-breast.R",
+  "DEF-shoulder.L",
+  "DEF-upper_arm.L",
+  "DEF-forearm.L",
+  "DEF-hand.L",
+  "DEF-f_index.01.L",
+  "DEF-palm.01.L",
+  "DEF-thumb.01.L",
+  "DEF-thumb.02.L",
+  "DEF-f_pinky.01.L",
+  "DEF-f_pinky.03.L",
+  "DEF-palm.04.L",
+  "DEF-shoulder.R",
+  "DEF-upper_arm.R",
+  "DEF-forearm.R",
+  "DEF-hand.R",
+  "DEF-palm.01.R",
+  "DEF-thumb.02.R",
+  "DEF-palm.04.R"
+ ],
+ "label_vs_geo_mismatch": [
+  "DEF-thigh.L",
+  "DEF-thigh.R",
+  "DEF-shin.R",
+  "DEF-pelvis.L",
+  "DEF-breast.L",
+  "DEF-breast.R",
+  "DEF-shoulder.L",
+  "DEF-upper_arm.L",
+  "DEF-forearm.L",
+  "DEF-hand.L",
+  "DEF-f_index.01.L",
+  "DEF-f_index.02.L",
+  "DEF-f_index.03.L",
+  "DEF-palm.01.L",
+  "DEF-thumb.01.L",
+  "DEF-thumb.02.L",
+  "DEF-thumb.03.L",
+  "DEF-f_middle.01.L",
+  "DEF-f_middle.02.L",
+  "DEF-f_middle.03.L",
+  "DEF-palm.02.L",
+  "DEF-f_ring.01.L",
+  "DEF-f_ring.02.L",
+  "DEF-f_ring.03.L",
+  "DEF-palm.03.L",
+  "DEF-f_pinky.01.L",
+  "DEF-f_pinky.02.L",
+  "DEF-f_pinky.03.L",
+  "DEF-palm.04.L",
+  "DEF-shoulder.R",
+  "DEF-upper_arm.R",
+  "DEF-forearm.R",
+  "DEF-hand.R",
+  "DEF-f_index.01.R",
+  "DEF-f_index.02.R",
+  "DEF-f_index.03.R",
+  "DEF-palm.01.R",
+  "DEF-thumb.01.R",
+  "DEF-thumb.02.R",
+  "DEF-thumb.03.R",
+  "DEF-f_middle.01.R",
+  "DEF-f_middle.02.R",
+  "DEF-f_middle.03.R",
+  "DEF-palm.02.R",
+  "DEF-f_ring.01.R",
+  "DEF-f_ring.02.R",
+  "DEF-f_ring.03.R",
+  "DEF-palm.03.R",
+  "DEF-f_pinky.01.R",
+  "DEF-f_pinky.02.R",
+  "DEF-f_pinky.03.R",
+  "DEF-palm.04.R"
+ ],
+ "same_side_pairs": [
+  {
+   "pair": "DEF-shin",
+   "side": "L",
+   "wL": 101.54,
+   "wR": 95.98
+  }
+ ]
+}

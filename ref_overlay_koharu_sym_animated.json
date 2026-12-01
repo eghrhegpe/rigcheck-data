@@ -1,0 +1,114 @@
+{
+  "glb": "koharu_sym_animated.glb",
+  "ref": "鞍马小春-原立绘.png",
+  "out_png": "ref_overlay_koharu_sym_animated.png",
+  "tool_version": "16d463fec0fe",
+  "glb_sha256": "0e2720c270127c17",
+  "glb_mtime": "2026-11-29T18:58:59",
+  "ref_sha256": "8ed8361d37d674c7",
+  "ref_mtime": "2026-10-28T23:28:07",
+  "ref_mask_mode": "floodfill",
+  "ref_bbox": {
+    "y0": 77,
+    "y1": 1077,
+    "x0": 258,
+    "x1": 549,
+    "w": 291,
+    "h": 1000
+  },
+  "model_bbox": {
+    "y0": 76,
+    "y1": 1076,
+    "x0": 8,
+    "x1": 800
+  },
+  "canvas_pad_px": 143,
+  "model_clipped": false,
+  "iou": 0.6842,
+  "iou_intersection": 159558,
+  "iou_union": 233198,
+  "bands": [
+    {
+      "band": 0,
+      "y0": 77,
+      "y1": 177,
+      "iou": 0.9317
+    },
+    {
+      "band": 1,
+      "y0": 177,
+      "y1": 277,
+      "iou": 0.7865
+    },
+    {
+      "band": 2,
+      "y0": 277,
+      "y1": 377,
+      "iou": 0.4568
+    },
+    {
+      "band": 3,
+      "y0": 377,
+      "y1": 477,
+      "iou": 0.7415
+    },
+    {
+      "band": 4,
+      "y0": 477,
+      "y1": 577,
+      "iou": 0.9648
+    },
+    {
+      "band": 5,
+      "y0": 577,
+      "y1": 677,
+      "iou": 0.9386
+    },
+    {
+      "band": 6,
+      "y0": 677,
+      "y1": 777,
+      "iou": 0.6763
+    },
+    {
+      "band": 7,
+      "y0": 777,
+      "y1": 877,
+      "iou": 0.5719
+    },
+    {
+      "band": 8,
+      "y0": 877,
+      "y1": 977,
+      "iou": 0.4066
+    },
+    {
+      "band": 9,
+      "y0": 977,
+      "y1": 1077,
+      "iou": 0.4928
+    }
+  ],
+  "torso_band": {
+    "y0": 377,
+    "y1": 777
+  },
+  "torso_width_err_mean": 0.1251,
+  "torso_width_err_max": 0.5085,
+  "aspect_ref": 0.291,
+  "aspect_model": 0.792,
+  "aspect_ratio_model_over_ref": 2.7216,
+  "controls": {
+    "mirror_signal_strength": "weak（近对称站姿无判别力，勿据此判镜像）",
+    "iou_mirrored_model": 0.6867,
+    "delta_iou_mirror": 0.0025,
+    "iou_model_squeezed_0.8": 0.6307,
+    "delta_iou_squeeze": 0.0535
+  },
+  "warnings": [
+    "浅色部件保留 53% 像素（近底色但被描边/明暗分开，flood fill 未吃掉）—— 若改走底色模型路线这些像素会丢失",
+    "模型轮廓比设定图画幅宽：画布已横向扩到 806px（左右各补 143px，像素尺度不变），并按渲染轮廓重新居中"
+  ],
+  "frame": "FRAME chirality_uL=0.1198 uR=-0.0037 L_on_screen=right rig_canonical=True verdict=未镜像(相对标准人物) W=806 H=1080 px_per_world=856.67097 model_h_world=1.1673 model_w_world=0.9241 aspect=0.7917 coverage=0.2261 file=C:\\Users\\ZHUJIE~1\\AppData\\Local\\Temp\\ref_overlay_m6zr4ihr\\model_mask.png",
+  "reading": "IoU/分带/宽度误差只做同资产横向比较（换版本/换立绘/换对齐），没有绝对合格线；controls 两项决定该指标在本资产是否失敏"
+}

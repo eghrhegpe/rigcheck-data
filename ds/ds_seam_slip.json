@@ -1,0 +1,159 @@
+{
+ "generated": "2026-11-27T20:34:39+08:00",
+ "source": "DeepSeek_Reset_4K_Lite/DeepSeek_Reset_4K_Lite.glb",
+ "armature": "CharaKit_Weights_8cf2bc8c_Rig",
+ "meshes": 40,
+ "height_m": 0.9897,
+ "gate_mm": 8.91,
+ "tol_mm": 6.0,
+ "pairs": 300000,
+ "deg": 45.0,
+ "poses": 12,
+ "over_gate": 10,
+ "worst": [
+  {
+   "bone": "mixamorig:Head",
+   "axis": "X",
+   "deg": 45.0,
+   "max_mm": 75.78,
+   "p95_mm": 4.37,
+   "over": 16,
+   "pair": [
+    "Body",
+    "Hair"
+   ]
+  },
+  {
+   "bone": "mixamorig:Head",
+   "axis": "X",
+   "deg": -45.0,
+   "max_mm": 75.78,
+   "p95_mm": 4.37,
+   "over": 16,
+   "pair": [
+    "Body",
+    "Hair"
+   ]
+  },
+  {
+   "bone": "mixamorig:Head",
+   "axis": "Y",
+   "deg": 45.0,
+   "max_mm": 65.42,
+   "p95_mm": 4.12,
+   "over": 17,
+   "pair": [
+    "Body",
+    "Hair"
+   ]
+  },
+  {
+   "bone": "mixamorig:Head",
+   "axis": "Y",
+   "deg": -45.0,
+   "max_mm": 65.42,
+   "p95_mm": 4.12,
+   "over": 17,
+   "pair": [
+    "Body",
+    "Hair"
+   ]
+  },
+  {
+   "bone": "mixamorig:Head",
+   "axis": "Z",
+   "deg": 45.0,
+   "max_mm": 46.96,
+   "p95_mm": 4.05,
+   "over": 17,
+   "pair": [
+    "Body MMD outline - face and hands",
+    "Hair"
+   ]
+  },
+  {
+   "bone": "mixamorig:Head",
+   "axis": "Z",
+   "deg": -45.0,
+   "max_mm": 46.96,
+   "p95_mm": 4.05,
+   "over": 17,
+   "pair": [
+    "Body MMD outline - face and hands",
+    "Hair"
+   ]
+  },
+  {
+   "bone": "mixamorig:Spine2",
+   "axis": "Y",
+   "deg": 45.0,
+   "max_mm": 11.71,
+   "p95_mm": 4.15,
+   "over": 1,
+   "pair": [
+    "Body MMD outline - face and hands",
+    "Hair"
+   ]
+  },
+  {
+   "bone": "mixamorig:Spine2",
+   "axis": "Y",
+   "deg": -45.0,
+   "max_mm": 11.71,
+   "p95_mm": 4.15,
+   "over": 1,
+   "pair": [
+    "Body MMD outline - face and hands",
+    "Hair"
+   ]
+  },
+  {
+   "bone": "mixamorig:Spine2",
+   "axis": "X",
+   "deg": 45.0,
+   "max_mm": 10.82,
+   "p95_mm": 4.24,
+   "over": 2,
+   "pair": [
+    "Body MMD outline - face and hands",
+    "Hair"
+   ]
+  },
+  {
+   "bone": "mixamorig:Spine2",
+   "axis": "X",
+   "deg": -45.0,
+   "max_mm": 10.82,
+   "p95_mm": 4.24,
+   "over": 2,
+   "pair": [
+    "Body MMD outline - face and hands",
+    "Hair"
+   ]
+  },
+  {
+   "bone": "mixamorig:Spine2",
+   "axis": "Z",
+   "deg": 45.0,
+   "max_mm": 8.7,
+   "p95_mm": 4.05,
+   "over": 0,
+   "pair": [
+    "Body",
+    "Hair"
+   ]
+  },
+  {
+   "bone": "mixamorig:Spine2",
+   "axis": "Z",
+   "deg": -45.0,
+   "max_mm": 8.7,
+   "p95_mm": 4.05,
+   "over": 0,
+   "pair": [
+    "Body",
+    "Hair"
+   ]
+  }
+ ]
+}

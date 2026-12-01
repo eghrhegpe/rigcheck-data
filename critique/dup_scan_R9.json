@@ -1,0 +1,618 @@
+{
+  "schema": 1,
+  "round": "R9-2026-11-29-dupdesign",
+  "date": "2026-11-29",
+  "tool": ".work/dup_scan.py（一次性扫描器，stdlib，未入库）",
+  "method": {
+    "scope": "_rigcheck/**/*.py，排除 legacy/incoming_20261127/papers/patches/reference/vendor",
+    "dup_func": "AST FunctionDef 归一化源码（去注释/docstring/空白）后 SHA1，跨文件同 hash 且函数体>=3 行",
+    "dup_block": "12 行滑窗，逐行去注释+压缩空白，跨文件同 hash；估算重复行=命中窗口覆盖行（去重）",
+    "caveat": "窗口法低估：只计 >=12 行连续同块，argparse/opts 这类短样板只体现在 dup_func 侧"
+  },
+  "headline": {
+    "n_files": 100,
+    "total_lines": 18357,
+    "n_functions": 505,
+    "dup_func_groups": 13,
+    "dup_func_total_lines": 397,
+    "dup_block_groups": 94,
+    "est_dup_lines": 684,
+    "dup_pct_window_scan": 3.7,
+    "riglib_importers": 15,
+    "non_riglib_files": 85
+  },
+  "top_dup_functions": [
+    {
+      "names": [
+        "opts"
+      ],
+      "lines_each": [
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6
+      ],
+      "total_lines": 66,
+      "sites": [
+        "anim_probe.py:23",
+        "binding_sanity.py:14",
+        "bone_dump.py:42",
+        "bone_extent.py:14",
+        "component_audit.py:18",
+        "frame_worst.py:14",
+        "hilite_render.py:15",
+        "misbind_audit.py:14",
+        "nla_diag.py:13",
+        "paint_by_bone.py:24",
+        "pose_check.py:14"
+      ],
+      "n_sites": 11,
+      "n_files": 11
+    },
+    {
+      "names": [
+        "find"
+      ],
+      "lines_each": [
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5
+      ],
+      "total_lines": 40,
+      "sites": [
+        "add_island_bones.py:38",
+        "anim_defect_export.py:65",
+        "component_audit.py:42",
+        "defect_export.py:65",
+        "geodesic_bind.py:171",
+        "glb_uv_peek.py:99",
+        "island_motion_bind.py:99",
+        "show_island.py:58"
+      ],
+      "n_sites": 8,
+      "n_files": 8
+    },
+    {
+      "names": [
+        "mesh_children"
+      ],
+      "lines_each": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "total_lines": 21,
+      "sites": [
+        "binding_sanity.py:22",
+        "bone_extent.py:22",
+        "geodesic_bind.py:41",
+        "hilite_render.py:23",
+        "island_motion_bind.py:33",
+        "paint_by_bone.py:32",
+        "show_island.py:30"
+      ],
+      "n_sites": 7,
+      "n_files": 7
+    },
+    {
+      "names": [
+        "opts"
+      ],
+      "lines_each": [
+        15,
+        15,
+        15,
+        15
+      ],
+      "total_lines": 60,
+      "sites": [
+        "expr_render.py:17",
+        "pose_edge_by_obj.py:18",
+        "pose_render.py:19",
+        "seam_slip.py:40"
+      ],
+      "n_sites": 4,
+      "n_files": 4
+    },
+    {
+      "names": [
+        "find"
+      ],
+      "lines_each": [
+        5,
+        5,
+        5,
+        5
+      ],
+      "total_lines": 20,
+      "sites": [
+        "flowcheck.py:56",
+        "obj_peek.py:45",
+        "part_color.py:81",
+        "part_peek.py:68"
+      ],
+      "n_sites": 4,
+      "n_files": 4
+    },
+    {
+      "names": [
+        "opts"
+      ],
+      "lines_each": [
+        13,
+        13,
+        13
+      ],
+      "total_lines": 39,
+      "sites": [
+        "geodesic_bind.py:26",
+        "island_motion_bind.py:18",
+        "show_island.py:15"
+      ],
+      "n_sites": 3,
+      "n_files": 3
+    },
+    {
+      "names": [
+        "union"
+      ],
+      "lines_each": [
+        4,
+        4,
+        4
+      ],
+      "total_lines": 12,
+      "sites": [
+        "obj_peek.py:51",
+        "part_color.py:87",
+        "part_peek.py:74"
+      ],
+      "n_sites": 3,
+      "n_files": 3
+    },
+    {
+      "names": [
+        "components"
+      ],
+      "lines_each": [
+        22,
+        22
+      ],
+      "total_lines": 44,
+      "sites": [
+        "anim_defect_export.py:61",
+        "defect_export.py:61"
+      ],
+      "n_sites": 2,
+      "n_files": 2
+    },
+    {
+      "names": [
+        "fetch_tris"
+      ],
+      "lines_each": [
+        14,
+        14
+      ],
+      "total_lines": 28,
+      "sites": [
+        "anim_defect_export.py:45",
+        "defect_export.py:45"
+      ],
+      "n_sites": 2,
+      "n_files": 2
+    },
+    {
+      "names": [
+        "opts"
+      ],
+      "lines_each": [
+        14,
+        14
+      ],
+      "total_lines": 28,
+      "sites": [
+        "anim_render.py:24",
+        "turntable_render.py:21"
+      ],
+      "n_sites": 2,
+      "n_files": 2
+    },
+    {
+      "names": [
+        "mesh_children"
+      ],
+      "lines_each": [
+        10,
+        10
+      ],
+      "total_lines": 20,
+      "sites": [
+        "component_audit.py:26",
+        "misbind_audit.py:22"
+      ],
+      "n_sites": 2,
+      "n_files": 2
+    },
+    {
+      "names": [
+        "reset_keys"
+      ],
+      "lines_each": [
+        6,
+        6
+      ],
+      "total_lines": 12,
+      "sites": [
+        "redo_idlewalk.py:72",
+        "tripo_anim_apply.py:109"
+      ],
+      "n_sites": 2,
+      "n_files": 2
+    }
+  ],
+  "top_dup_blocks": [
+    {
+      "n_files": 6,
+      "n_sites": 6,
+      "sites": [
+        [
+          "anim_render.py",
+          27
+        ],
+        [
+          "expr_render.py",
+          21
+        ],
+        [
+          "pose_edge_by_obj.py",
+          22
+        ],
+        [
+          "pose_render.py",
+          23
+        ],
+        [
+          "seam_slip.py",
+          44
+        ],
+        [
+          "turntable_render.py",
+          24
+        ]
+      ]
+    },
+    {
+      "n_files": 6,
+      "n_sites": 6,
+      "sites": [
+        [
+          "anim_render.py",
+          28
+        ],
+        [
+          "expr_render.py",
+          22
+        ],
+        [
+          "pose_edge_by_obj.py",
+          23
+        ],
+        [
+          "pose_render.py",
+          24
+        ],
+        [
+          "seam_slip.py",
+          45
+        ],
+        [
+          "turntable_render.py",
+          25
+        ]
+      ]
+    },
+    {
+      "n_files": 4,
+      "n_sites": 4,
+      "sites": [
+        [
+          "binding_sanity.py",
+          7
+        ],
+        [
+          "bone_extent.py",
+          7
+        ],
+        [
+          "component_audit.py",
+          11
+        ],
+        [
+          "misbind_audit.py",
+          7
+        ]
+      ]
+    },
+    {
+      "n_files": 4,
+      "n_sites": 4,
+      "sites": [
+        [
+          "binding_sanity.py",
+          8
+        ],
+        [
+          "bone_extent.py",
+          8
+        ],
+        [
+          "component_audit.py",
+          12
+        ],
+        [
+          "misbind_audit.py",
+          8
+        ]
+      ]
+    },
+    {
+      "n_files": 4,
+      "n_sites": 4,
+      "sites": [
+        [
+          "binding_sanity.py",
+          13
+        ],
+        [
+          "bone_extent.py",
+          13
+        ],
+        [
+          "hilite_render.py",
+          14
+        ],
+        [
+          "paint_by_bone.py",
+          23
+        ]
+      ]
+    },
+    {
+      "n_files": 4,
+      "n_sites": 4,
+      "sites": [
+        [
+          "binding_sanity.py",
+          14
+        ],
+        [
+          "bone_extent.py",
+          14
+        ],
+        [
+          "hilite_render.py",
+          15
+        ],
+        [
+          "paint_by_bone.py",
+          24
+        ]
+      ]
+    },
+    {
+      "n_files": 4,
+      "n_sites": 4,
+      "sites": [
+        [
+          "expr_render.py",
+          15
+        ],
+        [
+          "pose_edge_by_obj.py",
+          16
+        ],
+        [
+          "pose_render.py",
+          17
+        ],
+        [
+          "seam_slip.py",
+          38
+        ]
+      ]
+    },
+    {
+      "n_files": 4,
+      "n_sites": 4,
+      "sites": [
+        [
+          "expr_render.py",
+          16
+        ],
+        [
+          "pose_edge_by_obj.py",
+          17
+        ],
+        [
+          "pose_render.py",
+          18
+        ],
+        [
+          "seam_slip.py",
+          39
+        ]
+      ]
+    },
+    {
+      "n_files": 4,
+      "n_sites": 4,
+      "sites": [
+        [
+          "expr_render.py",
+          17
+        ],
+        [
+          "pose_edge_by_obj.py",
+          18
+        ],
+        [
+          "pose_render.py",
+          19
+        ],
+        [
+          "seam_slip.py",
+          40
+        ]
+      ]
+    },
+    {
+      "n_files": 4,
+      "n_sites": 4,
+      "sites": [
+        [
+          "expr_render.py",
+          18
+        ],
+        [
+          "pose_edge_by_obj.py",
+          19
+        ],
+        [
+          "pose_render.py",
+          20
+        ],
+        [
+          "seam_slip.py",
+          41
+        ]
+      ]
+    },
+    {
+      "n_files": 4,
+      "n_sites": 4,
+      "sites": [
+        [
+          "expr_render.py",
+          19
+        ],
+        [
+          "pose_edge_by_obj.py",
+          20
+        ],
+        [
+          "pose_render.py",
+          21
+        ],
+        [
+          "seam_slip.py",
+          42
+        ]
+      ]
+    },
+    {
+      "n_files": 4,
+      "n_sites": 4,
+      "sites": [
+        [
+          "expr_render.py",
+          20
+        ],
+        [
+          "pose_edge_by_obj.py",
+          21
+        ],
+        [
+          "pose_render.py",
+          22
+        ],
+        [
+          "seam_slip.py",
+          43
+        ]
+      ]
+    }
+  ],
+  "cross_asset": {
+    "asset_work_py_total": 264,
+    "runpy_shims_found": 14,
+    "same_name_examples": {
+      "move_anim_to_sym.py": [
+        "千恋万花-丛雨/.work/tripo_redo/move_anim_to_sym.py (22 行薄壳)",
+        "千恋万花-丛雨/.work/tripo_redo/_orig/move_anim_to_sym.py (56 行原件)",
+        "千恋万花-朝武芳乃/.work/tripo_redo/_orig/move_anim_to_sym.py (68 行原件)",
+        "千恋万花-鞍马小春/.work/tripo_redo/_orig/move_anim_to_sym.py (57 行原件)"
+      ]
+    },
+    "note": "同资产 4 份薄壳已收敛到 _rigcheck/tripo_move_to_sym.py；_orig/ 三份原件行数 56/57/68 互不相同 = 复制后各自微改的历史指纹。"
+  },
+  "manual_samples": {
+    "opts_variants": [
+      "6 行变体 ×11：anim_probe.py:23 / binding_sanity.py:14 / bone_dump.py:42 / bone_extent.py:14 / component_audit.py:18 / frame_worst.py:14 / hilite_render.py:15 / misbind_audit.py:14 / nla_diag.py:13 / paint_by_bone.py:24 / pose_check.py:14",
+      "15 行变体 ×4：expr_render.py:17 / pose_edge_by_obj.py:18 / pose_render.py:19 / seam_slip.py:40",
+      "13 行变体 ×3：geodesic_bind.py:26 / island_motion_bind.py:18 / show_island.py:15"
+    ],
+    "union_find_find_x12": [
+      "add_island_bones.py:38",
+      "anim_defect_export.py:65",
+      "component_audit.py:42",
+      "defect_export.py:65",
+      "geodesic_bind.py:171",
+      "glb_uv_peek.py:99",
+      "island_motion_bind.py:99",
+      "show_island.py:58",
+      "flowcheck.py:56",
+      "obj_peek.py:45",
+      "part_color.py:81",
+      "part_peek.py:68"
+    ],
+    "components_22lines_dup": [
+      "defect_export.py:61",
+      "anim_defect_export.py:61"
+    ],
+    "gate_0p9pct_three_forms": [
+      "defect_export.py:147  gate = max(1.0, height * 1000 * 0.9 / 100)",
+      "anim_defect_export.py:145  gate = max(1.0, height * 1000 * 0.009)",
+      "seam_slip.py:199  gate = float(o.get('gate', height * 1000 * 0.009))"
+    ],
+    "blender_path_bypass": [
+      "_rigcheck/blender_path.py:34（自称唯一实现）",
+      "_rigcheck/e1_gate.py:20（硬编码 Blender 5.2 全路径）",
+      "_rigcheck/facing.py:33（自 glob BLENDER_HINT）",
+      "_rigcheck/ref_overlay.py:34（自 glob + 自 find_blender）",
+      "_rigcheck/viewer_serve.py:38（自带候选列表）"
+    ],
+    "glb_container_parsers_x4": [
+      "glb_anim_peek.py:27",
+      "glb_gate.py:47",
+      "glb_uv_peek.py:18",
+      "graft_summary.py:25"
+    ],
+    "cli_two_paradigms": {
+      "hand_rolled_sys_argv_files": 71,
+      "argparse_files": 20,
+      "total_py": 100
+    },
+    "entry_boilerplate": {
+      "sys_path_insert": 25,
+      "dunder_main_guard": 62,
+      "json_dump": 41
+    }
+  }
+}

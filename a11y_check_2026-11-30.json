@@ -1,0 +1,72 @@
+{
+  "ok": true,
+  "asset": "千恋万花-丛雨",
+  "checks": [
+    {
+      "name": "可见可聚焦控件都有可访问名",
+      "ok": true,
+      "detail": "全部有名字"
+    },
+    {
+      "name": "收起的抽屉内部控件不可聚焦（inert）",
+      "ok": true,
+      "detail": "结果 blocked"
+    },
+    {
+      "name": "Escape 关闭抽屉且焦点交还触发按钮",
+      "ok": true,
+      "detail": "{'opened': True, 'closed': True, 'focus': 'btnDrawer', 'exp': 'false'}"
+    },
+    {
+      "name": "抽屉开合状态同步 aria-expanded",
+      "ok": true,
+      "detail": "aria-expanded=false"
+    },
+    {
+      "name": "抽屉打开时 Tab 被圈在抽屉内",
+      "ok": true,
+      "detail": "{'inside': True, 'active': 'btnDrawer'}"
+    },
+    {
+      "name": "阶段轴方向键移动焦点",
+      "ok": true,
+      "detail": "overview → refimg"
+    },
+    {
+      "name": "画布有可读描述且含当前资产",
+      "ok": true,
+      "detail": "3D 形变视图：千恋万花-丛雨，读数 defect_unicorn_tripo_posed.json；共 13 个姿态，最坏 189.24mm（20.8×gate）；当前姿态 torso_twist Z-45°，189.24mm，1550 条超线边；逐条超线边与接缝读数在左侧「超线边读数」表里"
+    },
+    {
+      "name": "prefers-reduced-motion 生效（过渡被压到 ~0）",
+      "ok": true,
+      "detail": "mq=True transitionDuration=1e-06s"
+    },
+    {
+      "name": "当前页按钮带 aria-current=page",
+      "ok": true,
+      "detail": "{'current': 'page', 'opts': 13, 'selected': 1, 'role': 'listbox'}"
+    },
+    {
+      "name": "姿态列表是 listbox 且选中态同步",
+      "ok": true,
+      "detail": "{'current': 'page', 'opts': 13, 'selected': 1, 'role': 'listbox'}"
+    },
+    {
+      "name": "skip link 存在且聚焦后可见",
+      "ok": true,
+      "detail": "{'skip': True, 'vis': 'visible', 'seam': 2600, 'seamCross': 0}"
+    },
+    {
+      "name": "接缝形状冗余：同壳实线在画、跨件点分支存在（静态契约覆盖）",
+      "ok": true,
+      "detail": "同壳实线 2600 条 · 跨件 0 条（本读数无跨件接缝数据，分支由 run.py viewer_a11y_contract 的 js_patterns 覆盖）"
+    },
+    {
+      "name": "变体 tablist 方向键漫游（roving tabindex）",
+      "ok": true,
+      "detail": "{'focus': 'vTab3D', 'cur': 'true', 'zeros': ['vTab3D']}"
+    }
+  ],
+  "url": "http://127.0.0.1:8204/?asset=%E5%8D%83%E6%81%8B%E4%B8%87%E8%8A%B1-%E4%B8%9B%E9%9B%A8&tab=defect&data=/_rigcheck/reports/defect/%E6%88%98%E8%88%B0%E5%B0%91%E5%A5%B3-%E7%8B%AC%E8%A7%92%E5%85%BD/defect_unicorn_tripo_posed.json"
+}

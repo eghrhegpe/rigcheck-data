@@ -1,0 +1,8270 @@
+{
+ "generated": "2026-12-02T01:49:08+08:00",
+ "root": ".",
+ "counts": {
+  "PASS": 22,
+  "WARN": 19,
+  "FAIL": 1
+ },
+ "counts_source": {
+  "PASS": 26,
+  "WARN": 0,
+  "FAIL": 2
+ },
+ "records": [
+  {
+   "file": "千恋万花-丛雨/和服/生成源（混元3d-3.1）/原始/丛雨-和服-混元v1.glb",
+   "findings": [
+    {
+     "level": "INFO",
+     "code": "STATIC_ONLY",
+     "msg": "无 skin：静态网格"
+    }
+   ],
+   "bytes": 31567268,
+   "meshes": 1,
+   "primitives": 1,
+   "materials": 1,
+   "images": 3,
+   "skins": 0,
+   "joints": 0,
+   "animations": [],
+   "extensionsUsed": [
+    "KHR_materials_specular"
+   ],
+   "vertices": 44883,
+   "triangles": 59972,
+   "morph_targets": 0,
+   "has_JOINTS_0": false,
+   "has_WEIGHTS_0": false,
+   "has_JOINTS_1": false,
+   "max_influences": 0,
+   "joint_index_max": -1,
+   "bbox": {
+    "min": [
+     -0.4437,
+     -0.2363,
+     -1.1523
+    ],
+    "max": [
+     0.4439,
+     0.1836,
+     0
+    ]
+   },
+   "height": 0.4199,
+   "up_extent": [
+    0.8876,
+    0.4199,
+    1.1523
+   ],
+   "verdict": "PASS",
+   "zone": "source",
+   "counted": false
+  },
+  {
+   "file": "千恋万花-丛雨/绑定成品/congyu_animated.glb",
+   "findings": [],
+   "bytes": 1624380,
+   "meshes": 1,
+   "primitives": 1,
+   "materials": 1,
+   "images": 0,
+   "skins": 1,
+   "joints": 73,
+   "animations": [
+    "idle",
+    "walk_cycle"
+   ],
+   "extensionsUsed": [
+    "KHR_materials_specular"
+   ],
+   "vertices": 25769,
+   "triangles": 49692,
+   "morph_targets": 0,
+   "has_JOINTS_0": true,
+   "has_WEIGHTS_0": true,
+   "has_JOINTS_1": false,
+   "max_influences": 4,
+   "joint_index_max": 72,
+   "weight_sum_range": [
+    1.0,
+    1.0
+   ],
+   "weight_sum_bad_rows": 0,
+   "unweighted_vertices": 0,
+   "bbox": {
+    "min": [
+     -0.3879,
+     -0.0,
+     -0.1677
+    ],
+    "max": [
+     0.3879,
+     0.9995,
+     0.1677
+    ]
+   },
+   "height": 0.9995,
+   "up_extent": [
+    0.7759,
+    0.9995,
+    0.3354
+   ],
+   "anim_keys": [
+    {
+     "name": "idle",
+     "channels": 219,
+     "max_keys": 121
+    },
+    {
+     "name": "walk_cycle",
+     "channels": 219,
+     "max_keys": 61
+    }
+   ],
+   "anatomy": {
+    "verdict": "OK",
+    "flags": [],
+    "bones_weighted": 48,
+    "families": [
+     {
+      "family": "hip",
+      "own_pct": 4.59,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "spine",
+      "own_pct": 6.69,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "neck",
+      "own_pct": 8.27,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "head",
+      "own_pct": 23.44,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "clavicle",
+      "own_pct": 6.88,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "upperarm",
+      "own_pct": 3.08,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "forearm",
+      "own_pct": 4.75,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "hand",
+      "own_pct": 4.26,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "thigh",
+      "own_pct": 13.69,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "calf",
+      "own_pct": 1.92,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "foot",
+      "own_pct": 1.4,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "toe",
+      "own_pct": 2.54,
+      "helper_pct": 0.0
+     }
+    ],
+    "top_bones": [
+     {
+      "bone": "DEF-spine.006",
+      "pct": 23.44
+     },
+     {
+      "bone": "DEF-breast.L",
+      "pct": 8.95
+     },
+     {
+      "bone": "DEF-spine.005",
+      "pct": 8.27
+     },
+     {
+      "bone": "DEF-breast.R",
+      "pct": 7.72
+     },
+     {
+      "bone": "DEF-thigh.L",
+      "pct": 6.51
+     }
+    ]
+   },
+   "verdict": "PASS",
+   "zone": "delivery",
+   "counted": true
+  },
+  {
+   "file": "千恋万花-丛雨/绑定成品/congyu_jindoufu_v4.glb",
+   "findings": [
+    {
+     "level": "WARN",
+     "code": "MULTI_SKIN_ANATOMY",
+     "msg": "2 个 skin：权重解剖只按第一个 skin 的 joint 调色板记名，其余 skin 的权重会被漏记或错记到同名索引"
+    },
+    {
+     "level": "INFO",
+     "code": "NO_ANIM",
+     "msg": "有骨架但无动画（静态绑定交付，正常）"
+    }
+   ],
+   "bytes": 7883476,
+   "meshes": 1,
+   "primitives": 1,
+   "materials": 1,
+   "images": 3,
+   "skins": 2,
+   "joints": 140,
+   "animations": [],
+   "extensionsUsed": [],
+   "vertices": 32269,
+   "triangles": 51169,
+   "morph_targets": 0,
+   "has_JOINTS_0": true,
+   "has_WEIGHTS_0": true,
+   "has_JOINTS_1": false,
+   "max_influences": 4,
+   "joint_index_max": 72,
+   "weight_sum_range": [
+    1.0,
+    1.0
+   ],
+   "weight_sum_bad_rows": 0,
+   "unweighted_vertices": 0,
+   "bbox": {
+    "min": [
+     -0.3757,
+     -0.0,
+     -0.1697
+    ],
+    "max": [
+     0.3757,
+     0.9995,
+     0.1697
+    ]
+   },
+   "height": 0.9995,
+   "up_extent": [
+    0.7515,
+    0.9995,
+    0.3394
+   ],
+   "anatomy": {
+    "verdict": "OK",
+    "flags": [],
+    "bones_weighted": 54,
+    "families": [
+     {
+      "family": "hip",
+      "own_pct": 1.82,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "spine",
+      "own_pct": 7.04,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "neck",
+      "own_pct": 9.08,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "head",
+      "own_pct": 20.66,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "clavicle",
+      "own_pct": 1.67,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "upperarm",
+      "own_pct": 7.12,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "forearm",
+      "own_pct": 4.56,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "hand",
+      "own_pct": 0.01,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "thigh",
+      "own_pct": 14.65,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "calf",
+      "own_pct": 7.42,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "foot",
+      "own_pct": 7.08,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "toe",
+      "own_pct": 2.68,
+      "helper_pct": 0.0
+     }
+    ],
+    "top_bones": [
+     {
+      "bone": "DEF-spine.006",
+      "pct": 20.66
+     },
+     {
+      "bone": "DEF-spine.005",
+      "pct": 9.08
+     },
+     {
+      "bone": "DEF-breast.R",
+      "pct": 7.21
+     },
+     {
+      "bone": "DEF-thigh.R",
+      "pct": 5.61
+     },
+     {
+      "bone": "DEF-thigh.L",
+      "pct": 4.58
+     }
+    ]
+   },
+   "verdict": "WARN",
+   "zone": "delivery",
+   "counted": true
+  },
+  {
+   "file": "千恋万花-丛雨/绑定成品/congyu_rigged_v2.glb",
+   "findings": [
+    {
+     "level": "INFO",
+     "code": "NO_ANIM",
+     "msg": "有骨架但无动画（静态绑定交付，正常）"
+    }
+   ],
+   "bytes": 1455980,
+   "meshes": 1,
+   "primitives": 1,
+   "materials": 1,
+   "images": 0,
+   "skins": 1,
+   "joints": 73,
+   "animations": [],
+   "extensionsUsed": [
+    "KHR_materials_specular"
+   ],
+   "vertices": 25770,
+   "triangles": 49692,
+   "morph_targets": 0,
+   "has_JOINTS_0": true,
+   "has_WEIGHTS_0": true,
+   "has_JOINTS_1": false,
+   "max_influences": 4,
+   "joint_index_max": 72,
+   "weight_sum_range": [
+    1.0,
+    1.0
+   ],
+   "weight_sum_bad_rows": 0,
+   "unweighted_vertices": 0,
+   "bbox": {
+    "min": [
+     -0.1677,
+     -0.0,
+     -0.3879
+    ],
+    "max": [
+     0.1677,
+     0.9995,
+     0.3879
+    ]
+   },
+   "height": 0.9995,
+   "up_extent": [
+    0.3354,
+    0.9995,
+    0.7759
+   ],
+   "anatomy": {
+    "verdict": "OK",
+    "flags": [],
+    "bones_weighted": 56,
+    "families": [
+     {
+      "family": "hip",
+      "own_pct": 3.77,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "spine",
+      "own_pct": 10.49,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "neck",
+      "own_pct": 5.49,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "head",
+      "own_pct": 37.24,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "clavicle",
+      "own_pct": 2.87,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "upperarm",
+      "own_pct": 2.51,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "forearm",
+      "own_pct": 2.68,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "hand",
+      "own_pct": 0.09,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "thigh",
+      "own_pct": 15.18,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "calf",
+      "own_pct": 2.59,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "foot",
+      "own_pct": 2.41,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "toe",
+      "own_pct": 0.85,
+      "helper_pct": 0.0
+     }
+    ],
+    "top_bones": [
+     {
+      "bone": "DEF-spine.006",
+      "pct": 37.24
+     },
+     {
+      "bone": "DEF-thigh.L",
+      "pct": 11.63
+     },
+     {
+      "bone": "DEF-breast.R",
+      "pct": 7.84
+     },
+     {
+      "bone": "DEF-spine.005",
+      "pct": 5.49
+     },
+     {
+      "bone": "DEF-spine.004",
+      "pct": 5.16
+     }
+    ]
+   },
+   "verdict": "PASS",
+   "zone": "delivery",
+   "counted": true
+  },
+  {
+   "file": "千恋万花-丛雨/绑定成品/congyu_rigged_v3.glb",
+   "findings": [
+    {
+     "level": "INFO",
+     "code": "NO_ANIM",
+     "msg": "有骨架但无动画（静态绑定交付，正常）"
+    }
+   ],
+   "bytes": 1456028,
+   "meshes": 1,
+   "primitives": 1,
+   "materials": 1,
+   "images": 0,
+   "skins": 1,
+   "joints": 73,
+   "animations": [],
+   "extensionsUsed": [
+    "KHR_materials_specular"
+   ],
+   "vertices": 25769,
+   "triangles": 49692,
+   "morph_targets": 0,
+   "has_JOINTS_0": true,
+   "has_WEIGHTS_0": true,
+   "has_JOINTS_1": false,
+   "max_influences": 4,
+   "joint_index_max": 72,
+   "weight_sum_range": [
+    1.0,
+    1.0
+   ],
+   "weight_sum_bad_rows": 0,
+   "unweighted_vertices": 0,
+   "bbox": {
+    "min": [
+     -0.3879,
+     -0.0,
+     -0.1677
+    ],
+    "max": [
+     0.3879,
+     0.9995,
+     0.1677
+    ]
+   },
+   "height": 0.9995,
+   "up_extent": [
+    0.7759,
+    0.9995,
+    0.3354
+   ],
+   "anatomy": {
+    "verdict": "OK",
+    "flags": [],
+    "bones_weighted": 48,
+    "families": [
+     {
+      "family": "hip",
+      "own_pct": 4.59,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "spine",
+      "own_pct": 6.69,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "neck",
+      "own_pct": 8.27,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "head",
+      "own_pct": 23.44,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "clavicle",
+      "own_pct": 6.88,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "upperarm",
+      "own_pct": 3.08,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "forearm",
+      "own_pct": 4.75,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "hand",
+      "own_pct": 4.26,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "thigh",
+      "own_pct": 13.69,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "calf",
+      "own_pct": 1.92,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "foot",
+      "own_pct": 1.4,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "toe",
+      "own_pct": 2.54,
+      "helper_pct": 0.0
+     }
+    ],
+    "top_bones": [
+     {
+      "bone": "DEF-spine.006",
+      "pct": 23.44
+     },
+     {
+      "bone": "DEF-breast.L",
+      "pct": 8.95
+     },
+     {
+      "bone": "DEF-spine.005",
+      "pct": 8.27
+     },
+     {
+      "bone": "DEF-breast.R",
+      "pct": 7.72
+     },
+     {
+      "bone": "DEF-thigh.L",
+      "pct": 6.51
+     }
+    ]
+   },
+   "verdict": "PASS",
+   "zone": "delivery",
+   "counted": true
+  },
+  {
+   "file": "千恋万花-丛雨/绑定成品/congyu_school_v4.glb",
+   "findings": [
+    {
+     "level": "WARN",
+     "code": "MULTI_SKIN_ANATOMY",
+     "msg": "2 个 skin：权重解剖只按第一个 skin 的 joint 调色板记名，其余 skin 的权重会被漏记或错记到同名索引"
+    },
+    {
+     "level": "INFO",
+     "code": "NO_ANIM",
+     "msg": "有骨架但无动画（静态绑定交付，正常）"
+    }
+   ],
+   "bytes": 19354780,
+   "meshes": 1,
+   "primitives": 1,
+   "materials": 1,
+   "images": 3,
+   "skins": 2,
+   "joints": 140,
+   "animations": [],
+   "extensionsUsed": [],
+   "vertices": 32430,
+   "triangles": 49614,
+   "morph_targets": 0,
+   "has_JOINTS_0": true,
+   "has_WEIGHTS_0": true,
+   "has_JOINTS_1": false,
+   "max_influences": 4,
+   "joint_index_max": 72,
+   "weight_sum_range": [
+    1.0,
+    1.0
+   ],
+   "weight_sum_bad_rows": 0,
+   "unweighted_vertices": 0,
+   "bbox": {
+    "min": [
+     -0.3284,
+     -0.0,
+     -0.1809
+    ],
+    "max": [
+     0.3284,
+     0.9995,
+     0.1809
+    ]
+   },
+   "height": 0.9995,
+   "up_extent": [
+    0.6567,
+    0.9995,
+    0.3618
+   ],
+   "anatomy": {
+    "verdict": "OK",
+    "flags": [],
+    "bones_weighted": 67,
+    "families": [
+     {
+      "family": "hip",
+      "own_pct": 2.91,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "spine",
+      "own_pct": 3.99,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "neck",
+      "own_pct": 9.81,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "head",
+      "own_pct": 21.77,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "clavicle",
+      "own_pct": 1.03,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "upperarm",
+      "own_pct": 6.97,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "forearm",
+      "own_pct": 3.0,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "hand",
+      "own_pct": 6.4,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "thigh",
+      "own_pct": 13.13,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "calf",
+      "own_pct": 2.83,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "foot",
+      "own_pct": 6.15,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "toe",
+      "own_pct": 0.07,
+      "helper_pct": 0.0
+     }
+    ],
+    "top_bones": [
+     {
+      "bone": "DEF-spine.006",
+      "pct": 21.77
+     },
+     {
+      "bone": "DEF-spine.005",
+      "pct": 9.81
+     },
+     {
+      "bone": "DEF-breast.L",
+      "pct": 9.06
+     },
+     {
+      "bone": "DEF-breast.R",
+      "pct": 6.44
+     },
+     {
+      "bone": "DEF-thigh.L",
+      "pct": 6.1
+     }
+    ]
+   },
+   "verdict": "WARN",
+   "zone": "delivery",
+   "counted": true
+  },
+  {
+   "file": "千恋万花-丛雨/绑定成品/congyu_sym_animated.glb",
+   "findings": [],
+   "bytes": 3342236,
+   "meshes": 1,
+   "primitives": 1,
+   "materials": 1,
+   "images": 1,
+   "skins": 1,
+   "joints": 73,
+   "animations": [
+    "afraid_retarget",
+    "agree_retarget",
+    "angry_01_retarget",
+    "idle",
+    "walk_cycle"
+   ],
+   "extensionsUsed": [],
+   "vertices": 31878,
+   "triangles": 49777,
+   "morph_targets": 0,
+   "has_JOINTS_0": true,
+   "has_WEIGHTS_0": true,
+   "has_JOINTS_1": false,
+   "max_influences": 4,
+   "joint_index_max": 72,
+   "weight_sum_range": [
+    1.0,
+    1.0
+   ],
+   "weight_sum_bad_rows": 0,
+   "unweighted_vertices": 0,
+   "bbox": {
+    "min": [
+     -0.2052,
+     0.0039,
+     -0.2302
+    ],
+    "max": [
+     0.222,
+     1.0161,
+     0.1704
+    ]
+   },
+   "height": 1.0123,
+   "up_extent": [
+    0.4271,
+    1.0123,
+    0.4005
+   ],
+   "anim_keys": [
+    {
+     "name": "afraid_retarget",
+     "channels": 219,
+     "max_keys": 63
+    },
+    {
+     "name": "agree_retarget",
+     "channels": 219,
+     "max_keys": 97
+    },
+    {
+     "name": "angry_01_retarget",
+     "channels": 219,
+     "max_keys": 85
+    },
+    {
+     "name": "idle",
+     "channels": 219,
+     "max_keys": 121
+    },
+    {
+     "name": "walk_cycle",
+     "channels": 219,
+     "max_keys": 61
+    }
+   ],
+   "anatomy": {
+    "verdict": "OK",
+    "flags": [],
+    "bones_weighted": 53,
+    "families": [
+     {
+      "family": "hip",
+      "own_pct": 2.49,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "spine",
+      "own_pct": 14.03,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "neck",
+      "own_pct": 9.02,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "head",
+      "own_pct": 17.61,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "clavicle",
+      "own_pct": 8.9,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "upperarm",
+      "own_pct": 3.63,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "forearm",
+      "own_pct": 2.05,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "hand",
+      "own_pct": 0.45,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "thigh",
+      "own_pct": 19.39,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "calf",
+      "own_pct": 2.14,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "foot",
+      "own_pct": 1.65,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "toe",
+      "own_pct": 0.4,
+      "helper_pct": 0.0
+     }
+    ],
+    "top_bones": [
+     {
+      "bone": "DEF-spine.006",
+      "pct": 17.61
+     },
+     {
+      "bone": "DEF-spine.005",
+      "pct": 9.02
+     },
+     {
+      "bone": "DEF-breast.R",
+      "pct": 8.28
+     },
+     {
+      "bone": "DEF-thigh.L",
+      "pct": 6.63
+     },
+     {
+      "bone": "DEF-thigh.R",
+      "pct": 5.27
+     }
+    ]
+   },
+   "verdict": "PASS",
+   "zone": "delivery",
+   "counted": true
+  },
+  {
+   "file": "千恋万花-丛雨/绑定成品/congyu_textured.glb",
+   "findings": [],
+   "bytes": 4365340,
+   "meshes": 1,
+   "primitives": 1,
+   "materials": 1,
+   "images": 1,
+   "skins": 1,
+   "joints": 73,
+   "animations": [
+    "idle",
+    "walk_cycle"
+   ],
+   "extensionsUsed": [],
+   "vertices": 37340,
+   "triangles": 49692,
+   "morph_targets": 0,
+   "has_JOINTS_0": true,
+   "has_WEIGHTS_0": true,
+   "has_JOINTS_1": false,
+   "max_influences": 4,
+   "joint_index_max": 72,
+   "weight_sum_range": [
+    1.0,
+    1.0
+   ],
+   "weight_sum_bad_rows": 0,
+   "unweighted_vertices": 0,
+   "bbox": {
+    "min": [
+     -0.3879,
+     -0.0,
+     -0.1677
+    ],
+    "max": [
+     0.3879,
+     0.9995,
+     0.1677
+    ]
+   },
+   "height": 0.9995,
+   "up_extent": [
+    0.7759,
+    0.9995,
+    0.3354
+   ],
+   "anim_keys": [
+    {
+     "name": "idle",
+     "channels": 219,
+     "max_keys": 121
+    },
+    {
+     "name": "walk_cycle",
+     "channels": 219,
+     "max_keys": 61
+    }
+   ],
+   "anatomy": {
+    "verdict": "OK",
+    "flags": [],
+    "bones_weighted": 48,
+    "families": [
+     {
+      "family": "hip",
+      "own_pct": 4.6,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "spine",
+      "own_pct": 6.82,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "neck",
+      "own_pct": 7.99,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "head",
+      "own_pct": 22.76,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "clavicle",
+      "own_pct": 7.1,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "upperarm",
+      "own_pct": 3.06,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "forearm",
+      "own_pct": 4.62,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "hand",
+      "own_pct": 4.42,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "thigh",
+      "own_pct": 14.34,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "calf",
+      "own_pct": 1.59,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "foot",
+      "own_pct": 1.29,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "toe",
+      "own_pct": 2.54,
+      "helper_pct": 0.0
+     }
+    ],
+    "top_bones": [
+     {
+      "bone": "DEF-spine.006",
+      "pct": 22.76
+     },
+     {
+      "bone": "DEF-breast.L",
+      "pct": 9.12
+     },
+     {
+      "bone": "DEF-spine.005",
+      "pct": 7.99
+     },
+     {
+      "bone": "DEF-breast.R",
+      "pct": 7.72
+     },
+     {
+      "bone": "DEF-thigh.L",
+      "pct": 6.99
+     }
+    ]
+   },
+   "verdict": "PASS",
+   "zone": "delivery",
+   "counted": true
+  },
+  {
+   "file": "千恋万花-丛雨/绑定成品/congyu_tripo_animated.glb",
+   "findings": [],
+   "bytes": 3337988,
+   "meshes": 1,
+   "primitives": 1,
+   "materials": 1,
+   "images": 1,
+   "skins": 1,
+   "joints": 73,
+   "animations": [
+    "angry_01_retarget",
+    "idle",
+    "walk_cycle"
+   ],
+   "extensionsUsed": [],
+   "vertices": 33228,
+   "triangles": 50955,
+   "morph_targets": 0,
+   "has_JOINTS_0": true,
+   "has_WEIGHTS_0": true,
+   "has_JOINTS_1": false,
+   "max_influences": 4,
+   "joint_index_max": 72,
+   "weight_sum_range": [
+    1.0,
+    1.0
+   ],
+   "weight_sum_bad_rows": 0,
+   "unweighted_vertices": 0,
+   "bbox": {
+    "min": [
+     -0.2052,
+     0.0039,
+     -0.2302
+    ],
+    "max": [
+     0.222,
+     1.0161,
+     0.1704
+    ]
+   },
+   "height": 1.0123,
+   "up_extent": [
+    0.4271,
+    1.0123,
+    0.4005
+   ],
+   "anim_keys": [
+    {
+     "name": "angry_01_retarget",
+     "channels": 219,
+     "max_keys": 85
+    },
+    {
+     "name": "idle",
+     "channels": 219,
+     "max_keys": 121
+    },
+    {
+     "name": "walk_cycle",
+     "channels": 219,
+     "max_keys": 61
+    }
+   ],
+   "anatomy": {
+    "verdict": "OK",
+    "flags": [],
+    "bones_weighted": 49,
+    "families": [
+     {
+      "family": "hip",
+      "own_pct": 0.6,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "spine",
+      "own_pct": 4.71,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "neck",
+      "own_pct": 7.3,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "head",
+      "own_pct": 14.29,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "clavicle",
+      "own_pct": 4.15,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "upperarm",
+      "own_pct": 11.27,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "forearm",
+      "own_pct": 6.41,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "hand",
+      "own_pct": 0.89,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "thigh",
+      "own_pct": 20.88,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "calf",
+      "own_pct": 2.11,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "foot",
+      "own_pct": 1.43,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "toe",
+      "own_pct": 0.41,
+      "helper_pct": 0.0
+     }
+    ],
+    "top_bones": [
+     {
+      "bone": "DEF-spine.006",
+      "pct": 14.29
+     },
+     {
+      "bone": "DEF-breast.L",
+      "pct": 9.66
+     },
+     {
+      "bone": "DEF-breast.R",
+      "pct": 8.72
+     },
+     {
+      "bone": "DEF-thigh.L",
+      "pct": 7.58
+     },
+     {
+      "bone": "DEF-spine.005",
+      "pct": 7.3
+     }
+    ]
+   },
+   "verdict": "PASS",
+   "zone": "delivery",
+   "counted": true
+  },
+  {
+   "file": "千恋万花-常陆茉子/校服/生成源（混元3d-3.1）/原始/常陆茉子-校服-混元v1.glb",
+   "findings": [
+    {
+     "level": "INFO",
+     "code": "STATIC_ONLY",
+     "msg": "无 skin：静态网格"
+    }
+   ],
+   "bytes": 29777808,
+   "meshes": 1,
+   "primitives": 1,
+   "materials": 1,
+   "images": 3,
+   "skins": 0,
+   "joints": 0,
+   "animations": [],
+   "extensionsUsed": [
+    "KHR_materials_specular"
+   ],
+   "vertices": 42860,
+   "triangles": 60000,
+   "morph_targets": 0,
+   "has_JOINTS_0": false,
+   "has_WEIGHTS_0": false,
+   "has_JOINTS_1": false,
+   "max_influences": 0,
+   "joint_index_max": -1,
+   "bbox": {
+    "min": [
+     -0.3399,
+     -0.146,
+     -1.1796
+    ],
+    "max": [
+     0.3383,
+     0.1577,
+     0
+    ]
+   },
+   "height": 0.3037,
+   "up_extent": [
+    0.6782,
+    0.3037,
+    1.1796
+   ],
+   "verdict": "PASS",
+   "zone": "source",
+   "counted": false
+  },
+  {
+   "file": "千恋万花-常陆茉子/绑定成品/matsuri_animated.glb",
+   "findings": [
+    {
+     "level": "WARN",
+     "code": "EMPTY_CHAIN",
+     "msg": "neck 整族 0 权重：这条链在引擎里不会动"
+    }
+   ],
+   "bytes": 5221572,
+   "meshes": 1,
+   "primitives": 1,
+   "materials": 1,
+   "images": 1,
+   "skins": 1,
+   "joints": 160,
+   "animations": [
+    "idle",
+    "walk_cycle"
+   ],
+   "extensionsUsed": [],
+   "vertices": 37151,
+   "triangles": 51847,
+   "morph_targets": 0,
+   "has_JOINTS_0": true,
+   "has_WEIGHTS_0": true,
+   "has_JOINTS_1": false,
+   "max_influences": 4,
+   "joint_index_max": 159,
+   "weight_sum_range": [
+    1.0,
+    1.0
+   ],
+   "weight_sum_bad_rows": 0,
+   "unweighted_vertices": 0,
+   "bbox": {
+    "min": [
+     -0.3049,
+     -0.0,
+     -0.1204
+    ],
+    "max": [
+     0.3049,
+     0.9995,
+     0.1204
+    ]
+   },
+   "height": 0.9995,
+   "up_extent": [
+    0.6099,
+    0.9995,
+    0.2407
+   ],
+   "anim_keys": [
+    {
+     "name": "idle",
+     "channels": 480,
+     "max_keys": 121
+    },
+    {
+     "name": "walk_cycle",
+     "channels": 480,
+     "max_keys": 61
+    }
+   ],
+   "anatomy": {
+    "verdict": "SUSPECT",
+    "flags": [
+     "EMPTY_CHAIN:neck（整族 0 权重）"
+    ],
+    "bones_weighted": 110,
+    "families": [
+     {
+      "family": "hip",
+      "own_pct": 0.69,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "spine",
+      "own_pct": 20.97,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "head",
+      "own_pct": 0.56,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "clavicle",
+      "own_pct": 4.39,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "upperarm",
+      "own_pct": 7.72,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "forearm",
+      "own_pct": 9.03,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "hand",
+      "own_pct": 2.48,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "thigh",
+      "own_pct": 2.33,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "calf",
+      "own_pct": 5.93,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "foot",
+      "own_pct": 7.49,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "toe",
+      "own_pct": 1.08,
+      "helper_pct": 0.0
+     }
+    ],
+    "top_bones": [
+     {
+      "bone": "DEF-spine.006",
+      "pct": 7.76
+     },
+     {
+      "bone": "DEF-spine.001",
+      "pct": 6.79
+     },
+     {
+      "bone": "DEF-foot.L",
+      "pct": 3.79
+     },
+     {
+      "bone": "DEF-foot.R",
+      "pct": 3.69
+     },
+     {
+      "bone": "DEF-breast.L",
+      "pct": 3.59
+     }
+    ]
+   },
+   "verdict": "WARN",
+   "zone": "delivery",
+   "counted": true
+  },
+  {
+   "file": "千恋万花-常陆茉子/绑定成品/matsuri_rigged_v4.glb",
+   "findings": [
+    {
+     "level": "INFO",
+     "code": "NO_ANIM",
+     "msg": "有骨架但无动画（静态绑定交付，正常）"
+    },
+    {
+     "level": "WARN",
+     "code": "EMPTY_CHAIN",
+     "msg": "neck 整族 0 权重：这条链在引擎里不会动"
+    }
+   ],
+   "bytes": 1564548,
+   "meshes": 1,
+   "primitives": 1,
+   "materials": 1,
+   "images": 0,
+   "skins": 1,
+   "joints": 160,
+   "animations": [],
+   "extensionsUsed": [
+    "KHR_materials_specular"
+   ],
+   "vertices": 27324,
+   "triangles": 51847,
+   "morph_targets": 0,
+   "has_JOINTS_0": true,
+   "has_WEIGHTS_0": true,
+   "has_JOINTS_1": false,
+   "max_influences": 4,
+   "joint_index_max": 159,
+   "weight_sum_range": [
+    1.0,
+    1.0
+   ],
+   "weight_sum_bad_rows": 0,
+   "unweighted_vertices": 0,
+   "bbox": {
+    "min": [
+     -0.3049,
+     -0.0,
+     -0.1204
+    ],
+    "max": [
+     0.3049,
+     0.9995,
+     0.1204
+    ]
+   },
+   "height": 0.9995,
+   "up_extent": [
+    0.6099,
+    0.9995,
+    0.2407
+   ],
+   "anatomy": {
+    "verdict": "SUSPECT",
+    "flags": [
+     "EMPTY_CHAIN:neck（整族 0 权重）"
+    ],
+    "bones_weighted": 110,
+    "families": [
+     {
+      "family": "hip",
+      "own_pct": 0.78,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "spine",
+      "own_pct": 21.04,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "head",
+      "own_pct": 0.44,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "clavicle",
+      "own_pct": 4.22,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "upperarm",
+      "own_pct": 7.84,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "forearm",
+      "own_pct": 9.83,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "hand",
+      "own_pct": 2.43,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "thigh",
+      "own_pct": 2.69,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "calf",
+      "own_pct": 6.61,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "foot",
+      "own_pct": 6.77,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "toe",
+      "own_pct": 0.98,
+      "helper_pct": 0.0
+     }
+    ],
+    "top_bones": [
+     {
+      "bone": "DEF-spine.006",
+      "pct": 7.9
+     },
+     {
+      "bone": "DEF-spine.001",
+      "pct": 6.79
+     },
+     {
+      "bone": "DEF-foot.R",
+      "pct": 3.39
+     },
+     {
+      "bone": "DEF-foot.L",
+      "pct": 3.39
+     },
+     {
+      "bone": "DEF-breast.L",
+      "pct": 3.35
+     }
+    ]
+   },
+   "verdict": "WARN",
+   "zone": "delivery",
+   "counted": true
+  },
+  {
+   "file": "千恋万花-常陆茉子/绑定成品/matsuri_rigged_v5.glb",
+   "findings": [
+    {
+     "level": "INFO",
+     "code": "NO_ANIM",
+     "msg": "有骨架但无动画（静态绑定交付，正常）"
+    },
+    {
+     "level": "WARN",
+     "code": "EMPTY_CHAIN",
+     "msg": "neck 整族 0 权重：这条链在引擎里不会动"
+    }
+   ],
+   "bytes": 4141576,
+   "meshes": 1,
+   "primitives": 1,
+   "materials": 1,
+   "images": 1,
+   "skins": 1,
+   "joints": 160,
+   "animations": [],
+   "extensionsUsed": [],
+   "vertices": 37148,
+   "triangles": 51847,
+   "morph_targets": 0,
+   "has_JOINTS_0": true,
+   "has_WEIGHTS_0": true,
+   "has_JOINTS_1": false,
+   "max_influences": 4,
+   "joint_index_max": 159,
+   "weight_sum_range": [
+    1.0,
+    1.0
+   ],
+   "weight_sum_bad_rows": 0,
+   "unweighted_vertices": 0,
+   "bbox": {
+    "min": [
+     -0.3049,
+     -0.0,
+     -0.1204
+    ],
+    "max": [
+     0.3049,
+     0.9995,
+     0.1204
+    ]
+   },
+   "height": 0.9995,
+   "up_extent": [
+    0.6099,
+    0.9995,
+    0.2407
+   ],
+   "anatomy": {
+    "verdict": "SUSPECT",
+    "flags": [
+     "EMPTY_CHAIN:neck（整族 0 权重）"
+    ],
+    "bones_weighted": 110,
+    "families": [
+     {
+      "family": "hip",
+      "own_pct": 0.69,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "spine",
+      "own_pct": 20.97,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "head",
+      "own_pct": 0.56,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "clavicle",
+      "own_pct": 4.4,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "upperarm",
+      "own_pct": 7.72,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "forearm",
+      "own_pct": 9.03,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "hand",
+      "own_pct": 2.48,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "thigh",
+      "own_pct": 2.33,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "calf",
+      "own_pct": 5.93,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "foot",
+      "own_pct": 7.49,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "toe",
+      "own_pct": 1.08,
+      "helper_pct": 0.0
+     }
+    ],
+    "top_bones": [
+     {
+      "bone": "DEF-spine.006",
+      "pct": 7.76
+     },
+     {
+      "bone": "DEF-spine.001",
+      "pct": 6.79
+     },
+     {
+      "bone": "DEF-foot.L",
+      "pct": 3.79
+     },
+     {
+      "bone": "DEF-foot.R",
+      "pct": 3.69
+     },
+     {
+      "bone": "DEF-breast.L",
+      "pct": 3.59
+     }
+    ]
+   },
+   "verdict": "WARN",
+   "zone": "delivery",
+   "counted": true
+  },
+  {
+   "file": "千恋万花-常陆茉子/绑定成品/matsuri_rigged_v6.glb",
+   "findings": [
+    {
+     "level": "INFO",
+     "code": "NO_ANIM",
+     "msg": "有骨架但无动画（静态绑定交付，正常）"
+    },
+    {
+     "level": "WARN",
+     "code": "EMPTY_CHAIN",
+     "msg": "neck 整族 0 权重：这条链在引擎里不会动"
+    }
+   ],
+   "bytes": 4450028,
+   "meshes": 1,
+   "primitives": 1,
+   "materials": 1,
+   "images": 1,
+   "skins": 1,
+   "joints": 160,
+   "animations": [],
+   "extensionsUsed": [],
+   "vertices": 37158,
+   "triangles": 51847,
+   "morph_targets": 0,
+   "has_JOINTS_0": true,
+   "has_WEIGHTS_0": true,
+   "has_JOINTS_1": false,
+   "max_influences": 4,
+   "joint_index_max": 159,
+   "weight_sum_range": [
+    1.0,
+    1.0
+   ],
+   "weight_sum_bad_rows": 0,
+   "unweighted_vertices": 0,
+   "bbox": {
+    "min": [
+     -0.3049,
+     -0.0,
+     -0.1204
+    ],
+    "max": [
+     0.3049,
+     0.9995,
+     0.1204
+    ]
+   },
+   "height": 0.9995,
+   "up_extent": [
+    0.6099,
+    0.9995,
+    0.2407
+   ],
+   "anatomy": {
+    "verdict": "SUSPECT",
+    "flags": [
+     "EMPTY_CHAIN:neck（整族 0 权重）"
+    ],
+    "bones_weighted": 110,
+    "families": [
+     {
+      "family": "hip",
+      "own_pct": 0.69,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "spine",
+      "own_pct": 20.97,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "head",
+      "own_pct": 0.56,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "clavicle",
+      "own_pct": 4.39,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "upperarm",
+      "own_pct": 7.72,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "forearm",
+      "own_pct": 9.03,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "hand",
+      "own_pct": 2.48,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "thigh",
+      "own_pct": 2.33,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "calf",
+      "own_pct": 5.93,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "foot",
+      "own_pct": 7.49,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "toe",
+      "own_pct": 1.08,
+      "helper_pct": 0.0
+     }
+    ],
+    "top_bones": [
+     {
+      "bone": "DEF-spine.006",
+      "pct": 7.76
+     },
+     {
+      "bone": "DEF-spine.001",
+      "pct": 6.79
+     },
+     {
+      "bone": "DEF-foot.L",
+      "pct": 3.79
+     },
+     {
+      "bone": "DEF-foot.R",
+      "pct": 3.69
+     },
+     {
+      "bone": "DEF-breast.L",
+      "pct": 3.59
+     }
+    ]
+   },
+   "verdict": "WARN",
+   "zone": "delivery",
+   "counted": true
+  },
+  {
+   "file": "千恋万花-常陆茉子/绑定成品/matsuri_rigged_v7.glb",
+   "findings": [
+    {
+     "level": "INFO",
+     "code": "NO_ANIM",
+     "msg": "有骨架但无动画（静态绑定交付，正常）"
+    },
+    {
+     "level": "WARN",
+     "code": "EMPTY_CHAIN",
+     "msg": "neck 整族 0 权重：这条链在引擎里不会动"
+    }
+   ],
+   "bytes": 4505636,
+   "meshes": 1,
+   "primitives": 1,
+   "materials": 1,
+   "images": 1,
+   "skins": 1,
+   "joints": 160,
+   "animations": [],
+   "extensionsUsed": [],
+   "vertices": 37151,
+   "triangles": 51847,
+   "morph_targets": 0,
+   "has_JOINTS_0": true,
+   "has_WEIGHTS_0": true,
+   "has_JOINTS_1": false,
+   "max_influences": 4,
+   "joint_index_max": 159,
+   "weight_sum_range": [
+    1.0,
+    1.0
+   ],
+   "weight_sum_bad_rows": 0,
+   "unweighted_vertices": 0,
+   "bbox": {
+    "min": [
+     -0.3049,
+     -0.0,
+     -0.1204
+    ],
+    "max": [
+     0.3049,
+     0.9995,
+     0.1204
+    ]
+   },
+   "height": 0.9995,
+   "up_extent": [
+    0.6099,
+    0.9995,
+    0.2407
+   ],
+   "anatomy": {
+    "verdict": "SUSPECT",
+    "flags": [
+     "EMPTY_CHAIN:neck（整族 0 权重）"
+    ],
+    "bones_weighted": 110,
+    "families": [
+     {
+      "family": "hip",
+      "own_pct": 0.69,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "spine",
+      "own_pct": 20.97,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "head",
+      "own_pct": 0.56,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "clavicle",
+      "own_pct": 4.39,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "upperarm",
+      "own_pct": 7.72,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "forearm",
+      "own_pct": 9.03,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "hand",
+      "own_pct": 2.48,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "thigh",
+      "own_pct": 2.33,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "calf",
+      "own_pct": 5.93,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "foot",
+      "own_pct": 7.49,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "toe",
+      "own_pct": 1.08,
+      "helper_pct": 0.0
+     }
+    ],
+    "top_bones": [
+     {
+      "bone": "DEF-spine.006",
+      "pct": 7.76
+     },
+     {
+      "bone": "DEF-spine.001",
+      "pct": 6.79
+     },
+     {
+      "bone": "DEF-foot.L",
+      "pct": 3.79
+     },
+     {
+      "bone": "DEF-foot.R",
+      "pct": 3.69
+     },
+     {
+      "bone": "DEF-breast.L",
+      "pct": 3.59
+     }
+    ]
+   },
+   "verdict": "WARN",
+   "zone": "delivery",
+   "counted": true
+  },
+  {
+   "file": "千恋万花-常陆茉子/绑定成品/matsuri_tripo_animated.glb",
+   "findings": [],
+   "bytes": 9666964,
+   "meshes": 1,
+   "primitives": 1,
+   "materials": 1,
+   "images": 1,
+   "skins": 1,
+   "joints": 73,
+   "animations": [
+    "afraid_retarget",
+    "agree_retarget",
+    "angry_01_retarget",
+    "idle",
+    "walk_cycle"
+   ],
+   "extensionsUsed": [],
+   "vertices": 30889,
+   "triangles": 49890,
+   "morph_targets": 0,
+   "has_JOINTS_0": true,
+   "has_WEIGHTS_0": true,
+   "has_JOINTS_1": false,
+   "max_influences": 1,
+   "joint_index_max": 72,
+   "weight_sum_range": [
+    1.0,
+    1.0
+   ],
+   "weight_sum_bad_rows": 0,
+   "unweighted_vertices": 0,
+   "bbox": {
+    "min": [
+     -0.1401,
+     0.0001,
+     -0.1334
+    ],
+    "max": [
+     0.1583,
+     0.9907,
+     0.1336
+    ]
+   },
+   "height": 0.9906,
+   "up_extent": [
+    0.2984,
+    0.9906,
+    0.267
+   ],
+   "anim_keys": [
+    {
+     "name": "afraid_retarget",
+     "channels": 219,
+     "max_keys": 63
+    },
+    {
+     "name": "agree_retarget",
+     "channels": 219,
+     "max_keys": 97
+    },
+    {
+     "name": "angry_01_retarget",
+     "channels": 219,
+     "max_keys": 85
+    },
+    {
+     "name": "idle",
+     "channels": 219,
+     "max_keys": 121
+    },
+    {
+     "name": "walk_cycle",
+     "channels": 219,
+     "max_keys": 61
+    }
+   ],
+   "anatomy": {
+    "verdict": "OK",
+    "flags": [],
+    "bones_weighted": 45,
+    "families": [
+     {
+      "family": "hip",
+      "own_pct": 3.96,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "spine",
+      "own_pct": 5.15,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "neck",
+      "own_pct": 10.27,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "head",
+      "own_pct": 22.53,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "clavicle",
+      "own_pct": 3.27,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "upperarm",
+      "own_pct": 5.05,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "forearm",
+      "own_pct": 9.55,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "hand",
+      "own_pct": 0.07,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "thigh",
+      "own_pct": 11.53,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "calf",
+      "own_pct": 3.76,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "foot",
+      "own_pct": 9.61,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "toe",
+      "own_pct": 0.88,
+      "helper_pct": 0.0
+     }
+    ],
+    "top_bones": [
+     {
+      "bone": "DEF-spine.006",
+      "pct": 22.53
+     },
+     {
+      "bone": "DEF-spine.005",
+      "pct": 10.27
+     },
+     {
+      "bone": "DEF-foot.L",
+      "pct": 4.82
+     },
+     {
+      "bone": "DEF-foot.R",
+      "pct": 4.79
+     },
+     {
+      "bone": "DEF-breast.L",
+      "pct": 4.73
+     }
+    ]
+   },
+   "verdict": "PASS",
+   "zone": "delivery",
+   "counted": true
+  },
+  {
+   "file": "千恋万花-朝武芳乃/居家服/生成源（混元3d-3.1）/原始/朝武芳乃-居家服-混元v1_mv.glb",
+   "findings": [
+    {
+     "level": "INFO",
+     "code": "STATIC_ONLY",
+     "msg": "无 skin：静态网格"
+    }
+   ],
+   "bytes": 13048176,
+   "meshes": 1,
+   "primitives": 1,
+   "materials": 1,
+   "images": 1,
+   "skins": 0,
+   "joints": 0,
+   "animations": [],
+   "extensionsUsed": [
+    "KHR_materials_specular"
+   ],
+   "vertices": 44307,
+   "triangles": 59968,
+   "morph_targets": 0,
+   "has_JOINTS_0": false,
+   "has_WEIGHTS_0": false,
+   "has_JOINTS_1": false,
+   "max_influences": 0,
+   "joint_index_max": -1,
+   "bbox": {
+    "min": [
+     -0.46,
+     -0.1867,
+     -1.1648
+    ],
+    "max": [
+     0.4569,
+     0.205,
+     0
+    ]
+   },
+   "height": 0.3916,
+   "up_extent": [
+    0.9169,
+    0.3916,
+    1.1648
+   ],
+   "verdict": "PASS",
+   "zone": "source",
+   "counted": false
+  },
+  {
+   "file": "千恋万花-朝武芳乃/校服/生成源（混元3d-3.1）/原始/朝武芳乃-校服-混元v1.glb",
+   "findings": [
+    {
+     "level": "INFO",
+     "code": "STATIC_ONLY",
+     "msg": "无 skin：静态网格"
+    }
+   ],
+   "bytes": 32273476,
+   "meshes": 1,
+   "primitives": 1,
+   "materials": 1,
+   "images": 3,
+   "skins": 0,
+   "joints": 0,
+   "animations": [],
+   "extensionsUsed": [
+    "KHR_materials_specular"
+   ],
+   "vertices": 42200,
+   "triangles": 59926,
+   "morph_targets": 0,
+   "has_JOINTS_0": false,
+   "has_WEIGHTS_0": false,
+   "has_JOINTS_1": false,
+   "max_influences": 0,
+   "joint_index_max": -1,
+   "bbox": {
+    "min": [
+     -0.3847,
+     -0.192,
+     -1.1776
+    ],
+    "max": [
+     0.397,
+     0.1968,
+     0
+    ]
+   },
+   "height": 0.3888,
+   "up_extent": [
+    0.7817,
+    0.3888,
+    1.1776
+   ],
+   "verdict": "PASS",
+   "zone": "source",
+   "counted": false
+  },
+  {
+   "file": "千恋万花-朝武芳乃/私服/生成源（tripo3d-p2）/智能UV/朝武芳乃-私服-v4-uv.glb",
+   "findings": [
+    {
+     "level": "INFO",
+     "code": "STATIC_ONLY",
+     "msg": "无 skin：静态网格"
+    }
+   ],
+   "bytes": 1719528,
+   "meshes": 1,
+   "primitives": 1,
+   "materials": 1,
+   "images": 0,
+   "skins": 0,
+   "joints": 0,
+   "animations": [],
+   "extensionsUsed": [
+    "KHR_materials_volume",
+    "FB_ngon_encoding"
+   ],
+   "vertices": 33257,
+   "triangles": 54465,
+   "morph_targets": 0,
+   "has_JOINTS_0": false,
+   "has_WEIGHTS_0": false,
+   "has_JOINTS_1": false,
+   "max_influences": 0,
+   "joint_index_max": -1,
+   "bbox": {
+    "min": [
+     -0.1501,
+     0.0,
+     -0.3723
+    ],
+    "max": [
+     0.1501,
+     0.9995,
+     0.3723
+    ]
+   },
+   "height": 0.9995,
+   "up_extent": [
+    0.3003,
+    0.9995,
+    0.7446
+   ],
+   "verdict": "PASS",
+   "zone": "source",
+   "counted": false
+  },
+  {
+   "file": "千恋万花-朝武芳乃/私服/生成源（tripo3d-p2）/贴图生成（2Kpbr）/朝武芳乃-私服-v4_2K.glb",
+   "findings": [
+    {
+     "level": "INFO",
+     "code": "STATIC_ONLY",
+     "msg": "无 skin：静态网格"
+    }
+   ],
+   "bytes": 7317356,
+   "meshes": 1,
+   "primitives": 1,
+   "materials": 1,
+   "images": 3,
+   "skins": 0,
+   "joints": 0,
+   "animations": [],
+   "extensionsUsed": [
+    "KHR_materials_specular",
+    "KHR_materials_volume",
+    "FB_ngon_encoding"
+   ],
+   "vertices": 33263,
+   "triangles": 54465,
+   "morph_targets": 0,
+   "has_JOINTS_0": false,
+   "has_WEIGHTS_0": false,
+   "has_JOINTS_1": false,
+   "max_influences": 0,
+   "joint_index_max": -1,
+   "bbox": {
+    "min": [
+     -0.1501,
+     0.0,
+     -0.3723
+    ],
+    "max": [
+     0.1501,
+     0.9995,
+     0.3723
+    ]
+   },
+   "height": 0.9995,
+   "up_extent": [
+    0.3003,
+    0.9995,
+    0.7446
+   ],
+   "verdict": "PASS",
+   "zone": "source",
+   "counted": false
+  },
+  {
+   "file": "千恋万花-朝武芳乃/私服/生成源（tripo3d-p2）/贴图生成（2K）/朝武芳乃-私服-v4-2k.glb",
+   "findings": [
+    {
+     "level": "INFO",
+     "code": "STATIC_ONLY",
+     "msg": "无 skin：静态网格"
+    }
+   ],
+   "bytes": 2611336,
+   "meshes": 1,
+   "primitives": 1,
+   "materials": 1,
+   "images": 1,
+   "skins": 0,
+   "joints": 0,
+   "animations": [],
+   "extensionsUsed": [
+    "KHR_materials_volume",
+    "FB_ngon_encoding"
+   ],
+   "vertices": 33263,
+   "triangles": 54465,
+   "morph_targets": 0,
+   "has_JOINTS_0": false,
+   "has_WEIGHTS_0": false,
+   "has_JOINTS_1": false,
+   "max_influences": 0,
+   "joint_index_max": -1,
+   "bbox": {
+    "min": [
+     -0.1501,
+     0.0,
+     -0.3723
+    ],
+    "max": [
+     0.1501,
+     0.9995,
+     0.3723
+    ]
+   },
+   "height": 0.9995,
+   "up_extent": [
+    0.3003,
+    0.9995,
+    0.7446
+   ],
+   "verdict": "PASS",
+   "zone": "source",
+   "counted": false
+  },
+  {
+   "file": "千恋万花-朝武芳乃/私服/生成源（tripo3d-p2）/贴图生成（4Kpbr）/朝武芳乃-居家服-v4_4K.glb",
+   "findings": [
+    {
+     "level": "INFO",
+     "code": "STATIC_ONLY",
+     "msg": "无 skin：静态网格"
+    }
+   ],
+   "bytes": 20736704,
+   "meshes": 1,
+   "primitives": 1,
+   "materials": 1,
+   "images": 3,
+   "skins": 0,
+   "joints": 0,
+   "animations": [],
+   "extensionsUsed": [
+    "KHR_materials_specular",
+    "KHR_materials_volume",
+    "FB_ngon_encoding"
+   ],
+   "vertices": 33263,
+   "triangles": 54465,
+   "morph_targets": 0,
+   "has_JOINTS_0": false,
+   "has_WEIGHTS_0": false,
+   "has_JOINTS_1": false,
+   "max_influences": 0,
+   "joint_index_max": -1,
+   "bbox": {
+    "min": [
+     -0.1501,
+     0.0,
+     -0.3723
+    ],
+    "max": [
+     0.1501,
+     0.9995,
+     0.3723
+    ]
+   },
+   "height": 0.9995,
+   "up_extent": [
+    0.3003,
+    0.9995,
+    0.7446
+   ],
+   "verdict": "PASS",
+   "zone": "source",
+   "counted": false
+  },
+  {
+   "file": "千恋万花-朝武芳乃/私服/生成源（tripo3d-p2）/贴图生成（4K）/朝武芳乃-私服-v4-4k.glb",
+   "findings": [
+    {
+     "level": "INFO",
+     "code": "STATIC_ONLY",
+     "msg": "无 skin：静态网格"
+    }
+   ],
+   "bytes": 4282436,
+   "meshes": 1,
+   "primitives": 1,
+   "materials": 1,
+   "images": 1,
+   "skins": 0,
+   "joints": 0,
+   "animations": [],
+   "extensionsUsed": [
+    "KHR_materials_volume",
+    "FB_ngon_encoding"
+   ],
+   "vertices": 33263,
+   "triangles": 54465,
+   "morph_targets": 0,
+   "has_JOINTS_0": false,
+   "has_WEIGHTS_0": false,
+   "has_JOINTS_1": false,
+   "max_influences": 0,
+   "joint_index_max": -1,
+   "bbox": {
+    "min": [
+     -0.1501,
+     0.0,
+     -0.3723
+    ],
+    "max": [
+     0.1501,
+     0.9995,
+     0.3723
+    ]
+   },
+   "height": 0.9995,
+   "up_extent": [
+    0.3003,
+    0.9995,
+    0.7446
+   ],
+   "verdict": "PASS",
+   "zone": "source",
+   "counted": false
+  },
+  {
+   "file": "千恋万花-朝武芳乃/绑定成品/fangnai_animated.glb",
+   "findings": [
+    {
+     "level": "WARN",
+     "code": "EMPTY_CHAIN",
+     "msg": "neck 整族 0 权重：这条链在引擎里不会动"
+    },
+    {
+     "level": "WARN",
+     "code": "EMPTY_CHAIN",
+     "msg": "hand 整族 0 权重：这条链在引擎里不会动"
+    }
+   ],
+   "bytes": 3983396,
+   "meshes": 1,
+   "primitives": 1,
+   "materials": 1,
+   "images": 1,
+   "skins": 1,
+   "joints": 161,
+   "animations": [
+    "idle",
+    "walk_cycle"
+   ],
+   "extensionsUsed": [],
+   "vertices": 28399,
+   "triangles": 32942,
+   "morph_targets": 0,
+   "has_JOINTS_0": true,
+   "has_WEIGHTS_0": true,
+   "has_JOINTS_1": false,
+   "max_influences": 4,
+   "joint_index_max": 160,
+   "weight_sum_range": [
+    1.0,
+    1.0
+   ],
+   "weight_sum_bad_rows": 0,
+   "unweighted_vertices": 0,
+   "bbox": {
+    "min": [
+     -0.3329,
+     0.0,
+     -0.1526
+    ],
+    "max": [
+     0.3328,
+     0.9997,
+     0.1526
+    ]
+   },
+   "height": 0.9997,
+   "up_extent": [
+    0.6657,
+    0.9997,
+    0.3051
+   ],
+   "anim_keys": [
+    {
+     "name": "idle",
+     "channels": 480,
+     "max_keys": 121
+    },
+    {
+     "name": "walk_cycle",
+     "channels": 480,
+     "max_keys": 61
+    }
+   ],
+   "anatomy": {
+    "verdict": "SUSPECT",
+    "flags": [
+     "EMPTY_CHAIN:neck（整族 0 权重）",
+     "EMPTY_CHAIN:hand（整族 0 权重）"
+    ],
+    "bones_weighted": 76,
+    "families": [
+     {
+      "family": "hip",
+      "own_pct": 8.1,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "spine",
+      "own_pct": 25.54,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "head",
+      "own_pct": 0.46,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "clavicle",
+      "own_pct": 5.88,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "upperarm",
+      "own_pct": 6.02,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "forearm",
+      "own_pct": 8.72,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "thigh",
+      "own_pct": 8.09,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "calf",
+      "own_pct": 8.18,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "foot",
+      "own_pct": 11.03,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "toe",
+      "own_pct": 0.01,
+      "helper_pct": 0.0
+     }
+    ],
+    "top_bones": [
+     {
+      "bone": "DEF-breast.L",
+      "pct": 7.1
+     },
+     {
+      "bone": "DEF-spine.006",
+      "pct": 6.27
+     },
+     {
+      "bone": "DEF-foot.L",
+      "pct": 5.76
+     },
+     {
+      "bone": "DEF-thigh.R",
+      "pct": 5.57
+     },
+     {
+      "bone": "DEF-spine.003",
+      "pct": 5.4
+     }
+    ]
+   },
+   "verdict": "WARN",
+   "zone": "delivery",
+   "counted": true
+  },
+  {
+   "file": "千恋万花-朝武芳乃/绑定成品/fangnai_rigged_tex.glb",
+   "findings": [
+    {
+     "level": "INFO",
+     "code": "NO_ANIM",
+     "msg": "有骨架但无动画（静态绑定交付，正常）"
+    },
+    {
+     "level": "WARN",
+     "code": "EMPTY_CHAIN",
+     "msg": "neck 整族 0 权重：这条链在引擎里不会动"
+    },
+    {
+     "level": "WARN",
+     "code": "EMPTY_CHAIN",
+     "msg": "hand 整族 0 权重：这条链在引擎里不会动"
+    }
+   ],
+   "bytes": 3267524,
+   "meshes": 1,
+   "primitives": 1,
+   "materials": 1,
+   "images": 1,
+   "skins": 1,
+   "joints": 161,
+   "animations": [],
+   "extensionsUsed": [],
+   "vertices": 28399,
+   "triangles": 32942,
+   "morph_targets": 0,
+   "has_JOINTS_0": true,
+   "has_WEIGHTS_0": true,
+   "has_JOINTS_1": false,
+   "max_influences": 4,
+   "joint_index_max": 160,
+   "weight_sum_range": [
+    1.0,
+    1.0
+   ],
+   "weight_sum_bad_rows": 0,
+   "unweighted_vertices": 0,
+   "bbox": {
+    "min": [
+     -0.3329,
+     0.0,
+     -0.1526
+    ],
+    "max": [
+     0.3328,
+     0.9997,
+     0.1526
+    ]
+   },
+   "height": 0.9997,
+   "up_extent": [
+    0.6657,
+    0.9997,
+    0.3051
+   ],
+   "anatomy": {
+    "verdict": "SUSPECT",
+    "flags": [
+     "EMPTY_CHAIN:neck（整族 0 权重）",
+     "EMPTY_CHAIN:hand（整族 0 权重）"
+    ],
+    "bones_weighted": 76,
+    "families": [
+     {
+      "family": "hip",
+      "own_pct": 8.1,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "spine",
+      "own_pct": 25.54,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "head",
+      "own_pct": 0.46,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "clavicle",
+      "own_pct": 5.88,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "upperarm",
+      "own_pct": 6.02,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "forearm",
+      "own_pct": 8.72,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "thigh",
+      "own_pct": 8.09,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "calf",
+      "own_pct": 8.18,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "foot",
+      "own_pct": 11.03,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "toe",
+      "own_pct": 0.01,
+      "helper_pct": 0.0
+     }
+    ],
+    "top_bones": [
+     {
+      "bone": "DEF-breast.L",
+      "pct": 7.1
+     },
+     {
+      "bone": "DEF-spine.006",
+      "pct": 6.27
+     },
+     {
+      "bone": "DEF-foot.L",
+      "pct": 5.76
+     },
+     {
+      "bone": "DEF-thigh.R",
+      "pct": 5.57
+     },
+     {
+      "bone": "DEF-spine.003",
+      "pct": 5.4
+     }
+    ]
+   },
+   "verdict": "WARN",
+   "zone": "delivery",
+   "counted": true
+  },
+  {
+   "file": "千恋万花-朝武芳乃/绑定成品/fangnai_sym_animated.glb",
+   "findings": [],
+   "bytes": 4579880,
+   "meshes": 1,
+   "primitives": 1,
+   "materials": 1,
+   "images": 1,
+   "skins": 1,
+   "joints": 73,
+   "animations": [
+    "afraid_retarget",
+    "agree_retarget",
+    "angry_01_retarget",
+    "idle",
+    "walk_cycle"
+   ],
+   "extensionsUsed": [],
+   "vertices": 50040,
+   "triangles": 48512,
+   "morph_targets": 0,
+   "has_JOINTS_0": true,
+   "has_WEIGHTS_0": true,
+   "has_JOINTS_1": false,
+   "max_influences": 4,
+   "joint_index_max": 72,
+   "weight_sum_range": [
+    1.0,
+    1.0
+   ],
+   "weight_sum_bad_rows": 0,
+   "unweighted_vertices": 0,
+   "bbox": {
+    "min": [
+     -0.2319,
+     -0.0034,
+     -0.1575
+    ],
+    "max": [
+     0.1908,
+     0.9979,
+     0.1617
+    ]
+   },
+   "height": 1.0012,
+   "up_extent": [
+    0.4227,
+    1.0012,
+    0.3192
+   ],
+   "anim_keys": [
+    {
+     "name": "afraid_retarget",
+     "channels": 219,
+     "max_keys": 63
+    },
+    {
+     "name": "agree_retarget",
+     "channels": 219,
+     "max_keys": 97
+    },
+    {
+     "name": "angry_01_retarget",
+     "channels": 219,
+     "max_keys": 85
+    },
+    {
+     "name": "idle",
+     "channels": 219,
+     "max_keys": 121
+    },
+    {
+     "name": "walk_cycle",
+     "channels": 219,
+     "max_keys": 61
+    }
+   ],
+   "anatomy": {
+    "verdict": "OK",
+    "flags": [],
+    "bones_weighted": 45,
+    "families": [
+     {
+      "family": "hip",
+      "own_pct": 6.41,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "spine",
+      "own_pct": 4.57,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "neck",
+      "own_pct": 9.94,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "head",
+      "own_pct": 21.73,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "clavicle",
+      "own_pct": 1.95,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "upperarm",
+      "own_pct": 4.2,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "forearm",
+      "own_pct": 13.51,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "hand",
+      "own_pct": 0.25,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "thigh",
+      "own_pct": 10.51,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "calf",
+      "own_pct": 1.49,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "foot",
+      "own_pct": 15.36,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "toe",
+      "own_pct": 0.45,
+      "helper_pct": 0.0
+     }
+    ],
+    "top_bones": [
+     {
+      "bone": "DEF-spine.006",
+      "pct": 21.73
+     },
+     {
+      "bone": "DEF-spine.005",
+      "pct": 9.94
+     },
+     {
+      "bone": "DEF-thigh.L",
+      "pct": 7.93
+     },
+     {
+      "bone": "DEF-foot.L",
+      "pct": 7.84
+     },
+     {
+      "bone": "DEF-foot.R",
+      "pct": 7.52
+     }
+    ]
+   },
+   "verdict": "PASS",
+   "zone": "delivery",
+   "counted": true
+  },
+  {
+   "file": "千恋万花-朝武芳乃/绑定成品/fangnai_tripo_animated.glb",
+   "findings": [],
+   "bytes": 4640656,
+   "meshes": 1,
+   "primitives": 1,
+   "materials": 1,
+   "images": 1,
+   "skins": 1,
+   "joints": 73,
+   "animations": [
+    "afraid_retarget",
+    "idle",
+    "walk_cycle"
+   ],
+   "extensionsUsed": [],
+   "vertices": 52637,
+   "triangles": 49829,
+   "morph_targets": 0,
+   "has_JOINTS_0": true,
+   "has_WEIGHTS_0": true,
+   "has_JOINTS_1": false,
+   "max_influences": 4,
+   "joint_index_max": 72,
+   "weight_sum_range": [
+    1.0,
+    1.0
+   ],
+   "weight_sum_bad_rows": 0,
+   "unweighted_vertices": 0,
+   "bbox": {
+    "min": [
+     -0.2319,
+     -0.0034,
+     -0.1575
+    ],
+    "max": [
+     0.1908,
+     0.9979,
+     0.1617
+    ]
+   },
+   "height": 1.0012,
+   "up_extent": [
+    0.4227,
+    1.0012,
+    0.3192
+   ],
+   "anim_keys": [
+    {
+     "name": "afraid_retarget",
+     "channels": 219,
+     "max_keys": 63
+    },
+    {
+     "name": "idle",
+     "channels": 219,
+     "max_keys": 121
+    },
+    {
+     "name": "walk_cycle",
+     "channels": 219,
+     "max_keys": 61
+    }
+   ],
+   "anatomy": {
+    "verdict": "OK",
+    "flags": [],
+    "bones_weighted": 40,
+    "families": [
+     {
+      "family": "hip",
+      "own_pct": 0.47,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "spine",
+      "own_pct": 2.45,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "neck",
+      "own_pct": 11.0,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "head",
+      "own_pct": 19.78,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "clavicle",
+      "own_pct": 1.82,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "upperarm",
+      "own_pct": 1.76,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "forearm",
+      "own_pct": 32.54,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "hand",
+      "own_pct": 0.02,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "thigh",
+      "own_pct": 2.55,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "calf",
+      "own_pct": 1.62,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "foot",
+      "own_pct": 13.25,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "toe",
+      "own_pct": 4.14,
+      "helper_pct": 0.0
+     }
+    ],
+    "top_bones": [
+     {
+      "bone": "DEF-spine.006",
+      "pct": 19.78
+     },
+     {
+      "bone": "DEF-forearm.L",
+      "pct": 17.55
+     },
+     {
+      "bone": "DEF-spine.005",
+      "pct": 11.0
+     },
+     {
+      "bone": "DEF-forearm.R",
+      "pct": 10.18
+     },
+     {
+      "bone": "DEF-foot.L",
+      "pct": 8.69
+     }
+    ]
+   },
+   "verdict": "PASS",
+   "zone": "delivery",
+   "counted": true
+  },
+  {
+   "file": "千恋万花-朝武芳乃/绑定成品/朝武芳乃-居家服-v4-4k_rigged.glb",
+   "findings": [
+    {
+     "level": "WARN",
+     "code": "MULTI_SKIN_ANATOMY",
+     "msg": "2 个 skin：权重解剖只按第一个 skin 的 joint 调色板记名，其余 skin 的权重会被漏记或错记到同名索引"
+    },
+    {
+     "level": "INFO",
+     "code": "NO_ANIM",
+     "msg": "有骨架但无动画（静态绑定交付，正常）"
+    }
+   ],
+   "bytes": 15911340,
+   "meshes": 1,
+   "primitives": 1,
+   "materials": 1,
+   "images": 3,
+   "skins": 2,
+   "joints": 140,
+   "animations": [],
+   "extensionsUsed": [],
+   "vertices": 31287,
+   "triangles": 50907,
+   "morph_targets": 0,
+   "has_JOINTS_0": true,
+   "has_WEIGHTS_0": true,
+   "has_JOINTS_1": false,
+   "max_influences": 4,
+   "joint_index_max": 72,
+   "weight_sum_range": [
+    1.0,
+    1.0
+   ],
+   "weight_sum_bad_rows": 0,
+   "unweighted_vertices": 0,
+   "bbox": {
+    "min": [
+     -0.3948,
+     -0.0,
+     -0.1643
+    ],
+    "max": [
+     0.3948,
+     0.9995,
+     0.1643
+    ]
+   },
+   "height": 0.9995,
+   "up_extent": [
+    0.7896,
+    0.9995,
+    0.3286
+   ],
+   "anatomy": {
+    "verdict": "OK",
+    "flags": [],
+    "bones_weighted": 51,
+    "families": [
+     {
+      "family": "hip",
+      "own_pct": 0.68,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "spine",
+      "own_pct": 5.13,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "neck",
+      "own_pct": 7.88,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "head",
+      "own_pct": 25.21,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "clavicle",
+      "own_pct": 1.11,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "upperarm",
+      "own_pct": 3.92,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "forearm",
+      "own_pct": 4.69,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "hand",
+      "own_pct": 10.07,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "thigh",
+      "own_pct": 18.04,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "calf",
+      "own_pct": 4.49,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "foot",
+      "own_pct": 4.44,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "toe",
+      "own_pct": 3.97,
+      "helper_pct": 0.0
+     }
+    ],
+    "top_bones": [
+     {
+      "bone": "DEF-spine.006",
+      "pct": 25.21
+     },
+     {
+      "bone": "DEF-spine.005",
+      "pct": 7.88
+     },
+     {
+      "bone": "DEF-thigh.L",
+      "pct": 7.37
+     },
+     {
+      "bone": "DEF-thigh.R",
+      "pct": 7.18
+     },
+     {
+      "bone": "DEF-hand.R",
+      "pct": 5.12
+     }
+    ]
+   },
+   "verdict": "WARN",
+   "zone": "delivery",
+   "counted": true
+  },
+  {
+   "file": "千恋万花-朝武芳乃/绑定成品/朝武芳乃-私服-v4-4k_rigged.glb",
+   "findings": [
+    {
+     "level": "INFO",
+     "code": "NO_ANIM",
+     "msg": "有骨架但无动画（静态绑定交付，正常）"
+    }
+   ],
+   "bytes": 17436796,
+   "meshes": 1,
+   "primitives": 1,
+   "materials": 1,
+   "images": 3,
+   "skins": 1,
+   "joints": 73,
+   "animations": [],
+   "extensionsUsed": [
+    "KHR_materials_specular"
+   ],
+   "vertices": 32504,
+   "triangles": 53948,
+   "morph_targets": 0,
+   "has_JOINTS_0": true,
+   "has_WEIGHTS_0": true,
+   "has_JOINTS_1": false,
+   "max_influences": 4,
+   "joint_index_max": 72,
+   "weight_sum_range": [
+    1.0,
+    1.0
+   ],
+   "weight_sum_bad_rows": 0,
+   "unweighted_vertices": 0,
+   "bbox": {
+    "min": [
+     -0.3723,
+     -0.0,
+     -0.1501
+    ],
+    "max": [
+     0.3723,
+     0.9995,
+     0.1501
+    ]
+   },
+   "height": 0.9995,
+   "up_extent": [
+    0.7446,
+    0.9995,
+    0.3003
+   ],
+   "anatomy": {
+    "verdict": "OK",
+    "flags": [],
+    "bones_weighted": 49,
+    "families": [
+     {
+      "family": "hip",
+      "own_pct": 1.31,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "spine",
+      "own_pct": 5.19,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "neck",
+      "own_pct": 5.77,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "head",
+      "own_pct": 24.18,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "clavicle",
+      "own_pct": 3.11,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "upperarm",
+      "own_pct": 6.96,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "forearm",
+      "own_pct": 5.77,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "hand",
+      "own_pct": 0.1,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "thigh",
+      "own_pct": 9.5,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "calf",
+      "own_pct": 5.67,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "foot",
+      "own_pct": 10.78,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "toe",
+      "own_pct": 2.45,
+      "helper_pct": 0.0
+     }
+    ],
+    "top_bones": [
+     {
+      "bone": "DEF-spine.006",
+      "pct": 24.18
+     },
+     {
+      "bone": "DEF-spine.005",
+      "pct": 5.77
+     },
+     {
+      "bone": "DEF-foot.L",
+      "pct": 5.48
+     },
+     {
+      "bone": "DEF-foot.R",
+      "pct": 5.3
+     },
+     {
+      "bone": "DEF-breast.L",
+      "pct": 5.15
+     }
+    ]
+   },
+   "verdict": "PASS",
+   "zone": "delivery",
+   "counted": true
+  },
+  {
+   "file": "千恋万花-蕾娜/生成源（混元3d-3.0）/蕾娜-混元v1.glb",
+   "findings": [
+    {
+     "level": "INFO",
+     "code": "STATIC_ONLY",
+     "msg": "无 skin：静态网格"
+    }
+   ],
+   "bytes": 31460892,
+   "meshes": 1,
+   "primitives": 1,
+   "materials": 1,
+   "images": 3,
+   "skins": 0,
+   "joints": 0,
+   "animations": [],
+   "extensionsUsed": [
+    "KHR_materials_specular"
+   ],
+   "vertices": 43397,
+   "triangles": 59854,
+   "morph_targets": 0,
+   "has_JOINTS_0": false,
+   "has_WEIGHTS_0": false,
+   "has_JOINTS_1": false,
+   "max_influences": 0,
+   "joint_index_max": -1,
+   "bbox": {
+    "min": [
+     -0.4183,
+     -0.2114,
+     -1.1703
+    ],
+    "max": [
+     0.4209,
+     0.1155,
+     0
+    ]
+   },
+   "height": 0.3269,
+   "up_extent": [
+    0.8392,
+    0.3269,
+    1.1703
+   ],
+   "verdict": "PASS",
+   "zone": "source",
+   "counted": false
+  },
+  {
+   "file": "千恋万花-鞍马小春/生成源（tripo3d-p2）/智能网格/鞍马小春-带贴图.glb",
+   "findings": [
+    {
+     "level": "WARN",
+     "code": "EMPTY_CHAIN",
+     "msg": "hip 整族 0 权重：这条链在引擎里不会动"
+    },
+    {
+     "level": "FAIL",
+     "code": "TWIST_FED",
+     "msg": "neck 主骨自身仅 0.0%，同族 twist 子骨吃 2.0%——主骨转动不直接驱动形变，铰链处没有权重过渡（整条肢体刚性平移）"
+    },
+    {
+     "level": "FAIL",
+     "code": "TWIST_FED",
+     "msg": "upperarm 主骨自身仅 0.0%，同族 twist 子骨吃 17.55%——主骨转动不直接驱动形变，铰链处没有权重过渡（整条肢体刚性平移）"
+    },
+    {
+     "level": "FAIL",
+     "code": "TWIST_FED",
+     "msg": "forearm 主骨自身仅 0.0%，同族 twist 子骨吃 1.68%——主骨转动不直接驱动形变，铰链处没有权重过渡（整条肢体刚性平移）"
+    },
+    {
+     "level": "FAIL",
+     "code": "TWIST_FED",
+     "msg": "thigh 主骨自身仅 0.0%，同族 twist 子骨吃 14.15%——主骨转动不直接驱动形变，铰链处没有权重过渡（整条肢体刚性平移）"
+    },
+    {
+     "level": "FAIL",
+     "code": "TWIST_FED",
+     "msg": "calf 主骨自身仅 0.0%，同族 twist 子骨吃 7.63%——主骨转动不直接驱动形变，铰链处没有权重过渡（整条肢体刚性平移）"
+    }
+   ],
+   "bytes": 14071044,
+   "meshes": 118,
+   "primitives": 118,
+   "materials": 118,
+   "images": 118,
+   "skins": 1,
+   "joints": 41,
+   "animations": [
+    "afraid",
+    "angry_01"
+   ],
+   "extensionsUsed": [],
+   "vertices": 57762,
+   "triangles": 50801,
+   "morph_targets": 0,
+   "has_JOINTS_0": true,
+   "has_WEIGHTS_0": true,
+   "has_JOINTS_1": false,
+   "max_influences": 4,
+   "joint_index_max": 40,
+   "weight_sum_range": [
+    1.0,
+    1.0
+   ],
+   "weight_sum_bad_rows": 0,
+   "unweighted_vertices": 0,
+   "bbox": {
+    "min": [
+     -0.1208,
+     -0.0,
+     -0.3972
+    ],
+    "max": [
+     0.1208,
+     0.9995,
+     0.3972
+    ]
+   },
+   "height": 0.9995,
+   "up_extent": [
+    0.2417,
+    0.9995,
+    0.7944
+   ],
+   "anim_keys": [
+    {
+     "name": "afraid",
+     "channels": 123,
+     "max_keys": 63
+    },
+    {
+     "name": "angry_01",
+     "channels": 123,
+     "max_keys": 85
+    }
+   ],
+   "anatomy": {
+    "verdict": "SUSPECT",
+    "flags": [
+     "EMPTY_CHAIN:hip（整族 0 权重）",
+     "TWIST_FED:neck（主骨 0.0% / twist 子骨 2.0%）",
+     "TWIST_FED:upperarm（主骨 0.0% / twist 子骨 17.55%）",
+     "TWIST_FED:forearm（主骨 0.0% / twist 子骨 1.68%）",
+     "TWIST_FED:thigh（主骨 0.0% / twist 子骨 14.15%）",
+     "TWIST_FED:calf（主骨 0.0% / twist 子骨 7.63%）"
+    ],
+    "bones_weighted": 30,
+    "families": [
+     {
+      "family": "spine",
+      "own_pct": 16.89,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "neck",
+      "own_pct": 0.0,
+      "helper_pct": 2.0
+     },
+     {
+      "family": "head",
+      "own_pct": 19.18,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "clavicle",
+      "own_pct": 3.1,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "upperarm",
+      "own_pct": 0.0,
+      "helper_pct": 17.55
+     },
+     {
+      "family": "forearm",
+      "own_pct": 0.0,
+      "helper_pct": 1.68
+     },
+     {
+      "family": "hand",
+      "own_pct": 7.66,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "thigh",
+      "own_pct": 0.0,
+      "helper_pct": 14.15
+     },
+     {
+      "family": "calf",
+      "own_pct": 0.0,
+      "helper_pct": 7.63
+     },
+     {
+      "family": "foot",
+      "own_pct": 0.76,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "toe",
+      "own_pct": 9.38,
+      "helper_pct": 0.0
+     }
+    ],
+    "top_bones": [
+     {
+      "bone": "Head",
+      "pct": 19.18
+     },
+     {
+      "bone": "Spine01",
+      "pct": 10.43
+     },
+     {
+      "bone": "L_UpperarmTwist01",
+      "pct": 6.74
+     },
+     {
+      "bone": "L_ThighTwist01",
+      "pct": 6.36
+     },
+     {
+      "bone": "R_ThighTwist01",
+      "pct": 6.17
+     }
+    ]
+   },
+   "verdict": "FAIL",
+   "zone": "source",
+   "counted": false
+  },
+  {
+   "file": "千恋万花-鞍马小春/绑定成品/koharu_animated.glb",
+   "findings": [],
+   "bytes": 38183372,
+   "meshes": 1,
+   "primitives": 1,
+   "materials": 1,
+   "images": 3,
+   "skins": 1,
+   "joints": 73,
+   "animations": [
+    "idle",
+    "walk_cycle"
+   ],
+   "extensionsUsed": [
+    "KHR_materials_specular"
+   ],
+   "vertices": 179690,
+   "triangles": 59906,
+   "morph_targets": 0,
+   "has_JOINTS_0": true,
+   "has_WEIGHTS_0": true,
+   "has_JOINTS_1": false,
+   "max_influences": 4,
+   "joint_index_max": 72,
+   "weight_sum_range": [
+    1.0,
+    1.0
+   ],
+   "weight_sum_bad_rows": 0,
+   "unweighted_vertices": 0,
+   "bbox": {
+    "min": [
+     -0.3465,
+     -0.0,
+     -0.1584
+    ],
+    "max": [
+     0.3376,
+     1.1703,
+     0.1322
+    ]
+   },
+   "height": 1.1703,
+   "up_extent": [
+    0.6841,
+    1.1703,
+    0.2906
+   ],
+   "anim_keys": [
+    {
+     "name": "idle",
+     "channels": 219,
+     "max_keys": 121
+    },
+    {
+     "name": "walk_cycle",
+     "channels": 219,
+     "max_keys": 61
+    }
+   ],
+   "anatomy": {
+    "verdict": "OK",
+    "flags": [],
+    "bones_weighted": 58,
+    "families": [
+     {
+      "family": "hip",
+      "own_pct": 15.96,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "spine",
+      "own_pct": 26.69,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "neck",
+      "own_pct": 1.21,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "head",
+      "own_pct": 16.78,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "clavicle",
+      "own_pct": 4.83,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "upperarm",
+      "own_pct": 5.22,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "forearm",
+      "own_pct": 3.35,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "hand",
+      "own_pct": 0.03,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "thigh",
+      "own_pct": 5.17,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "calf",
+      "own_pct": 4.29,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "foot",
+      "own_pct": 3.0,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "toe",
+      "own_pct": 0.92,
+      "helper_pct": 0.0
+     }
+    ],
+    "top_bones": [
+     {
+      "bone": "DEF-spine.006",
+      "pct": 16.78
+     },
+     {
+      "bone": "DEF-spine.001",
+      "pct": 15.38
+     },
+     {
+      "bone": "DEF-pelvis.L",
+      "pct": 9.36
+     },
+     {
+      "bone": "DEF-pelvis.R",
+      "pct": 6.6
+     },
+     {
+      "bone": "DEF-breast.R",
+      "pct": 5.77
+     }
+    ]
+   },
+   "verdict": "PASS",
+   "zone": "delivery",
+   "counted": true
+  },
+  {
+   "file": "千恋万花-鞍马小春/绑定成品/koharu_rigged_v2.glb",
+   "findings": [
+    {
+     "level": "INFO",
+     "code": "NO_ANIM",
+     "msg": "有骨架但无动画（静态绑定交付，正常）"
+    }
+   ],
+   "bytes": 38013592,
+   "meshes": 1,
+   "primitives": 1,
+   "materials": 1,
+   "images": 3,
+   "skins": 1,
+   "joints": 73,
+   "animations": [],
+   "extensionsUsed": [
+    "KHR_materials_specular"
+   ],
+   "vertices": 179690,
+   "triangles": 59906,
+   "morph_targets": 0,
+   "has_JOINTS_0": true,
+   "has_WEIGHTS_0": true,
+   "has_JOINTS_1": false,
+   "max_influences": 4,
+   "joint_index_max": 72,
+   "weight_sum_range": [
+    1.0,
+    1.0
+   ],
+   "weight_sum_bad_rows": 0,
+   "unweighted_vertices": 0,
+   "bbox": {
+    "min": [
+     -0.3465,
+     -0.0,
+     -0.1584
+    ],
+    "max": [
+     0.3376,
+     1.1703,
+     0.1322
+    ]
+   },
+   "height": 1.1703,
+   "up_extent": [
+    0.6841,
+    1.1703,
+    0.2906
+   ],
+   "anatomy": {
+    "verdict": "OK",
+    "flags": [],
+    "bones_weighted": 58,
+    "families": [
+     {
+      "family": "hip",
+      "own_pct": 15.96,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "spine",
+      "own_pct": 26.69,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "neck",
+      "own_pct": 1.21,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "head",
+      "own_pct": 16.78,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "clavicle",
+      "own_pct": 4.83,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "upperarm",
+      "own_pct": 5.22,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "forearm",
+      "own_pct": 3.35,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "hand",
+      "own_pct": 0.03,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "thigh",
+      "own_pct": 5.17,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "calf",
+      "own_pct": 4.29,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "foot",
+      "own_pct": 3.0,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "toe",
+      "own_pct": 0.92,
+      "helper_pct": 0.0
+     }
+    ],
+    "top_bones": [
+     {
+      "bone": "DEF-spine.006",
+      "pct": 16.78
+     },
+     {
+      "bone": "DEF-spine.001",
+      "pct": 15.38
+     },
+     {
+      "bone": "DEF-pelvis.L",
+      "pct": 9.36
+     },
+     {
+      "bone": "DEF-pelvis.R",
+      "pct": 6.6
+     },
+     {
+      "bone": "DEF-breast.R",
+      "pct": 5.77
+     }
+    ]
+   },
+   "verdict": "PASS",
+   "zone": "delivery",
+   "counted": true
+  },
+  {
+   "file": "千恋万花-鞍马小春/绑定成品/koharu_sym_animated.glb",
+   "findings": [
+    {
+     "level": "FAIL",
+     "code": "EMPTY_CHAIN",
+     "msg": "forearm 整族 0 权重：这条链在引擎里不会动"
+    },
+    {
+     "level": "WARN",
+     "code": "EMPTY_CHAIN",
+     "msg": "hand 整族 0 权重：这条链在引擎里不会动"
+    }
+   ],
+   "bytes": 10425556,
+   "meshes": 1,
+   "primitives": 1,
+   "materials": 1,
+   "images": 0,
+   "skins": 1,
+   "joints": 73,
+   "animations": [
+    "afraid_retarget",
+    "agree_retarget",
+    "angry_01_retarget",
+    "idle",
+    "walk_cycle"
+   ],
+   "extensionsUsed": [
+    "KHR_materials_specular"
+   ],
+   "vertices": 179874,
+   "triangles": 59968,
+   "morph_targets": 0,
+   "has_JOINTS_0": true,
+   "has_WEIGHTS_0": true,
+   "has_JOINTS_1": false,
+   "max_influences": 4,
+   "joint_index_max": 72,
+   "weight_sum_range": [
+    1.0,
+    1.0
+   ],
+   "weight_sum_bad_rows": 0,
+   "unweighted_vertices": 0,
+   "bbox": {
+    "min": [
+     -0.4637,
+     0.0,
+     -0.1202
+    ],
+    "max": [
+     0.4604,
+     1.1673,
+     0.1457
+    ]
+   },
+   "height": 1.1673,
+   "up_extent": [
+    0.9241,
+    1.1673,
+    0.2658
+   ],
+   "anim_keys": [
+    {
+     "name": "afraid_retarget",
+     "channels": 219,
+     "max_keys": 63
+    },
+    {
+     "name": "agree_retarget",
+     "channels": 219,
+     "max_keys": 97
+    },
+    {
+     "name": "angry_01_retarget",
+     "channels": 219,
+     "max_keys": 85
+    },
+    {
+     "name": "idle",
+     "channels": 219,
+     "max_keys": 121
+    },
+    {
+     "name": "walk_cycle",
+     "channels": 219,
+     "max_keys": 61
+    }
+   ],
+   "anatomy": {
+    "verdict": "SUSPECT",
+    "flags": [
+     "EMPTY_CHAIN:forearm（整族 0 权重）",
+     "EMPTY_CHAIN:hand（整族 0 权重）"
+    ],
+    "bones_weighted": 28,
+    "families": [
+     {
+      "family": "hip",
+      "own_pct": 8.11,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "spine",
+      "own_pct": 25.43,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "neck",
+      "own_pct": 9.47,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "head",
+      "own_pct": 13.07,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "clavicle",
+      "own_pct": 1.28,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "upperarm",
+      "own_pct": 1.41,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "thigh",
+      "own_pct": 19.33,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "calf",
+      "own_pct": 5.92,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "foot",
+      "own_pct": 3.46,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "toe",
+      "own_pct": 1.2,
+      "helper_pct": 0.0
+     }
+    ],
+    "top_bones": [
+     {
+      "bone": "DEF-spine.006",
+      "pct": 13.07
+     },
+     {
+      "bone": "DEF-spine",
+      "pct": 10.59
+     },
+     {
+      "bone": "DEF-thigh.L",
+      "pct": 10.08
+     },
+     {
+      "bone": "DEF-spine.005",
+      "pct": 9.47
+     },
+     {
+      "bone": "DEF-thigh.R",
+      "pct": 7.21
+     }
+    ]
+   },
+   "verdict": "FAIL",
+   "zone": "delivery",
+   "counted": true
+  },
+  {
+   "file": "千恋万花-鞍马小春/绑定成品/koharu_textured_pbr.glb",
+   "findings": [],
+   "bytes": 12103932,
+   "meshes": 1,
+   "primitives": 1,
+   "materials": 1,
+   "images": 3,
+   "skins": 1,
+   "joints": 73,
+   "animations": [
+    "idle",
+    "walk_cycle"
+   ],
+   "extensionsUsed": [],
+   "vertices": 179690,
+   "triangles": 59906,
+   "morph_targets": 0,
+   "has_JOINTS_0": true,
+   "has_WEIGHTS_0": true,
+   "has_JOINTS_1": false,
+   "max_influences": 4,
+   "joint_index_max": 72,
+   "weight_sum_range": [
+    1.0,
+    1.0
+   ],
+   "weight_sum_bad_rows": 0,
+   "unweighted_vertices": 0,
+   "bbox": {
+    "min": [
+     -0.3465,
+     -0.0,
+     -0.1584
+    ],
+    "max": [
+     0.3376,
+     1.1703,
+     0.1322
+    ]
+   },
+   "height": 1.1703,
+   "up_extent": [
+    0.6841,
+    1.1703,
+    0.2906
+   ],
+   "anim_keys": [
+    {
+     "name": "idle",
+     "channels": 219,
+     "max_keys": 121
+    },
+    {
+     "name": "walk_cycle",
+     "channels": 219,
+     "max_keys": 61
+    }
+   ],
+   "anatomy": {
+    "verdict": "OK",
+    "flags": [],
+    "bones_weighted": 58,
+    "families": [
+     {
+      "family": "hip",
+      "own_pct": 15.96,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "spine",
+      "own_pct": 26.69,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "neck",
+      "own_pct": 1.21,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "head",
+      "own_pct": 16.78,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "clavicle",
+      "own_pct": 4.83,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "upperarm",
+      "own_pct": 5.22,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "forearm",
+      "own_pct": 3.35,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "hand",
+      "own_pct": 0.03,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "thigh",
+      "own_pct": 5.17,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "calf",
+      "own_pct": 4.29,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "foot",
+      "own_pct": 3.0,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "toe",
+      "own_pct": 0.92,
+      "helper_pct": 0.0
+     }
+    ],
+    "top_bones": [
+     {
+      "bone": "DEF-spine.006",
+      "pct": 16.78
+     },
+     {
+      "bone": "DEF-spine.001",
+      "pct": 15.38
+     },
+     {
+      "bone": "DEF-pelvis.L",
+      "pct": 9.36
+     },
+     {
+      "bone": "DEF-pelvis.R",
+      "pct": 6.6
+     },
+     {
+      "bone": "DEF-breast.R",
+      "pct": 5.77
+     }
+    ]
+   },
+   "verdict": "PASS",
+   "zone": "delivery",
+   "counted": true
+  },
+  {
+   "file": "千恋万花-鞍马小春/绑定成品/koharu_tripo_animated.glb",
+   "findings": [
+    {
+     "level": "WARN",
+     "code": "EMPTY_CHAIN",
+     "msg": "toe 整族 0 权重：这条链在引擎里不会动"
+    }
+   ],
+   "bytes": 40005892,
+   "meshes": 1,
+   "primitives": 1,
+   "materials": 1,
+   "images": 3,
+   "skins": 1,
+   "joints": 73,
+   "animations": [
+    "afraid_retarget",
+    "idle",
+    "walk_cycle"
+   ],
+   "extensionsUsed": [
+    "KHR_materials_specular"
+   ],
+   "vertices": 179872,
+   "triangles": 59968,
+   "morph_targets": 0,
+   "has_JOINTS_0": true,
+   "has_WEIGHTS_0": true,
+   "has_JOINTS_1": false,
+   "max_influences": 4,
+   "joint_index_max": 72,
+   "weight_sum_range": [
+    1.0,
+    1.0
+   ],
+   "weight_sum_bad_rows": 0,
+   "unweighted_vertices": 0,
+   "bbox": {
+    "min": [
+     -0.1457,
+     0.0,
+     -0.4604
+    ],
+    "max": [
+     0.1202,
+     1.1673,
+     0.4637
+    ]
+   },
+   "height": 1.1673,
+   "up_extent": [
+    0.2658,
+    1.1673,
+    0.9241
+   ],
+   "anim_keys": [
+    {
+     "name": "afraid_retarget",
+     "channels": 219,
+     "max_keys": 63
+    },
+    {
+     "name": "idle",
+     "channels": 219,
+     "max_keys": 121
+    },
+    {
+     "name": "walk_cycle",
+     "channels": 219,
+     "max_keys": 61
+    }
+   ],
+   "anatomy": {
+    "verdict": "SUSPECT",
+    "flags": [
+     "EMPTY_CHAIN:toe（整族 0 权重）"
+    ],
+    "bones_weighted": 32,
+    "families": [
+     {
+      "family": "hip",
+      "own_pct": 0.14,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "spine",
+      "own_pct": 21.49,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "neck",
+      "own_pct": 3.38,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "head",
+      "own_pct": 9.92,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "clavicle",
+      "own_pct": 0.55,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "upperarm",
+      "own_pct": 19.51,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "forearm",
+      "own_pct": 3.19,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "hand",
+      "own_pct": 0.44,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "thigh",
+      "own_pct": 21.28,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "calf",
+      "own_pct": 6.11,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "foot",
+      "own_pct": 2.0,
+      "helper_pct": 0.0
+     }
+    ],
+    "top_bones": [
+     {
+      "bone": "DEF-spine.004",
+      "pct": 15.75
+     },
+     {
+      "bone": "DEF-upper_arm.L",
+      "pct": 15.27
+     },
+     {
+      "bone": "DEF-breast.L",
+      "pct": 11.14
+     },
+     {
+      "bone": "DEF-spine.006",
+      "pct": 9.92
+     },
+     {
+      "bone": "DEF-thigh.R.001",
+      "pct": 8.82
+     }
+    ]
+   },
+   "verdict": "WARN",
+   "zone": "delivery",
+   "counted": true
+  },
+  {
+   "file": "千恋万花-马庭芦花/生成源（混元3d-3.1）/原始/马庭芦花-和服-混元v1.glb",
+   "findings": [
+    {
+     "level": "INFO",
+     "code": "STATIC_ONLY",
+     "msg": "无 skin：静态网格"
+    }
+   ],
+   "bytes": 30799452,
+   "meshes": 1,
+   "primitives": 1,
+   "materials": 1,
+   "images": 3,
+   "skins": 0,
+   "joints": 0,
+   "animations": [],
+   "extensionsUsed": [
+    "KHR_materials_specular"
+   ],
+   "vertices": 45169,
+   "triangles": 60006,
+   "morph_targets": 0,
+   "has_JOINTS_0": false,
+   "has_WEIGHTS_0": false,
+   "has_JOINTS_1": false,
+   "max_influences": 0,
+   "joint_index_max": -1,
+   "bbox": {
+    "min": [
+     -0.3809,
+     -0.1587,
+     -1.1692
+    ],
+    "max": [
+     0.3812,
+     0.1219,
+     0
+    ]
+   },
+   "height": 0.2806,
+   "up_extent": [
+    0.7621,
+    0.2806,
+    1.1692
+   ],
+   "verdict": "PASS",
+   "zone": "source",
+   "counted": false
+  },
+  {
+   "file": "千恋万花-马庭芦花/绑定成品/luhua_animated.glb",
+   "findings": [
+    {
+     "level": "WARN",
+     "code": "EMPTY_CHAIN",
+     "msg": "neck 整族 0 权重：这条链在引擎里不会动"
+    },
+    {
+     "level": "WARN",
+     "code": "EMPTY_CHAIN",
+     "msg": "hand 整族 0 权重：这条链在引擎里不会动"
+    }
+   ],
+   "bytes": 1918988,
+   "meshes": 1,
+   "primitives": 1,
+   "materials": 1,
+   "images": 0,
+   "skins": 1,
+   "joints": 189,
+   "animations": [
+    "idle",
+    "walk_cycle"
+   ],
+   "extensionsUsed": [
+    "KHR_materials_specular"
+   ],
+   "vertices": 28131,
+   "triangles": 51955,
+   "morph_targets": 0,
+   "has_JOINTS_0": true,
+   "has_WEIGHTS_0": true,
+   "has_JOINTS_1": false,
+   "max_influences": 4,
+   "joint_index_max": 188,
+   "weight_sum_range": [
+    1.0,
+    1.0
+   ],
+   "weight_sum_bad_rows": 0,
+   "unweighted_vertices": 0,
+   "bbox": {
+    "min": [
+     -0.3435,
+     -0.0,
+     -0.1169
+    ],
+    "max": [
+     0.3435,
+     0.9995,
+     0.1169
+    ]
+   },
+   "height": 0.9995,
+   "up_extent": [
+    0.687,
+    0.9995,
+    0.2339
+   ],
+   "anim_keys": [
+    {
+     "name": "idle",
+     "channels": 567,
+     "max_keys": 121
+    },
+    {
+     "name": "walk_cycle",
+     "channels": 567,
+     "max_keys": 61
+    }
+   ],
+   "anatomy": {
+    "verdict": "SUSPECT",
+    "flags": [
+     "EMPTY_CHAIN:neck（整族 0 权重）",
+     "EMPTY_CHAIN:hand（整族 0 权重）"
+    ],
+    "bones_weighted": 166,
+    "families": [
+     {
+      "family": "hip",
+      "own_pct": 8.28,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "spine",
+      "own_pct": 0.83,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "head",
+      "own_pct": 9.96,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "clavicle",
+      "own_pct": 5.79,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "upperarm",
+      "own_pct": 0.62,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "forearm",
+      "own_pct": 0.19,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "thigh",
+      "own_pct": 8.27,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "calf",
+      "own_pct": 2.01,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "foot",
+      "own_pct": 0.88,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "toe",
+      "own_pct": 8.82,
+      "helper_pct": 0.0
+     }
+    ],
+    "top_bones": [
+     {
+      "bone": "DEF-spine.005",
+      "pct": 9.96
+     },
+     {
+      "bone": "DEF-thigh.L",
+      "pct": 5.78
+     },
+     {
+      "bone": "DEF-pelvis.L",
+      "pct": 5.68
+     },
+     {
+      "bone": "DEF-toe.L",
+      "pct": 4.53
+     },
+     {
+      "bone": "DEF-toe.R",
+      "pct": 4.29
+     }
+    ]
+   },
+   "verdict": "WARN",
+   "zone": "delivery",
+   "counted": true
+  },
+  {
+   "file": "千恋万花-马庭芦花/绑定成品/luhua_rigged_v1.glb",
+   "findings": [
+    {
+     "level": "INFO",
+     "code": "NO_ANIM",
+     "msg": "有骨架但无动画（静态绑定交付，正常）"
+    },
+    {
+     "level": "WARN",
+     "code": "EMPTY_CHAIN",
+     "msg": "neck 整族 0 权重：这条链在引擎里不会动"
+    },
+    {
+     "level": "WARN",
+     "code": "EMPTY_CHAIN",
+     "msg": "hand 整族 0 权重：这条链在引擎里不会动"
+    }
+   ],
+   "bytes": 1601616,
+   "meshes": 1,
+   "primitives": 1,
+   "materials": 1,
+   "images": 0,
+   "skins": 1,
+   "joints": 158,
+   "animations": [],
+   "extensionsUsed": [
+    "KHR_materials_specular"
+   ],
+   "vertices": 28131,
+   "triangles": 51955,
+   "morph_targets": 0,
+   "has_JOINTS_0": true,
+   "has_WEIGHTS_0": true,
+   "has_JOINTS_1": false,
+   "max_influences": 4,
+   "joint_index_max": 157,
+   "weight_sum_range": [
+    1.0,
+    1.0
+   ],
+   "weight_sum_bad_rows": 0,
+   "unweighted_vertices": 0,
+   "bbox": {
+    "min": [
+     -0.3435,
+     -0.0,
+     -0.1169
+    ],
+    "max": [
+     0.3435,
+     0.9995,
+     0.1169
+    ]
+   },
+   "height": 0.9995,
+   "up_extent": [
+    0.687,
+    0.9995,
+    0.2339
+   ],
+   "anatomy": {
+    "verdict": "SUSPECT",
+    "flags": [
+     "EMPTY_CHAIN:neck（整族 0 权重）",
+     "EMPTY_CHAIN:hand（整族 0 权重）"
+    ],
+    "bones_weighted": 133,
+    "families": [
+     {
+      "family": "hip",
+      "own_pct": 8.25,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "spine",
+      "own_pct": 0.79,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "head",
+      "own_pct": 9.98,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "clavicle",
+      "own_pct": 6.3,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "upperarm",
+      "own_pct": 1.09,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "forearm",
+      "own_pct": 0.18,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "thigh",
+      "own_pct": 8.4,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "calf",
+      "own_pct": 2.79,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "foot",
+      "own_pct": 1.17,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "toe",
+      "own_pct": 8.82,
+      "helper_pct": 0.0
+     }
+    ],
+    "top_bones": [
+     {
+      "bone": "DEF-spine.005",
+      "pct": 9.98
+     },
+     {
+      "bone": "DEF-thigh.L",
+      "pct": 5.98
+     },
+     {
+      "bone": "DEF-pelvis.L",
+      "pct": 5.65
+     },
+     {
+      "bone": "DEF-toe.L",
+      "pct": 4.53
+     },
+     {
+      "bone": "DEF-toe.R",
+      "pct": 4.29
+     }
+    ]
+   },
+   "verdict": "WARN",
+   "zone": "delivery",
+   "counted": true
+  },
+  {
+   "file": "千恋万花-马庭芦花/绑定成品/luhua_rigged_v2.glb",
+   "findings": [
+    {
+     "level": "INFO",
+     "code": "NO_ANIM",
+     "msg": "有骨架但无动画（静态绑定交付，正常）"
+    },
+    {
+     "level": "WARN",
+     "code": "EMPTY_CHAIN",
+     "msg": "neck 整族 0 权重：这条链在引擎里不会动"
+    },
+    {
+     "level": "WARN",
+     "code": "EMPTY_CHAIN",
+     "msg": "hand 整族 0 权重：这条链在引擎里不会动"
+    }
+   ],
+   "bytes": 1611692,
+   "meshes": 1,
+   "primitives": 1,
+   "materials": 1,
+   "images": 0,
+   "skins": 1,
+   "joints": 189,
+   "animations": [],
+   "extensionsUsed": [
+    "KHR_materials_specular"
+   ],
+   "vertices": 28131,
+   "triangles": 51955,
+   "morph_targets": 0,
+   "has_JOINTS_0": true,
+   "has_WEIGHTS_0": true,
+   "has_JOINTS_1": false,
+   "max_influences": 4,
+   "joint_index_max": 188,
+   "weight_sum_range": [
+    1.0,
+    1.0
+   ],
+   "weight_sum_bad_rows": 0,
+   "unweighted_vertices": 0,
+   "bbox": {
+    "min": [
+     -0.3435,
+     -0.0,
+     -0.1169
+    ],
+    "max": [
+     0.3435,
+     0.9995,
+     0.1169
+    ]
+   },
+   "height": 0.9995,
+   "up_extent": [
+    0.687,
+    0.9995,
+    0.2339
+   ],
+   "anatomy": {
+    "verdict": "SUSPECT",
+    "flags": [
+     "EMPTY_CHAIN:neck（整族 0 权重）",
+     "EMPTY_CHAIN:hand（整族 0 权重）"
+    ],
+    "bones_weighted": 166,
+    "families": [
+     {
+      "family": "hip",
+      "own_pct": 8.28,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "spine",
+      "own_pct": 0.83,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "head",
+      "own_pct": 9.96,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "clavicle",
+      "own_pct": 5.79,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "upperarm",
+      "own_pct": 0.62,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "forearm",
+      "own_pct": 0.19,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "thigh",
+      "own_pct": 8.27,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "calf",
+      "own_pct": 2.01,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "foot",
+      "own_pct": 0.88,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "toe",
+      "own_pct": 8.82,
+      "helper_pct": 0.0
+     }
+    ],
+    "top_bones": [
+     {
+      "bone": "DEF-spine.005",
+      "pct": 9.96
+     },
+     {
+      "bone": "DEF-thigh.L",
+      "pct": 5.78
+     },
+     {
+      "bone": "DEF-pelvis.L",
+      "pct": 5.68
+     },
+     {
+      "bone": "DEF-toe.L",
+      "pct": 4.53
+     },
+     {
+      "bone": "DEF-toe.R",
+      "pct": 4.29
+     }
+    ]
+   },
+   "verdict": "WARN",
+   "zone": "delivery",
+   "counted": true
+  },
+  {
+   "file": "千恋万花-马庭芦花/绑定成品/luhua_sym_animated.glb",
+   "findings": [],
+   "bytes": 10667216,
+   "meshes": 1,
+   "primitives": 1,
+   "materials": 1,
+   "images": 1,
+   "skins": 1,
+   "joints": 73,
+   "animations": [
+    "afraid_retarget",
+    "agree_retarget",
+    "angry_01_retarget",
+    "idle",
+    "walk_cycle"
+   ],
+   "extensionsUsed": [],
+   "vertices": 35114,
+   "triangles": 52158,
+   "morph_targets": 0,
+   "has_JOINTS_0": true,
+   "has_WEIGHTS_0": true,
+   "has_JOINTS_1": false,
+   "max_influences": 4,
+   "joint_index_max": 72,
+   "weight_sum_range": [
+    1.0,
+    1.0
+   ],
+   "weight_sum_bad_rows": 0,
+   "unweighted_vertices": 0,
+   "bbox": {
+    "min": [
+     -0.1323,
+     -0.0001,
+     -0.1342
+    ],
+    "max": [
+     0.194,
+     0.9944,
+     0.1088
+    ]
+   },
+   "height": 0.9945,
+   "up_extent": [
+    0.3263,
+    0.9945,
+    0.243
+   ],
+   "anim_keys": [
+    {
+     "name": "afraid_retarget",
+     "channels": 219,
+     "max_keys": 63
+    },
+    {
+     "name": "agree_retarget",
+     "channels": 219,
+     "max_keys": 97
+    },
+    {
+     "name": "angry_01_retarget",
+     "channels": 219,
+     "max_keys": 85
+    },
+    {
+     "name": "idle",
+     "channels": 219,
+     "max_keys": 121
+    },
+    {
+     "name": "walk_cycle",
+     "channels": 219,
+     "max_keys": 61
+    }
+   ],
+   "anatomy": {
+    "verdict": "OK",
+    "flags": [],
+    "bones_weighted": 61,
+    "families": [
+     {
+      "family": "hip",
+      "own_pct": 0.9,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "spine",
+      "own_pct": 3.91,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "neck",
+      "own_pct": 6.8,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "head",
+      "own_pct": 16.35,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "clavicle",
+      "own_pct": 11.69,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "upperarm",
+      "own_pct": 11.5,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "forearm",
+      "own_pct": 2.4,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "hand",
+      "own_pct": 0.09,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "thigh",
+      "own_pct": 3.98,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "calf",
+      "own_pct": 13.74,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "foot",
+      "own_pct": 8.83,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "toe",
+      "own_pct": 4.28,
+      "helper_pct": 0.0
+     }
+    ],
+    "top_bones": [
+     {
+      "bone": "DEF-spine.006",
+      "pct": 16.35
+     },
+     {
+      "bone": "DEF-spine.005",
+      "pct": 6.8
+     },
+     {
+      "bone": "DEF-upper_arm.L",
+      "pct": 6.16
+     },
+     {
+      "bone": "DEF-shoulder.R",
+      "pct": 6.03
+     },
+     {
+      "bone": "DEF-shin.L.001",
+      "pct": 5.83
+     }
+    ]
+   },
+   "verdict": "PASS",
+   "zone": "delivery",
+   "counted": true
+  },
+  {
+   "file": "千恋万花-马庭芦花/绑定成品/luhua_textured_v3.glb",
+   "findings": [
+    {
+     "level": "WARN",
+     "code": "EMPTY_CHAIN",
+     "msg": "neck 整族 0 权重：这条链在引擎里不会动"
+    },
+    {
+     "level": "WARN",
+     "code": "EMPTY_CHAIN",
+     "msg": "hand 整族 0 权重：这条链在引擎里不会动"
+    }
+   ],
+   "bytes": 4791652,
+   "meshes": 1,
+   "primitives": 1,
+   "materials": 1,
+   "images": 1,
+   "skins": 1,
+   "joints": 189,
+   "animations": [
+    "idle",
+    "walk_cycle"
+   ],
+   "extensionsUsed": [],
+   "vertices": 49773,
+   "triangles": 51955,
+   "morph_targets": 0,
+   "has_JOINTS_0": true,
+   "has_WEIGHTS_0": true,
+   "has_JOINTS_1": false,
+   "max_influences": 4,
+   "joint_index_max": 188,
+   "weight_sum_range": [
+    1.0,
+    1.0
+   ],
+   "weight_sum_bad_rows": 0,
+   "unweighted_vertices": 0,
+   "bbox": {
+    "min": [
+     -0.3435,
+     -0.0,
+     -0.1169
+    ],
+    "max": [
+     0.3435,
+     0.9995,
+     0.1169
+    ]
+   },
+   "height": 0.9995,
+   "up_extent": [
+    0.687,
+    0.9995,
+    0.2339
+   ],
+   "anim_keys": [
+    {
+     "name": "idle",
+     "channels": 567,
+     "max_keys": 121
+    },
+    {
+     "name": "walk_cycle",
+     "channels": 567,
+     "max_keys": 61
+    }
+   ],
+   "anatomy": {
+    "verdict": "SUSPECT",
+    "flags": [
+     "EMPTY_CHAIN:neck（整族 0 权重）",
+     "EMPTY_CHAIN:hand（整族 0 权重）"
+    ],
+    "bones_weighted": 166,
+    "families": [
+     {
+      "family": "hip",
+      "own_pct": 7.67,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "spine",
+      "own_pct": 0.66,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "head",
+      "own_pct": 10.29,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "clavicle",
+      "own_pct": 5.65,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "upperarm",
+      "own_pct": 0.62,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "forearm",
+      "own_pct": 0.19,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "thigh",
+      "own_pct": 7.74,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "calf",
+      "own_pct": 1.52,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "foot",
+      "own_pct": 0.71,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "toe",
+      "own_pct": 9.97,
+      "helper_pct": 0.0
+     }
+    ],
+    "top_bones": [
+     {
+      "bone": "DEF-spine.005",
+      "pct": 10.29
+     },
+     {
+      "bone": "DEF-thigh.L",
+      "pct": 5.36
+     },
+     {
+      "bone": "DEF-pelvis.L",
+      "pct": 5.25
+     },
+     {
+      "bone": "DEF-toe.L",
+      "pct": 5.13
+     },
+     {
+      "bone": "DEF-toe.R",
+      "pct": 4.84
+     }
+    ]
+   },
+   "verdict": "WARN",
+   "zone": "delivery",
+   "counted": true
+  },
+  {
+   "file": "千恋万花-马庭芦花/绑定成品/luhua_textured_v4.glb",
+   "findings": [
+    {
+     "level": "WARN",
+     "code": "EMPTY_CHAIN",
+     "msg": "neck 整族 0 权重：这条链在引擎里不会动"
+    },
+    {
+     "level": "WARN",
+     "code": "EMPTY_CHAIN",
+     "msg": "hand 整族 0 权重：这条链在引擎里不会动"
+    }
+   ],
+   "bytes": 4845812,
+   "meshes": 1,
+   "primitives": 1,
+   "materials": 1,
+   "images": 1,
+   "skins": 1,
+   "joints": 189,
+   "animations": [
+    "idle",
+    "walk_cycle"
+   ],
+   "extensionsUsed": [],
+   "vertices": 49788,
+   "triangles": 51955,
+   "morph_targets": 0,
+   "has_JOINTS_0": true,
+   "has_WEIGHTS_0": true,
+   "has_JOINTS_1": false,
+   "max_influences": 4,
+   "joint_index_max": 188,
+   "weight_sum_range": [
+    1.0,
+    1.0
+   ],
+   "weight_sum_bad_rows": 0,
+   "unweighted_vertices": 0,
+   "bbox": {
+    "min": [
+     -0.3435,
+     -0.0,
+     -0.1169
+    ],
+    "max": [
+     0.3435,
+     0.9995,
+     0.1169
+    ]
+   },
+   "height": 0.9995,
+   "up_extent": [
+    0.687,
+    0.9995,
+    0.2339
+   ],
+   "anim_keys": [
+    {
+     "name": "idle",
+     "channels": 567,
+     "max_keys": 121
+    },
+    {
+     "name": "walk_cycle",
+     "channels": 567,
+     "max_keys": 61
+    }
+   ],
+   "anatomy": {
+    "verdict": "SUSPECT",
+    "flags": [
+     "EMPTY_CHAIN:neck（整族 0 权重）",
+     "EMPTY_CHAIN:hand（整族 0 权重）"
+    ],
+    "bones_weighted": 166,
+    "families": [
+     {
+      "family": "hip",
+      "own_pct": 7.67,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "spine",
+      "own_pct": 0.66,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "head",
+      "own_pct": 10.29,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "clavicle",
+      "own_pct": 5.64,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "upperarm",
+      "own_pct": 0.62,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "forearm",
+      "own_pct": 0.19,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "thigh",
+      "own_pct": 7.73,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "calf",
+      "own_pct": 1.52,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "foot",
+      "own_pct": 0.71,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "toe",
+      "own_pct": 9.97,
+      "helper_pct": 0.0
+     }
+    ],
+    "top_bones": [
+     {
+      "bone": "DEF-spine.005",
+      "pct": 10.29
+     },
+     {
+      "bone": "DEF-thigh.L",
+      "pct": 5.36
+     },
+     {
+      "bone": "DEF-pelvis.L",
+      "pct": 5.24
+     },
+     {
+      "bone": "DEF-toe.L",
+      "pct": 5.13
+     },
+     {
+      "bone": "DEF-toe.R",
+      "pct": 4.84
+     }
+    ]
+   },
+   "verdict": "WARN",
+   "zone": "delivery",
+   "counted": true
+  },
+  {
+   "file": "千恋万花-马庭芦花/绑定成品/luhua_textured_v5.glb",
+   "findings": [
+    {
+     "level": "WARN",
+     "code": "EMPTY_CHAIN",
+     "msg": "neck 整族 0 权重：这条链在引擎里不会动"
+    },
+    {
+     "level": "WARN",
+     "code": "EMPTY_CHAIN",
+     "msg": "hand 整族 0 权重：这条链在引擎里不会动"
+    }
+   ],
+   "bytes": 4747408,
+   "meshes": 1,
+   "primitives": 1,
+   "materials": 1,
+   "images": 1,
+   "skins": 1,
+   "joints": 189,
+   "animations": [
+    "idle",
+    "walk_cycle"
+   ],
+   "extensionsUsed": [],
+   "vertices": 49773,
+   "triangles": 51955,
+   "morph_targets": 0,
+   "has_JOINTS_0": true,
+   "has_WEIGHTS_0": true,
+   "has_JOINTS_1": false,
+   "max_influences": 4,
+   "joint_index_max": 188,
+   "weight_sum_range": [
+    1.0,
+    1.0
+   ],
+   "weight_sum_bad_rows": 0,
+   "unweighted_vertices": 0,
+   "bbox": {
+    "min": [
+     -0.3435,
+     -0.0,
+     -0.1169
+    ],
+    "max": [
+     0.3435,
+     0.9995,
+     0.1169
+    ]
+   },
+   "height": 0.9995,
+   "up_extent": [
+    0.687,
+    0.9995,
+    0.2339
+   ],
+   "anim_keys": [
+    {
+     "name": "idle",
+     "channels": 567,
+     "max_keys": 121
+    },
+    {
+     "name": "walk_cycle",
+     "channels": 567,
+     "max_keys": 61
+    }
+   ],
+   "anatomy": {
+    "verdict": "SUSPECT",
+    "flags": [
+     "EMPTY_CHAIN:neck（整族 0 权重）",
+     "EMPTY_CHAIN:hand（整族 0 权重）"
+    ],
+    "bones_weighted": 166,
+    "families": [
+     {
+      "family": "hip",
+      "own_pct": 7.67,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "spine",
+      "own_pct": 0.66,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "head",
+      "own_pct": 10.29,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "clavicle",
+      "own_pct": 5.65,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "upperarm",
+      "own_pct": 0.62,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "forearm",
+      "own_pct": 0.19,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "thigh",
+      "own_pct": 7.74,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "calf",
+      "own_pct": 1.52,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "foot",
+      "own_pct": 0.71,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "toe",
+      "own_pct": 9.97,
+      "helper_pct": 0.0
+     }
+    ],
+    "top_bones": [
+     {
+      "bone": "DEF-spine.005",
+      "pct": 10.29
+     },
+     {
+      "bone": "DEF-thigh.L",
+      "pct": 5.36
+     },
+     {
+      "bone": "DEF-pelvis.L",
+      "pct": 5.25
+     },
+     {
+      "bone": "DEF-toe.L",
+      "pct": 5.13
+     },
+     {
+      "bone": "DEF-toe.R",
+      "pct": 4.84
+     }
+    ]
+   },
+   "verdict": "WARN",
+   "zone": "delivery",
+   "counted": true
+  },
+  {
+   "file": "千恋万花-马庭芦花/绑定成品/luhua_textured_v6.glb",
+   "findings": [
+    {
+     "level": "WARN",
+     "code": "EMPTY_CHAIN",
+     "msg": "neck 整族 0 权重：这条链在引擎里不会动"
+    },
+    {
+     "level": "WARN",
+     "code": "EMPTY_CHAIN",
+     "msg": "hand 整族 0 权重：这条链在引擎里不会动"
+    }
+   ],
+   "bytes": 5229908,
+   "meshes": 1,
+   "primitives": 1,
+   "materials": 1,
+   "images": 1,
+   "skins": 1,
+   "joints": 189,
+   "animations": [
+    "idle",
+    "walk_cycle"
+   ],
+   "extensionsUsed": [],
+   "vertices": 49773,
+   "triangles": 51955,
+   "morph_targets": 0,
+   "has_JOINTS_0": true,
+   "has_WEIGHTS_0": true,
+   "has_JOINTS_1": false,
+   "max_influences": 4,
+   "joint_index_max": 188,
+   "weight_sum_range": [
+    1.0,
+    1.0
+   ],
+   "weight_sum_bad_rows": 0,
+   "unweighted_vertices": 0,
+   "bbox": {
+    "min": [
+     -0.3435,
+     -0.0,
+     -0.1169
+    ],
+    "max": [
+     0.3435,
+     0.9995,
+     0.1169
+    ]
+   },
+   "height": 0.9995,
+   "up_extent": [
+    0.687,
+    0.9995,
+    0.2339
+   ],
+   "anim_keys": [
+    {
+     "name": "idle",
+     "channels": 567,
+     "max_keys": 121
+    },
+    {
+     "name": "walk_cycle",
+     "channels": 567,
+     "max_keys": 61
+    }
+   ],
+   "anatomy": {
+    "verdict": "SUSPECT",
+    "flags": [
+     "EMPTY_CHAIN:neck（整族 0 权重）",
+     "EMPTY_CHAIN:hand（整族 0 权重）"
+    ],
+    "bones_weighted": 166,
+    "families": [
+     {
+      "family": "hip",
+      "own_pct": 7.67,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "spine",
+      "own_pct": 0.66,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "head",
+      "own_pct": 10.29,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "clavicle",
+      "own_pct": 5.65,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "upperarm",
+      "own_pct": 0.62,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "forearm",
+      "own_pct": 0.19,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "thigh",
+      "own_pct": 7.74,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "calf",
+      "own_pct": 1.52,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "foot",
+      "own_pct": 0.71,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "toe",
+      "own_pct": 9.97,
+      "helper_pct": 0.0
+     }
+    ],
+    "top_bones": [
+     {
+      "bone": "DEF-spine.005",
+      "pct": 10.29
+     },
+     {
+      "bone": "DEF-thigh.L",
+      "pct": 5.36
+     },
+     {
+      "bone": "DEF-pelvis.L",
+      "pct": 5.25
+     },
+     {
+      "bone": "DEF-toe.L",
+      "pct": 5.13
+     },
+     {
+      "bone": "DEF-toe.R",
+      "pct": 4.84
+     }
+    ]
+   },
+   "verdict": "WARN",
+   "zone": "delivery",
+   "counted": true
+  },
+  {
+   "file": "千恋万花-马庭芦花/绑定成品/luhua_textured_v7.glb",
+   "findings": [
+    {
+     "level": "WARN",
+     "code": "EMPTY_CHAIN",
+     "msg": "neck 整族 0 权重：这条链在引擎里不会动"
+    },
+    {
+     "level": "WARN",
+     "code": "EMPTY_CHAIN",
+     "msg": "hand 整族 0 权重：这条链在引擎里不会动"
+    }
+   ],
+   "bytes": 5170564,
+   "meshes": 1,
+   "primitives": 1,
+   "materials": 1,
+   "images": 1,
+   "skins": 1,
+   "joints": 189,
+   "animations": [
+    "idle",
+    "walk_cycle"
+   ],
+   "extensionsUsed": [],
+   "vertices": 49773,
+   "triangles": 51955,
+   "morph_targets": 0,
+   "has_JOINTS_0": true,
+   "has_WEIGHTS_0": true,
+   "has_JOINTS_1": false,
+   "max_influences": 4,
+   "joint_index_max": 188,
+   "weight_sum_range": [
+    1.0,
+    1.0
+   ],
+   "weight_sum_bad_rows": 0,
+   "unweighted_vertices": 0,
+   "bbox": {
+    "min": [
+     -0.3435,
+     -0.0,
+     -0.1169
+    ],
+    "max": [
+     0.3435,
+     0.9995,
+     0.1169
+    ]
+   },
+   "height": 0.9995,
+   "up_extent": [
+    0.687,
+    0.9995,
+    0.2339
+   ],
+   "anim_keys": [
+    {
+     "name": "idle",
+     "channels": 567,
+     "max_keys": 121
+    },
+    {
+     "name": "walk_cycle",
+     "channels": 567,
+     "max_keys": 61
+    }
+   ],
+   "anatomy": {
+    "verdict": "SUSPECT",
+    "flags": [
+     "EMPTY_CHAIN:neck（整族 0 权重）",
+     "EMPTY_CHAIN:hand（整族 0 权重）"
+    ],
+    "bones_weighted": 166,
+    "families": [
+     {
+      "family": "hip",
+      "own_pct": 7.67,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "spine",
+      "own_pct": 0.66,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "head",
+      "own_pct": 10.29,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "clavicle",
+      "own_pct": 5.65,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "upperarm",
+      "own_pct": 0.62,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "forearm",
+      "own_pct": 0.19,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "thigh",
+      "own_pct": 7.74,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "calf",
+      "own_pct": 1.52,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "foot",
+      "own_pct": 0.71,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "toe",
+      "own_pct": 9.97,
+      "helper_pct": 0.0
+     }
+    ],
+    "top_bones": [
+     {
+      "bone": "DEF-spine.005",
+      "pct": 10.29
+     },
+     {
+      "bone": "DEF-thigh.L",
+      "pct": 5.36
+     },
+     {
+      "bone": "DEF-pelvis.L",
+      "pct": 5.25
+     },
+     {
+      "bone": "DEF-toe.L",
+      "pct": 5.13
+     },
+     {
+      "bone": "DEF-toe.R",
+      "pct": 4.84
+     }
+    ]
+   },
+   "verdict": "WARN",
+   "zone": "delivery",
+   "counted": true
+  },
+  {
+   "file": "千恋万花-马庭芦花/绑定成品/luhua_tripo_animated.glb",
+   "findings": [],
+   "bytes": 10608756,
+   "meshes": 1,
+   "primitives": 1,
+   "materials": 1,
+   "images": 1,
+   "skins": 1,
+   "joints": 73,
+   "animations": [
+    "afraid_retarget",
+    "idle",
+    "walk_cycle"
+   ],
+   "extensionsUsed": [],
+   "vertices": 35652,
+   "triangles": 52594,
+   "morph_targets": 0,
+   "has_JOINTS_0": true,
+   "has_WEIGHTS_0": true,
+   "has_JOINTS_1": false,
+   "max_influences": 4,
+   "joint_index_max": 72,
+   "weight_sum_range": [
+    1.0,
+    1.0
+   ],
+   "weight_sum_bad_rows": 0,
+   "unweighted_vertices": 0,
+   "bbox": {
+    "min": [
+     -0.1323,
+     -0.0001,
+     -0.1342
+    ],
+    "max": [
+     0.194,
+     0.9944,
+     0.1088
+    ]
+   },
+   "height": 0.9945,
+   "up_extent": [
+    0.3263,
+    0.9945,
+    0.243
+   ],
+   "anim_keys": [
+    {
+     "name": "afraid_retarget",
+     "channels": 219,
+     "max_keys": 63
+    },
+    {
+     "name": "idle",
+     "channels": 219,
+     "max_keys": 121
+    },
+    {
+     "name": "walk_cycle",
+     "channels": 219,
+     "max_keys": 61
+    }
+   ],
+   "anatomy": {
+    "verdict": "OK",
+    "flags": [],
+    "bones_weighted": 46,
+    "families": [
+     {
+      "family": "hip",
+      "own_pct": 0.93,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "spine",
+      "own_pct": 1.83,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "neck",
+      "own_pct": 6.24,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "head",
+      "own_pct": 21.84,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "clavicle",
+      "own_pct": 6.8,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "upperarm",
+      "own_pct": 9.65,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "forearm",
+      "own_pct": 7.6,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "hand",
+      "own_pct": 0.01,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "thigh",
+      "own_pct": 5.33,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "calf",
+      "own_pct": 9.12,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "foot",
+      "own_pct": 9.8,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "toe",
+      "own_pct": 6.06,
+      "helper_pct": 0.0
+     }
+    ],
+    "top_bones": [
+     {
+      "bone": "DEF-spine.006",
+      "pct": 21.84
+     },
+     {
+      "bone": "DEF-breast.L",
+      "pct": 7.51
+     },
+     {
+      "bone": "DEF-foot.L",
+      "pct": 6.66
+     },
+     {
+      "bone": "DEF-spine.005",
+      "pct": 6.24
+     },
+     {
+      "bone": "DEF-upper_arm.L",
+      "pct": 5.23
+     }
+    ]
+   },
+   "verdict": "PASS",
+   "zone": "delivery",
+   "counted": true
+  },
+  {
+   "file": "战舰少女-独角兽/生成源（tripo3d-p2）/高精度/unicorn_girl.glb",
+   "findings": [
+    {
+     "level": "INFO",
+     "code": "VERT_BUDGET",
+     "msg": "762,268 顶点，超过实时预算参考线 200,000"
+    },
+    {
+     "level": "INFO",
+     "code": "TRI_BUDGET",
+     "msg": "1,431,104 三角面，超过实时预算参考线 300,000"
+    },
+    {
+     "level": "INFO",
+     "code": "STATIC_ONLY",
+     "msg": "无 skin：静态网格"
+    }
+   ],
+   "bytes": 51503092,
+   "meshes": 1,
+   "primitives": 1,
+   "materials": 1,
+   "images": 3,
+   "skins": 0,
+   "joints": 0,
+   "animations": [],
+   "extensionsUsed": [],
+   "vertices": 762268,
+   "triangles": 1431104,
+   "morph_targets": 0,
+   "has_JOINTS_0": false,
+   "has_WEIGHTS_0": false,
+   "has_JOINTS_1": false,
+   "max_influences": 0,
+   "joint_index_max": -1,
+   "bbox": {
+    "min": [
+     -0.1699,
+     -0.5,
+     -0.2653
+    ],
+    "max": [
+     0.1699,
+     0.5,
+     0.2653
+    ]
+   },
+   "height": 1.0,
+   "up_extent": [
+    0.3397,
+    1.0,
+    0.5307
+   ],
+   "verdict": "PASS",
+   "zone": "source",
+   "counted": false
+  },
+  {
+   "file": "战舰少女-独角兽/生成源（混元3d-3.1）/原始/独角兽-常服-混元v1.glb",
+   "findings": [
+    {
+     "level": "INFO",
+     "code": "STATIC_ONLY",
+     "msg": "无 skin：静态网格"
+    }
+   ],
+   "bytes": 36055096,
+   "meshes": 1,
+   "primitives": 1,
+   "materials": 1,
+   "images": 3,
+   "skins": 0,
+   "joints": 0,
+   "animations": [],
+   "extensionsUsed": [
+    "KHR_materials_specular"
+   ],
+   "vertices": 50263,
+   "triangles": 59518,
+   "morph_targets": 0,
+   "has_JOINTS_0": false,
+   "has_WEIGHTS_0": false,
+   "has_JOINTS_1": false,
+   "max_influences": 0,
+   "joint_index_max": -1,
+   "bbox": {
+    "min": [
+     -0.2861,
+     -0.1711,
+     -1.1742
+    ],
+    "max": [
+     0.2858,
+     0.1961,
+     0
+    ]
+   },
+   "height": 0.3672,
+   "up_extent": [
+    0.5719,
+    0.3672,
+    1.1742
+   ],
+   "verdict": "PASS",
+   "zone": "source",
+   "counted": false
+  },
+  {
+   "file": "战舰少女-独角兽/绑定成品/unicorn_girl_animated.glb",
+   "findings": [
+    {
+     "level": "INFO",
+     "code": "VERT_BUDGET",
+     "msg": "762,487 顶点，超过实时预算参考线 200,000"
+    },
+    {
+     "level": "INFO",
+     "code": "TRI_BUDGET",
+     "msg": "1,430,910 三角面，超过实时预算参考线 300,000"
+    }
+   ],
+   "bytes": 66814384,
+   "meshes": 1,
+   "primitives": 1,
+   "materials": 1,
+   "images": 3,
+   "skins": 1,
+   "joints": 24,
+   "animations": [
+    "IDLE_Breathe",
+    "WAVE_Right",
+    "WALK_InPlace"
+   ],
+   "extensionsUsed": [],
+   "vertices": 762487,
+   "triangles": 1430910,
+   "morph_targets": 0,
+   "has_JOINTS_0": true,
+   "has_WEIGHTS_0": true,
+   "has_JOINTS_1": false,
+   "max_influences": 4,
+   "joint_index_max": 21,
+   "weight_sum_range": [
+    1.0,
+    1.0
+   ],
+   "weight_sum_bad_rows": 0,
+   "unweighted_vertices": 0,
+   "bbox": {
+    "min": [
+     -0.1699,
+     -0.5,
+     -0.2653
+    ],
+    "max": [
+     0.1699,
+     0.5,
+     0.2653
+    ]
+   },
+   "height": 1.0,
+   "up_extent": [
+    0.3397,
+    1.0,
+    0.5307
+   ],
+   "anim_keys": [
+    {
+     "name": "IDLE_Breathe",
+     "channels": 72,
+     "max_keys": 48
+    },
+    {
+     "name": "WAVE_Right",
+     "channels": 72,
+     "max_keys": 48
+    },
+    {
+     "name": "WALK_InPlace",
+     "channels": 72,
+     "max_keys": 48
+    }
+   ],
+   "anatomy": {
+    "verdict": "OK",
+    "flags": [],
+    "bones_weighted": 21,
+    "families": [
+     {
+      "family": "hip",
+      "own_pct": 24.88,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "spine",
+      "own_pct": 30.22,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "neck",
+      "own_pct": 5.2,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "head",
+      "own_pct": 21.94,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "clavicle",
+      "own_pct": 1.64,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "upperarm",
+      "own_pct": 2.99,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "forearm",
+      "own_pct": 1.44,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "hand",
+      "own_pct": 0.85,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "thigh",
+      "own_pct": 4.46,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "calf",
+      "own_pct": 4.28,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "foot",
+      "own_pct": 1.93,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "toe",
+      "own_pct": 0.17,
+      "helper_pct": 0.0
+     }
+    ],
+    "top_bones": [
+     {
+      "bone": "Hips",
+      "pct": 24.88
+     },
+     {
+      "bone": "Head",
+      "pct": 21.94
+     },
+     {
+      "bone": "Spine",
+      "pct": 15.86
+     },
+     {
+      "bone": "Chest",
+      "pct": 14.36
+     },
+     {
+      "bone": "Neck",
+      "pct": 5.2
+     }
+    ]
+   },
+   "verdict": "PASS",
+   "zone": "delivery",
+   "counted": true
+  },
+  {
+   "file": "战舰少女-独角兽/绑定成品/unicorn_girl_rigged.glb",
+   "findings": [
+    {
+     "level": "INFO",
+     "code": "VERT_BUDGET",
+     "msg": "762,487 顶点，超过实时预算参考线 200,000"
+    },
+    {
+     "level": "INFO",
+     "code": "TRI_BUDGET",
+     "msg": "1,430,910 三角面，超过实时预算参考线 300,000"
+    },
+    {
+     "level": "INFO",
+     "code": "NO_ANIM",
+     "msg": "有骨架但无动画（静态绑定交付，正常）"
+    }
+   ],
+   "bytes": 66764012,
+   "meshes": 1,
+   "primitives": 1,
+   "materials": 1,
+   "images": 3,
+   "skins": 1,
+   "joints": 24,
+   "animations": [],
+   "extensionsUsed": [],
+   "vertices": 762487,
+   "triangles": 1430910,
+   "morph_targets": 0,
+   "has_JOINTS_0": true,
+   "has_WEIGHTS_0": true,
+   "has_JOINTS_1": false,
+   "max_influences": 4,
+   "joint_index_max": 21,
+   "weight_sum_range": [
+    1.0,
+    1.0
+   ],
+   "weight_sum_bad_rows": 0,
+   "unweighted_vertices": 0,
+   "bbox": {
+    "min": [
+     -0.1699,
+     -0.5,
+     -0.2653
+    ],
+    "max": [
+     0.1699,
+     0.5,
+     0.2653
+    ]
+   },
+   "height": 1.0,
+   "up_extent": [
+    0.3397,
+    1.0,
+    0.5307
+   ],
+   "anatomy": {
+    "verdict": "OK",
+    "flags": [],
+    "bones_weighted": 21,
+    "families": [
+     {
+      "family": "hip",
+      "own_pct": 24.88,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "spine",
+      "own_pct": 30.22,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "neck",
+      "own_pct": 5.2,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "head",
+      "own_pct": 21.94,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "clavicle",
+      "own_pct": 1.64,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "upperarm",
+      "own_pct": 2.99,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "forearm",
+      "own_pct": 1.44,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "hand",
+      "own_pct": 0.85,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "thigh",
+      "own_pct": 4.46,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "calf",
+      "own_pct": 4.28,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "foot",
+      "own_pct": 1.93,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "toe",
+      "own_pct": 0.17,
+      "helper_pct": 0.0
+     }
+    ],
+    "top_bones": [
+     {
+      "bone": "Hips",
+      "pct": 24.88
+     },
+     {
+      "bone": "Head",
+      "pct": 21.94
+     },
+     {
+      "bone": "Spine",
+      "pct": 15.86
+     },
+     {
+      "bone": "Chest",
+      "pct": 14.36
+     },
+     {
+      "bone": "Neck",
+      "pct": 5.2
+     }
+    ]
+   },
+   "verdict": "PASS",
+   "zone": "delivery",
+   "counted": true
+  },
+  {
+   "file": "战舰少女-独角兽/绑定成品/unicorn_tripo_animated.glb",
+   "findings": [],
+   "bytes": 5657696,
+   "meshes": 1,
+   "primitives": 1,
+   "materials": 1,
+   "images": 1,
+   "skins": 1,
+   "joints": 73,
+   "animations": [
+    "afraid_retarget",
+    "agree_retarget",
+    "angry_01_retarget",
+    "idle",
+    "walk_cycle"
+   ],
+   "extensionsUsed": [],
+   "vertices": 33218,
+   "triangles": 45824,
+   "morph_targets": 0,
+   "has_JOINTS_0": true,
+   "has_WEIGHTS_0": true,
+   "has_JOINTS_1": false,
+   "max_influences": 4,
+   "joint_index_max": 72,
+   "weight_sum_range": [
+    1.0,
+    1.0
+   ],
+   "weight_sum_bad_rows": 0,
+   "unweighted_vertices": 0,
+   "bbox": {
+    "min": [
+     -0.2671,
+     -0.0,
+     -0.1521
+    ],
+    "max": [
+     0.2671,
+     0.9995,
+     0.1521
+    ]
+   },
+   "height": 0.9995,
+   "up_extent": [
+    0.5342,
+    0.9995,
+    0.3042
+   ],
+   "anim_keys": [
+    {
+     "name": "afraid_retarget",
+     "channels": 219,
+     "max_keys": 63
+    },
+    {
+     "name": "agree_retarget",
+     "channels": 219,
+     "max_keys": 97
+    },
+    {
+     "name": "angry_01_retarget",
+     "channels": 219,
+     "max_keys": 85
+    },
+    {
+     "name": "idle",
+     "channels": 219,
+     "max_keys": 121
+    },
+    {
+     "name": "walk_cycle",
+     "channels": 219,
+     "max_keys": 61
+    }
+   ],
+   "anatomy": {
+    "verdict": "OK",
+    "flags": [],
+    "bones_weighted": 64,
+    "families": [
+     {
+      "family": "hip",
+      "own_pct": 1.48,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "spine",
+      "own_pct": 8.87,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "neck",
+      "own_pct": 7.45,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "head",
+      "own_pct": 14.49,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "clavicle",
+      "own_pct": 2.17,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "upperarm",
+      "own_pct": 6.93,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "forearm",
+      "own_pct": 2.93,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "hand",
+      "own_pct": 0.96,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "thigh",
+      "own_pct": 19.58,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "calf",
+      "own_pct": 10.23,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "foot",
+      "own_pct": 3.28,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "toe",
+      "own_pct": 0.19,
+      "helper_pct": 0.0
+     }
+    ],
+    "top_bones": [
+     {
+      "bone": "DEF-spine.006",
+      "pct": 14.49
+     },
+     {
+      "bone": "DEF-thigh.L.001",
+      "pct": 7.68
+     },
+     {
+      "bone": "DEF-spine.005",
+      "pct": 7.45
+     },
+     {
+      "bone": "DEF-thigh.R.001",
+      "pct": 6.18
+     },
+     {
+      "bone": "DEF-spine",
+      "pct": 4.0
+     }
+    ]
+   },
+   "verdict": "PASS",
+   "zone": "delivery",
+   "counted": true
+  },
+  {
+   "file": "樱花云-所长/生成源（混元3d-3.0）/所长-混元v1.glb",
+   "findings": [
+    {
+     "level": "INFO",
+     "code": "STATIC_ONLY",
+     "msg": "无 skin：静态网格"
+    }
+   ],
+   "bytes": 26382792,
+   "meshes": 1,
+   "primitives": 1,
+   "materials": 1,
+   "images": 3,
+   "skins": 0,
+   "joints": 0,
+   "animations": [],
+   "extensionsUsed": [
+    "KHR_materials_specular"
+   ],
+   "vertices": 46009,
+   "triangles": 59938,
+   "morph_targets": 0,
+   "has_JOINTS_0": false,
+   "has_WEIGHTS_0": false,
+   "has_JOINTS_1": false,
+   "max_influences": 0,
+   "joint_index_max": -1,
+   "bbox": {
+    "min": [
+     -0.4113,
+     -0.2302,
+     -1.1441
+    ],
+    "max": [
+     0.4106,
+     0.2477,
+     0
+    ]
+   },
+   "height": 0.4779,
+   "up_extent": [
+    0.8218,
+    0.4779,
+    1.1441
+   ],
+   "verdict": "PASS",
+   "zone": "source",
+   "counted": false
+  },
+  {
+   "file": "永不枯萎的世界与终焉之花-莲/生成源（tripo3d-p2）/原始/莲-水手服三角面.glb",
+   "findings": [
+    {
+     "level": "INFO",
+     "code": "STATIC_ONLY",
+     "msg": "无 skin：静态网格"
+    }
+   ],
+   "bytes": 1180844,
+   "meshes": 1,
+   "primitives": 1,
+   "materials": 1,
+   "images": 0,
+   "skins": 0,
+   "joints": 0,
+   "animations": [],
+   "extensionsUsed": [
+    "KHR_materials_volume",
+    "FB_ngon_encoding"
+   ],
+   "vertices": 25018,
+   "triangles": 48273,
+   "morph_targets": 0,
+   "has_JOINTS_0": false,
+   "has_WEIGHTS_0": false,
+   "has_JOINTS_1": false,
+   "max_influences": 0,
+   "joint_index_max": -1,
+   "bbox": {
+    "min": [
+     -0.1819,
+     0.0,
+     -0.4026
+    ],
+    "max": [
+     0.1819,
+     0.9995,
+     0.4026
+    ]
+   },
+   "height": 0.9995,
+   "up_extent": [
+    0.3638,
+    0.9995,
+    0.8052
+   ],
+   "verdict": "PASS",
+   "zone": "source",
+   "counted": false
+  },
+  {
+   "file": "永不枯萎的世界与终焉之花-莲/生成源（tripo3d-p2）/原始/莲-水手服三角面_已拆分.glb",
+   "findings": [
+    {
+     "level": "INFO",
+     "code": "STATIC_ONLY",
+     "msg": "无 skin：静态网格"
+    }
+   ],
+   "bytes": 1278708,
+   "meshes": 103,
+   "primitives": 103,
+   "materials": 1,
+   "images": 0,
+   "skins": 0,
+   "joints": 0,
+   "animations": [],
+   "extensionsUsed": [
+    "KHR_materials_volume",
+    "FB_ngon_encoding"
+   ],
+   "vertices": 25554,
+   "triangles": 48273,
+   "morph_targets": 0,
+   "has_JOINTS_0": false,
+   "has_WEIGHTS_0": false,
+   "has_JOINTS_1": false,
+   "max_influences": 0,
+   "joint_index_max": -1,
+   "bbox": {
+    "min": [
+     -0.1819,
+     0.0,
+     -0.4026
+    ],
+    "max": [
+     0.1819,
+     0.9995,
+     0.4026
+    ]
+   },
+   "height": 0.9995,
+   "up_extent": [
+    0.3638,
+    0.9995,
+    0.8052
+   ],
+   "verdict": "PASS",
+   "zone": "source",
+   "counted": false
+  },
+  {
+   "file": "永不枯萎的世界与终焉之花-莲/生成源（tripo3d-p2）/原始/莲-水手服三角面_带动作.glb",
+   "findings": [
+    {
+     "level": "WARN",
+     "code": "EMPTY_CHAIN",
+     "msg": "hip 整族 0 权重：这条链在引擎里不会动"
+    },
+    {
+     "level": "FAIL",
+     "code": "TWIST_FED",
+     "msg": "neck 主骨自身仅 0.0%，同族 twist 子骨吃 2.16%——主骨转动不直接驱动形变，铰链处没有权重过渡（整条肢体刚性平移）"
+    },
+    {
+     "level": "FAIL",
+     "code": "TWIST_FED",
+     "msg": "upperarm 主骨自身仅 0.0%，同族 twist 子骨吃 12.25%——主骨转动不直接驱动形变，铰链处没有权重过渡（整条肢体刚性平移）"
+    },
+    {
+     "level": "FAIL",
+     "code": "TWIST_FED",
+     "msg": "forearm 主骨自身仅 0.0%，同族 twist 子骨吃 3.01%——主骨转动不直接驱动形变，铰链处没有权重过渡（整条肢体刚性平移）"
+    },
+    {
+     "level": "FAIL",
+     "code": "TWIST_FED",
+     "msg": "thigh 主骨自身仅 0.0%，同族 twist 子骨吃 14.45%——主骨转动不直接驱动形变，铰链处没有权重过渡（整条肢体刚性平移）"
+    },
+    {
+     "level": "FAIL",
+     "code": "TWIST_FED",
+     "msg": "calf 主骨自身仅 0.0%，同族 twist 子骨吃 7.09%——主骨转动不直接驱动形变，铰链处没有权重过渡（整条肢体刚性平移）"
+    }
+   ],
+   "bytes": 5104692,
+   "meshes": 103,
+   "primitives": 103,
+   "materials": 1,
+   "images": 1,
+   "skins": 1,
+   "joints": 42,
+   "animations": [
+    "agree",
+    "afraid",
+    "angry_01"
+   ],
+   "extensionsUsed": [],
+   "vertices": 54477,
+   "triangles": 48273,
+   "morph_targets": 0,
+   "has_JOINTS_0": true,
+   "has_WEIGHTS_0": true,
+   "has_JOINTS_1": false,
+   "max_influences": 4,
+   "joint_index_max": 41,
+   "weight_sum_range": [
+    1.0,
+    1.0
+   ],
+   "weight_sum_bad_rows": 0,
+   "unweighted_vertices": 0,
+   "bbox": {
+    "min": [
+     -0.1819,
+     -0.0,
+     -0.4026
+    ],
+    "max": [
+     0.1819,
+     0.9995,
+     0.4026
+    ]
+   },
+   "height": 0.9995,
+   "up_extent": [
+    0.3638,
+    0.9995,
+    0.8052
+   ],
+   "anim_keys": [
+    {
+     "name": "agree",
+     "channels": 123,
+     "max_keys": 97
+    },
+    {
+     "name": "afraid",
+     "channels": 123,
+     "max_keys": 63
+    },
+    {
+     "name": "angry_01",
+     "channels": 123,
+     "max_keys": 85
+    }
+   ],
+   "anatomy": {
+    "verdict": "SUSPECT",
+    "flags": [
+     "EMPTY_CHAIN:hip（整族 0 权重）",
+     "TWIST_FED:neck（主骨 0.0% / twist 子骨 2.16%）",
+     "TWIST_FED:upperarm（主骨 0.0% / twist 子骨 12.25%）",
+     "TWIST_FED:forearm（主骨 0.0% / twist 子骨 3.01%）",
+     "TWIST_FED:thigh（主骨 0.0% / twist 子骨 14.45%）",
+     "TWIST_FED:calf（主骨 0.0% / twist 子骨 7.09%）"
+    ],
+    "bones_weighted": 31,
+    "families": [
+     {
+      "family": "spine",
+      "own_pct": 9.41,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "neck",
+      "own_pct": 0.0,
+      "helper_pct": 2.16
+     },
+     {
+      "family": "head",
+      "own_pct": 31.51,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "clavicle",
+      "own_pct": 13.27,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "upperarm",
+      "own_pct": 0.0,
+      "helper_pct": 12.25
+     },
+     {
+      "family": "forearm",
+      "own_pct": 0.0,
+      "helper_pct": 3.01
+     },
+     {
+      "family": "hand",
+      "own_pct": 1.86,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "thigh",
+      "own_pct": 0.0,
+      "helper_pct": 14.45
+     },
+     {
+      "family": "calf",
+      "own_pct": 0.0,
+      "helper_pct": 7.09
+     },
+     {
+      "family": "foot",
+      "own_pct": 0.34,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "toe",
+      "own_pct": 4.64,
+      "helper_pct": 0.0
+     }
+    ],
+    "top_bones": [
+     {
+      "bone": "Head",
+      "pct": 31.51
+     },
+     {
+      "bone": "R_Clavicle",
+      "pct": 7.91
+     },
+     {
+      "bone": "R_ThighTwist01",
+      "pct": 6.78
+     },
+     {
+      "bone": "L_Clavicle",
+      "pct": 5.36
+     },
+     {
+      "bone": "L_ThighTwist01",
+      "pct": 4.85
+     }
+    ]
+   },
+   "verdict": "FAIL",
+   "zone": "source",
+   "counted": false
+  },
+  {
+   "file": "永不枯萎的世界与终焉之花-莲/生成源（tripo3d-p2）/原始/莲-水手服三角面_贴图.glb",
+   "findings": [
+    {
+     "level": "INFO",
+     "code": "STATIC_ONLY",
+     "msg": "无 skin：静态网格"
+    }
+   ],
+   "bytes": 3993856,
+   "meshes": 103,
+   "primitives": 103,
+   "materials": 103,
+   "images": 103,
+   "skins": 0,
+   "joints": 0,
+   "animations": [],
+   "extensionsUsed": [
+    "KHR_materials_volume",
+    "FB_ngon_encoding"
+   ],
+   "vertices": 54149,
+   "triangles": 48273,
+   "morph_targets": 0,
+   "has_JOINTS_0": false,
+   "has_WEIGHTS_0": false,
+   "has_JOINTS_1": false,
+   "max_influences": 0,
+   "joint_index_max": -1,
+   "bbox": {
+    "min": [
+     -0.1819,
+     0.0,
+     -0.4026
+    ],
+    "max": [
+     0.1819,
+     0.9995,
+     0.4026
+    ]
+   },
+   "height": 0.9995,
+   "up_extent": [
+    0.3638,
+    0.9995,
+    0.8052
+   ],
+   "verdict": "PASS",
+   "zone": "source",
+   "counted": false
+  },
+  {
+   "file": "永不枯萎的世界与终焉之花-莲/生成源（tripo3d-p2）/智能网格/2-智能拓扑重生成-前一个与后一个哪个好/莲-水手服2 (1).glb",
+   "findings": [
+    {
+     "level": "INFO",
+     "code": "STATIC_ONLY",
+     "msg": "无 skin：静态网格"
+    }
+   ],
+   "bytes": 1230684,
+   "meshes": 1,
+   "primitives": 1,
+   "materials": 1,
+   "images": 0,
+   "skins": 0,
+   "joints": 0,
+   "animations": [],
+   "extensionsUsed": [
+    "KHR_materials_volume",
+    "FB_ngon_encoding"
+   ],
+   "vertices": 26398,
+   "triangles": 49634,
+   "morph_targets": 0,
+   "has_JOINTS_0": false,
+   "has_WEIGHTS_0": false,
+   "has_JOINTS_1": false,
+   "max_influences": 0,
+   "joint_index_max": -1,
+   "bbox": {
+    "min": [
+     -0.1731,
+     0.0,
+     -0.408
+    ],
+    "max": [
+     0.1731,
+     0.9995,
+     0.408
+    ]
+   },
+   "height": 0.9995,
+   "up_extent": [
+    0.3462,
+    0.9995,
+    0.8159
+   ],
+   "verdict": "PASS",
+   "zone": "source",
+   "counted": false
+  },
+  {
+   "file": "永不枯萎的世界与终焉之花-莲/绑定成品/lian_tri_animated.glb",
+   "findings": [],
+   "bytes": 5104928,
+   "meshes": 1,
+   "primitives": 103,
+   "materials": 103,
+   "images": 103,
+   "skins": 1,
+   "joints": 73,
+   "animations": [
+    "afraid_retarget",
+    "agree_retarget",
+    "angry_01_retarget",
+    "idle",
+    "walk_cycle"
+   ],
+   "extensionsUsed": [],
+   "vertices": 54577,
+   "triangles": 48248,
+   "morph_targets": 0,
+   "has_JOINTS_0": true,
+   "has_WEIGHTS_0": true,
+   "has_JOINTS_1": false,
+   "max_influences": 4,
+   "joint_index_max": 72,
+   "weight_sum_range": [
+    1.0,
+    1.0
+   ],
+   "weight_sum_bad_rows": 0,
+   "unweighted_vertices": 0,
+   "bbox": {
+    "min": [
+     -0.4026,
+     -0.0,
+     -0.1819
+    ],
+    "max": [
+     0.4026,
+     0.9995,
+     0.1819
+    ]
+   },
+   "height": 0.9995,
+   "up_extent": [
+    0.8052,
+    0.9995,
+    0.3638
+   ],
+   "anim_keys": [
+    {
+     "name": "afraid_retarget",
+     "channels": 219,
+     "max_keys": 63
+    },
+    {
+     "name": "agree_retarget",
+     "channels": 219,
+     "max_keys": 97
+    },
+    {
+     "name": "angry_01_retarget",
+     "channels": 219,
+     "max_keys": 85
+    },
+    {
+     "name": "idle",
+     "channels": 219,
+     "max_keys": 121
+    },
+    {
+     "name": "walk_cycle",
+     "channels": 219,
+     "max_keys": 61
+    }
+   ],
+   "anatomy": {
+    "verdict": "OK",
+    "flags": [],
+    "bones_weighted": 61,
+    "families": [
+     {
+      "family": "hip",
+      "own_pct": 2.37,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "spine",
+      "own_pct": 8.54,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "neck",
+      "own_pct": 6.59,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "head",
+      "own_pct": 32.67,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "clavicle",
+      "own_pct": 2.28,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "upperarm",
+      "own_pct": 9.23,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "forearm",
+      "own_pct": 1.09,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "hand",
+      "own_pct": 0.07,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "thigh",
+      "own_pct": 6.39,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "calf",
+      "own_pct": 4.91,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "foot",
+      "own_pct": 6.06,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "toe",
+      "own_pct": 1.63,
+      "helper_pct": 0.0
+     }
+    ],
+    "top_bones": [
+     {
+      "bone": "DEF-spine.006",
+      "pct": 32.67
+     },
+     {
+      "bone": "DEF-breast.L",
+      "pct": 10.61
+     },
+     {
+      "bone": "DEF-spine.005",
+      "pct": 6.59
+     },
+     {
+      "bone": "DEF-spine.001",
+      "pct": 5.35
+     },
+     {
+      "bone": "DEF-breast.R",
+      "pct": 4.3
+     }
+    ]
+   },
+   "verdict": "PASS",
+   "zone": "delivery",
+   "counted": true
+  },
+  {
+   "file": "永不枯萎的世界与终焉之花-莲/绑定成品/lian_tri_animated_v2.glb",
+   "findings": [],
+   "bytes": 4987320,
+   "meshes": 1,
+   "primitives": 103,
+   "materials": 103,
+   "images": 103,
+   "skins": 1,
+   "joints": 105,
+   "animations": [
+    "afraid_retarget",
+    "agree_retarget",
+    "angry_01_retarget"
+   ],
+   "extensionsUsed": [],
+   "vertices": 54577,
+   "triangles": 48248,
+   "morph_targets": 0,
+   "has_JOINTS_0": true,
+   "has_WEIGHTS_0": true,
+   "has_JOINTS_1": false,
+   "max_influences": 4,
+   "joint_index_max": 104,
+   "weight_sum_range": [
+    1.0,
+    1.0
+   ],
+   "weight_sum_bad_rows": 0,
+   "unweighted_vertices": 0,
+   "bbox": {
+    "min": [
+     -0.4026,
+     -0.0,
+     -0.1819
+    ],
+    "max": [
+     0.4026,
+     0.9995,
+     0.1819
+    ]
+   },
+   "height": 0.9995,
+   "up_extent": [
+    0.8052,
+    0.9995,
+    0.3638
+   ],
+   "anim_keys": [
+    {
+     "name": "afraid_retarget",
+     "channels": 315,
+     "max_keys": 63
+    },
+    {
+     "name": "agree_retarget",
+     "channels": 315,
+     "max_keys": 97
+    },
+    {
+     "name": "angry_01_retarget",
+     "channels": 315,
+     "max_keys": 85
+    }
+   ],
+   "anatomy": {
+    "verdict": "OK",
+    "flags": [],
+    "bones_weighted": 91,
+    "families": [
+     {
+      "family": "hip",
+      "own_pct": 2.37,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "spine",
+      "own_pct": 8.54,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "neck",
+      "own_pct": 5.47,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "head",
+      "own_pct": 24.4,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "clavicle",
+      "own_pct": 2.28,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "upperarm",
+      "own_pct": 9.23,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "forearm",
+      "own_pct": 1.09,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "hand",
+      "own_pct": 0.07,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "thigh",
+      "own_pct": 6.39,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "calf",
+      "own_pct": 4.91,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "foot",
+      "own_pct": 6.06,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "toe",
+      "own_pct": 1.63,
+      "helper_pct": 0.0
+     }
+    ],
+    "top_bones": [
+     {
+      "bone": "DEF-spine.006",
+      "pct": 24.4
+     },
+     {
+      "bone": "DEF-breast.L",
+      "pct": 7.73
+     },
+     {
+      "bone": "DEF-spine.005",
+      "pct": 5.47
+     },
+     {
+      "bone": "DEF-spine.001",
+      "pct": 5.35
+     },
+     {
+      "bone": "DEF-breast.R",
+      "pct": 4.3
+     }
+    ]
+   },
+   "verdict": "PASS",
+   "zone": "delivery",
+   "counted": true
+  },
+  {
+   "file": "永不枯萎的世界与终焉之花-莲/绑定成品/lian_tri_atlas_animated.glb",
+   "findings": [],
+   "bytes": 6878700,
+   "meshes": 1,
+   "primitives": 1,
+   "materials": 1,
+   "images": 1,
+   "skins": 1,
+   "joints": 73,
+   "animations": [
+    "afraid_retarget",
+    "agree_retarget",
+    "angry_01_retarget"
+   ],
+   "extensionsUsed": [],
+   "vertices": 54577,
+   "triangles": 48248,
+   "morph_targets": 0,
+   "has_JOINTS_0": true,
+   "has_WEIGHTS_0": true,
+   "has_JOINTS_1": false,
+   "max_influences": 4,
+   "joint_index_max": 72,
+   "weight_sum_range": [
+    1.0,
+    1.0
+   ],
+   "weight_sum_bad_rows": 0,
+   "unweighted_vertices": 0,
+   "bbox": {
+    "min": [
+     -0.4026,
+     -0.0,
+     -0.1819
+    ],
+    "max": [
+     0.4026,
+     0.9995,
+     0.1819
+    ]
+   },
+   "height": 0.9995,
+   "up_extent": [
+    0.8052,
+    0.9995,
+    0.3638
+   ],
+   "anim_keys": [
+    {
+     "name": "afraid_retarget",
+     "channels": 219,
+     "max_keys": 63
+    },
+    {
+     "name": "agree_retarget",
+     "channels": 219,
+     "max_keys": 97
+    },
+    {
+     "name": "angry_01_retarget",
+     "channels": 219,
+     "max_keys": 85
+    }
+   ],
+   "anatomy": {
+    "verdict": "OK",
+    "flags": [],
+    "bones_weighted": 61,
+    "families": [
+     {
+      "family": "hip",
+      "own_pct": 2.37,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "spine",
+      "own_pct": 8.54,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "neck",
+      "own_pct": 6.59,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "head",
+      "own_pct": 32.67,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "clavicle",
+      "own_pct": 2.28,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "upperarm",
+      "own_pct": 9.23,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "forearm",
+      "own_pct": 1.09,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "hand",
+      "own_pct": 0.07,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "thigh",
+      "own_pct": 6.39,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "calf",
+      "own_pct": 4.91,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "foot",
+      "own_pct": 6.06,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "toe",
+      "own_pct": 1.63,
+      "helper_pct": 0.0
+     }
+    ],
+    "top_bones": [
+     {
+      "bone": "DEF-spine.006",
+      "pct": 32.67
+     },
+     {
+      "bone": "DEF-breast.L",
+      "pct": 10.61
+     },
+     {
+      "bone": "DEF-spine.005",
+      "pct": 6.59
+     },
+     {
+      "bone": "DEF-spine.001",
+      "pct": 5.35
+     },
+     {
+      "bone": "DEF-breast.R",
+      "pct": 4.3
+     }
+    ]
+   },
+   "verdict": "PASS",
+   "zone": "delivery",
+   "counted": true
+  },
+  {
+   "file": "碧蓝航线-独角兽/生成源（tripo3d-h3.1）/高精度/独角兽_幸福乐章.glb",
+   "findings": [
+    {
+     "level": "INFO",
+     "code": "VERT_BUDGET",
+     "msg": "785,094 顶点，超过实时预算参考线 200,000"
+    },
+    {
+     "level": "INFO",
+     "code": "TRI_BUDGET",
+     "msg": "1,494,542 三角面，超过实时预算参考线 300,000"
+    },
+    {
+     "level": "INFO",
+     "code": "STATIC_ONLY",
+     "msg": "无 skin：静态网格"
+    }
+   ],
+   "bytes": 51933052,
+   "meshes": 1,
+   "primitives": 1,
+   "materials": 1,
+   "images": 3,
+   "skins": 0,
+   "joints": 0,
+   "animations": [],
+   "extensionsUsed": [],
+   "vertices": 785094,
+   "triangles": 1494542,
+   "morph_targets": 0,
+   "has_JOINTS_0": false,
+   "has_WEIGHTS_0": false,
+   "has_JOINTS_1": false,
+   "max_influences": 0,
+   "joint_index_max": -1,
+   "bbox": {
+    "min": [
+     -0.2224,
+     -0.5,
+     -0.2949
+    ],
+    "max": [
+     0.2224,
+     0.5,
+     0.2949
+    ]
+   },
+   "height": 1.0,
+   "up_extent": [
+    0.4447,
+    1.0,
+    0.5898
+   ],
+   "verdict": "PASS",
+   "zone": "source",
+   "counted": false
+  },
+  {
+   "file": "碧蓝航线-独角兽/绑定成品/unicorn_animated.glb",
+   "findings": [],
+   "bytes": 44336692,
+   "meshes": 1,
+   "primitives": 1,
+   "materials": 1,
+   "images": 2,
+   "skins": 1,
+   "joints": 73,
+   "animations": [
+    "afraid_retarget",
+    "agree_retarget",
+    "angry_01_retarget",
+    "idle",
+    "walk_cycle"
+   ],
+   "extensionsUsed": [],
+   "vertices": 34248,
+   "triangles": 51239,
+   "morph_targets": 0,
+   "has_JOINTS_0": true,
+   "has_WEIGHTS_0": true,
+   "has_JOINTS_1": false,
+   "max_influences": 4,
+   "joint_index_max": 72,
+   "weight_sum_range": [
+    1.0,
+    1.0
+   ],
+   "weight_sum_bad_rows": 0,
+   "unweighted_vertices": 0,
+   "bbox": {
+    "min": [
+     -0.2937,
+     -0.0,
+     -0.2483
+    ],
+    "max": [
+     0.2937,
+     0.9995,
+     0.2483
+    ]
+   },
+   "height": 0.9995,
+   "up_extent": [
+    0.5874,
+    0.9995,
+    0.4966
+   ],
+   "anim_keys": [
+    {
+     "name": "afraid_retarget",
+     "channels": 219,
+     "max_keys": 63
+    },
+    {
+     "name": "agree_retarget",
+     "channels": 219,
+     "max_keys": 97
+    },
+    {
+     "name": "angry_01_retarget",
+     "channels": 219,
+     "max_keys": 85
+    },
+    {
+     "name": "idle",
+     "channels": 219,
+     "max_keys": 121
+    },
+    {
+     "name": "walk_cycle",
+     "channels": 219,
+     "max_keys": 61
+    }
+   ],
+   "anatomy": {
+    "verdict": "OK",
+    "flags": [],
+    "bones_weighted": 59,
+    "families": [
+     {
+      "family": "hip",
+      "own_pct": 0.28,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "spine",
+      "own_pct": 16.8,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "neck",
+      "own_pct": 6.55,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "head",
+      "own_pct": 23.45,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "clavicle",
+      "own_pct": 0.52,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "upperarm",
+      "own_pct": 1.3,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "forearm",
+      "own_pct": 1.81,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "hand",
+      "own_pct": 17.83,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "thigh",
+      "own_pct": 2.53,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "calf",
+      "own_pct": 1.5,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "foot",
+      "own_pct": 2.67,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "toe",
+      "own_pct": 3.61,
+      "helper_pct": 0.0
+     }
+    ],
+    "top_bones": [
+     {
+      "bone": "DEF-spine.006",
+      "pct": 23.45
+     },
+     {
+      "bone": "DEF-hand.R",
+      "pct": 17.11
+     },
+     {
+      "bone": "DEF-spine.001",
+      "pct": 11.72
+     },
+     {
+      "bone": "DEF-spine.005",
+      "pct": 6.55
+     },
+     {
+      "bone": "DEF-breast.L",
+      "pct": 5.45
+     }
+    ]
+   },
+   "verdict": "PASS",
+   "zone": "delivery",
+   "counted": true
+  },
+  {
+   "file": "闪耀星骑士-百可花/生成源（tripo3d-p2）/智能网格/百可花-v1.glb",
+   "findings": [
+    {
+     "level": "INFO",
+     "code": "STATIC_ONLY",
+     "msg": "无 skin：静态网格"
+    }
+   ],
+   "bytes": 1242860,
+   "meshes": 1,
+   "primitives": 1,
+   "materials": 1,
+   "images": 0,
+   "skins": 0,
+   "joints": 0,
+   "animations": [],
+   "extensionsUsed": [
+    "KHR_materials_volume",
+    "FB_ngon_encoding"
+   ],
+   "vertices": 26220,
+   "triangles": 51037,
+   "morph_targets": 0,
+   "has_JOINTS_0": false,
+   "has_WEIGHTS_0": false,
+   "has_JOINTS_1": false,
+   "max_influences": 0,
+   "joint_index_max": -1,
+   "bbox": {
+    "min": [
+     -0.2991,
+     0.0,
+     -0.3577
+    ],
+    "max": [
+     0.2991,
+     0.9995,
+     0.3577
+    ]
+   },
+   "height": 0.9995,
+   "up_extent": [
+    0.5981,
+    0.9995,
+    0.7153
+   ],
+   "verdict": "PASS",
+   "zone": "source",
+   "counted": false
+  },
+  {
+   "file": "闪耀星骑士-百可花/生成源（tripo3d-p2）/智能网格/百可花-v3.glb",
+   "findings": [
+    {
+     "level": "INFO",
+     "code": "STATIC_ONLY",
+     "msg": "无 skin：静态网格"
+    }
+   ],
+   "bytes": 1195916,
+   "meshes": 1,
+   "primitives": 1,
+   "materials": 1,
+   "images": 0,
+   "skins": 0,
+   "joints": 0,
+   "animations": [],
+   "extensionsUsed": [
+    "KHR_materials_volume",
+    "FB_ngon_encoding"
+   ],
+   "vertices": 26059,
+   "triangles": 47447,
+   "morph_targets": 0,
+   "has_JOINTS_0": false,
+   "has_WEIGHTS_0": false,
+   "has_JOINTS_1": false,
+   "max_influences": 0,
+   "joint_index_max": -1,
+   "bbox": {
+    "min": [
+     -0.2815,
+     0.0,
+     -0.3748
+    ],
+    "max": [
+     0.2815,
+     0.9995,
+     0.3748
+    ]
+   },
+   "height": 0.9995,
+   "up_extent": [
+    0.563,
+    0.9995,
+    0.7495
+   ],
+   "verdict": "PASS",
+   "zone": "source",
+   "counted": false
+  },
+  {
+   "file": "闪耀星骑士-百可花/生成源（tripo3d-p2）/智能网格/百可花-v4.glb",
+   "findings": [
+    {
+     "level": "INFO",
+     "code": "STATIC_ONLY",
+     "msg": "无 skin：静态网格"
+    }
+   ],
+   "bytes": 1226240,
+   "meshes": 1,
+   "primitives": 1,
+   "materials": 1,
+   "images": 0,
+   "skins": 0,
+   "joints": 0,
+   "animations": [],
+   "extensionsUsed": [
+    "KHR_materials_volume",
+    "FB_ngon_encoding"
+   ],
+   "vertices": 26447,
+   "triangles": 49198,
+   "morph_targets": 0,
+   "has_JOINTS_0": false,
+   "has_WEIGHTS_0": false,
+   "has_JOINTS_1": false,
+   "max_influences": 0,
+   "joint_index_max": -1,
+   "bbox": {
+    "min": [
+     -0.2595,
+     0.0,
+     -0.385
+    ],
+    "max": [
+     0.2595,
+     0.9995,
+     0.385
+    ]
+   },
+   "height": 0.9995,
+   "up_extent": [
+    0.519,
+    0.9995,
+    0.77
+   ],
+   "verdict": "PASS",
+   "zone": "source",
+   "counted": false
+  },
+  {
+   "file": "闪耀星骑士-百可花/生成源（tripo3d-p2）/贴图/百可花-v2-拆件-贴图-动作.glb",
+   "findings": [
+    {
+     "level": "INFO",
+     "code": "STATIC_ONLY",
+     "msg": "无 skin：静态网格"
+    }
+   ],
+   "bytes": 16204504,
+   "meshes": 169,
+   "primitives": 169,
+   "materials": 169,
+   "images": 169,
+   "skins": 0,
+   "joints": 0,
+   "animations": [],
+   "extensionsUsed": [],
+   "vertices": 65675,
+   "triangles": 48635,
+   "morph_targets": 0,
+   "has_JOINTS_0": false,
+   "has_WEIGHTS_0": false,
+   "has_JOINTS_1": false,
+   "max_influences": 0,
+   "joint_index_max": -1,
+   "bbox": {
+    "min": [
+     -0.2531,
+     -0.4865,
+     -0.2634
+    ],
+    "max": [
+     0.1975,
+     0.494,
+     0.2821
+    ]
+   },
+   "height": 0.9804,
+   "up_extent": [
+    0.4506,
+    0.9804,
+    0.5454
+   ],
+   "verdict": "PASS",
+   "zone": "source",
+   "counted": false
+  },
+  {
+   "file": "闪耀星骑士-百可花/生成源（混元3d-3.0）/原始/百可花-混元v1.glb",
+   "findings": [
+    {
+     "level": "INFO",
+     "code": "STATIC_ONLY",
+     "msg": "无 skin：静态网格"
+    }
+   ],
+   "bytes": 33060828,
+   "meshes": 1,
+   "primitives": 1,
+   "materials": 1,
+   "images": 3,
+   "skins": 0,
+   "joints": 0,
+   "animations": [],
+   "extensionsUsed": [
+    "KHR_materials_specular"
+   ],
+   "vertices": 45730,
+   "triangles": 59762,
+   "morph_targets": 0,
+   "has_JOINTS_0": false,
+   "has_WEIGHTS_0": false,
+   "has_JOINTS_1": false,
+   "max_influences": 0,
+   "joint_index_max": -1,
+   "bbox": {
+    "min": [
+     -0.4144,
+     -0.3196,
+     -1.1575
+    ],
+    "max": [
+     0.4071,
+     0.1918,
+     0
+    ]
+   },
+   "height": 0.5114,
+   "up_extent": [
+    0.8215,
+    0.5114,
+    1.1575
+   ],
+   "verdict": "PASS",
+   "zone": "source",
+   "counted": false
+  },
+  {
+   "file": "闪耀星骑士-百可花/生成源（混元3d-3.0）/原始/百可花-混元v2-多视图.glb",
+   "findings": [
+    {
+     "level": "INFO",
+     "code": "STATIC_ONLY",
+     "msg": "无 skin：静态网格"
+    }
+   ],
+   "bytes": 32021640,
+   "meshes": 1,
+   "primitives": 1,
+   "materials": 1,
+   "images": 3,
+   "skins": 0,
+   "joints": 0,
+   "animations": [],
+   "extensionsUsed": [
+    "KHR_materials_specular"
+   ],
+   "vertices": 44262,
+   "triangles": 59996,
+   "morph_targets": 0,
+   "has_JOINTS_0": false,
+   "has_WEIGHTS_0": false,
+   "has_JOINTS_1": false,
+   "max_influences": 0,
+   "joint_index_max": -1,
+   "bbox": {
+    "min": [
+     -0.4132,
+     -0.1791,
+     -1.1807
+    ],
+    "max": [
+     0.3984,
+     0.1882,
+     0
+    ]
+   },
+   "height": 0.3673,
+   "up_extent": [
+    0.8116,
+    0.3673,
+    1.1807
+   ],
+   "verdict": "PASS",
+   "zone": "source",
+   "counted": false
+  },
+  {
+   "file": "闪耀星骑士-静羽-心愿/生成源（混元3d-3.0）/静羽-混元v1.glb",
+   "findings": [
+    {
+     "level": "INFO",
+     "code": "STATIC_ONLY",
+     "msg": "无 skin：静态网格"
+    }
+   ],
+   "bytes": 28310504,
+   "meshes": 1,
+   "primitives": 1,
+   "materials": 1,
+   "images": 3,
+   "skins": 0,
+   "joints": 0,
+   "animations": [],
+   "extensionsUsed": [
+    "KHR_materials_specular"
+   ],
+   "vertices": 55240,
+   "triangles": 59832,
+   "morph_targets": 0,
+   "has_JOINTS_0": false,
+   "has_WEIGHTS_0": false,
+   "has_JOINTS_1": false,
+   "max_influences": 0,
+   "joint_index_max": -1,
+   "bbox": {
+    "min": [
+     -0.4189,
+     -0.2791,
+     -0.9386
+    ],
+    "max": [
+     0.4881,
+     0.1841,
+     0
+    ]
+   },
+   "height": 0.4632,
+   "up_extent": [
+    0.907,
+    0.4632,
+    0.9386
+   ],
+   "verdict": "PASS",
+   "zone": "source",
+   "counted": false
+  }
+ ]
+}

@@ -1,0 +1,65 @@
+{
+ "generated": "2026-11-27T21:14:08+08:00",
+ "root": "D:\\GameDev\\sandbox\\20261127-matsuri-gen\\matsuri_rigged_v3.glb",
+ "counts": {
+  "PASS": 1,
+  "WARN": 0,
+  "FAIL": 0
+ },
+ "records": [
+  {
+   "file": "D:\\GameDev\\sandbox\\20261127-matsuri-gen\\matsuri_rigged_v3.glb",
+   "findings": [
+    {
+     "level": "INFO",
+     "code": "NO_ANIM",
+     "msg": "有骨架但无动画（静态绑定交付，正常）"
+    }
+   ],
+   "bytes": 17240676,
+   "meshes": 1,
+   "primitives": 1,
+   "materials": 1,
+   "images": 1,
+   "skins": 1,
+   "joints": 160,
+   "animations": [],
+   "extensionsUsed": [
+    "KHR_materials_specular"
+   ],
+   "vertices": 43162,
+   "triangles": 59996,
+   "morph_targets": 0,
+   "has_JOINTS_0": true,
+   "has_WEIGHTS_0": true,
+   "has_JOINTS_1": false,
+   "max_influences": 4,
+   "joint_index_max": 159,
+   "weight_sum_range": [
+    1.0,
+    1.0
+   ],
+   "weight_sum_bad_rows": 0,
+   "unweighted_vertices": 0,
+   "bbox": {
+    "min": [
+     -0.3041,
+     -0.0,
+     -0.1259
+    ],
+    "max": [
+     0.3047,
+     1.1898,
+     0.1324
+    ]
+   },
+   "height": 1.1898,
+   "up_extent": [
+    0.6088,
+    1.1898,
+    0.2583
+   ],
+   "verdict": "PASS"
+  }
+ ]
+}

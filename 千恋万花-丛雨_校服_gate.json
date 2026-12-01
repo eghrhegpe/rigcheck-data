@@ -1,0 +1,163 @@
+{
+ "generated": "2026-12-02T01:33:26+08:00",
+ "root": "千恋万花-丛雨/绑定成品/congyu_school_v4.glb",
+ "counts": {
+  "PASS": 0,
+  "WARN": 1,
+  "FAIL": 0
+ },
+ "counts_source": {
+  "PASS": 0,
+  "WARN": 0,
+  "FAIL": 0
+ },
+ "records": [
+  {
+   "file": "千恋万花-丛雨/绑定成品/congyu_school_v4.glb",
+   "findings": [
+    {
+     "level": "WARN",
+     "code": "MULTI_SKIN_ANATOMY",
+     "msg": "2 个 skin：权重解剖只按第一个 skin 的 joint 调色板记名，其余 skin 的权重会被漏记或错记到同名索引"
+    },
+    {
+     "level": "INFO",
+     "code": "NO_ANIM",
+     "msg": "有骨架但无动画（静态绑定交付，正常）"
+    }
+   ],
+   "bytes": 19354780,
+   "meshes": 1,
+   "primitives": 1,
+   "materials": 1,
+   "images": 3,
+   "skins": 2,
+   "joints": 140,
+   "animations": [],
+   "extensionsUsed": [],
+   "vertices": 32430,
+   "triangles": 49614,
+   "morph_targets": 0,
+   "has_JOINTS_0": true,
+   "has_WEIGHTS_0": true,
+   "has_JOINTS_1": false,
+   "max_influences": 4,
+   "joint_index_max": 72,
+   "weight_sum_range": [
+    1.0,
+    1.0
+   ],
+   "weight_sum_bad_rows": 0,
+   "unweighted_vertices": 0,
+   "bbox": {
+    "min": [
+     -0.3284,
+     -0.0,
+     -0.1809
+    ],
+    "max": [
+     0.3284,
+     0.9995,
+     0.1809
+    ]
+   },
+   "height": 0.9995,
+   "up_extent": [
+    0.6567,
+    0.9995,
+    0.3618
+   ],
+   "anatomy": {
+    "verdict": "OK",
+    "flags": [],
+    "bones_weighted": 67,
+    "families": [
+     {
+      "family": "hip",
+      "own_pct": 2.91,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "spine",
+      "own_pct": 3.99,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "neck",
+      "own_pct": 9.81,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "head",
+      "own_pct": 21.77,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "clavicle",
+      "own_pct": 1.03,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "upperarm",
+      "own_pct": 6.97,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "forearm",
+      "own_pct": 3.0,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "hand",
+      "own_pct": 6.4,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "thigh",
+      "own_pct": 13.13,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "calf",
+      "own_pct": 2.83,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "foot",
+      "own_pct": 6.15,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "toe",
+      "own_pct": 0.07,
+      "helper_pct": 0.0
+     }
+    ],
+    "top_bones": [
+     {
+      "bone": "DEF-spine.006",
+      "pct": 21.77
+     },
+     {
+      "bone": "DEF-spine.005",
+      "pct": 9.81
+     },
+     {
+      "bone": "DEF-breast.L",
+      "pct": 9.06
+     },
+     {
+      "bone": "DEF-breast.R",
+      "pct": 6.44
+     },
+     {
+      "bone": "DEF-thigh.L",
+      "pct": 6.1
+     }
+    ]
+   },
+   "verdict": "WARN",
+   "counted": true
+  }
+ ]
+}

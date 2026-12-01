@@ -1,0 +1,614 @@
+{
+  "ok": true,
+  "asset": "千恋万花-丛雨",
+  "checks": [
+    {
+      "name": "静态 testid 全部出现在活 DOM 里",
+      "ok": true,
+      "detail": "121 个声明，DOM 缺 0：[]"
+    },
+    {
+      "name": "快照可读（window.__V.snapshot）",
+      "ok": true,
+      "detail": "asset=千恋万花-丛雨 tab=defect data=/_rigcheck/reports/defect/千恋万花-朝武芳乃/animdefect_fangnai.json"
+    },
+    {
+      "name": "__V 成员齐全且可调用（js_api 契约）",
+      "ok": true,
+      "detail": "8 个成员，异常 {}"
+    },
+    {
+      "name": "快照字段齐全（js_api 契约）",
+      "ok": true,
+      "detail": "18 个字段，缺 []"
+    },
+    {
+      "name": "全局量存在（js_api 契约）",
+      "ok": true,
+      "detail": "{}"
+    },
+    {
+      "name": "?pose= 深链选中对应姿态",
+      "ok": true,
+      "detail": "期望 3，实际 3"
+    },
+    {
+      "name": "?off= 深链还原图层开关",
+      "ok": true,
+      "detail": "tHeat=False tDef=True"
+    },
+    {
+      "name": "读数已加载（缺陷 json 到位）",
+      "ok": true,
+      "detail": "pose_count=85 gate=9.11"
+    },
+    {
+      "name": "超线边读数表有纯文本出口",
+      "ok": true,
+      "detail": "26699 字符：'超线边总数7292形变 / 接缝7292 / 0本表已列400（前 400 条，按 mm 降序）姿态类型mm×gate顶点a顶点b主导骨A主导骨Bangry_01_retarget · 帧53形变20.72.3×3598235986DEF-'"
+    },
+    {
+      "name": "超线边读数表折叠态也读得到（textContent）",
+      "ok": true,
+      "detail": "26699 字符"
+    },
+    {
+      "name": "超线边表行可寻址（vw-edge-row）",
+      "ok": true,
+      "detail": "400 行"
+    },
+    {
+      "name": "__V.setPose() 改姿态并写回 URL",
+      "ok": true,
+      "detail": "sel_pose=0 url=?asset=%E5%8D%83%E6%81%8B%E4%B8%87%E8%8A%B1-%E4%B8%9B%E9%9B%A8&tab=defect&data=%2F_rigcheck%2Freports%2Fdefect%2F%E5%8D%83%E6%81%8B%E4%B8%87%E8%8A%B1-%E6%9C%9D%E6%AD%A6%E8%8A%B3%E4%B9%83%2Fanimdefect_fangnai.json&pose=0&off=tHeat&outfit=%E5%B8%B8%E6%9C%8D"
+    }
+  ],
+  "snapshot": {
+    "ready": true,
+    "asset": "千恋万花-丛雨",
+    "asset_status": "PASS_WITH_LIMITS",
+    "tab": "defect",
+    "vtab": null,
+    "vmode": null,
+    "data": "/_rigcheck/reports/defect/千恋万花-朝武芳乃/animdefect_fangnai.json",
+    "gate_mm": 9.11,
+    "gate_src": "资产指针件",
+    "sel_pose": 3,
+    "pose_count": 85,
+    "poses": [
+      {
+        "i": 0,
+        "label": "angry_01_retarget · 帧53",
+        "max_mm": 20.736934591136905,
+        "over": 104
+      },
+      {
+        "i": 1,
+        "label": "angry_01_retarget · 帧51",
+        "max_mm": 20.5067201047613,
+        "over": 109
+      },
+      {
+        "i": 2,
+        "label": "angry_01_retarget · 帧55",
+        "max_mm": 20.07041179704169,
+        "over": 98
+      },
+      {
+        "i": 3,
+        "label": "angry_01_retarget · 帧49",
+        "max_mm": 19.89108037596228,
+        "over": 108
+      },
+      {
+        "i": 4,
+        "label": "agree_retarget · 帧73",
+        "max_mm": 19.78986069901559,
+        "over": 107
+      },
+      {
+        "i": 5,
+        "label": "agree_retarget · 帧75",
+        "max_mm": 19.67234248328765,
+        "over": 108
+      },
+      {
+        "i": 6,
+        "label": "agree_retarget · 帧77",
+        "max_mm": 19.611025443497706,
+        "over": 108
+      },
+      {
+        "i": 7,
+        "label": "agree_retarget · 帧71",
+        "max_mm": 19.601005937493237,
+        "over": 105
+      },
+      {
+        "i": 8,
+        "label": "agree_retarget · 帧1",
+        "max_mm": 19.597762148295203,
+        "over": 108
+      },
+      {
+        "i": 9,
+        "label": "agree_retarget · 帧3",
+        "max_mm": 19.593134419966425,
+        "over": 108
+      },
+      {
+        "i": 10,
+        "label": "agree_retarget · 帧5",
+        "max_mm": 19.566015456998183,
+        "over": 107
+      },
+      {
+        "i": 11,
+        "label": "agree_retarget · 帧37",
+        "max_mm": 19.55406510924231,
+        "over": 95
+      },
+      {
+        "i": 12,
+        "label": "agree_retarget · 帧39",
+        "max_mm": 19.533349945097523,
+        "over": 94
+      },
+      {
+        "i": 13,
+        "label": "agree_retarget · 帧7",
+        "max_mm": 19.507776532819985,
+        "over": 106
+      },
+      {
+        "i": 14,
+        "label": "agree_retarget · 帧41",
+        "max_mm": 19.450378468128147,
+        "over": 96
+      },
+      {
+        "i": 15,
+        "label": "agree_retarget · 帧9",
+        "max_mm": 19.427996894965386,
+        "over": 106
+      },
+      {
+        "i": 16,
+        "label": "agree_retarget · 帧43",
+        "max_mm": 19.384300960563426,
+        "over": 96
+      },
+      {
+        "i": 17,
+        "label": "afraid_retarget · 帧7",
+        "max_mm": 19.34505595248388,
+        "over": 68
+      },
+      {
+        "i": 18,
+        "label": "agree_retarget · 帧11",
+        "max_mm": 19.333205674310147,
+        "over": 105
+      },
+      {
+        "i": 19,
+        "label": "agree_retarget · 帧45",
+        "max_mm": 19.330176659312514,
+        "over": 96
+      },
+      {
+        "i": 20,
+        "label": "afraid_retarget · 帧9",
+        "max_mm": 19.304398825347565,
+        "over": 70
+      },
+      {
+        "i": 21,
+        "label": "agree_retarget · 帧61",
+        "max_mm": 19.268677252439147,
+        "over": 95
+      },
+      {
+        "i": 22,
+        "label": "agree_retarget · 帧47",
+        "max_mm": 19.263779124864694,
+        "over": 96
+      },
+      {
+        "i": 23,
+        "label": "agree_retarget · 帧59",
+        "max_mm": 19.242481293579775,
+        "over": 96
+      },
+      {
+        "i": 24,
+        "label": "agree_retarget · 帧13",
+        "max_mm": 19.225093886950077,
+        "over": 103
+      },
+      {
+        "i": 25,
+        "label": "agree_retarget · 帧63",
+        "max_mm": 19.203602392360114,
+        "over": 95
+      },
+      {
+        "i": 26,
+        "label": "afraid_retarget · 帧5",
+        "max_mm": 19.18389483809846,
+        "over": 68
+      },
+      {
+        "i": 27,
+        "label": "agree_retarget · 帧49",
+        "max_mm": 19.17447491205292,
+        "over": 96
+      },
+      {
+        "i": 28,
+        "label": "agree_retarget · 帧57",
+        "max_mm": 19.161102785438356,
+        "over": 96
+      },
+      {
+        "i": 29,
+        "label": "agree_retarget · 帧35",
+        "max_mm": 19.145701739422243,
+        "over": 94
+      },
+      {
+        "i": 30,
+        "label": "agree_retarget · 帧51",
+        "max_mm": 19.12350846253477,
+        "over": 96
+      },
+      {
+        "i": 31,
+        "label": "agree_retarget · 帧15",
+        "max_mm": 19.09320165628032,
+        "over": 100
+      },
+      {
+        "i": 32,
+        "label": "agree_retarget · 帧55",
+        "max_mm": 19.092121672083998,
+        "over": 96
+      },
+      {
+        "i": 33,
+        "label": "agree_retarget · 帧53",
+        "max_mm": 19.08942370949945,
+        "over": 96
+      },
+      {
+        "i": 34,
+        "label": "agree_retarget · 帧25",
+        "max_mm": 19.004840866926177,
+        "over": 98
+      },
+      {
+        "i": 35,
+        "label": "agree_retarget · 帧27",
+        "max_mm": 19.003764293833903,
+        "over": 98
+      },
+      {
+        "i": 36,
+        "label": "agree_retarget · 帧29",
+        "max_mm": 18.97515874794253,
+        "over": 98
+      },
+      {
+        "i": 37,
+        "label": "afraid_retarget · 帧23",
+        "max_mm": 18.9570141899296,
+        "over": 67
+      },
+      {
+        "i": 38,
+        "label": "afraid_retarget · 帧21",
+        "max_mm": 18.950648373633946,
+        "over": 67
+      },
+      {
+        "i": 39,
+        "label": "afraid_retarget · 帧25",
+        "max_mm": 18.91415129234988,
+        "over": 67
+      },
+      {
+        "i": 40,
+        "label": "afraid_retarget · 帧19",
+        "max_mm": 18.885615873272847,
+        "over": 67
+      },
+      {
+        "i": 41,
+        "label": "afraid_retarget · 帧27",
+        "max_mm": 18.85658060377417,
+        "over": 67
+      },
+      {
+        "i": 42,
+        "label": "afraid_retarget · 帧17",
+        "max_mm": 18.750267383011188,
+        "over": 67
+      },
+      {
+        "i": 43,
+        "label": "afraid_retarget · 帧11",
+        "max_mm": 18.741604321854936,
+        "over": 67
+      },
+      {
+        "i": 44,
+        "label": "afraid_retarget · 帧29",
+        "max_mm": 18.617656983980446,
+        "over": 65
+      },
+      {
+        "i": 45,
+        "label": "afraid_retarget · 帧15",
+        "max_mm": 18.593216477654416,
+        "over": 69
+      },
+      {
+        "i": 46,
+        "label": "angry_01_retarget · 帧57",
+        "max_mm": 18.55513652338941,
+        "over": 91
+      },
+      {
+        "i": 47,
+        "label": "afraid_retarget · 帧3",
+        "max_mm": 18.54819526089847,
+        "over": 68
+      },
+      {
+        "i": 48,
+        "label": "afraid_retarget · 帧13",
+        "max_mm": 18.516307867924738,
+        "over": 69
+      },
+      {
+        "i": 49,
+        "label": "angry_01_retarget · 帧5",
+        "max_mm": 18.45565567019058,
+        "over": 85
+      },
+      {
+        "i": 50,
+        "label": "angry_01_retarget · 帧3",
+        "max_mm": 18.25015900891754,
+        "over": 85
+      },
+      {
+        "i": 51,
+        "label": "angry_01_retarget · 帧67",
+        "max_mm": 18.208858764345965,
+        "over": 84
+      },
+      {
+        "i": 52,
+        "label": "afraid_retarget · 帧31",
+        "max_mm": 18.201959493778457,
+        "over": 66
+      },
+      {
+        "i": 53,
+        "label": "angry_01_retarget · 帧1",
+        "max_mm": 18.064805966774426,
+        "over": 85
+      },
+      {
+        "i": 54,
+        "label": "angry_01_retarget · 帧7",
+        "max_mm": 18.027208093628396,
+        "over": 87
+      },
+      {
+        "i": 55,
+        "label": "angry_01_retarget · 帧65",
+        "max_mm": 17.98153804347864,
+        "over": 85
+      },
+      {
+        "i": 56,
+        "label": "afraid_retarget · 帧33",
+        "max_mm": 17.82840917379387,
+        "over": 62
+      },
+      {
+        "i": 57,
+        "label": "angry_01_retarget · 帧25",
+        "max_mm": 17.797240029307726,
+        "over": 103
+      },
+      {
+        "i": 58,
+        "label": "afraid_retarget · 帧35",
+        "max_mm": 17.7309232585675,
+        "over": 62
+      },
+      {
+        "i": 59,
+        "label": "afraid_retarget · 帧37",
+        "max_mm": 17.705862021741822,
+        "over": 65
+      },
+      {
+        "i": 60,
+        "label": "angry_01_retarget · 帧9",
+        "max_mm": 17.338221148304623,
+        "over": 87
+      },
+      {
+        "i": 61,
+        "label": "afraid_retarget · 帧39",
+        "max_mm": 17.22055033056295,
+        "over": 62
+      },
+      {
+        "i": 62,
+        "label": "angry_01_retarget · 帧29",
+        "max_mm": 17.072488437358032,
+        "over": 91
+      },
+      {
+        "i": 63,
+        "label": "angry_01_retarget · 帧23",
+        "max_mm": 17.048278397170403,
+        "over": 94
+      },
+      {
+        "i": 64,
+        "label": "angry_01_retarget · 帧31",
+        "max_mm": 17.02984078706647,
+        "over": 92
+      },
+      {
+        "i": 65,
+        "label": "angry_01_retarget · 帧27",
+        "max_mm": 16.990849497191004,
+        "over": 96
+      },
+      {
+        "i": 66,
+        "label": "angry_01_retarget · 帧59",
+        "max_mm": 16.881144296097045,
+        "over": 87
+      },
+      {
+        "i": 67,
+        "label": "angry_01_retarget · 帧33",
+        "max_mm": 16.751611579131207,
+        "over": 91
+      },
+      {
+        "i": 68,
+        "label": "angry_01_retarget · 帧11",
+        "max_mm": 16.63824269813125,
+        "over": 87
+      },
+      {
+        "i": 69,
+        "label": "angry_01_retarget · 帧47",
+        "max_mm": 16.493320405815815,
+        "over": 87
+      },
+      {
+        "i": 70,
+        "label": "afraid_retarget · 帧41",
+        "max_mm": 16.45819891090315,
+        "over": 62
+      },
+      {
+        "i": 71,
+        "label": "angry_01_retarget · 帧35",
+        "max_mm": 16.349296164363125,
+        "over": 92
+      },
+      {
+        "i": 72,
+        "label": "afraid_retarget · 帧1",
+        "max_mm": 16.246124675394142,
+        "over": 62
+      },
+      {
+        "i": 73,
+        "label": "afraid_retarget · 帧49",
+        "max_mm": 16.194132002435147,
+        "over": 62
+      },
+      {
+        "i": 74,
+        "label": "angry_01_retarget · 帧13",
+        "max_mm": 16.192925396236912,
+        "over": 85
+      },
+      {
+        "i": 75,
+        "label": "afraid_retarget · 帧43",
+        "max_mm": 16.192269635165662,
+        "over": 62
+      },
+      {
+        "i": 76,
+        "label": "afraid_retarget · 帧47",
+        "max_mm": 16.165091849500932,
+        "over": 62
+      },
+      {
+        "i": 77,
+        "label": "afraid_retarget · 帧45",
+        "max_mm": 16.136018648350035,
+        "over": 62
+      },
+      {
+        "i": 78,
+        "label": "angry_01_retarget · 帧63",
+        "max_mm": 15.865989307534093,
+        "over": 78
+      },
+      {
+        "i": 79,
+        "label": "angry_01_retarget · 帧21",
+        "max_mm": 15.70769306764681,
+        "over": 80
+      },
+      {
+        "i": 80,
+        "label": "angry_01_retarget · 帧45",
+        "max_mm": 15.62490395732876,
+        "over": 76
+      },
+      {
+        "i": 81,
+        "label": "angry_01_retarget · 帧17",
+        "max_mm": 15.609926826362038,
+        "over": 81
+      },
+      {
+        "i": 82,
+        "label": "angry_01_retarget · 帧19",
+        "max_mm": 15.570235588980786,
+        "over": 80
+      },
+      {
+        "i": 83,
+        "label": "angry_01_retarget · 帧15",
+        "max_mm": 15.564742306293029,
+        "over": 81
+      },
+      {
+        "i": 84,
+        "label": "angry_01_retarget · 帧61",
+        "max_mm": 14.80933671079154,
+        "over": 70
+      }
+    ],
+    "layers": {
+      "tMesh": true,
+      "tHeat": false,
+      "tComp": true,
+      "tSus": true,
+      "tWire": true,
+      "tDef": true,
+      "tSeam": true,
+      "tXray": true,
+      "tPosed": true,
+      "tAll": true
+    },
+    "visible": {
+      "records": 7292,
+      "deform": 7292,
+      "seam": 0
+    },
+    "edges_total": 7292,
+    "edges_listed": 400,
+    "url": "?asset=%E5%8D%83%E6%81%8B%E4%B8%87%E8%8A%B1-%E4%B8%9B%E9%9B%A8&tab=defect&data=/_rigcheck/reports/defect/%E5%8D%83%E6%81%8B%E4%B8%87%E8%8A%B1-%E6%9C%9D%E6%AD%A6%E8%8A%B3%E4%B9%83/animdefect_fangnai.json&pose=3&off=tHeat",
+    "vlog_tail": []
+  },
+  "url": "http://127.0.0.1:9000/?asset=%E5%8D%83%E6%81%8B%E4%B8%87%E8%8A%B1-%E4%B8%9B%E9%9B%A8&tab=defect&data=/_rigcheck/reports/defect/%E5%8D%83%E6%81%8B%E4%B8%87%E8%8A%B1-%E6%9C%9D%E6%AD%A6%E8%8A%B3%E4%B9%83/animdefect_fangnai.json&pose=3&off=tHeat",
+  "edge_text_head": "超线边总数7292形变 / 接缝7292 / 0本表已列400（前 400 条，按 mm 降序）姿态类型mm×gate顶点a顶点b主导骨A主导骨Bangry_01_retarget · 帧53形变20.72.3×3598235986DEF-spine.005DEF-spine.002angry_01_retarget · 帧53形变20.72.3×3598135985DEF-spine.005DEF-spine.002angry_01_retarget · 帧51形变20.52.3×3598135985DEF-spine.005DEF-spine.002angry_01_retarget · 帧51形变20.52.3×3598235986DEF-spine.005DEF-spine.002angry_01_retarget · 帧55形变20.12.2×3598235986DEF-spine.005DEF-spine.002angry_01_retarget · 帧55形变20.12.2×3598135985DEF-spine.005DEF-spine.002angry_01_retarget · 帧53形变20.02.2×3597935981DEF-spine.002DEF-spine.005angry_01_retarget · 帧49形变19.92.2×3598135985DEF-spine.005DEF-spine.002angry_01_retarget · 帧49形变19.92.2×3598235986DEF-spine.005DEF-spine.002angry_01_retarget · 帧51形变19.82.2×3597935981DEF-spine.002DEF-spine.005agree_retarget · 帧73形变19.82.2×3598135"
+}

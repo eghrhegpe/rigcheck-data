@@ -1,0 +1,65 @@
+{
+ "generated": "2026-11-27T21:19:30+08:00",
+ "root": "_rigcheck/reports/_graft_lian.glb",
+ "counts": {
+  "PASS": 1,
+  "WARN": 0,
+  "FAIL": 0
+ },
+ "records": [
+  {
+   "file": "_rigcheck/reports/_graft_lian.glb",
+   "findings": [
+    {
+     "level": "INFO",
+     "code": "NO_ANIM",
+     "msg": "有骨架但无动画（静态绑定交付，正常）"
+    }
+   ],
+   "bytes": 89178448,
+   "meshes": 3,
+   "primitives": 3,
+   "materials": 3,
+   "images": 9,
+   "skins": 1,
+   "joints": 24,
+   "animations": [],
+   "extensionsUsed": [
+    "KHR_materials_specular"
+   ],
+   "vertices": 109025,
+   "triangles": 150024,
+   "morph_targets": 0,
+   "has_JOINTS_0": true,
+   "has_WEIGHTS_0": true,
+   "has_JOINTS_1": false,
+   "max_influences": 4,
+   "joint_index_max": 23,
+   "weight_sum_range": [
+    1.0,
+    1.0
+   ],
+   "weight_sum_bad_rows": 0,
+   "unweighted_vertices": 0,
+   "bbox": {
+    "min": [
+     -0.3895,
+     -0.0,
+     -0.182
+    ],
+    "max": [
+     0.393,
+     1.4308,
+     0.1299
+    ]
+   },
+   "height": 1.4308,
+   "up_extent": [
+    0.7825,
+    1.4308,
+    0.3118
+   ],
+   "verdict": "PASS"
+  }
+ ]
+}

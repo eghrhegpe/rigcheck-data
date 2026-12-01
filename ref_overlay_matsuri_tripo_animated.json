@@ -1,0 +1,115 @@
+{
+  "glb": "matsuri_tripo_animated.glb",
+  "ref": "常陆茉子-原立绘.png",
+  "out_png": "ref_overlay_matsuri_tripo_animated.png",
+  "tool_version": "16d463fec0fe",
+  "glb_sha256": "8a27c31655e79d91",
+  "glb_mtime": "2026-11-29T18:30:49",
+  "ref_sha256": "96b6132b96520291",
+  "ref_mtime": "2026-11-28T00:40:04",
+  "ref_mask_mode": "floodfill",
+  "ref_bbox": {
+    "y0": 2,
+    "y1": 1444,
+    "x0": 12,
+    "x1": 433,
+    "w": 421,
+    "h": 1442
+  },
+  "model_bbox": {
+    "y0": 1,
+    "y1": 1443,
+    "x0": 6,
+    "x1": 439
+  },
+  "canvas_pad_px": 10,
+  "model_clipped": false,
+  "iou": 0.7405,
+  "iou_intersection": 260665,
+  "iou_union": 351994,
+  "bands": [
+    {
+      "band": 0,
+      "y0": 2,
+      "y1": 146,
+      "iou": 0.6966
+    },
+    {
+      "band": 1,
+      "y0": 146,
+      "y1": 290,
+      "iou": 0.7936
+    },
+    {
+      "band": 2,
+      "y0": 290,
+      "y1": 435,
+      "iou": 0.8783
+    },
+    {
+      "band": 3,
+      "y0": 435,
+      "y1": 579,
+      "iou": 0.6981
+    },
+    {
+      "band": 4,
+      "y0": 579,
+      "y1": 723,
+      "iou": 0.9065
+    },
+    {
+      "band": 5,
+      "y0": 723,
+      "y1": 867,
+      "iou": 0.7769
+    },
+    {
+      "band": 6,
+      "y0": 867,
+      "y1": 1011,
+      "iou": 0.8673
+    },
+    {
+      "band": 7,
+      "y0": 1011,
+      "y1": 1156,
+      "iou": 0.6084
+    },
+    {
+      "band": 8,
+      "y0": 1156,
+      "y1": 1300,
+      "iou": 0.4255
+    },
+    {
+      "band": 9,
+      "y0": 1300,
+      "y1": 1444,
+      "iou": 0.5035
+    }
+  ],
+  "torso_band": {
+    "y0": 435,
+    "y1": 1011
+  },
+  "torso_width_err_mean": 0.2206,
+  "torso_width_err_max": 0.6029,
+  "aspect_ref": 0.292,
+  "aspect_model": 0.3003,
+  "aspect_ratio_model_over_ref": 1.0285,
+  "controls": {
+    "mirror_signal_strength": "weak（近对称站姿无判别力，勿据此判镜像）",
+    "iou_mirrored_model": 0.6547,
+    "delta_iou_mirror": 0.0859,
+    "iou_model_squeezed_0.8": 0.357,
+    "delta_iou_squeeze": 0.3835
+  },
+  "warnings": [
+    "有 alpha 通道但基本全不透明 → 按底色处理",
+    "浅色部件保留 30% 像素（近底色但被描边/明暗分开，flood fill 未吃掉）—— 若改走底色模型路线这些像素会丢失",
+    "模型轮廓比设定图画幅宽：画布已横向扩到 445px（左右各补 10px，像素尺度不变），并按渲染轮廓重新居中"
+  ],
+  "frame": "FRAME chirality_uL=-0.0680 uR=0.0562 L_on_screen=left rig_canonical=False verdict=不可判镜像(骨架标签非canonical: 非canonical(.L 落在解剖右手侧 → ) W=445 H=1450 px_per_world=1455.62201 model_h_world=0.9906 model_w_world=0.2984 aspect=0.3012 coverage=0.5101 file=C:\\Users\\ZHUJIE~1\\AppData\\Local\\Temp\\ref_overlay_hefofdl7\\model_mask.png",
+  "reading": "IoU/分带/宽度误差只做同资产横向比较（换版本/换立绘/换对齐），没有绝对合格线；controls 两项决定该指标在本资产是否失敏"
+}

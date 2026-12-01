@@ -1,0 +1,325 @@
+{
+ "schema": 1,
+ "asset": "千恋万花-朝武芳乃",
+ "level": "topology",
+ "metrics": [
+  {
+   "key": "n_suspect",
+   "label": "可疑件",
+   "lower_better": true
+  },
+  {
+   "key": "nonmanifold",
+   "label": "非流形边",
+   "lower_better": true
+  },
+  {
+   "key": "flip",
+   "label": "绕向冲突边",
+   "lower_better": true
+  },
+  {
+   "key": "components",
+   "label": "焊后块",
+   "lower_better": true
+  },
+  {
+   "key": "boundary",
+   "label": "边界边",
+   "lower_better": true
+  }
+ ],
+ "order": [
+  "nonmanifold",
+  "flip",
+  "n_suspect",
+  "components"
+ ],
+ "tie_break": [
+  "boundary",
+  "name"
+ ],
+ "caveat": "同批互比，不对其他资产外推；碎≠碎，可疑件多为发丝/裙褶薄壳（docs/712）。基准版 = 当前批次加工起点，非最终版、非最优版，可替换（docs/717）。",
+ "variants": [
+  {
+   "name": "智能网格/朝武芳乃-居家服-v1.obj",
+   "group": "千恋万花-朝武芳乃/居家服/生成源（tripo3d-p2）",
+   "source": "/_rigcheck/reports/part/千恋万花-朝武芳乃/朝武芳乃-居家服-v1_parts.json",
+   "metrics": {
+    "parts": 35,
+    "n_suspect": 12,
+    "nonmanifold": 2386,
+    "flip": 128,
+    "boundary": 2136,
+    "components": 35,
+    "verts": 25740,
+    "faces": 28405
+   },
+   "rank": 4,
+   "is_baseline": false,
+   "registered_baseline": "",
+   "pointer_matches": false,
+   "basis": "按 docs/119 §五.2 焊接健康次序：非流形→绕向→碎裂率→焊后块（同批互比，无质量分）"
+  },
+  {
+   "name": "智能网格/朝武芳乃-居家服-v2.obj",
+   "group": "千恋万花-朝武芳乃/居家服/生成源（tripo3d-p2）",
+   "source": "/_rigcheck/reports/part/千恋万花-朝武芳乃/朝武芳乃-居家服-v2_parts.json",
+   "metrics": {
+    "parts": 45,
+    "n_suspect": 19,
+    "nonmanifold": 1686,
+    "flip": 730,
+    "boundary": 2290,
+    "components": 45,
+    "verts": 26426,
+    "faces": 28113
+   },
+   "rank": 3,
+   "is_baseline": false,
+   "registered_baseline": "",
+   "pointer_matches": false,
+   "basis": "按 docs/119 §五.2 焊接健康次序：非流形→绕向→碎裂率→焊后块（同批互比，无质量分）"
+  },
+  {
+   "name": "智能网格/朝武芳乃-居家服-v3.obj",
+   "group": "千恋万花-朝武芳乃/居家服/生成源（tripo3d-p2）",
+   "source": "/_rigcheck/reports/part/千恋万花-朝武芳乃/朝武芳乃-居家服-v3_parts.json",
+   "metrics": {
+    "parts": 36,
+    "n_suspect": 11,
+    "nonmanifold": 1397,
+    "flip": 460,
+    "boundary": 3791,
+    "components": 36,
+    "verts": 24888,
+    "faces": 25866
+   },
+   "rank": 2,
+   "is_baseline": false,
+   "registered_baseline": "",
+   "pointer_matches": false,
+   "basis": "按 docs/119 §五.2 焊接健康次序：非流形→绕向→碎裂率→焊后块（同批互比，无质量分）"
+  },
+  {
+   "name": "智能网格/朝武芳乃-居家服-v4.obj",
+   "group": "千恋万花-朝武芳乃/居家服/生成源（tripo3d-p2）",
+   "source": "/_rigcheck/reports/part/千恋万花-朝武芳乃/朝武芳乃-居家服-v4_parts.json",
+   "metrics": {
+    "parts": 31,
+    "n_suspect": 8,
+    "nonmanifold": 856,
+    "flip": 84,
+    "boundary": 2289,
+    "components": 31,
+    "verts": 26645,
+    "faces": 27890
+   },
+   "rank": 1,
+   "is_baseline": true,
+   "registered_baseline": "",
+   "pointer_matches": false,
+   "basis": "按 docs/119 §五.2 焊接健康次序：非流形→绕向→碎裂率→焊后块（同批互比，无质量分）"
+  },
+  {
+   "name": "原始/朝武芳乃-居家服-混元v1_mv.obj",
+   "group": "千恋万花-朝武芳乃/居家服/生成源（混元3d-3.1）",
+   "source": "/_rigcheck/reports/part/千恋万花-朝武芳乃/朝武芳乃-居家服-混元v1_mv_parts.json",
+   "metrics": {
+    "parts": 1,
+    "n_suspect": 0,
+    "nonmanifold": 0,
+    "flip": 0,
+    "boundary": 0,
+    "components": 1,
+    "verts": 29862,
+    "faces": 59968
+   },
+   "rank": 1,
+   "is_baseline": true,
+   "registered_baseline": "",
+   "pointer_matches": false,
+   "basis": "按 docs/119 §五.2 焊接健康次序：非流形→绕向→碎裂率→焊后块（同批互比，无质量分）"
+  },
+  {
+   "name": "智能网格/朝武芳乃-v1.obj",
+   "group": "千恋万花-朝武芳乃/校服/生成源（tripo3d-p2）",
+   "source": "/_rigcheck/reports/part/千恋万花-朝武芳乃/朝武芳乃-v1_parts.json",
+   "metrics": {
+    "parts": 41,
+    "n_suspect": 8,
+    "nonmanifold": 1897,
+    "flip": 318,
+    "boundary": 2763,
+    "components": 41,
+    "verts": 34950,
+    "faces": 29423
+   },
+   "rank": 3,
+   "is_baseline": false,
+   "registered_baseline": "",
+   "pointer_matches": false,
+   "basis": "按 docs/119 §五.2 焊接健康次序：非流形→绕向→碎裂率→焊后块（同批互比，无质量分）"
+  },
+  {
+   "name": "智能网格/朝武芳乃-v2.obj",
+   "group": "千恋万花-朝武芳乃/校服/生成源（tripo3d-p2）",
+   "source": "/_rigcheck/reports/part/千恋万花-朝武芳乃/朝武芳乃-v2_parts.json",
+   "metrics": {
+    "parts": 46,
+    "n_suspect": 8,
+    "nonmanifold": 797,
+    "flip": 142,
+    "boundary": 3460,
+    "components": 46,
+    "verts": 34670,
+    "faces": 28365
+   },
+   "rank": 1,
+   "is_baseline": true,
+   "registered_baseline": "",
+   "pointer_matches": false,
+   "basis": "按 docs/119 §五.2 焊接健康次序：非流形→绕向→碎裂率→焊后块（同批互比，无质量分）"
+  },
+  {
+   "name": "智能网格/朝武芳乃-v3.obj",
+   "group": "千恋万花-朝武芳乃/校服/生成源（tripo3d-p2）",
+   "source": "/_rigcheck/reports/part/千恋万花-朝武芳乃/朝武芳乃-v3_parts.json",
+   "metrics": {
+    "parts": 56,
+    "n_suspect": 15,
+    "nonmanifold": 1698,
+    "flip": 456,
+    "boundary": 3854,
+    "components": 56,
+    "verts": 33177,
+    "faces": 28355
+   },
+   "rank": 2,
+   "is_baseline": false,
+   "registered_baseline": "",
+   "pointer_matches": false,
+   "basis": "按 docs/119 §五.2 焊接健康次序：非流形→绕向→碎裂率→焊后块（同批互比，无质量分）"
+  },
+  {
+   "name": "智能网格/朝武芳乃-v4.obj",
+   "group": "千恋万花-朝武芳乃/校服/生成源（tripo3d-p2）",
+   "source": "/_rigcheck/reports/part/千恋万花-朝武芳乃/朝武芳乃-v4_parts.json",
+   "metrics": {
+    "parts": 52,
+    "n_suspect": 17,
+    "nonmanifold": 2872,
+    "flip": 314,
+    "boundary": 5079,
+    "components": 52,
+    "verts": 33288,
+    "faces": 27693
+   },
+   "rank": 4,
+   "is_baseline": false,
+   "registered_baseline": "",
+   "pointer_matches": false,
+   "basis": "按 docs/119 §五.2 焊接健康次序：非流形→绕向→碎裂率→焊后块（同批互比，无质量分）"
+  },
+  {
+   "name": "原始/朝武芳乃-校服-混元v1.obj",
+   "group": "千恋万花-朝武芳乃/校服/生成源（混元3d-3.1）",
+   "source": "/_rigcheck/reports/part/千恋万花-朝武芳乃/朝武芳乃-校服-混元v1_parts.json",
+   "metrics": {
+    "parts": 2,
+    "n_suspect": 0,
+    "nonmanifold": 0,
+    "flip": 0,
+    "boundary": 0,
+    "components": 2,
+    "verts": 29903,
+    "faces": 59926
+   },
+   "rank": 1,
+   "is_baseline": true,
+   "registered_baseline": "",
+   "pointer_matches": false,
+   "basis": "按 docs/119 §五.2 焊接健康次序：非流形→绕向→碎裂率→焊后块（同批互比，无质量分）"
+  },
+  {
+   "name": "智能网格/v1/朝武芳乃-私服-v1.obj",
+   "group": "千恋万花-朝武芳乃/私服/生成源（tripo3d-p2）",
+   "source": "/_rigcheck/reports/part/千恋万花-朝武芳乃/朝武芳乃-私服-v1_parts.json",
+   "metrics": {
+    "parts": 53,
+    "n_suspect": 10,
+    "nonmanifold": 908,
+    "flip": 186,
+    "boundary": 2005,
+    "components": 53,
+    "verts": 35404,
+    "faces": 29997
+   },
+   "rank": 3,
+   "is_baseline": false,
+   "registered_baseline": "朝武芳乃-私服-v4",
+   "pointer_matches": false,
+   "basis": "按 docs/119 §五.2 焊接健康次序：非流形→绕向→碎裂率→焊后块（同批互比，无质量分）"
+  },
+  {
+   "name": "智能网格/v2/朝武芳乃-私服-v2.obj",
+   "group": "千恋万花-朝武芳乃/私服/生成源（tripo3d-p2）",
+   "source": "/_rigcheck/reports/part/千恋万花-朝武芳乃/朝武芳乃-私服-v2_parts.json",
+   "metrics": {
+    "parts": 79,
+    "n_suspect": 18,
+    "nonmanifold": 1417,
+    "flip": 144,
+    "boundary": 2253,
+    "components": 79,
+    "verts": 34495,
+    "faces": 29382
+   },
+   "rank": 4,
+   "is_baseline": false,
+   "registered_baseline": "朝武芳乃-私服-v4",
+   "pointer_matches": false,
+   "basis": "按 docs/119 §五.2 焊接健康次序：非流形→绕向→碎裂率→焊后块（同批互比，无质量分）"
+  },
+  {
+   "name": "智能网格/v3/朝武芳乃-私服-v3.obj",
+   "group": "千恋万花-朝武芳乃/私服/生成源（tripo3d-p2）",
+   "source": "/_rigcheck/reports/part/千恋万花-朝武芳乃/朝武芳乃-私服-v3_parts.json",
+   "metrics": {
+    "parts": 81,
+    "n_suspect": 12,
+    "nonmanifold": 705,
+    "flip": 26,
+    "boundary": 3419,
+    "components": 81,
+    "verts": 30478,
+    "faces": 25236
+   },
+   "rank": 2,
+   "is_baseline": false,
+   "registered_baseline": "朝武芳乃-私服-v4",
+   "pointer_matches": false,
+   "basis": "按 docs/119 §五.2 焊接健康次序：非流形→绕向→碎裂率→焊后块（同批互比，无质量分）"
+  },
+  {
+   "name": "智能网格/v4/朝武芳乃-私服-v4.obj",
+   "group": "千恋万花-朝武芳乃/私服/生成源（tripo3d-p2）",
+   "source": "/_rigcheck/reports/part/千恋万花-朝武芳乃/朝武芳乃-私服-v4_parts.json",
+   "metrics": {
+    "parts": 65,
+    "n_suspect": 11,
+    "nonmanifold": 622,
+    "flip": 28,
+    "boundary": 1983,
+    "components": 65,
+    "verts": 34910,
+    "faces": 29807
+   },
+   "rank": 1,
+   "is_baseline": true,
+   "registered_baseline": "朝武芳乃-私服-v4",
+   "pointer_matches": true,
+   "basis": "按 docs/119 §五.2 焊接健康次序：非流形→绕向→碎裂率→焊后块（同批互比，无质量分）"
+  }
+ ]
+}

@@ -1,0 +1,94 @@
+{
+ "blend": "千恋万花-朝武芳乃/.work/tripo_redo/fangnai_tripo_animated.blend",
+ "armatures": [
+  {
+   "name": "Metarig",
+   "has_ad": false,
+   "current_action": null,
+   "action_slot": null,
+   "nla_tracks": []
+  },
+  {
+   "name": "RIG-Fangnai_Tripo_Rig",
+   "has_ad": true,
+   "current_action": null,
+   "action_slot": null,
+   "nla_tracks": [
+    {
+     "name": "idle",
+     "mute": false,
+     "strips": [
+      {
+       "action": "idle",
+       "slot": "OBMatsuri_Rig",
+       "frame_start": 1.0,
+       "frame_end": 121.0
+      }
+     ]
+    },
+    {
+     "name": "walk_cycle",
+     "mute": false,
+     "strips": [
+      {
+       "action": "walk_cycle",
+       "slot": "OBMatsuri_Rig",
+       "frame_start": 1.0,
+       "frame_end": 61.0
+      }
+     ]
+    },
+    {
+     "name": "afraid_retarget",
+     "mute": false,
+     "strips": [
+      {
+       "action": "afraid_retarget",
+       "slot": "OBMatsuri_Rig",
+       "frame_start": 1.0,
+       "frame_end": 63.0
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "actions": [
+  {
+   "name": "afraid_retarget",
+   "n_fcurves": 88,
+   "frame_range": [
+    1.0,
+    63.0
+   ],
+   "slots": [
+    "OBMatsuri_Rig"
+   ],
+   "channels_top": []
+  },
+  {
+   "name": "idle",
+   "n_fcurves": 20,
+   "frame_range": [
+    0.0,
+    120.0
+   ],
+   "slots": [
+    "OBMatsuri_Rig"
+   ],
+   "channels_top": []
+  },
+  {
+   "name": "walk_cycle",
+   "n_fcurves": 28,
+   "frame_range": [
+    0.0,
+    60.0
+   ],
+   "slots": [
+    "OBMatsuri_Rig"
+   ],
+   "channels_top": []
+  }
+ ]
+}

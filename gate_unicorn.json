@@ -1,0 +1,181 @@
+{
+  "tool": "glb_gate",
+  "version": 2,
+  "blender": "5.2.3 LTS",
+  "glb": "D:/3d建模/战舰少女-独角兽/unicorn_girl.glb",
+  "gate": {
+    "height_in_range": {
+      "pass": false
+    },
+    "tris_within_target": {
+      "pass": false
+    },
+    "uv_present": {
+      "pass": true
+    },
+    "texture_min_size": {
+      "pass": true
+    },
+    "textures_packed_or_local": {
+      "pass": true
+    },
+    "nonmanifold_ok": {
+      "pass": true
+    },
+    "flipped_ok": {
+      "pass": true
+    },
+    "notes": {
+      "height": 1.0,
+      "tris": 1430910,
+      "max_texture": 4096,
+      "normalized_export": true,
+      "hint": "unit-normalized glb: scale to target height before rig/export"
+    }
+  },
+  "raw": {
+    "node_55f5c099-88dd-4e03-8590-febe29a50fc1": {
+      "verts": 762268,
+      "faces": 1431104,
+      "tris": 1431104,
+      "edges": 2192621,
+      "nonmanifold_edges": 91930,
+      "boundary_edges": 91930,
+      "nonmanifold_ratio": 0.04193,
+      "zero_area_faces": 0
+    },
+    "totals": {
+      "nonmanifold_edges": 91930,
+      "verts": 762268
+    }
+  },
+  "weld": {
+    "nonmanifold_ratio": 0.00018,
+    "flipped_ratio": 7e-05,
+    "loose_parts": 3
+  },
+  "file": {
+    "bytes": 51503092
+  },
+  "scene": {
+    "objects": 1,
+    "meshes": 1,
+    "armatures": 0,
+    "bones": 0
+  },
+  "bbox": {
+    "min": [
+      -0.16987,
+      -0.26534,
+      -0.5
+    ],
+    "max": [
+      0.16987,
+      0.26534,
+      0.5
+    ],
+    "size": [
+      0.33974,
+      0.53069,
+      1.0
+    ]
+  },
+  "images": [
+    {
+      "name": "Color_55f5c099-88dd-4e03-8590-febe29a50fc1",
+      "size": [
+        4096,
+        4096
+      ],
+      "max": 4096,
+      "packed": true,
+      "filepath": ""
+    },
+    {
+      "name": "NormalGL_55f5c099-88dd-4e03-8590-febe29a50fc1",
+      "size": [
+        4096,
+        4096
+      ],
+      "max": 4096,
+      "packed": true,
+      "filepath": ""
+    },
+    {
+      "name": "ORM_55f5c099-88dd-4e03-8590-febe29a50fc1",
+      "size": [
+        4096,
+        4096
+      ],
+      "max": 4096,
+      "packed": true,
+      "filepath": ""
+    }
+  ],
+  "parts": [
+    {
+      "name": "node_55f5c099-88dd-4e03-8590-febe29a50fc1",
+      "verts_raw": 762268,
+      "verts": 715344,
+      "tris": 1430910,
+      "edges": 2146368,
+      "faces": 1430910,
+      "nonmanifold_edges": 394,
+      "nonmanifold_ratio": 0.00018,
+      "boundary_edges": 200,
+      "zero_area_faces": 0,
+      "flipped_faces": 97,
+      "flipped_ratio": 7e-05,
+      "loose_parts": 3,
+      "loose_small_parts": 0,
+      "largest_part_volume_share": 0.98657,
+      "uv_layers": 1,
+      "uv_seam": {
+        "seam_edges": 45954,
+        "seam_length": 81.0907,
+        "surface_area": 1.654867,
+        "seam_per_sqrt_area": 63.036,
+        "seam_per_m": 49.001,
+        "seam_per_height": 81.09
+      },
+      "material_slots": 1,
+      "shape_keys": 0,
+      "uv_stats": {
+        "uv_area_total": 0.5418,
+        "uv_utilisation": 0.5418,
+        "texel_px_per_m_avg": 2343.7,
+        "texel_px_per_cm_avg": 23.44,
+        "faces_sampled": 1430910
+      },
+      "symmetry": {
+        "samples": 20000,
+        "median": 0.015312,
+        "p90": 0.044981,
+        "max": 0.22614
+      },
+      "arm_torso_gap": {
+        "band_z": [
+          0.05,
+          0.3
+        ],
+        "samples": 242931,
+        "widest_empty_band_ratio": 0.085
+      }
+    }
+  ],
+  "totals": {
+    "verts": 715344,
+    "faces": 1430910,
+    "tris": 1430910,
+    "edges": 2146368,
+    "nonmanifold_edges": 394,
+    "boundary_edges": 200,
+    "flipped_faces": 97,
+    "zero_area_faces": 0
+  },
+  "verdict": "FAIL",
+  "failed": [
+    "height_in_range",
+    "tris_within_target"
+  ]
+}

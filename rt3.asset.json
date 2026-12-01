@@ -1,0 +1,251 @@
+{
+ "asset": "rt3",
+ "kind": "roundtrip",
+ "source": "模之屋 PMX",
+ "generated": "2026-11-27T19:46:30+08:00",
+ "files": {
+  "blend": "_rigcheck/reports/_rt3.blend",
+  "glb": "_rigcheck/reports/_rt3.glb",
+  "blend_mb": 75.9,
+  "glb_mb": 37.3
+ },
+ "bind": "ok",
+ "known_limits": [],
+ "geometry": {
+  "vertices": 208849,
+  "triangles": 303422,
+  "materials": 24,
+  "images": 0,
+  "height_m": 1.6195,
+  "up_extent": [
+   1.1186,
+   1.6195,
+   0.5348
+  ]
+ },
+ "rig": {
+  "skins": 1,
+  "joints": 248,
+  "max_influences": 4,
+  "weight_sum_range": [
+   1.0,
+   1.0
+  ],
+  "unweighted_vertices": 0,
+  "animations": [],
+  "morph_targets": 984
+ },
+ "checks": {
+  "glb_gate": {
+   "verdict": "PASS",
+   "findings": []
+  },
+  "deform_probe": {
+   "armature": "【Nikke】爱丽丝(粉色胶衣-赛车服)alice-Apos_arm",
+   "poses_run": 1224,
+   "failed_poses": 275,
+   "gate_mm": 14.58,
+   "height_m": 1.6195,
+   "worst": [
+    {
+     "bone": "右手捩",
+     "axis": "Y",
+     "deg": 45.0,
+     "max_mm": 22.62,
+     "p99_mm": 0.62,
+     "gt_edge": 1195,
+     "gt_2x": 0
+    },
+    {
+     "bone": "左手捩",
+     "axis": "Y",
+     "deg": -45.0,
+     "max_mm": 22.62,
+     "p99_mm": 0.58,
+     "gt_edge": 1195,
+     "gt_2x": 0
+    },
+    {
+     "bone": "右手捩",
+     "axis": "X",
+     "deg": 45.0,
+     "max_mm": 22.69,
+     "p99_mm": 0.92,
+     "gt_edge": 937,
+     "gt_2x": 0
+    },
+    {
+     "bone": "左手捩",
+     "axis": "X",
+     "deg": -45.0,
+     "max_mm": 22.69,
+     "p99_mm": 0.87,
+     "gt_edge": 937,
+     "gt_2x": 0
+    },
+    {
+     "bone": "右手捩",
+     "axis": "X",
+     "deg": -45.0,
+     "max_mm": 23.49,
+     "p99_mm": 0.67,
+     "gt_edge": 764,
+     "gt_2x": 0
+    }
+   ],
+   "bone_axis_outside": [
+    {
+     "bone": "左ダミー",
+     "outside": 5,
+     "stations": 5,
+     "max_dist_mm": 65.44
+    },
+    {
+     "bone": "右ダミー",
+     "outside": 5,
+     "stations": 5,
+     "max_dist_mm": 65.37
+    },
+    {
+     "bone": "右耳先",
+     "outside": 5,
+     "stations": 5,
+     "max_dist_mm": 64.09
+    },
+    {
+     "bone": "左耳先",
+     "outside": 5,
+     "stations": 5,
+     "max_dist_mm": 64.09
+    },
+    {
+     "bone": "両目",
+     "outside": 5,
+     "stations": 5,
+     "max_dist_mm": 49.19
+    },
+    {
+     "bone": "右人指先",
+     "outside": 5,
+     "stations": 5,
+     "max_dist_mm": 48.67
+    }
+   ],
+   "roll_flags": [
+    {
+     "bone": "右侧_0_1",
+     "parent": "頭",
+     "z_angle_deg": 161.8
+    },
+    {
+     "bone": "左侧_0_1",
+     "parent": "頭",
+     "z_angle_deg": 161.8
+    },
+    {
+     "bone": "qf_0_0",
+     "parent": "頭",
+     "z_angle_deg": 161.8
+    },
+    {
+     "bone": "qf_1_0",
+     "parent": "qf_0_0",
+     "z_angle_deg": 180.0
+    },
+    {
+     "bone": "qf_3_0",
+     "parent": "qf_2_0",
+     "z_angle_deg": 180.0
+    },
+    {
+     "bone": "qf_0_1",
+     "parent": "頭",
+     "z_angle_deg": 161.8
+    }
+   ]
+  },
+  "deform_pose": {
+   "named_pose_runs": 48,
+   "named_pose_failed": 15,
+   "worst": [
+    {
+     "pose": "torso_twist",
+     "bones": [
+      "上半身",
+      "上半身2",
+      "腰"
+     ],
+     "axis": "Y",
+     "deg": 45.0,
+     "max_mm": 36.62,
+     "p99_mm": 1.04,
+     "gt_edge": 141,
+     "gt_2x": 53
+    },
+    {
+     "pose": "torso_twist",
+     "bones": [
+      "上半身",
+      "上半身2",
+      "腰"
+     ],
+     "axis": "Y",
+     "deg": -45.0,
+     "max_mm": 36.62,
+     "p99_mm": 1.04,
+     "gt_edge": 141,
+     "gt_2x": 53
+    },
+    {
+     "pose": "torso_twist",
+     "bones": [
+      "上半身",
+      "上半身2",
+      "腰"
+     ],
+     "axis": "X",
+     "deg": 45.0,
+     "max_mm": 25.9,
+     "p99_mm": 0.63,
+     "gt_edge": 136,
+     "gt_2x": 0
+    },
+    {
+     "pose": "torso_twist",
+     "bones": [
+      "上半身",
+      "上半身2",
+      "腰"
+     ],
+     "axis": "Z",
+     "deg": 45.0,
+     "max_mm": 30.21,
+     "p99_mm": 0.78,
+     "gt_edge": 128,
+     "gt_2x": 3
+    },
+    {
+     "pose": "torso_twist",
+     "bones": [
+      "上半身",
+      "上半身2",
+      "腰"
+     ],
+     "axis": "Z",
+     "deg": -45.0,
+     "max_mm": 30.21,
+     "p99_mm": 0.78,
+     "gt_edge": 128,
+     "gt_2x": 3
+    }
+   ]
+  },
+  "anim_probe": {
+   "armature": "【Nikke】爱丽丝(粉色胶衣-赛车服)alice-Apos_arm",
+   "gate_mm": 14.58,
+   "frames_sampled": 0,
+   "by_action": {}
+  }
+ },
+ "status": "PASS_WITH_LIMITS"
+}

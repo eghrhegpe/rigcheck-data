@@ -1,0 +1,282 @@
+{
+ "asset": "rt1",
+ "kind": "roundtrip",
+ "source": "模之屋 PMX",
+ "generated": "2026-11-27T19:50:39+08:00",
+ "files": {
+  "blend": "_rigcheck/reports/_tmp1.blend",
+  "glb": "_rigcheck/reports/_tmp1.glb",
+  "blend_mb": 0.6,
+  "glb_mb": 0.8
+ },
+ "bind": "ok",
+ "known_limits": [],
+ "geometry": {
+  "vertices": 6888,
+  "triangles": 8868,
+  "materials": 20,
+  "images": 0,
+  "height_m": 1.5226,
+  "up_extent": [
+   0.916,
+   1.5226,
+   0.2521
+  ]
+ },
+ "rig": {
+  "skins": 1,
+  "joints": 230,
+  "max_influences": 3,
+  "weight_sum_range": [
+   1.0,
+   1.0
+  ],
+  "unweighted_vertices": 0,
+  "animations": [],
+  "morph_targets": 200
+ },
+ "checks": {
+  "glb_gate": {
+   "verdict": "PASS",
+   "findings": []
+  },
+  "deform_probe": {
+   "armature": "【封印者】[SirWU]薇欧莉特(白色休闲大衣-_arm",
+   "poses_run": 1116,
+   "failed_poses": 381,
+   "gate_mm": 13.7,
+   "height_m": 1.5226,
+   "worst": [
+    {
+     "bone": "下半身",
+     "axis": "X",
+     "deg": 45.0,
+     "max_mm": 41.73,
+     "p99_mm": 8.2,
+     "gt_edge": 108,
+     "gt_2x": 28
+    },
+    {
+     "bone": "下半身",
+     "axis": "Z",
+     "deg": 45.0,
+     "max_mm": 43.97,
+     "p99_mm": 7.91,
+     "gt_edge": 81,
+     "gt_2x": 21
+    },
+    {
+     "bone": "下半身",
+     "axis": "Z",
+     "deg": -45.0,
+     "max_mm": 43.97,
+     "p99_mm": 7.25,
+     "gt_edge": 79,
+     "gt_2x": 21
+    },
+    {
+     "bone": "下半身",
+     "axis": "X",
+     "deg": -45.0,
+     "max_mm": 39.12,
+     "p99_mm": 5.9,
+     "gt_edge": 74,
+     "gt_2x": 12
+    },
+    {
+     "bone": "腰",
+     "axis": "X",
+     "deg": 45.0,
+     "max_mm": 44.51,
+     "p99_mm": 4.49,
+     "gt_edge": 66,
+     "gt_2x": 22
+    }
+   ],
+   "bone_axis_outside": [
+    {
+     "bone": "両目先",
+     "outside": 5,
+     "stations": 5,
+     "max_dist_mm": 142.45
+    },
+    {
+     "bone": "全ての親",
+     "outside": 5,
+     "stations": 5,
+     "max_dist_mm": 80.37
+    },
+    {
+     "bone": "両目",
+     "outside": 5,
+     "stations": 5,
+     "max_dist_mm": 74.48
+    },
+    {
+     "bone": "左つま先",
+     "outside": 5,
+     "stations": 5,
+     "max_dist_mm": 53.5
+    },
+    {
+     "bone": "右つま先",
+     "outside": 5,
+     "stations": 5,
+     "max_dist_mm": 53.5
+    },
+    {
+     "bone": "センター",
+     "outside": 5,
+     "stations": 5,
+     "max_dist_mm": 43.12
+    }
+   ],
+   "roll_flags": [
+    {
+     "bone": "髮R0",
+     "parent": "頭",
+     "z_angle_deg": 150.3
+    },
+    {
+     "bone": "左ひじ",
+     "parent": "左腕捩",
+     "z_angle_deg": 180.0
+    },
+    {
+     "bone": "左親指０",
+     "parent": "左手首",
+     "z_angle_deg": 177.2
+    },
+    {
+     "bone": "左人指１",
+     "parent": "左手首",
+     "z_angle_deg": 175.9
+    },
+    {
+     "bone": "左中指１",
+     "parent": "左手首",
+     "z_angle_deg": 175.9
+    },
+    {
+     "bone": "左薬指１",
+     "parent": "左手首",
+     "z_angle_deg": 176.5
+    }
+   ]
+  },
+  "deform_pose": {
+   "named_pose_runs": 48,
+   "named_pose_failed": 27,
+   "named_pose_skipped": 0,
+   "worst": [
+    {
+     "pose": "torso_twist",
+     "bones": [
+      "ChestBone1_L",
+      "ChestBone1_R",
+      "ChestBone2_L",
+      "ChestBone2_R",
+      "ChestBone_L",
+      "ChestBone_R",
+      "上半身",
+      "上半身2",
+      "腰"
+     ],
+     "axis": "Y",
+     "deg": -45.0,
+     "max_mm": 72.77,
+     "p99_mm": 17.78,
+     "gt_edge": 222,
+     "gt_2x": 60
+    },
+    {
+     "pose": "torso_twist",
+     "bones": [
+      "ChestBone1_L",
+      "ChestBone1_R",
+      "ChestBone2_L",
+      "ChestBone2_R",
+      "ChestBone_L",
+      "ChestBone_R",
+      "上半身",
+      "上半身2",
+      "腰"
+     ],
+     "axis": "Y",
+     "deg": 45.0,
+     "max_mm": 72.91,
+     "p99_mm": 17.95,
+     "gt_edge": 221,
+     "gt_2x": 58
+    },
+    {
+     "pose": "torso_twist",
+     "bones": [
+      "ChestBone1_L",
+      "ChestBone1_R",
+      "ChestBone2_L",
+      "ChestBone2_R",
+      "ChestBone_L",
+      "ChestBone_R",
+      "上半身",
+      "上半身2",
+      "腰"
+     ],
+     "axis": "X",
+     "deg": 45.0,
+     "max_mm": 98.82,
+     "p99_mm": 18.28,
+     "gt_edge": 216,
+     "gt_2x": 87
+    },
+    {
+     "pose": "torso_twist",
+     "bones": [
+      "ChestBone1_L",
+      "ChestBone1_R",
+      "ChestBone2_L",
+      "ChestBone2_R",
+      "ChestBone_L",
+      "ChestBone_R",
+      "上半身",
+      "上半身2",
+      "腰"
+     ],
+     "axis": "Z",
+     "deg": 45.0,
+     "max_mm": 84.42,
+     "p99_mm": 17.89,
+     "gt_edge": 204,
+     "gt_2x": 82
+    },
+    {
+     "pose": "torso_twist",
+     "bones": [
+      "ChestBone1_L",
+      "ChestBone1_R",
+      "ChestBone2_L",
+      "ChestBone2_R",
+      "ChestBone_L",
+      "ChestBone_R",
+      "上半身",
+      "上半身2",
+      "腰"
+     ],
+     "axis": "Z",
+     "deg": -45.0,
+     "max_mm": 106.49,
+     "p99_mm": 17.37,
+     "gt_edge": 191,
+     "gt_2x": 85
+    }
+   ]
+  },
+  "anim_probe": {
+   "armature": "【封印者】[SirWU]薇欧莉特(白色休闲大衣-_arm",
+   "gate_mm": 13.7,
+   "frames_sampled": 0,
+   "by_action": {}
+  }
+ },
+ "status": "PASS_WITH_LIMITS"
+}

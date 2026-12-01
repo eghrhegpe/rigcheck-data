@@ -1,0 +1,274 @@
+{
+ "asset": "luhua_tripo",
+ "kind": "character",
+ "source": "",
+ "generated": "2026-11-29T13:34:57+08:00",
+ "files": {
+  "blend": "千恋万花-马庭芦花\\绑定成品\\luhua_sym_animated.blend",
+  "glb": "千恋万花-马庭芦花\\绑定成品\\luhua_sym_animated.glb",
+  "blend_mb": 3.0,
+  "glb_mb": 10.2
+ },
+ "bind": "ok",
+ "known_limits": [
+  "Tripo 重做线 v1（用户拍板弃旧网格线）：Tripo 网格 52,594 tri + 自烘 8192 贴图直用（UV 自洽零投影）+ smart_metarig ARP 摆位 + Rigify 73 形变骨；S2 GLB 探针单骨最坏 176mm/零 ≥200mm 姿态（对比旧线 DEF-spine 751mm）；动画 idle 120f + walk 60f + afraid 62f（rtt_tripo 重定向，101mm/144 条）；遗留：翻面冲突边 129/负体积块 19/薄片块 3（裙发单面）、63 拆件真边界 2644 边界边",
+  "2026-11-29 ARP侧偏特征右臂崩+左肘崩→腕手尖镜像左+双肘几何量测z0.6493修（sym骨架，rest对称，idle 6.63mm真驱动）；sym骨架 DEF-upper_arm 单骨±45°最坏207mm 超线边几百条=商用同量级"
+ ],
+ "geometry": {
+  "vertices": 35114,
+  "triangles": 52158,
+  "materials": 1,
+  "images": 1,
+  "height_m": 0.9945,
+  "up_extent": [
+   0.3263,
+   0.9945,
+   0.243
+  ]
+ },
+ "rig": {
+  "skins": 1,
+  "joints": 73,
+  "max_influences": 4,
+  "weight_sum_range": [
+   1.0,
+   1.0
+  ],
+  "unweighted_vertices": 0,
+  "animations": [
+   "afraid_retarget",
+   "agree_retarget",
+   "angry_01_retarget",
+   "idle",
+   "walk_cycle"
+  ],
+  "morph_targets": 0
+ },
+ "checks": {
+  "glb_gate": {
+   "verdict": "PASS",
+   "findings": []
+  },
+  "deform_probe": {
+   "armature": "Luhua_Rig",
+   "poses_run": 438,
+   "failed_poses": 333,
+   "poses_blocked": 0,
+   "blocked_bones": [],
+   "gate_mm": 8.95,
+   "height_m": 0.9945,
+   "worst": [
+    {
+     "bone": "DEF-upper_arm.L",
+     "axis": "Z",
+     "deg": -45.0,
+     "max_mm": 187.2,
+     "p99_mm": 11.79,
+     "gt_edge": 1041,
+     "gt_2x": 621
+    },
+    {
+     "bone": "DEF-upper_arm.L",
+     "axis": "X",
+     "deg": -45.0,
+     "max_mm": 207.61,
+     "p99_mm": 10.75,
+     "gt_edge": 997,
+     "gt_2x": 577
+    },
+    {
+     "bone": "DEF-upper_arm.L",
+     "axis": "Z",
+     "deg": 45.0,
+     "max_mm": 185.62,
+     "p99_mm": 9.09,
+     "gt_edge": 870,
+     "gt_2x": 485
+    },
+    {
+     "bone": "DEF-upper_arm.R",
+     "axis": "Z",
+     "deg": 45.0,
+     "max_mm": 173.16,
+     "p99_mm": 8.97,
+     "gt_edge": 867,
+     "gt_2x": 449
+    },
+    {
+     "bone": "DEF-upper_arm.L.001",
+     "axis": "Z",
+     "deg": -45.0,
+     "max_mm": 151.92,
+     "p99_mm": 8.89,
+     "gt_edge": 860,
+     "gt_2x": 482
+    }
+   ],
+   "bone_axis_outside": [
+    {
+     "bone": "DEF-shoulder.L",
+     "outside": 5,
+     "stations": 5,
+     "max_dist_mm": 557.66
+    },
+    {
+     "bone": "DEF-shoulder.R",
+     "outside": 5,
+     "stations": 5,
+     "max_dist_mm": 551.26
+    },
+    {
+     "bone": "DEF-toe.L",
+     "outside": 5,
+     "stations": 5,
+     "max_dist_mm": 63.39
+    },
+    {
+     "bone": "DEF-toe.R",
+     "outside": 5,
+     "stations": 5,
+     "max_dist_mm": 23.08
+    },
+    {
+     "bone": "DEF-f_index.01.R",
+     "outside": 5,
+     "stations": 5,
+     "max_dist_mm": 16.8
+    },
+    {
+     "bone": "DEF-f_ring.01.R",
+     "outside": 5,
+     "stations": 5,
+     "max_dist_mm": 16.36
+    }
+   ],
+   "roll_flags": [
+    {
+     "bone": "DEF-toe.L",
+     "parent": "DEF-foot.L",
+     "z_angle_deg": 157.5
+    },
+    {
+     "bone": "DEF-toe.R",
+     "parent": "DEF-foot.R",
+     "z_angle_deg": 158.0
+    },
+    {
+     "bone": "DEF-f_middle.01.R",
+     "parent": "DEF-hand.R",
+     "z_angle_deg": 152.2
+    },
+    {
+     "bone": "DEF-f_ring.01.R",
+     "parent": "DEF-hand.R",
+     "z_angle_deg": 159.1
+    },
+    {
+     "bone": "DEF-f_pinky.01.R",
+     "parent": "DEF-hand.R",
+     "z_angle_deg": 170.6
+    }
+   ]
+  },
+  "deform_pose": {
+   "named_pose_runs": 42,
+   "named_pose_failed": 42,
+   "named_pose_skipped": 1,
+   "named_pose_blocked": 0,
+   "worst": [
+    {
+     "pose": "walk",
+     "bones": [
+      "DEF-thigh.L",
+      "DEF-thigh.L.001",
+      "DEF-thigh.R",
+      "DEF-thigh.R.001",
+      "DEF-upper_arm.L",
+      "DEF-upper_arm.L.001",
+      "DEF-upper_arm.R",
+      "DEF-upper_arm.R.001"
+     ],
+     "axis": "X",
+     "deg": 45.0,
+     "max_mm": 391.99,
+     "p99_mm": 39.32,
+     "gt_edge": 2857,
+     "gt_2x": 1757
+    },
+    {
+     "pose": "walk",
+     "bones": [
+      "DEF-thigh.L",
+      "DEF-thigh.L.001",
+      "DEF-thigh.R",
+      "DEF-thigh.R.001",
+      "DEF-upper_arm.L",
+      "DEF-upper_arm.L.001",
+      "DEF-upper_arm.R",
+      "DEF-upper_arm.R.001"
+     ],
+     "axis": "Z",
+     "deg": -45.0,
+     "max_mm": 410.53,
+     "p99_mm": 39.7,
+     "gt_edge": 2853,
+     "gt_2x": 1737
+    },
+    {
+     "pose": "walk",
+     "bones": [
+      "DEF-thigh.L",
+      "DEF-thigh.L.001",
+      "DEF-thigh.R",
+      "DEF-thigh.R.001",
+      "DEF-upper_arm.L",
+      "DEF-upper_arm.L.001",
+      "DEF-upper_arm.R",
+      "DEF-upper_arm.R.001"
+     ],
+     "axis": "Z",
+     "deg": 45.0,
+     "max_mm": 368.46,
+     "p99_mm": 38.54,
+     "gt_edge": 2787,
+     "gt_2x": 1720
+    },
+    {
+     "pose": "walk",
+     "bones": [
+      "DEF-thigh.L",
+      "DEF-thigh.L.001",
+      "DEF-thigh.R",
+      "DEF-thigh.R.001",
+      "DEF-upper_arm.L",
+      "DEF-upper_arm.L.001",
+      "DEF-upper_arm.R",
+      "DEF-upper_arm.R.001"
+     ],
+     "axis": "X",
+     "deg": -45.0,
+     "max_mm": 386.83,
+     "p99_mm": 37.88,
+     "gt_edge": 2767,
+     "gt_2x": 1647
+    },
+    {
+     "pose": "arm_raise",
+     "bones": [
+      "DEF-upper_arm.L",
+      "DEF-upper_arm.L.001",
+      "DEF-upper_arm.R",
+      "DEF-upper_arm.R.001"
+     ],
+     "axis": "Z",
+     "deg": -45.0,
+     "max_mm": 335.74,
+     "p99_mm": 37.86,
+     "gt_edge": 2481,
+     "gt_2x": 1577
+    }
+   ]
+  }
+ },
+ "status": "PASS_WITH_LIMITS"
+}

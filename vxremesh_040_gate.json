@@ -1,0 +1,57 @@
+{
+ "generated": "2026-11-28T17:25:58+08:00",
+ "root": "千恋万花-丛雨/.work/voxel/congyu_vxremesh_040.glb",
+ "counts": {
+  "PASS": 1,
+  "WARN": 0,
+  "FAIL": 0
+ },
+ "records": [
+  {
+   "file": "千恋万花-丛雨/.work/voxel/congyu_vxremesh_040.glb",
+   "findings": [
+    {
+     "level": "INFO",
+     "code": "STATIC_ONLY",
+     "msg": "无 skin：静态网格"
+    }
+   ],
+   "bytes": 48188,
+   "meshes": 1,
+   "primitives": 1,
+   "materials": 1,
+   "images": 0,
+   "skins": 0,
+   "joints": 0,
+   "animations": [],
+   "extensionsUsed": [],
+   "vertices": 1682,
+   "triangles": 1122,
+   "morph_targets": 0,
+   "has_JOINTS_0": false,
+   "has_WEIGHTS_0": false,
+   "has_JOINTS_1": false,
+   "max_influences": 0,
+   "joint_index_max": -1,
+   "bbox": {
+    "min": [
+     -0.321,
+     -0.0,
+     -0.1158
+    ],
+    "max": [
+     0.359,
+     1.0,
+     0.1642
+    ]
+   },
+   "height": 1.0,
+   "up_extent": [
+    0.68,
+    1.0,
+    0.28
+   ],
+   "verdict": "PASS"
+  }
+ ]
+}

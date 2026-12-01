@@ -1,0 +1,100 @@
+{
+ "rev": "2026-12-01b",
+ "glb_sha256": "af87868acf73f529",
+ "file": "luhua_sym_animated.glb",
+ "vt": 35114,
+ "uv_tri": 52158,
+ "uv_islands": 691,
+ "texel_density_px_per_m": {
+  "median": 51543.2,
+  "p10": 13366.8,
+  "p90": 132795.2,
+  "spread_x": 9.9
+ },
+ "island_density": {
+  "n": 687,
+  "median": 70739.7,
+  "worst": 6190.8,
+  "blurred_lt500": 0,
+  "blur_area_pct": 0.0,
+  "worst_major": 9573.5,
+  "blur_px_per_m": 500,
+  "major_island_area_pct": 0.5,
+  "ample_px_per_m": 2000,
+  "over_px_per_m": 10000
+ },
+ "worst_islands_world": [
+  {
+   "px_per_m": 6190.8,
+   "center_xyz_m": [
+    0.074,
+    0.096,
+    0.018
+   ],
+   "area_pct": 0.0
+  },
+  {
+   "px_per_m": 6191.3,
+   "center_xyz_m": [
+    -0.006,
+    0.123,
+    -0.029
+   ],
+   "area_pct": 0.0
+  },
+  {
+   "px_per_m": 6302.1,
+   "center_xyz_m": [
+    0.004,
+    0.066,
+    -0.035
+   ],
+   "area_pct": 0.001
+  },
+  {
+   "px_per_m": 6313.9,
+   "center_xyz_m": [
+    0.081,
+    0.131,
+    0.008
+   ],
+   "area_pct": 0.0
+  },
+  {
+   "px_per_m": 7052.2,
+   "center_xyz_m": [
+    0.079,
+    0.056,
+    0.017
+   ],
+   "area_pct": 0.001
+  }
+ ],
+ "uv_area_sum": 30.4207,
+ "degenerate_tri": 5,
+ "materials": 1,
+ "textures": 1,
+ "tex_desc": "8192x8192",
+ "total_texels": 67108864,
+ "images": 1,
+ "pot_ok": true,
+ "vram_mb": 268.4,
+ "uvmap": "_rigcheck/reports/uv/千恋万花-马庭芦花/luhua_sym_animated_uvmap.png",
+ "uvmap_bytes": 43758,
+ "uvmap_note": null,
+ "mat_note": "67.1M texel ≈ 268 MB 显存(RGBA8) · 1 材质（单图集 ✓）",
+ "verdict": "PASS（观感与成本无红线；取色方法见「①方法」）",
+ "verdict_code": "PASS",
+ "check_method": {
+  "text": "岛数 691 > 200：本地采样型取色（立绘投影/岛均值/反投烘）禁做（602 四条全灭）；结构型逐岛平涂与直接用生成端贴图不受限",
+  "code": "SAMPLE_FORBIDDEN"
+ },
+ "check_quality": {
+  "text": "无 <500px/m 岛（岛级 median 70739.7、最糊 6190.8）→ 观感过；极差 9.9× >3.0 → 局部糊/过密并存，反投不可",
+  "code": "OK"
+ },
+ "check_cost": {
+  "text": "67.1M texel ≈ 268 MB 显存(RGBA8) · 1 材质（单图集 ✓）",
+  "code": "OK"
+ }
+}

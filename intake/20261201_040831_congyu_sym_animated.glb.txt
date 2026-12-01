@@ -1,0 +1,30 @@
+intake 进门分析: D:\GameDev\assets-3d-model\千恋万花-丛雨\绑定成品\congyu_sym_animated.glb
+============================================================
+PASS  -                             congyu_sym_animated.glb
+
+1 个 GLB → PASS 1 / WARN 0 / FAIL 0
+glb_uv_peek: congyu_sym_animated.glb rev 2026-12-01b
+  vt=31878 (uv-tri=49777)
+  uv_islands=517   (>200 → 禁岛选/采样取色, AGENTS 岛数闸门)
+  texel_density px/m: median=8642  p10=2521  p90=21430  (p90/p10=8.5x → >3x = 拉伸不均)
+  岛级密度 (479 带贴图岛): median=9518  p10=3751  p90=19002  worst=1145  大岛(≥0.5%面积)最糊=1234.3
+    密度分档: <500px/m(0岛, 占表面 0.00%)  500-2000(14)  >=2000(465)
+    最稀岛: 1145 px/m 占表面 0.00% @ 世界坐标 ≈(+0.10, +0.36, -0.04) m
+    最稀岛: 1161 px/m 占表面 0.00% @ 世界坐标 ≈(+0.08, +0.35, -0.03) m
+    最稀岛: 1234 px/m 占表面 0.52% @ 世界坐标 ≈(-0.02, +0.60, -0.06) m
+    最稀岛: 1297 px/m 占表面 0.00% @ 世界坐标 ≈(-0.04, +0.36, -0.15) m
+    最稀岛: 1298 px/m 占表面 0.00% @ 世界坐标 ≈(+0.05, +0.34, -0.07) m
+  uv_area_sum=28.48  degenerate_tri=254
+  materials=1  textures=1 (2048x2048)  total_texels=4.2M  2的幂=True
+  images=1
+  ①方法: 岛数 517 > 200：本地**采样型**取色（立绘投影/岛均值/反投烘）禁做（602 四条全灭）；结构型逐岛平涂与直接用生成端贴图不受限
+  ②观感: 无 <500px/m 岛（岛级 median 9518.0、最糊 1145.5）→ 观感过；极差 8.5× >3.0 → 局部糊/过密并存，反投不可
+  ③成本: 4.2M texel ≈ 17 MB 显存(RGBA8) · 1 材质（单图集 ✓）
+  判读: PASS（观感与成本无红线；取色方法见「①方法」）  [PASS]
+
+风险点:
+⚠ 岛数 517 > 200: 禁采样型取色/反投 (AGENTS 岛数闸门)
+
+深检命令(需要时):
+  python _rigcheck/run.py shots --glb D:\GameDev\assets-3d-model\千恋万花-丛雨\绑定成品\congyu_sym_animated.glb
+  python _rigcheck/run.py rigfit D:\GameDev\assets-3d-model\千恋万花-丛雨\绑定成品\congyu_sym_animated.glb

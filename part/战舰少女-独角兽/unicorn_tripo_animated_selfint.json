@@ -1,0 +1,47 @@
+{
+ "file": "战舰少女-独角兽/绑定成品/unicorn_tripo_animated.glb",
+ "edge_margin": 0.0001,
+ "verts": 33218,
+ "tris": 45824,
+ "parts": 332,
+ "bbox_span": [
+  0.534,
+  1.0,
+  0.304
+ ],
+ "candidate_pairs": 168739,
+ "selfint_pairs": 4415,
+ "depth_ge_0p5mm": 4253,
+ "depth_ge_2mm": 3118,
+ "depth_ge_10mm": 813,
+ "depth_max_mm": 32.3,
+ "angle_median_deg": 40.0,
+ "same_part": 946,
+ "cross_part": 3469,
+ "rate_per_1k_tris": 96.35,
+ "worst_parts": [
+  {
+   "part": 0,
+   "verts": 3901,
+   "same_part_of": 1,
+   "topo": "multi",
+   "hits": 1264
+  },
+  {
+   "part": 2,
+   "verts": 1661,
+   "same_part_of": 1,
+   "topo": "tube",
+   "hits": 1086
+  },
+  {
+   "part": 1,
+   "verts": 3247,
+   "same_part_of": 1,
+   "topo": "multi",
+   "hits": 868
+  }
+ ],
+ "sec": 38.5,
+ "audit_rows": []
+}

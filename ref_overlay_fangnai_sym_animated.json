@@ -1,0 +1,115 @@
+{
+  "glb": "fangnai_sym_animated.glb",
+  "ref": "朝武芳乃-原始立绘.png",
+  "out_png": "ref_overlay_fangnai_sym_animated.png",
+  "tool_version": "16d463fec0fe",
+  "glb_sha256": "b9d896a9a681d734",
+  "glb_mtime": "2026-11-29T19:34:00",
+  "ref_sha256": "6542ce0693f2ffd9",
+  "ref_mtime": "2026-10-28T22:45:43",
+  "ref_mask_mode": "floodfill",
+  "ref_bbox": {
+    "y0": 3,
+    "y1": 1645,
+    "x0": 142,
+    "x1": 662,
+    "w": 520,
+    "h": 1642
+  },
+  "model_bbox": {
+    "y0": 2,
+    "y1": 1644,
+    "x0": 112,
+    "x1": 795
+  },
+  "canvas_pad_px": 135,
+  "model_clipped": false,
+  "iou": 0.686,
+  "iou_intersection": 332506,
+  "iou_union": 484716,
+  "bands": [
+    {
+      "band": 0,
+      "y0": 3,
+      "y1": 167,
+      "iou": 0.8469
+    },
+    {
+      "band": 1,
+      "y0": 167,
+      "y1": 331,
+      "iou": 0.8249
+    },
+    {
+      "band": 2,
+      "y0": 331,
+      "y1": 496,
+      "iou": 0.816
+    },
+    {
+      "band": 3,
+      "y0": 496,
+      "y1": 660,
+      "iou": 0.7932
+    },
+    {
+      "band": 4,
+      "y0": 660,
+      "y1": 824,
+      "iou": 0.9364
+    },
+    {
+      "band": 5,
+      "y0": 824,
+      "y1": 988,
+      "iou": 0.7311
+    },
+    {
+      "band": 6,
+      "y0": 988,
+      "y1": 1152,
+      "iou": 0.7604
+    },
+    {
+      "band": 7,
+      "y0": 1152,
+      "y1": 1317,
+      "iou": 0.4179
+    },
+    {
+      "band": 8,
+      "y0": 1317,
+      "y1": 1481,
+      "iou": 0.0581
+    },
+    {
+      "band": 9,
+      "y0": 1481,
+      "y1": 1645,
+      "iou": 0.2582
+    }
+  ],
+  "torso_band": {
+    "y0": 496,
+    "y1": 1152
+  },
+  "torso_width_err_mean": 0.1928,
+  "torso_width_err_max": 0.9163,
+  "aspect_ref": 0.3167,
+  "aspect_model": 0.416,
+  "aspect_ratio_model_over_ref": 1.3135,
+  "controls": {
+    "mirror_signal_strength": "weak（近对称站姿无判别力，勿据此判镜像）",
+    "iou_mirrored_model": 0.6954,
+    "delta_iou_mirror": 0.0094,
+    "iou_model_squeezed_0.8": 0.3023,
+    "delta_iou_squeeze": 0.3836
+  },
+  "warnings": [
+    "有 alpha 通道但基本全不透明 → 按底色处理",
+    "浅色部件保留 24% 像素（近底色但被描边/明暗分开，flood fill 未吃掉）—— 若改走底色模型路线这些像素会丢失",
+    "模型轮廓比设定图画幅宽：画布已横向扩到 801px（左右各补 135px，像素尺度不变），并按渲染轮廓重新居中"
+  ],
+  "frame": "FRAME chirality_uL=-0.0736 uR=0.0653 L_on_screen=left rig_canonical=False verdict=不可判镜像(骨架标签非canonical: 非canonical(.L 落在解剖右手侧 → ) W=801 H=1648 px_per_world=1640.01901 model_h_world=1.0012 model_w_world=0.4170 aspect=0.4165 coverage=0.3280 file=C:\\Users\\ZHUJIE~1\\AppData\\Local\\Temp\\ref_overlay_z5pwvx9h\\model_mask.png",
+  "reading": "IoU/分带/宽度误差只做同资产横向比较（换版本/换立绘/换对齐），没有绝对合格线；controls 两项决定该指标在本资产是否失敏"
+}

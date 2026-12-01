@@ -1,0 +1,47 @@
+{
+ "file": "千恋万花-常陆茉子/校服/生成源（tripo3d-p2）/智能网格/常陆茉子-校服1.obj",
+ "edge_margin": 0.0001,
+ "verts": 32225,
+ "tris": 49123,
+ "parts": 72,
+ "bbox_span": [
+  0.25,
+  1.0,
+  0.611
+ ],
+ "candidate_pairs": 208007,
+ "selfint_pairs": 5769,
+ "depth_ge_0p5mm": 5409,
+ "depth_ge_2mm": 2711,
+ "depth_ge_10mm": 228,
+ "depth_max_mm": 19.6,
+ "angle_median_deg": 34.9,
+ "same_part": 3300,
+ "cross_part": 2469,
+ "rate_per_1k_tris": 117.44,
+ "worst_parts": [
+  {
+   "part": 0,
+   "verts": 12041,
+   "same_part_of": 1,
+   "topo": "multi",
+   "hits": 2085
+  },
+  {
+   "part": 3,
+   "verts": 1620,
+   "same_part_of": 1,
+   "topo": "disc",
+   "hits": 1051
+  },
+  {
+   "part": 2,
+   "verts": 1645,
+   "same_part_of": 1,
+   "topo": "multi",
+   "hits": 816
+  }
+ ],
+ "sec": 55.3,
+ "audit_rows": []
+}

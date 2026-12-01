@@ -1,0 +1,23 @@
+# 账仓口径（主仓 docs/219）：本库只存「账」——唯一存放处/被 docs 与 viewer 引的小读数。
+# 料（探针可重跑 dump）、位图工件一律不进，例外点名。
+__pycache__/
+*.pyc
+*.blend
+*.glb
+*.blend1
+_tmp_*
+_work_verify_*
+serve.log*
+anim_video/
+part/**/*_three.json
+defect/**/*.json
+*_deform.json
+*.png
+!variant_redesign_quad.png
+!v3d_check_variant.png
+!uv_hot.png
+!koharu_chirality_4view/front_posY.png
+*.jpg
+*.jpeg
+*.webp
+!unicompare/*.jpg

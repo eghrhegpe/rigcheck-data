@@ -1,0 +1,153 @@
+{
+ "asset": "ch_lian",
+ "kind": "character",
+ "source": "永不枯萎的世界与终焉之花 莲（AI 生成 50k）",
+ "generated": "2026-11-27T17:04:05+08:00",
+ "files": {
+  "blend": "永不枯萎的世界与终焉之花-莲/生成基础建模/莲-50k-最终绑定-v9.blend",
+  "glb": "永不枯萎的世界与终焉之花-莲/生成基础建模/莲-50k-最终绑定-v9.glb",
+  "blend_mb": 83.8,
+  "glb_mb": 85.0
+ },
+ "bind": "ok",
+ "known_limits": [
+  "喇叭袖抬臂呈刚体硬翼，需袖骨或布料",
+  "无表情骨、手指单骨，脸/口型全靠贴图",
+  "原验收集只测 UpperArm 抬臂，未测 Shoulder 单转；探针在 Shoulder.R X+45 命中 572 条"
+ ],
+ "geometry": {
+  "vertices": 109025,
+  "triangles": 150024,
+  "materials": 3,
+  "images": 9,
+  "height_m": 1.4308,
+  "up_extent": [
+   0.7825,
+   1.4308,
+   0.3118
+  ]
+ },
+ "rig": {
+  "skins": 1,
+  "joints": 24,
+  "max_influences": 4,
+  "weight_sum_range": [
+   1.0,
+   1.0
+  ],
+  "unweighted_vertices": 0,
+  "animations": [],
+  "morph_targets": 0
+ },
+ "checks": {
+  "glb_gate": {
+   "verdict": "PASS",
+   "findings": []
+  },
+  "deform_probe": {
+   "armature": "Lotus_Rig",
+   "poses_run": 126,
+   "failed_poses": 69,
+   "gate_mm": 12.88,
+   "height_m": 1.4308,
+   "worst": [
+    {
+     "bone": "Shoulder.R",
+     "axis": "X",
+     "deg": 45.0,
+     "max_mm": 43.94,
+     "p99_mm": 11.2,
+     "gt_edge": 572,
+     "gt_2x": 33
+    },
+    {
+     "bone": "Shoulder.R",
+     "axis": "Z",
+     "deg": 45.0,
+     "max_mm": 38.13,
+     "p99_mm": 8.99,
+     "gt_edge": 320,
+     "gt_2x": 11
+    },
+    {
+     "bone": "UpperArm.R",
+     "axis": "Z",
+     "deg": 45.0,
+     "max_mm": 34.52,
+     "p99_mm": 7.63,
+     "gt_edge": 228,
+     "gt_2x": 6
+    },
+    {
+     "bone": "Shoulder.R",
+     "axis": "X",
+     "deg": -45.0,
+     "max_mm": 32.65,
+     "p99_mm": 7.58,
+     "gt_edge": 209,
+     "gt_2x": 4
+    },
+    {
+     "bone": "Neck",
+     "axis": "Z",
+     "deg": -45.0,
+     "max_mm": 23.88,
+     "p99_mm": 8.72,
+     "gt_edge": 190,
+     "gt_2x": 0
+    }
+   ],
+   "bone_axis_outside": [
+    {
+     "bone": "Shoulder.R",
+     "outside": 5,
+     "stations": 5,
+     "max_dist_mm": 27.11
+    },
+    {
+     "bone": "Shoulder.L",
+     "outside": 5,
+     "stations": 5,
+     "max_dist_mm": 26.55
+    },
+    {
+     "bone": "ForeArm.L",
+     "outside": 5,
+     "stations": 5,
+     "max_dist_mm": 12.31
+    },
+    {
+     "bone": "ForeArm.R",
+     "outside": 5,
+     "stations": 5,
+     "max_dist_mm": 8.81
+    },
+    {
+     "bone": "UpperArm.L",
+     "outside": 4,
+     "stations": 5,
+     "max_dist_mm": 10.26
+    },
+    {
+     "bone": "UpperArm.R",
+     "outside": 4,
+     "stations": 5,
+     "max_dist_mm": 9.62
+    }
+   ],
+   "roll_flags": [
+    {
+     "bone": "Shin.L",
+     "parent": "Thigh.L",
+     "z_angle_deg": 167.8
+    },
+    {
+     "bone": "Shin.R",
+     "parent": "Thigh.R",
+     "z_angle_deg": 167.9
+    }
+   ]
+  }
+ },
+ "status": "PASS_WITH_LIMITS"
+}
