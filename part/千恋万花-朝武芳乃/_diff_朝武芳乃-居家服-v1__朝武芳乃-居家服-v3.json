@@ -1,0 +1,130 @@
+{
+ "a": "朝武芳乃-居家服-v1.obj",
+ "b": "朝武芳乃-居家服-v3.obj",
+ "metrics": [
+  {
+   "key": "verts",
+   "label": "顶点",
+   "a": 25740,
+   "b": 24888,
+   "delta": -852,
+   "direction": 0,
+   "worse": false
+  },
+  {
+   "key": "faces",
+   "label": "面数",
+   "a": 28405,
+   "b": 25866,
+   "delta": -2539,
+   "direction": 0,
+   "worse": false
+  },
+  {
+   "key": "tri_equiv",
+   "label": "三角≈",
+   "a": 50246,
+   "b": 46518,
+   "delta": -3728,
+   "direction": -1,
+   "worse": false
+  },
+  {
+   "key": "components",
+   "label": "连通块",
+   "a": 35,
+   "b": 36,
+   "delta": 1,
+   "direction": -1,
+   "worse": true
+  },
+  {
+   "key": "weld_components",
+   "label": "焊后块数",
+   "a": 35,
+   "b": 36,
+   "delta": 1,
+   "direction": -1,
+   "worse": true
+  },
+  {
+   "key": "dup_verts",
+   "label": "重合顶点",
+   "a": 0,
+   "b": 0,
+   "delta": 0,
+   "direction": -1,
+   "worse": false
+  },
+  {
+   "key": "boundary_edges",
+   "label": "边界边",
+   "a": 2136,
+   "b": 3791,
+   "delta": 1655,
+   "direction": -1,
+   "worse": true
+  },
+  {
+   "key": "weld_boundary_edges",
+   "label": "焊后边界边",
+   "a": 2136,
+   "b": 3791,
+   "delta": 1655,
+   "direction": -1,
+   "worse": true
+  },
+  {
+   "key": "nonmanifold_edges",
+   "label": "非流形边",
+   "a": 727,
+   "b": 455,
+   "delta": -272,
+   "direction": -1,
+   "worse": false
+  },
+  {
+   "key": "flip_edges",
+   "label": "绕向冲突边",
+   "a": 64,
+   "b": 230,
+   "delta": 166,
+   "direction": -1,
+   "worse": true
+  },
+  {
+   "key": "sheet_comps",
+   "label": "薄片块",
+   "a": 0,
+   "b": 1,
+   "delta": 1,
+   "direction": -1,
+   "worse": true
+  },
+  {
+   "key": "uv",
+   "label": "vt 条数",
+   "a": 0,
+   "b": 0,
+   "delta": 0,
+   "direction": 1,
+   "worse": false
+  }
+ ],
+ "size_m_a": [
+  0.319,
+  1.0,
+  0.792
+ ],
+ "size_m_b": [
+  0.326,
+  1.0,
+  0.794
+ ],
+ "axes_swapped": false,
+ "mb_a": 1.35,
+ "mb_b": 1.27,
+ "mtllib_a": false,
+ "mtllib_b": false,
+ "same_topology": false
+}

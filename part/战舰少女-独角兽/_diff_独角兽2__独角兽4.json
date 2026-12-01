@@ -1,0 +1,130 @@
+{
+ "a": "独角兽2.obj",
+ "b": "独角兽4.obj",
+ "metrics": [
+  {
+   "key": "verts",
+   "label": "顶点",
+   "a": 38490,
+   "b": 36737,
+   "delta": -1753,
+   "direction": 0,
+   "worse": false
+  },
+  {
+   "key": "faces",
+   "label": "面数",
+   "a": 29154,
+   "b": 29198,
+   "delta": 44,
+   "direction": 0,
+   "worse": false
+  },
+  {
+   "key": "tri_equiv",
+   "label": "三角≈",
+   "a": 43989,
+   "b": 40606,
+   "delta": -3383,
+   "direction": -1,
+   "worse": false
+  },
+  {
+   "key": "components",
+   "label": "连通块",
+   "a": 1563,
+   "b": 1604,
+   "delta": 41,
+   "direction": -1,
+   "worse": true
+  },
+  {
+   "key": "weld_components",
+   "label": "焊后块数",
+   "a": 254,
+   "b": 312,
+   "delta": 58,
+   "direction": -1,
+   "worse": true
+  },
+  {
+   "key": "dup_verts",
+   "label": "重合顶点",
+   "a": 10889,
+   "b": 9585,
+   "delta": -1304,
+   "direction": -1,
+   "worse": false
+  },
+  {
+   "key": "boundary_edges",
+   "label": "边界边",
+   "a": 32478,
+   "b": 32142,
+   "delta": -336,
+   "direction": -1,
+   "worse": false
+  },
+  {
+   "key": "weld_boundary_edges",
+   "label": "焊后边界边",
+   "a": 10836,
+   "b": 13398,
+   "delta": 2562,
+   "direction": -1,
+   "worse": true
+  },
+  {
+   "key": "nonmanifold_edges",
+   "label": "非流形边",
+   "a": 86,
+   "b": 65,
+   "delta": -21,
+   "direction": -1,
+   "worse": false
+  },
+  {
+   "key": "flip_edges",
+   "label": "绕向冲突边",
+   "a": 34,
+   "b": 45,
+   "delta": 11,
+   "direction": -1,
+   "worse": true
+  },
+  {
+   "key": "sheet_comps",
+   "label": "薄片块",
+   "a": 2,
+   "b": 1,
+   "delta": -1,
+   "direction": -1,
+   "worse": false
+  },
+  {
+   "key": "uv",
+   "label": "vt 条数",
+   "a": 0,
+   "b": 0,
+   "delta": 0,
+   "direction": 1,
+   "worse": false
+  }
+ ],
+ "size_m_a": [
+  0.32,
+  1.0,
+  0.532
+ ],
+ "size_m_b": [
+  0.324,
+  1.0,
+  0.529
+ ],
+ "axes_swapped": false,
+ "mb_a": 3.54,
+ "mb_b": 3.38,
+ "mtllib_a": true,
+ "mtllib_b": true,
+ "same_topology": false
+}
