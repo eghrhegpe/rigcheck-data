@@ -4375,7 +4375,10 @@
           "claim": "存量老读数 defect_congyu_textured.json 缺 mode 字段（None）：数据源页该行 mode 显示「—」；查看器宽松落到 deform 分支不白屏，但与同目录 defect_congyu_quad（mode=structure）并排时缺「结构/形变」区分。重出一版即补全",
           "status": "采纳",
           "evidence": [
-            "_rigcheck/reports/defect/千恋万花-丛雨/"
+            "_rigcheck/reports/defect/千恋万花-丛雨/",
+            "docs/193-viewer_deform_ui_review_2026-12-01.md",
+            "_rigcheck/defect_viewer/js/util.js",
+            "_rigcheck/viewer_serve.py"
           ],
           "status_at": "2026-12-01",
           "status_history": [
@@ -5436,6 +5439,227 @@
             {
               "status": "拒绝",
               "at": "2026-12-01",
+              "by": "cli"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "R31",
+      "date": "2026-12-02",
+      "scope": "工具仓代码设计审计：146 件 Python 之间靠什么认识（接口层水位），并落地三件——绑定判据收单通道 / 测试件给执行入口 / Blender 宿主声明进闸门",
+      "agents": "主代理（静态测量 git ls-files + 锚定正则 + 实跑 toollint/selftest），数值类结论一条未下（要 blender -b 的那类不在本轮范围）",
+      "declared_categories": [
+        "工具",
+        "流程",
+        "文档"
+      ],
+      "findings": [
+        {
+          "id": "R31-F1",
+          "category": "工具",
+          "tier": "已复核",
+          "claim": "run.py 交付链上养着两份同构的绑定判据：parse_bind_records 吃 check_bind --out 的 JSON，parse_bind 用正则吃 check_bind.py:89 那行 `verts=… weighted=` 排版。探针改文案只会让回退那份静默漂移（返回 '-'），不会报错；空 records 同样不中止——实测旧路照样落 bind=\"-\" + status=PASS_WITH_LIMITS 的 asset.json",
+          "status": "采纳",
+          "evidence": [
+            "docs/220-code_design_audit_2026-12-02.md",
+            "_rigcheck/run.py",
+            "_rigcheck/test_deliver_rc.py",
+            "_rigcheck/check_bind.py"
+          ],
+          "landed": "删 parse_bind（-24 行），deliver 第 2 步 rc 护栏并进公共 _crash，records 缺失或为空一律 rc=2 不固化；test_deliver_rc.py 新增 crash_bind_norec 场景（S1 复现旧路落件、S2 不落件），6/6 通过",
+          "status_at": "2026-12-02",
+          "status_history": [
+            {
+              "status": "采纳",
+              "at": "2026-12-02",
+              "by": "cli"
+            }
+          ]
+        },
+        {
+          "id": "R31-F2",
+          "category": "流程",
+          "tier": "已复核",
+          "claim": "9 件 test_*.py / 2,749 行（test_ledger_metrics 单件 1,246 行，比 60% 探针都长）没有任何执行入口：无 CI、无 pytest、无 requirements，doctor 13 项里没有 test 一项，全仓只在注释里提到它们（run.py:112、status_scan.py:796/1058）。接入口后基线 6/9，四条红项无一是判据错",
+          "status": "采纳",
+          "evidence": [
+            "docs/220-code_design_audit_2026-12-02.md",
+            "_rigcheck/run.py",
+            "_rigcheck/test_stage_strategies.py"
+          ],
+          "landed": "新增 run.py selftest（cwd 固定主仓根，一次跑全 + 汇总，约 23s）；doctor --tests 才串它，默认不串以保住「秒级」口径；通过数打在汇总行不写死。红项归因：2 件是 cwd 假设（stage_strategies 读成 _rigcheck/_rigcheck/reports/status.json、variant_scan 报 0/12 件）、1 件断言写死 age_days==0 配 fixture 日期（隔天必红）、1 件见 R31-F4。现 9/9",
+          "status_at": "2026-12-02",
+          "status_history": [
+            {
+              "status": "采纳",
+              "at": "2026-12-02",
+              "by": "cli"
+            }
+          ]
+        },
+        {
+          "id": "R31-F3",
+          "category": "工具",
+          "tier": "已复核",
+          "claim": "「这条命令要不要开 Blender」在代码里不可见：66 件顶层 import bpy 与 73 件纯 stdlib 件同命名空间，rigcheck_tools.TOOLS 15 件里只有 13 件声明 runner（blender_* 仅 8 件），58 件的宿主只能读源码；AGENTS 的「秒级、不开 Blender」全靠口头",
+          "status": "采纳",
+          "evidence": [
+            "docs/220-code_design_audit_2026-12-02.md",
+            "_rigcheck/toollint.py",
+            "_rigcheck/rigcheck_tools.py"
+          ],
+          "landed": "toollint 加规则 15 blender-dep：TOOLS.runner 与「文件是否 import bpy」对拍，分叉即硬红（说 py/module 却碰 bpy = 进程内 import 当场炸；说 blender_* 却不碰 = 白起一次 Blender）；runner=None 不判宿主、未收编只报数。现值：分叉 0 / 未声明 58 / 盘上 66",
+          "status_at": "2026-12-02",
+          "status_history": [
+            {
+              "status": "采纳",
+              "at": "2026-12-02",
+              "by": "cli"
+            }
+          ]
+        },
+        {
+          "id": "R31-F4",
+          "category": "文档",
+          "tier": "已复核",
+          "claim": "台账证据闸在账/料分治之后口径错位且只会喊一条：test_regression 按单条 evidence 路径判「被 ignore 命中即红」并逐条 self.fail——① 指向「料」的探针 dump 本就不进代码库却被判红；② 修掉第一条才看见下一条，等于把闸门伪装成会自愈。实测台账 551 条证据引用里 67 条落在 reports/ 下",
+          "status": "采纳",
+          "evidence": [
+            "docs/220-code_design_audit_2026-12-02.md",
+            "_rigcheck/test_regression.py",
+            "docs/703-viewer_probe_wiring_gap_2026-12-01.md"
+          ],
+          "landed": "判据改 finding 粒度：整条 finding 的证据全是「料」才红（clone 出来无从复核），允许指向料的指针与账指针共存；一次报全 + 打「料/无法判定」计数；非 git 工作区与「被 ignore 但已跟踪」都不判红。补 R26-F3/R27-F1 各一个 docs/703 账指针（走 critique_log --edit-finding，原证据保留）",
+          "status_at": "2026-12-02",
+          "status_history": [
+            {
+              "status": "采纳",
+              "at": "2026-12-02",
+              "by": "cli"
+            }
+          ]
+        },
+        {
+          "id": "R31-F5",
+          "category": "工具",
+          "tier": "已复核",
+          "claim": "stdout 仍是编排层的摘要通道：1,043 处 print / 0 处 logging，DIGEST+keep 靠关键词过滤子进程输出，run.py:331 自称「过渡」（R8-F3）；共享报告写入器 0 个——56 件各自拼路径 json.dump，「读数长什么样」没有一处能改",
+          "status": "挂起",
+          "evidence": [
+            "docs/220-code_design_audit_2026-12-02.md",
+            "_rigcheck/run.py"
+          ],
+          "plan": "给探针定结果 schema（单一 writer + 版本字段），同时收掉 DIGEST/keep 与各写各的落盘；工作量比本轮三件大一个量级，另开一轮",
+          "status_at": "2026-12-02",
+          "status_history": [
+            {
+              "status": "挂起",
+              "at": "2026-12-02",
+              "by": "cli"
+            }
+          ]
+        },
+        {
+          "id": "R31-F6",
+          "category": "工具",
+          "tier": "待复核",
+          "claim": "编排台账覆盖率 10%：TOOLS 登记 15 / 盘上 144 件（未收编 88、疑似重复 1）；142 件平铺仓根无包、118 件自带 sys.path.insert（≥8 种写法）、104 个顶层 def main（13 件裸摸 sys.argv）",
+          "status": "挂起",
+          "evidence": [
+            "docs/220-code_design_audit_2026-12-02.md",
+            "_rigcheck/toollint.py"
+          ],
+          "plan": "先收编 run.py 实际驱动的常用件再谈包化；包化要把 142 件全搬一遍，收益不抵本轮成本——规则 15 已把「宿主可见性」这个真痛点先接住",
+          "status_at": "2026-12-02",
+          "status_history": [
+            {
+              "status": "挂起",
+              "at": "2026-12-02",
+              "by": "cli"
+            }
+          ]
+        },
+        {
+          "id": "R31-F7",
+          "category": "工具",
+          "tier": "待复核",
+          "claim": "查看器模块化只搬走 14.4%：app.js 4,035 行 vs js/*.js 合计 681 行，顶层 let/var 35 个——AGENTS 那两条「改顶层声明顺序 = TDZ」「import 同名 = 顶层重复绑定」的硬规矩正是为它写的，根因（状态都在模块顶层）没动",
+          "status": "挂起",
+          "evidence": [
+            "docs/220-code_design_audit_2026-12-02.md",
+            "_rigcheck/defect_viewer/app.js"
+          ],
+          "plan": "按渲染域再切（形变页/变体页/UV 页），每切一块把 curAsset/D/stat 等顶层可变状态收进显式 store；前置条件是 defect_viewer 契约闸随迁移更新",
+          "status_at": "2026-12-02",
+          "status_history": [
+            {
+              "status": "挂起",
+              "at": "2026-12-02",
+              "by": "cli"
+            }
+          ]
+        },
+        {
+          "id": "R31-F8",
+          "category": "工具",
+          "tier": "已复核",
+          "claim": "（上一轮我自己的判断）blender_path 单源失守：run.py/ref_overlay/viewer_serve 三处各自定义 find_blender",
+          "status": "证伪",
+          "evidence": [
+            "docs/220-code_design_audit_2026-12-02.md",
+            "_rigcheck/blender_path.py"
+          ],
+          "falsified_by": "读实现：三处全是委托 blender_path.try_find() 的 shim（run.py:310、ref_overlay.py:41、viewer_serve.py:98），toollint 规则 2 旁路 0。同名不等于分叉——只看 grep 计数就会误判",
+          "status_at": "2026-12-02",
+          "status_history": [
+            {
+              "status": "证伪",
+              "at": "2026-12-02",
+              "by": "cli"
+            }
+          ]
+        },
+        {
+          "id": "R31-F9",
+          "category": "文档",
+          "tier": "已复核",
+          "claim": "（上一轮我自己的判断）docs_lint 只查编号前缀格式，不查 docs/NNN 短引用是否断链",
+          "status": "证伪",
+          "evidence": [
+            "docs/220-code_design_audit_2026-12-02.md",
+            "_rigcheck/docs_lint.py"
+          ],
+          "falsified_by": "读 docs_lint.py:82-83：扫描目标含 docs 互引 + AGENTS.md，另查编号唯一、README 收录、分发表指向；本轮实测 AGENTS 的 72 处短编号引用全解析（0 问题 / 5 提醒）。文档层的真问题是体量（AGENTS.md 44,257 字节每会话全量注入），不是断链",
+          "status_at": "2026-12-02",
+          "status_history": [
+            {
+              "status": "证伪",
+              "at": "2026-12-02",
+              "by": "cli"
+            }
+          ]
+        },
+        {
+          "id": "R31-F10",
+          "category": "工具",
+          "tier": "已复核",
+          "claim": "工具仓 `.gitignore:52` 新加的整目录 `reports/`（三仓分治，docs/219 §五）把上面 26-30 行所有 `!reports/...` 白名单**全部覆盖失效**——gitignore 后条赢前条。R5-F1 点名保留的那张门面图 `koharu_chirality_4view/front_posY.png` 当场从「例外」退回「被忽略」，且已随 c0addae 退出代码仓索引。同族第二处：剥证据串 `:行号` 的写法在 check / add_finding 各一份，其中一份漏反斜杠归一",
+          "status": "采纳",
+          "evidence": [
+            "docs/220-code_design_audit_2026-12-02.md",
+            "_rigcheck/.gitignore",
+            "_rigcheck/test_regression.py",
+            "_rigcheck/critique_log.py"
+          ],
+          "landed": "证据判据不再依赖 ignore 命中，改按仓库归属三分：账（代码/主仓跟踪）484 / 账仓（reports/ 独立仓跟踪）30 / 料（三仓都没有，可重跑的 dump）37 / 判不了 0，整条只剩料才红；一次报全并打三类计数。剥行号收进 critique_log.evidence_path 单源，两处调用改它。补账指针：R26-F3/R27-F1 各加 docs/703、R14-F18 加 docs/193 + util.js + viewer_serve.py（原证据全保留）。死白名单本身暂不清理",
+          "plan": "等账仓口径拍板后，把 .gitignore 里已失效的 `!reports/...` 删干净或改指账仓；并考虑给「例外是否还有效」加一条 toollint 检查（规则 16 候选）",
+          "status_at": "2026-12-02",
+          "status_history": [
+            {
+              "status": "采纳",
+              "at": "2026-12-02",
               "by": "cli"
             }
           ]
