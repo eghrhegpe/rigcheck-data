@@ -1,0 +1,111 @@
+{
+ "schema": 2,
+ "asset": "千恋万花-鞍马小春",
+ "level": "topology",
+ "freshness_tally": {
+  "fresh": 2,
+  "stale": 0,
+  "missing": 0,
+  "unpinned": 0,
+  "rev_skew": 0
+ },
+ "warn": [],
+ "metrics": [
+  {
+   "key": "n_suspect",
+   "label": "可疑件",
+   "lower_better": true
+  },
+  {
+   "key": "nonmanifold",
+   "label": "非流形边",
+   "lower_better": true
+  },
+  {
+   "key": "flip",
+   "label": "绕向冲突边",
+   "lower_better": true
+  },
+  {
+   "key": "components",
+   "label": "焊后块",
+   "lower_better": true
+  },
+  {
+   "key": "boundary",
+   "label": "边界边",
+   "lower_better": true
+  }
+ ],
+ "order": [
+  "nonmanifold",
+  "flip",
+  "n_suspect",
+  "components"
+ ],
+ "tie_break": [
+  "boundary",
+  "name"
+ ],
+ "caveat": "同批互比，不对其他资产外推；碎≠碎，可疑件多为发丝/裙褶薄壳（docs/712）。基准版 = 当前批次加工起点，非最终版、非最优版，可替换（docs/717）。名次带 freshness 标注：stale/missing/unpinned/rev_skew 的读数不参与「可信冠军」口径（docs/720）。",
+ "variants": [
+  {
+   "name": "智能网格/鞍马小春-带贴图.glb",
+   "group": "千恋万花-鞍马小春/生成源（tripo3d-p2）",
+   "source": "/_rigcheck/reports/part/千恋万花-鞍马小春/鞍马小春-带贴图_parts.json",
+   "metrics": {
+    "parts": 53,
+    "n_suspect": 8,
+    "nonmanifold": 534,
+    "flip": 30,
+    "boundary": 1957,
+    "components": 53,
+    "verts": 57762,
+    "faces": 50801
+   },
+   "uv_islands": 6432,
+   "uv_freshness": "unpinned",
+   "uv_islands_basis": "raw",
+   "freshness": "fresh",
+   "freshness_note": "",
+   "dup_n": 1,
+   "dup_of": "鞍马小春-带贴图",
+   "rank": 1,
+   "is_baseline": true,
+   "rank_trusted": 1,
+   "trusted": true,
+   "registered_baseline": "",
+   "pointer_matches": false,
+   "basis": "按 docs/119 §五.2 焊接健康次序：非流形→绕向→碎裂率→焊后块（同批互比，无质量分）"
+  },
+  {
+   "name": "原始/鞍马小春-和服.obj",
+   "group": "千恋万花-鞍马小春/生成源（混元3d-3.1）",
+   "source": "/_rigcheck/reports/part/千恋万花-鞍马小春/鞍马小春-和服_parts.json",
+   "metrics": {
+    "parts": 2,
+    "n_suspect": 0,
+    "nonmanifold": 0,
+    "flip": 0,
+    "boundary": 0,
+    "components": 2,
+    "verts": 29923,
+    "faces": 59906
+   },
+   "uv_islands": 1265,
+   "uv_freshness": "fresh",
+   "uv_islands_basis": "welded",
+   "freshness": "fresh",
+   "freshness_note": "",
+   "dup_n": 1,
+   "dup_of": "鞍马小春-和服",
+   "rank": 1,
+   "is_baseline": true,
+   "rank_trusted": 1,
+   "trusted": true,
+   "registered_baseline": "",
+   "pointer_matches": false,
+   "basis": "按 docs/119 §五.2 焊接健康次序：非流形→绕向→碎裂率→焊后块（同批互比，无质量分）"
+  }
+ ]
+}

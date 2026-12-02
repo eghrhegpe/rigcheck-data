@@ -1,0 +1,47 @@
+{
+ "file": "碧蓝航线-独角兽/绑定成品/unicorn_animated.glb",
+ "edge_margin": 0.0001,
+ "verts": 34248,
+ "tris": 51239,
+ "parts": 81,
+ "bbox_span": [
+  0.587,
+  1.0,
+  0.497
+ ],
+ "candidate_pairs": 193528,
+ "selfint_pairs": 4844,
+ "depth_ge_0p5mm": 4299,
+ "depth_ge_2mm": 2095,
+ "depth_ge_10mm": 268,
+ "depth_max_mm": 131.4,
+ "angle_median_deg": 34.5,
+ "same_part": 1571,
+ "cross_part": 3273,
+ "rate_per_1k_tris": 94.54,
+ "worst_parts": [
+  {
+   "part": 0,
+   "verts": 4075,
+   "same_part_of": 1,
+   "topo": "multi",
+   "hits": 985
+  },
+  {
+   "part": 3,
+   "verts": 2220,
+   "same_part_of": 1,
+   "topo": "disc",
+   "hits": 768
+  },
+  {
+   "part": 7,
+   "verts": 886,
+   "same_part_of": 1,
+   "topo": "multi",
+   "hits": 559
+  }
+ ],
+ "sec": 42.9,
+ "audit_rows": []
+}

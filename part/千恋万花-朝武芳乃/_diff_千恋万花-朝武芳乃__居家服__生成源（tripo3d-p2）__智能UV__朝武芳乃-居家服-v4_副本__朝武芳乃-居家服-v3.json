@@ -1,0 +1,133 @@
+{
+ "a": "朝武芳乃-居家服-v4_副本.obj",
+ "b": "朝武芳乃-居家服-v3.obj",
+ "src_sha_a": "f3be551a2fd11365",
+ "src_sha_b": "bafc48b10c9f4c15",
+ "tool_rev": 1,
+ "metrics": [
+  {
+   "key": "verts",
+   "label": "顶点",
+   "a": 38517,
+   "b": 24888,
+   "delta": -13629,
+   "direction": 0,
+   "worse": false
+  },
+  {
+   "key": "faces",
+   "label": "面数",
+   "a": 27890,
+   "b": 25866,
+   "delta": -2024,
+   "direction": 0,
+   "worse": false
+  },
+  {
+   "key": "tri_equiv",
+   "label": "三角≈",
+   "a": 51333,
+   "b": 46518,
+   "delta": -4815,
+   "direction": -1,
+   "worse": false
+  },
+  {
+   "key": "components",
+   "label": "连通块",
+   "a": 1743,
+   "b": 36,
+   "delta": -1707,
+   "direction": -1,
+   "worse": false
+  },
+  {
+   "key": "weld_components",
+   "label": "焊后块数",
+   "a": 31,
+   "b": 36,
+   "delta": 5,
+   "direction": -1,
+   "worse": true
+  },
+  {
+   "key": "dup_verts",
+   "label": "重合顶点",
+   "a": 11872,
+   "b": 0,
+   "delta": -11872,
+   "direction": -1,
+   "worse": false
+  },
+  {
+   "key": "boundary_edges",
+   "label": "边界边",
+   "a": 24183,
+   "b": 3791,
+   "delta": -20392,
+   "direction": -1,
+   "worse": false
+  },
+  {
+   "key": "weld_boundary_edges",
+   "label": "焊后边界边",
+   "a": 2289,
+   "b": 3791,
+   "delta": 1502,
+   "direction": -1,
+   "worse": true
+  },
+  {
+   "key": "nonmanifold_edges",
+   "label": "非流形边",
+   "a": 0,
+   "b": 455,
+   "delta": 455,
+   "direction": -1,
+   "worse": true
+  },
+  {
+   "key": "flip_edges",
+   "label": "绕向冲突边",
+   "a": 42,
+   "b": 230,
+   "delta": 188,
+   "direction": -1,
+   "worse": true
+  },
+  {
+   "key": "sheet_comps",
+   "label": "薄片块",
+   "a": 2,
+   "b": 1,
+   "delta": -1,
+   "direction": -1,
+   "worse": false
+  },
+  {
+   "key": "uv",
+   "label": "vt 条数",
+   "a": 31893,
+   "b": 0,
+   "delta": -31893,
+   "direction": 1,
+   "worse": true
+  }
+ ],
+ "size_m_a": [
+  0.329,
+  1.0,
+  0.79
+ ],
+ "size_m_b": [
+  0.326,
+  1.0,
+  0.794
+ ],
+ "axes_swapped": false,
+ "mb_a": 5.18,
+ "mb_b": 1.27,
+ "mtllib_a": true,
+ "mtllib_b": false,
+ "same_topology": false
+}

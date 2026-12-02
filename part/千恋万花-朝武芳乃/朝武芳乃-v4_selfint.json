@@ -1,0 +1,47 @@
+{
+ "file": "千恋万花-朝武芳乃/校服/生成源（tripo3d-p2）/智能网格/朝武芳乃-v4.obj",
+ "edge_margin": 0.0001,
+ "verts": 33288,
+ "tris": 47783,
+ "parts": 52,
+ "bbox_span": [
+  0.347,
+  1.0,
+  0.655
+ ],
+ "candidate_pairs": 275119,
+ "selfint_pairs": 8497,
+ "depth_ge_0p5mm": 7831,
+ "depth_ge_2mm": 4602,
+ "depth_ge_10mm": 1513,
+ "depth_max_mm": 49.4,
+ "angle_median_deg": 39.2,
+ "same_part": 4752,
+ "cross_part": 3745,
+ "rate_per_1k_tris": 177.82,
+ "worst_parts": [
+  {
+   "part": 0,
+   "verts": 6215,
+   "same_part_of": 1,
+   "topo": "multi",
+   "hits": 2379
+  },
+  {
+   "part": 2,
+   "verts": 1952,
+   "same_part_of": 1,
+   "topo": "multi",
+   "hits": 2263
+  },
+  {
+   "part": 1,
+   "verts": 4475,
+   "same_part_of": 1,
+   "topo": "multi",
+   "hits": 1096
+  }
+ ],
+ "sec": 60.0,
+ "audit_rows": []
+}

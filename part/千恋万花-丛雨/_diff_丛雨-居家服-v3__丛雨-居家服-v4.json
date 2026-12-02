@@ -1,0 +1,133 @@
+{
+ "a": "丛雨-居家服-v3.obj",
+ "b": "丛雨-居家服-v4.obj",
+ "src_sha_a": "e760b54048dc94dd",
+ "src_sha_b": "7d8193f6d0e45090",
+ "tool_rev": 1,
+ "metrics": [
+  {
+   "key": "verts",
+   "label": "顶点",
+   "a": 26364,
+   "b": 37850,
+   "delta": 11486,
+   "direction": 0,
+   "worse": false
+  },
+  {
+   "key": "faces",
+   "label": "面数",
+   "a": 27712,
+   "b": 27554,
+   "delta": -158,
+   "direction": 0,
+   "worse": false
+  },
+  {
+   "key": "tri_equiv",
+   "label": "三角≈",
+   "a": 50933,
+   "b": 50313,
+   "delta": -620,
+   "direction": -1,
+   "worse": false
+  },
+  {
+   "key": "components",
+   "label": "连通块",
+   "a": 40,
+   "b": 1571,
+   "delta": 1531,
+   "direction": -1,
+   "worse": true
+  },
+  {
+   "key": "weld_components",
+   "label": "焊后块数",
+   "a": 40,
+   "b": 21,
+   "delta": -19,
+   "direction": -1,
+   "worse": false
+  },
+  {
+   "key": "dup_verts",
+   "label": "重合顶点",
+   "a": 0,
+   "b": 12146,
+   "delta": 12146,
+   "direction": -1,
+   "worse": true
+  },
+  {
+   "key": "boundary_edges",
+   "label": "边界边",
+   "a": 2055,
+   "b": 23865,
+   "delta": 21810,
+   "direction": -1,
+   "worse": true
+  },
+  {
+   "key": "weld_boundary_edges",
+   "label": "焊后边界边",
+   "a": 2055,
+   "b": 1385,
+   "delta": -670,
+   "direction": -1,
+   "worse": false
+  },
+  {
+   "key": "nonmanifold_edges",
+   "label": "非流形边",
+   "a": 180,
+   "b": 0,
+   "delta": -180,
+   "direction": -1,
+   "worse": false
+  },
+  {
+   "key": "flip_edges",
+   "label": "绕向冲突边",
+   "a": 25,
+   "b": 31,
+   "delta": 6,
+   "direction": -1,
+   "worse": true
+  },
+  {
+   "key": "sheet_comps",
+   "label": "薄片块",
+   "a": 2,
+   "b": 0,
+   "delta": -2,
+   "direction": -1,
+   "worse": false
+  },
+  {
+   "key": "uv",
+   "label": "vt 条数",
+   "a": 0,
+   "b": 31216,
+   "delta": 31216,
+   "direction": 1,
+   "worse": false
+  }
+ ],
+ "size_m_a": [
+  0.341,
+  1.0,
+  0.888
+ ],
+ "size_m_b": [
+  0.362,
+  1.0,
+  0.878
+ ],
+ "axes_swapped": false,
+ "mb_a": 1.36,
+ "mb_b": 5.07,
+ "mtllib_a": false,
+ "mtllib_b": true,
+ "same_topology": false
+}

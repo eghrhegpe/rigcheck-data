@@ -1,0 +1,47 @@
+{
+ "file": "千恋万花-常陆茉子/休闲服/生成源（tripo3d-p2）/智能网格/常陆茉子-休闲服-v1.obj",
+ "edge_margin": 0.0001,
+ "verts": 26350,
+ "tris": 51355,
+ "parts": 26,
+ "bbox_span": [
+  0.209,
+  1.0,
+  0.757
+ ],
+ "candidate_pairs": 169107,
+ "selfint_pairs": 4254,
+ "depth_ge_0p5mm": 3450,
+ "depth_ge_2mm": 1000,
+ "depth_ge_10mm": 58,
+ "depth_max_mm": 25.9,
+ "angle_median_deg": 38.5,
+ "same_part": 3394,
+ "cross_part": 860,
+ "rate_per_1k_tris": 82.84,
+ "worst_parts": [
+  {
+   "part": 1,
+   "verts": 6117,
+   "same_part_of": 1,
+   "topo": "multi",
+   "hits": 2221
+  },
+  {
+   "part": 0,
+   "verts": 12329,
+   "same_part_of": 1,
+   "topo": "multi",
+   "hits": 1243
+  },
+  {
+   "part": 3,
+   "verts": 1763,
+   "same_part_of": 1,
+   "topo": "multi",
+   "hits": 797
+  }
+ ],
+ "sec": 59.5,
+ "audit_rows": []
+}

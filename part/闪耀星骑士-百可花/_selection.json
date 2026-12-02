@@ -1,0 +1,229 @@
+{
+ "schema": 2,
+ "asset": "闪耀星骑士-百可花",
+ "level": "topology",
+ "freshness_tally": {
+  "fresh": 6,
+  "stale": 0,
+  "missing": 0,
+  "unpinned": 0,
+  "rev_skew": 0
+ },
+ "warn": [
+  "闪耀星骑士-百可花/生成源（混元3d-3.0）: #1（百可花-混元v1）与 百可花-混元v2-多视图 排序键全等（同版派生件/重导出）——本组并列，名次实由文件名字典序决出，不是这些版互比出来的"
+ ],
+ "metrics": [
+  {
+   "key": "n_suspect",
+   "label": "可疑件",
+   "lower_better": true
+  },
+  {
+   "key": "nonmanifold",
+   "label": "非流形边",
+   "lower_better": true
+  },
+  {
+   "key": "flip",
+   "label": "绕向冲突边",
+   "lower_better": true
+  },
+  {
+   "key": "components",
+   "label": "焊后块",
+   "lower_better": true
+  },
+  {
+   "key": "boundary",
+   "label": "边界边",
+   "lower_better": true
+  }
+ ],
+ "order": [
+  "nonmanifold",
+  "flip",
+  "n_suspect",
+  "components"
+ ],
+ "tie_break": [
+  "boundary",
+  "name"
+ ],
+ "caveat": "同批互比，不对其他资产外推；碎≠碎，可疑件多为发丝/裙褶薄壳（docs/712）。基准版 = 当前批次加工起点，非最终版、非最优版，可替换（docs/717）。名次带 freshness 标注：stale/missing/unpinned/rev_skew 的读数不参与「可信冠军」口径（docs/720）。",
+ "variants": [
+  {
+   "name": "智能网格/百可花-v1.glb",
+   "group": "闪耀星骑士-百可花/生成源（tripo3d-p2）",
+   "source": "/_rigcheck/reports/part/闪耀星骑士-百可花/百可花-v1_parts.json",
+   "metrics": {
+    "parts": 134,
+    "n_suspect": 13,
+    "nonmanifold": 676,
+    "flip": 26,
+    "boundary": 1247,
+    "components": 134,
+    "verts": 26220,
+    "faces": 51037
+   },
+   "uv_islands": 0,
+   "uv_freshness": "unpinned",
+   "uv_islands_basis": "raw",
+   "freshness": "fresh",
+   "freshness_note": "",
+   "dup_n": 1,
+   "dup_of": "百可花-v1",
+   "rank": 1,
+   "is_baseline": true,
+   "rank_trusted": 1,
+   "trusted": true,
+   "registered_baseline": "",
+   "pointer_matches": false,
+   "basis": "按 docs/119 §五.2 焊接健康次序：非流形→绕向→碎裂率→焊后块（同批互比，无质量分）"
+  },
+  {
+   "name": "智能网格/百可花-v3.glb",
+   "group": "闪耀星骑士-百可花/生成源（tripo3d-p2）",
+   "source": "/_rigcheck/reports/part/闪耀星骑士-百可花/百可花-v3_parts.json",
+   "metrics": {
+    "parts": 140,
+    "n_suspect": 23,
+    "nonmanifold": 695,
+    "flip": 64,
+    "boundary": 4684,
+    "components": 140,
+    "verts": 26059,
+    "faces": 47447
+   },
+   "uv_islands": 0,
+   "uv_freshness": "unpinned",
+   "uv_islands_basis": "raw",
+   "freshness": "fresh",
+   "freshness_note": "",
+   "dup_n": 1,
+   "dup_of": "百可花-v3",
+   "rank": 2,
+   "is_baseline": false,
+   "rank_trusted": 2,
+   "trusted": true,
+   "registered_baseline": "",
+   "pointer_matches": false,
+   "basis": "按 docs/119 §五.2 焊接健康次序：非流形→绕向→碎裂率→焊后块（同批互比，无质量分）"
+  },
+  {
+   "name": "智能网格/百可花-v4.glb",
+   "group": "闪耀星骑士-百可花/生成源（tripo3d-p2）",
+   "source": "/_rigcheck/reports/part/闪耀星骑士-百可花/百可花-v4_parts.json",
+   "metrics": {
+    "parts": 105,
+    "n_suspect": 19,
+    "nonmanifold": 1196,
+    "flip": 124,
+    "boundary": 4016,
+    "components": 105,
+    "verts": 26447,
+    "faces": 49198
+   },
+   "uv_islands": 0,
+   "uv_freshness": "unpinned",
+   "uv_islands_basis": "raw",
+   "freshness": "fresh",
+   "freshness_note": "",
+   "dup_n": 1,
+   "dup_of": "百可花-v4",
+   "rank": 3,
+   "is_baseline": false,
+   "rank_trusted": 3,
+   "trusted": true,
+   "registered_baseline": "",
+   "pointer_matches": false,
+   "basis": "按 docs/119 §五.2 焊接健康次序：非流形→绕向→碎裂率→焊后块（同批互比，无质量分）"
+  },
+  {
+   "name": "贴图/百可花-v2-拆件-贴图-动作.glb",
+   "group": "闪耀星骑士-百可花/生成源（tripo3d-p2）",
+   "source": "/_rigcheck/reports/part/闪耀星骑士-百可花/百可花-v2-拆件-贴图-动作_parts.json",
+   "metrics": {
+    "parts": 119,
+    "n_suspect": 31,
+    "nonmanifold": 3785,
+    "flip": 362,
+    "boundary": 3568,
+    "components": 119,
+    "verts": 65675,
+    "faces": 48635
+   },
+   "uv_islands": 10000,
+   "uv_freshness": "unpinned",
+   "uv_islands_basis": "raw",
+   "freshness": "fresh",
+   "freshness_note": "",
+   "dup_n": 1,
+   "dup_of": "百可花-v2-拆件-贴图-动作",
+   "rank": 4,
+   "is_baseline": false,
+   "rank_trusted": 4,
+   "trusted": true,
+   "registered_baseline": "",
+   "pointer_matches": false,
+   "basis": "按 docs/119 §五.2 焊接健康次序：非流形→绕向→碎裂率→焊后块（同批互比，无质量分）"
+  },
+  {
+   "name": "原始/百可花-混元v1.obj",
+   "group": "闪耀星骑士-百可花/生成源（混元3d-3.0）",
+   "source": "/_rigcheck/reports/part/闪耀星骑士-百可花/百可花-混元v1_parts.json",
+   "metrics": {
+    "parts": 1,
+    "n_suspect": 0,
+    "nonmanifold": 0,
+    "flip": 0,
+    "boundary": 0,
+    "components": 1,
+    "verts": 29641,
+    "faces": 59762
+   },
+   "uv_islands": 1795,
+   "uv_freshness": "fresh",
+   "uv_islands_basis": "welded",
+   "freshness": "fresh",
+   "freshness_note": "",
+   "dup_n": 2,
+   "dup_of": "百可花-混元v1",
+   "rank": 1,
+   "is_baseline": true,
+   "rank_trusted": 1,
+   "trusted": true,
+   "registered_baseline": "",
+   "pointer_matches": false,
+   "basis": "按 docs/119 §五.2 焊接健康次序：非流形→绕向→碎裂率→焊后块（同批互比，无质量分）"
+  },
+  {
+   "name": "原始/百可花-混元v2-多视图.obj",
+   "group": "闪耀星骑士-百可花/生成源（混元3d-3.0）",
+   "source": "/_rigcheck/reports/part/闪耀星骑士-百可花/百可花-混元v2-多视图_parts.json",
+   "metrics": {
+    "parts": 1,
+    "n_suspect": 0,
+    "nonmanifold": 0,
+    "flip": 0,
+    "boundary": 0,
+    "components": 1,
+    "verts": 29934,
+    "faces": 59996
+   },
+   "uv_islands": 1560,
+   "uv_freshness": "fresh",
+   "uv_islands_basis": "welded",
+   "freshness": "fresh",
+   "freshness_note": "",
+   "dup_n": 2,
+   "dup_of": "百可花-混元v1",
+   "rank": 2,
+   "is_baseline": false,
+   "rank_trusted": 2,
+   "trusted": true,
+   "registered_baseline": "",
+   "pointer_matches": false,
+   "basis": "按 docs/119 §五.2 焊接健康次序：非流形→绕向→碎裂率→焊后块（同批互比，无质量分）"
+  }
+ ]
+}

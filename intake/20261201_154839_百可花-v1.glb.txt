@@ -1,0 +1,23 @@
+intake 进门分析: 闪耀星骑士-百可花/生成源（tripo3d-p2）/智能网格/百可花-v1.glb
+============================================================
+PASS  -                             百可花-v1.glb
+
+1 个 GLB → PASS 1 / WARN 0 / FAIL 0
+glb_uv_peek: 百可花-v1.glb rev 2026-12-01b
+  vt=0 (uv-tri=0)
+  uv_islands=0   (>200 → 禁岛选/采样取色, AGENTS 岛数闸门)
+  texel_density: 无贴图可算
+  uv_area_sum=0.00  degenerate_tri=0
+  materials=0  textures=0 (无)  total_texels=0.0M  2的幂=None
+  images=0
+  ①方法: 零 UV → 禁止进贴图阶段（本地展不出可用 UV，回生成端：602/119）
+  ②观感: 无贴图 → 密度不可算（贴图等生成端，602）
+  ③成本: 无贴图 · 0 材质（单图集 ✓）
+  判读: BLOCKED（零 UV，禁进贴图阶段）  [NO_UV]
+
+说明(非风险):
+· 零 UV：白模形态正常（贴图等生成端 602/119）；进 S5 才要求 UV
+
+深检命令(需要时):
+  python _rigcheck/run.py shots --glb 闪耀星骑士-百可花/生成源（tripo3d-p2）/智能网格/百可花-v1.glb
+  python _rigcheck/run.py rigfit 闪耀星骑士-百可花/生成源（tripo3d-p2）/智能网格/百可花-v1.glb

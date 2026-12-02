@@ -1,0 +1,22 @@
+{
+ "schema": 1,
+ "asset": "千恋万花-马庭芦花",
+ "batches": {
+  "千恋万花-马庭芦花/生成源（tripo3d-p2）/贴图生成（8Kpbr）": {
+   "updated": "2026-12-02T04:06:48",
+   "variants": {
+    "v1::马庭芦花v3.zip::tripo_convert_45dfeafa-dfdd-4d7b-917c-9bed189edffa.obj": {
+     "tag": "v1",
+     "tag_src": "auto",
+     "order": 1,
+     "origin": "马庭芦花v3.zip",
+     "member": "tripo_convert_45dfeafa-dfdd-4d7b-917c-9bed189edffa.obj",
+     "obj": "千恋万花-马庭芦花/生成源（tripo3d-p2）/贴图生成（8Kpbr）/马庭芦花v3-v1.obj",
+     "fbx": "",
+     "sha16": "2d934567cd3d7dd9"
+    }
+   }
+  }
+ },
+ "note": "genintake 入库溯源（docs/720）：tag_src=name 表示 -vN 抄自下载文件名，auto 表示按 --zip 自然序补号；order = 本次 --zip 的源序号；sha16 是入库后网格件指纹，与 *_parts.json 的 src_sha 同口径"
+}

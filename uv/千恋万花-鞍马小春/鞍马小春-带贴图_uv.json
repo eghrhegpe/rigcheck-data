@@ -1,0 +1,100 @@
+{
+ "rev": "2026-12-01b",
+ "glb_sha256": "1cc6226e1d37f698",
+ "file": "鞍马小春-带贴图.glb",
+ "vt": 57762,
+ "uv_tri": 50801,
+ "uv_islands": 6432,
+ "texel_density_px_per_m": {
+  "median": 11481.2,
+  "p10": 3924.4,
+  "p90": 34489.3,
+  "spread_x": 8.8
+ },
+ "island_density": {
+  "n": 6426,
+  "median": 13902.0,
+  "worst": 528.6,
+  "blurred_lt500": 0,
+  "blur_area_pct": 0.0,
+  "worst_major": 6545.7,
+  "blur_px_per_m": 500,
+  "major_island_area_pct": 0.5,
+  "ample_px_per_m": 2000,
+  "over_px_per_m": 10000
+ },
+ "worst_islands_world": [
+  {
+   "px_per_m": 528.6,
+   "center_xyz_m": [
+    -0.013,
+    0.714,
+    -0.388
+   ],
+   "area_pct": 0.0
+  },
+  {
+   "px_per_m": 839.4,
+   "center_xyz_m": [
+    -0.036,
+    0.764,
+    -0.096
+   ],
+   "area_pct": 0.0
+  },
+  {
+   "px_per_m": 845.5,
+   "center_xyz_m": [
+    -0.016,
+    0.784,
+    -0.11
+   ],
+   "area_pct": 0.0
+  },
+  {
+   "px_per_m": 847.9,
+   "center_xyz_m": [
+    0.066,
+    0.914,
+    -0.06
+   ],
+   "area_pct": 0.002
+  },
+  {
+   "px_per_m": 933.5,
+   "center_xyz_m": [
+    -0.019,
+    0.808,
+    0.052
+   ],
+   "area_pct": 0.004
+  }
+ ],
+ "uv_area_sum": 275.7603,
+ "degenerate_tri": 6,
+ "materials": 118,
+ "textures": 118,
+ "tex_desc": "32x32×64x64×128x128×256x256×512x512×1024x1024×2048x2048×4096x4096",
+ "total_texels": 64430080,
+ "images": 118,
+ "pot_ok": true,
+ "vram_mb": 257.7,
+ "uvmap": null,
+ "uvmap_bytes": null,
+ "uvmap_note": "118 材质各有独立 0~1 空间，图上重叠≠UV 重叠",
+ "mat_note": "64.4M texel ≈ 258 MB 显存(RGBA8) · 118 材质 ≈ 118 draw call → 严重碎片化",
+ "verdict": "PASS_WITH_LIMITS（材质严重碎片化，引擎侧 draw call 超标）",
+ "verdict_code": "DRAWCALL_BAD",
+ "check_method": {
+  "text": "岛数 6432 > 200：本地采样型取色（立绘投影/岛均值/反投烘）禁做（602 四条全灭）；结构型逐岛平涂与直接用生成端贴图不受限",
+  "code": "SAMPLE_FORBIDDEN"
+ },
+ "check_quality": {
+  "text": "无 <500px/m 岛（岛级 median 13902.0、最糊 528.6）→ 观感过；极差 8.8× >3.0 → 局部糊/过密并存，反投不可",
+  "code": "OK"
+ },
+ "check_cost": {
+  "text": "64.4M texel ≈ 258 MB 显存(RGBA8) · 118 材质 ≈ 118 draw call → 严重碎片化",
+  "code": "DRAWCALL_BAD"
+ }
+}

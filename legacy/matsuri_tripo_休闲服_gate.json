@@ -1,0 +1,160 @@
+{
+ "generated": "2026-12-02T04:24:53+08:00",
+ "root": "千恋万花-常陆茉子/绑定成品/matsuri_casual_tripo.glb",
+ "counts": {
+  "PASS": 1,
+  "WARN": 0,
+  "FAIL": 0
+ },
+ "counts_source": {
+  "PASS": 0,
+  "WARN": 0,
+  "FAIL": 0
+ },
+ "records": [
+  {
+   "file": "千恋万花-常陆茉子/绑定成品/matsuri_casual_tripo.glb",
+   "findings": [
+    {
+     "level": "INFO",
+     "code": "NO_ANIM",
+     "msg": "有骨架但无动画（静态绑定交付，正常）"
+    }
+   ],
+   "bytes": 14636784,
+   "meshes": 1,
+   "primitives": 1,
+   "materials": 1,
+   "images": 3,
+   "skins": 1,
+   "joints": 73,
+   "animations": [],
+   "extensionsUsed": [
+    "KHR_materials_specular"
+   ],
+   "vertices": 29375,
+   "triangles": 51038,
+   "morph_targets": 0,
+   "has_JOINTS_0": true,
+   "has_WEIGHTS_0": true,
+   "has_JOINTS_1": false,
+   "max_influences": 4,
+   "joint_index_max": 72,
+   "weight_sum_range": [
+    1.0,
+    1.0
+   ],
+   "weight_sum_bad_rows": 0,
+   "unweighted_vertices": 0,
+   "bbox": {
+    "min": [
+     -0.3782,
+     -0.0,
+     -0.1047
+    ],
+    "max": [
+     0.3782,
+     0.9995,
+     0.1047
+    ]
+   },
+   "height": 0.9995,
+   "up_extent": [
+    0.7563,
+    0.9995,
+    0.2095
+   ],
+   "anatomy": {
+    "verdict": "OK",
+    "flags": [],
+    "bones_weighted": 49,
+    "families": [
+     {
+      "family": "hip",
+      "own_pct": 1.78,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "spine",
+      "own_pct": 6.13,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "neck",
+      "own_pct": 8.61,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "head",
+      "own_pct": 28.66,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "clavicle",
+      "own_pct": 3.37,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "upperarm",
+      "own_pct": 4.93,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "forearm",
+      "own_pct": 3.23,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "hand",
+      "own_pct": 0.42,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "thigh",
+      "own_pct": 13.58,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "calf",
+      "own_pct": 2.94,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "foot",
+      "own_pct": 11.55,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "toe",
+      "own_pct": 0.74,
+      "helper_pct": 0.0
+     }
+    ],
+    "top_bones": [
+     {
+      "bone": "DEF-spine.006",
+      "pct": 28.66
+     },
+     {
+      "bone": "DEF-spine.005",
+      "pct": 8.61
+     },
+     {
+      "bone": "DEF-foot.R",
+      "pct": 5.82
+     },
+     {
+      "bone": "DEF-foot.L",
+      "pct": 5.74
+     },
+     {
+      "bone": "DEF-thigh.L",
+      "pct": 3.64
+     }
+    ]
+   },
+   "verdict": "PASS",
+   "counted": true
+  }
+ ]
+}

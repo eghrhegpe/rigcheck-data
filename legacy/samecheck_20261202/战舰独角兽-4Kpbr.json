@@ -1,0 +1,53 @@
+{
+ "tag": "战舰独角兽-4Kpbr",
+ "obj": {
+  "path": "战舰少女-独角兽/生成源（tripo3d-p2）/贴图生成（4Kpbr）/战舰少女-独角兽-v1.obj",
+  "uniq_verts": 27957,
+  "raw_verts": 137472,
+  "tris": 45824,
+  "bbox": [
+   0.3042,
+   0.5342,
+   0.9995
+  ]
+ },
+ "glb": {
+  "path": "战舰少女-独角兽/绑定成品/unicorn_tripo_animated.glb",
+  "uniq_verts": 27957,
+  "raw_verts": 33218,
+  "tris": 45824,
+  "bbox": [
+   0.5342,
+   0.3042,
+   0.9995
+  ]
+ },
+ "maxdist_mm": 10,
+ "tri_ratio": 1.0,
+ "bbox_dims_sorted_equal": true,
+ "axis_hits": {
+  "0": {
+   "fwd": 8916,
+   "rev": 8747,
+   "score": 0.3159
+  },
+  "Z90": {
+   "fwd": 27957,
+   "rev": 27957,
+   "score": 1.0
+  },
+  "Z180": {
+   "fwd": 8747,
+   "rev": 8916,
+   "score": 0.3159
+  },
+  "Z-90": {
+   "fwd": 9792,
+   "rev": 9792,
+   "score": 0.3503
+  }
+ },
+ "best": "Z90",
+ "best_score": 1.0,
+ "verdict": "same"
+}

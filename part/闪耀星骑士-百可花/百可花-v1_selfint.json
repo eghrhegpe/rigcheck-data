@@ -1,0 +1,47 @@
+{
+ "file": "闪耀星骑士-百可花/生成源（tripo3d-p2）/智能网格/百可花-v1.glb",
+ "edge_margin": 0.0001,
+ "verts": 26220,
+ "tris": 51037,
+ "parts": 134,
+ "bbox_span": [
+  0.598,
+  1.0,
+  0.715
+ ],
+ "candidate_pairs": 133307,
+ "selfint_pairs": 3604,
+ "depth_ge_0p5mm": 3289,
+ "depth_ge_2mm": 1478,
+ "depth_ge_10mm": 383,
+ "depth_max_mm": 68.7,
+ "angle_median_deg": 41.5,
+ "same_part": 1147,
+ "cross_part": 2457,
+ "rate_per_1k_tris": 70.62,
+ "worst_parts": [
+  {
+   "part": 0,
+   "verts": 10295,
+   "same_part_of": 1,
+   "topo": "multi",
+   "hits": 1262
+  },
+  {
+   "part": 17,
+   "verts": 282,
+   "same_part_of": 1,
+   "topo": "closed_messy",
+   "hits": 250
+  },
+  {
+   "part": 5,
+   "verts": 456,
+   "same_part_of": 1,
+   "topo": "multi",
+   "hits": 230
+  }
+ ],
+ "sec": 46.4,
+ "audit_rows": []
+}

@@ -1,0 +1,97 @@
+{
+  "asset": "千恋万花-鞍马小春",
+  "pointer_file": "千恋万花-鞍马小春/绑定成品/koharu_sym_animated.glb",
+  "ref_image": "千恋万花-鞍马小春/和服-三视图/鞍马小春-原立绘.png",
+  "texture_source": "千恋万花-鞍马小春/.work/tripo_redo/refit/d3771a619ecd0f09b9baed24d4f00bee.obj",
+  "verdict": "consistent",
+  "verdict_pre_repair": "mirrored",
+  "confidence": "中",
+  "verdict_summary": "当前交付指针件（2026-11-29 晚反射复位后）的网格正面视图，其和服斜襟/橙色裙摆斜边走向与立绘同向 → 手性一致（consistent）。复位前的网格（= refit OBJ，与现件差一个纯 Y 轴反射）同一地标反向 → 手性相反（mirrored）。",
+
+  "landmarks": [
+    {
+      "name": "和服斜襟 / 橙色裙摆斜边走向（主判据）",
+      "ref_side": "从左上向右下（重心随 y 增大向右移：+5 → +11 px）",
+      "model_side": "从左上向右下（重心随 y 增大向右移：+3 → +18 px）",
+      "consistent": true,
+      "note": "在斜边主体行（像素 y 570–580，约归一化 0.52–0.53）三源同号：REF +5→+11，GLB +3→+18，OBJ −5→−18。REF 与 GLB 同向即判 consistent；OBJ 与 GLB 反向，正是两者相差一个纯 Y 反射的几何结果（见 readings.bounds_diagnostic）。"
+    },
+    {
+      "name": "腰封蝴蝶（蓝色）",
+      "ref_side": "正中",
+      "model_side": "正中",
+      "consistent": true,
+      "note": "对称地标，无判别力，仅确认地标存在且未被破坏。"
+    },
+    {
+      "name": "和服领口 V 字（右衽压襟）",
+      "ref_side": "画面左上→右下压襟",
+      "model_side": "画面左上→右下压襟",
+      "consistent": true,
+      "note": "目视判读（_collar_ref.png / _collar_glb.png）。渲染中领子分层不明显，遮挡关系不如斜边确定，故为旁证而非主判据。"
+    }
+  ],
+
+  "readings": {
+    "delivered_glb_front_axis": "+Y（相机在 +Y 看向 −Y 即模型正面：有脸、和服前襟、白色衬裙下摆）",
+    "refit_obj_front_axis": "−Y（相机在 −Y 看向 +Y 才是模型正面；+Y 视图为后脑勺与垂发）",
+    "refit_obj_bounds": {"x": [-0.4637230, 0.4603990], "y": [-0.1201519, 0.1456570], "z": [0.0, 1.1673080]},
+    "delivered_glb_bounds": {"x": [-0.4637230, 0.4603990], "y": [-0.1456570, 0.1201520], "z": [0.0, 1.1673080]},
+    "bounds_diagnostic": "x/z 上下界在 8 位小数内完全相同，y 上下界精确反号 → 交付 GLB 网格 = refit OBJ 网格经纯 Y 轴反射，无旋转无平移。这是「修复前是镜像」的一半结论的几何根据。",
+    "orange_centroid_row_curve_px": {
+      "REF_立绘":      {"y570": 5,  "y574": 11, "y578": 8,  "y582": 3},
+      "GLB_交付正面":  {"y571": 3,  "y575": 7,  "y579": 18, "y583": 26, "y587": 32, "y591": 34, "y595": 42, "y599": 54},
+      "OBJ_refit正面": {"y571": -5, "y575": -11, "y579": -18, "y583": -25, "y587": -29, "y591": -35, "y595": -45, "y599": -64}
+    },
+    "orange_centroid_curve_note": "rel_x = 该行橙色像素重心 − 人物包围盒中心。只取斜边主体行（y 570–580）为判据；再往下的行被对称裙下摆污染并翻转符号，不可采信。",
+    "slope_fit_excluding_wide_rows": {
+      "REF_立绘": 0.0439,
+      "GLB_交付正面": -0.0546,
+      "OBJ_refit正面": 0.1849,
+      "note": "该拟合把左右袖口/裙边一起纳入，符号不可靠，已弃用；改用逐行重心曲线。"
+    },
+    "mask_iou_tests": {
+      "upper_body":        {"REF_vs_GLB": 0.365, "REF_vs_GLB_mirror": 0.366, "OBJ_vs_GLB": 0.727, "OBJ_vs_GLB_mirror": 0.734},
+      "skirt_diagonal":    {"REF_vs_GLB": 0.367, "REF_vs_GLB_mirror": 0.367, "OBJ_vs_GLB": 0.871, "OBJ_vs_GLB_mirror": 0.891},
+      "conclusion": "REF vs GLB 的原样/镜像 IoU 几乎相等 → 人物整体近对称，IoU 类比对无判别力，不能作为手性判据。OBJ vs GLB 的镜像 IoU 略高，与「GLB 正面 = OBJ 正面的镜像」的几何事实一致，用于校准测量管线。"
+    }
+  },
+
+  "method": [
+    "1) Blender 5.2 EEVEE + refit 的 PBR basecolor 贴图，渲染 refit OBJ 与交付 GLB 的四方向正交视图。GLB 自带 images=0（无贴图），故临时把 refit basecolor 挂到 GLB 材质上渲正面。",
+    "2) 世界坐标 bounds 读出（OBJ 与 GLB 均 up=+Z，前后=Y，左右=X）。",
+    "3) 正面轴确认：OBJ 正面朝 −Y，GLB 正面朝 +Y；二者与 bounds 的纯 Y 反射一致。",
+    "4) 地标隔离量化：HSV 提取橙色斜边（hue 0.02–0.16）mask，逐行取重心相对人物中心偏移，三源（立绘 / 交付 GLB 正面 / refit OBJ 正面）在同一斜边主体行区间比对符号与单调性。",
+    "5) 旁证：领口 V 字与腰封蝴蝶的目视比对（裁剪放大图）。",
+    "6) 反证尝试：轮廓 IoU、mask 原样/镜像 IoU、像素相关系数、斜率拟合——全部无判别力或符号翻转，已记入 readings 与 caveats。"
+  ],
+
+  "caveats": [
+    "IoU / 轮廓 / 像素相关类比对对手性无判别力（人物整体近对称，原样 vs 镜像 IoU 差 < 0.001），结论不依赖它们。",
+    "主判据只取斜边主体行（y 570–580 px）；更宽的 y 区间被对称裙下摆污染并出现符号翻转，读数已标注、未采信。",
+    "REF 的重心偏移量级小（+5→+11 px，相对身体半宽 148 px 约 3%→7%），GLB 更大（+3→+18 px，相对半宽 300 px 约 1%→6%）；量级相当、方向一致，但 REF 幅度小是本判据的主要弱点。",
+    "领口压襟的遮挡关系在渲染中不清晰，只作旁证。",
+    "有符号体积（winding 手性）脚本因 GLB 顶点索引越界未跑通，未纳入结论。",
+    "本判据针对交付件的当前网格与立绘的手性；GLB 无自带贴图，纹理地标是从 refit OBJ / 临时挂图渲染间接获得的。",
+    "未做「.L/.R 骨名 + 权重重心屏幕侧」的骨架侧证（属协调者侧读数，与本次网格侧证互补）。"
+  ],
+
+  "scripts": [
+    "千恋万花-鞍马小春/.work/koharu_chirality_4view.py",
+    "千恋万花-鞍马小春/.work/koharu_chirality_glb_front.py",
+    "千恋万花-鞍马小春/.work/koharu_chirality_winding.py",
+    "千恋万花-鞍马小春/.work/koharu_chirality_geotest.py"
+  ],
+
+  "renders": [
+    "_rigcheck/reports/koharu_chirality_4view/back_negY.png",
+    "_rigcheck/reports/koharu_chirality_4view/front_posY.png",
+    "_rigcheck/reports/koharu_chirality_glb/glb_posY.png",
+    "_rigcheck/reports/koharu_chirality_glb/glb_negY.png",
+    "_rigcheck/reports/_collar_ref.png",
+    "_rigcheck/reports/_collar_glb.png"
+  ],
+
+  "agrees_with_coordinator": true,
+  "coordinator_note": "方向一致：修复后交付件相对立绘不是镜像（consistent），修复前是镜像（mirrored）。我的网格侧读数独立支持这两半：① 交付 GLB 正面视图的斜边走向与立绘同向；② bounds 的 y 上下界精确反号证明现件网格 = refit OBJ 的纯 Y 反射，而 refit OBJ 正面视图的斜边与立绘反向 —— 故复位前为镜像、复位后一致。"
+}

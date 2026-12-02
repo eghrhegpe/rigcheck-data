@@ -1,0 +1,100 @@
+{
+ "rev": "2026-12-01b",
+ "glb_sha256": "af0fae6599fc6bd9",
+ "file": "百可花-v2-拆件-贴图-动作.glb",
+ "vt": 65675,
+ "uv_tri": 48635,
+ "uv_islands": 10000,
+ "texel_density_px_per_m": {
+  "median": 10613.4,
+  "p10": 3650.0,
+  "p90": 36216.0,
+  "spread_x": 9.9
+ },
+ "island_density": {
+  "n": 9972,
+  "median": 12325.5,
+  "worst": 293.2,
+  "blurred_lt500": 4,
+  "blur_area_pct": 0.001,
+  "worst_major": 4199.2,
+  "blur_px_per_m": 500,
+  "major_island_area_pct": 0.5,
+  "ample_px_per_m": 2000,
+  "over_px_per_m": 10000
+ },
+ "worst_islands_world": [
+  {
+   "px_per_m": 293.2,
+   "center_xyz_m": [
+    0.193,
+    0.024,
+    0.005
+   ],
+   "area_pct": 0.0
+  },
+  {
+   "px_per_m": 389.3,
+   "center_xyz_m": [
+    0.142,
+    0.233,
+    0.046
+   ],
+   "area_pct": 0.001
+  },
+  {
+   "px_per_m": 444.9,
+   "center_xyz_m": [
+    0.152,
+    0.119,
+    0.027
+   ],
+   "area_pct": 0.0
+  },
+  {
+   "px_per_m": 468.2,
+   "center_xyz_m": [
+    0.144,
+    -0.073,
+    0.062
+   ],
+   "area_pct": 0.0
+  },
+  {
+   "px_per_m": 538.9,
+   "center_xyz_m": [
+    0.128,
+    0.242,
+    0.001
+   ],
+   "area_pct": 0.0
+  }
+ ],
+ "uv_area_sum": 322.4337,
+ "degenerate_tri": 26,
+ "materials": 169,
+ "textures": 169,
+ "tex_desc": "32x32×64x64×128x128×256x256×512x512×1024x1024×2048x2048×4096x4096",
+ "total_texels": 90013696,
+ "images": 169,
+ "pot_ok": true,
+ "vram_mb": 360.1,
+ "uvmap": null,
+ "uvmap_bytes": null,
+ "uvmap_note": "169 材质各有独立 0~1 空间，图上重叠≠UV 重叠",
+ "mat_note": "90.0M texel ≈ 360 MB 显存(RGBA8) · 169 材质 ≈ 169 draw call → 严重碎片化",
+ "verdict": "PASS_WITH_LIMITS（材质严重碎片化，引擎侧 draw call 超标）",
+ "verdict_code": "DRAWCALL_BAD",
+ "check_method": {
+  "text": "岛数 10000 > 200：本地采样型取色（立绘投影/岛均值/反投烘）禁做（602 四条全灭）；结构型逐岛平涂与直接用生成端贴图不受限",
+  "code": "SAMPLE_FORBIDDEN"
+ },
+ "check_quality": {
+  "text": "4 个小岛 <500px/m，但合计仅占表面 0.00%（大岛最糊 4199.2px/m）→ 碎贴片代价，观感可不修、留档；极差 9.9× >3.0 → 局部糊/过密并存，反投不可",
+  "code": "BLUR_MINOR"
+ },
+ "check_cost": {
+  "text": "90.0M texel ≈ 360 MB 显存(RGBA8) · 169 材质 ≈ 169 draw call → 严重碎片化",
+  "code": "DRAWCALL_BAD"
+ }
+}

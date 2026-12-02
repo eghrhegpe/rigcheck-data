@@ -1,0 +1,244 @@
+{
+ "schema": 2,
+ "asset": "千恋万花-马庭芦花",
+ "level": "topology",
+ "freshness_tally": {
+  "fresh": 7,
+  "stale": 0,
+  "missing": 0,
+  "unpinned": 0,
+  "rev_skew": 0
+ },
+ "warn": [],
+ "metrics": [
+  {
+   "key": "n_suspect",
+   "label": "可疑件",
+   "lower_better": true
+  },
+  {
+   "key": "nonmanifold",
+   "label": "非流形边",
+   "lower_better": true
+  },
+  {
+   "key": "flip",
+   "label": "绕向冲突边",
+   "lower_better": true
+  },
+  {
+   "key": "components",
+   "label": "焊后块",
+   "lower_better": true
+  },
+  {
+   "key": "boundary",
+   "label": "边界边",
+   "lower_better": true
+  }
+ ],
+ "order": [
+  "nonmanifold",
+  "flip",
+  "n_suspect",
+  "components"
+ ],
+ "tie_break": [
+  "boundary",
+  "name"
+ ],
+ "caveat": "同批互比，不对其他资产外推；碎≠碎，可疑件多为发丝/裙褶薄壳（docs/712）。基准版 = 当前批次加工起点，非最终版、非最优版，可替换（docs/717）。名次带 freshness 标注：stale/missing/unpinned/rev_skew 的读数不参与「可信冠军」口径（docs/720）。",
+ "variants": [
+  {
+   "name": "生成源（tripo3d-p2）/动作生成/马庭芦花-v3.obj",
+   "group": "千恋万花-马庭芦花/生成源（tripo3d-p2）",
+   "source": "/_rigcheck/reports/part/千恋万花-马庭芦花/千恋万花-马庭芦花__生成源（tripo3d-p2）__动作生成__马庭芦花-v3_parts.json",
+   "metrics": {
+    "parts": 63,
+    "n_suspect": 11,
+    "nonmanifold": 834,
+    "flip": 258,
+    "boundary": 2644,
+    "components": 63,
+    "verts": 27356,
+    "faces": 52594
+   },
+   "uv_islands": 753,
+   "uv_freshness": "fresh",
+   "uv_islands_basis": "welded",
+   "freshness": "fresh",
+   "freshness_note": "",
+   "dup_n": 2,
+   "dup_of": "马庭芦花v3-v1",
+   "rank": 2,
+   "is_baseline": false,
+   "rank_trusted": 2,
+   "trusted": true,
+   "registered_baseline": "",
+   "pointer_matches": false,
+   "basis": "按 docs/119 §五.2 焊接健康次序：非流形→绕向→碎裂率→焊后块（同批互比，无质量分）"
+  },
+  {
+   "name": "智能网格/马庭芦花-v1.obj",
+   "group": "千恋万花-马庭芦花/生成源（tripo3d-p2）",
+   "source": "/_rigcheck/reports/part/千恋万花-马庭芦花/马庭芦花-v1_parts.json",
+   "metrics": {
+    "parts": 105,
+    "n_suspect": 15,
+    "nonmanifold": 993,
+    "flip": 104,
+    "boundary": 4788,
+    "components": 105,
+    "verts": 35556,
+    "faces": 28084
+   },
+   "freshness": "fresh",
+   "freshness_note": "",
+   "dup_n": 1,
+   "dup_of": "马庭芦花-v1",
+   "rank": 5,
+   "is_baseline": false,
+   "rank_trusted": 5,
+   "trusted": true,
+   "registered_baseline": "",
+   "pointer_matches": false,
+   "basis": "按 docs/119 §五.2 焊接健康次序：非流形→绕向→碎裂率→焊后块（同批互比，无质量分）"
+  },
+  {
+   "name": "智能网格/马庭芦花-v2.obj",
+   "group": "千恋万花-马庭芦花/生成源（tripo3d-p2）",
+   "source": "/_rigcheck/reports/part/千恋万花-马庭芦花/马庭芦花-v2_parts.json",
+   "metrics": {
+    "parts": 96,
+    "n_suspect": 19,
+    "nonmanifold": 1469,
+    "flip": 192,
+    "boundary": 3584,
+    "components": 96,
+    "verts": 34179,
+    "faces": 27838
+   },
+   "freshness": "fresh",
+   "freshness_note": "",
+   "dup_n": 1,
+   "dup_of": "马庭芦花-v2",
+   "rank": 6,
+   "is_baseline": false,
+   "rank_trusted": 6,
+   "trusted": true,
+   "registered_baseline": "",
+   "pointer_matches": false,
+   "basis": "按 docs/119 §五.2 焊接健康次序：非流形→绕向→碎裂率→焊后块（同批互比，无质量分）"
+  },
+  {
+   "name": "生成源（tripo3d-p2）/智能网格/马庭芦花-v3.obj",
+   "group": "千恋万花-马庭芦花/生成源（tripo3d-p2）",
+   "source": "/_rigcheck/reports/part/千恋万花-马庭芦花/千恋万花-马庭芦花__生成源（tripo3d-p2）__智能网格__马庭芦花-v3_parts.json",
+   "metrics": {
+    "parts": 63,
+    "n_suspect": 11,
+    "nonmanifold": 952,
+    "flip": 258,
+    "boundary": 2640,
+    "components": 63,
+    "verts": 38185,
+    "faces": 31647
+   },
+   "freshness": "fresh",
+   "freshness_note": "",
+   "dup_n": 1,
+   "dup_of": "马庭芦花-v3",
+   "rank": 4,
+   "is_baseline": false,
+   "rank_trusted": 4,
+   "trusted": true,
+   "registered_baseline": "",
+   "pointer_matches": false,
+   "basis": "按 docs/119 §五.2 焊接健康次序：非流形→绕向→碎裂率→焊后块（同批互比，无质量分）"
+  },
+  {
+   "name": "智能网格/马庭芦花-v4.obj",
+   "group": "千恋万花-马庭芦花/生成源（tripo3d-p2）",
+   "source": "/_rigcheck/reports/part/千恋万花-马庭芦花/马庭芦花-v4_parts.json",
+   "metrics": {
+    "parts": 98,
+    "n_suspect": 21,
+    "nonmanifold": 771,
+    "flip": 138,
+    "boundary": 3292,
+    "components": 98,
+    "verts": 36731,
+    "faces": 30105
+   },
+   "freshness": "fresh",
+   "freshness_note": "",
+   "dup_n": 1,
+   "dup_of": "马庭芦花-v4",
+   "rank": 1,
+   "is_baseline": true,
+   "rank_trusted": 1,
+   "trusted": true,
+   "registered_baseline": "",
+   "pointer_matches": false,
+   "basis": "按 docs/119 §五.2 焊接健康次序：非流形→绕向→碎裂率→焊后块（同批互比，无质量分）"
+  },
+  {
+   "name": "贴图生成（8Kpbr）/马庭芦花v3-v1.obj",
+   "group": "千恋万花-马庭芦花/生成源（tripo3d-p2）",
+   "source": "/_rigcheck/reports/part/千恋万花-马庭芦花/马庭芦花v3-v1_parts.json",
+   "metrics": {
+    "parts": 63,
+    "n_suspect": 11,
+    "nonmanifold": 834,
+    "flip": 258,
+    "boundary": 2644,
+    "components": 63,
+    "verts": 27356,
+    "faces": 52594
+   },
+   "uv_islands": 753,
+   "uv_freshness": "fresh",
+   "uv_islands_basis": "welded",
+   "freshness": "fresh",
+   "freshness_note": "",
+   "dup_n": 2,
+   "dup_of": "马庭芦花v3-v1",
+   "rank": 3,
+   "is_baseline": false,
+   "rank_trusted": 3,
+   "trusted": true,
+   "registered_baseline": "",
+   "pointer_matches": false,
+   "basis": "按 docs/119 §五.2 焊接健康次序：非流形→绕向→碎裂率→焊后块（同批互比，无质量分）"
+  },
+  {
+   "name": "原始/马庭芦花-和服-混元v1.obj",
+   "group": "千恋万花-马庭芦花/生成源（混元3d-3.1）",
+   "source": "/_rigcheck/reports/part/千恋万花-马庭芦花/马庭芦花-和服-混元v1_parts.json",
+   "metrics": {
+    "parts": 2,
+    "n_suspect": 0,
+    "nonmanifold": 0,
+    "flip": 0,
+    "boundary": 0,
+    "components": 2,
+    "verts": 29885,
+    "faces": 60006
+   },
+   "uv_islands": 1913,
+   "uv_freshness": "fresh",
+   "uv_islands_basis": "welded",
+   "freshness": "fresh",
+   "freshness_note": "",
+   "dup_n": 1,
+   "dup_of": "马庭芦花-和服-混元v1",
+   "rank": 1,
+   "is_baseline": true,
+   "rank_trusted": 1,
+   "trusted": true,
+   "registered_baseline": "",
+   "pointer_matches": false,
+   "basis": "按 docs/119 §五.2 焊接健康次序：非流形→绕向→碎裂率→焊后块（同批互比，无质量分）"
+  }
+ ]
+}

@@ -1,0 +1,82 @@
+{
+ "schema": 2,
+ "asset": "樱花云-所长",
+ "level": "topology",
+ "freshness_tally": {
+  "fresh": 1,
+  "stale": 0,
+  "missing": 0,
+  "unpinned": 0,
+  "rev_skew": 0
+ },
+ "warn": [],
+ "metrics": [
+  {
+   "key": "n_suspect",
+   "label": "可疑件",
+   "lower_better": true
+  },
+  {
+   "key": "nonmanifold",
+   "label": "非流形边",
+   "lower_better": true
+  },
+  {
+   "key": "flip",
+   "label": "绕向冲突边",
+   "lower_better": true
+  },
+  {
+   "key": "components",
+   "label": "焊后块",
+   "lower_better": true
+  },
+  {
+   "key": "boundary",
+   "label": "边界边",
+   "lower_better": true
+  }
+ ],
+ "order": [
+  "nonmanifold",
+  "flip",
+  "n_suspect",
+  "components"
+ ],
+ "tie_break": [
+  "boundary",
+  "name"
+ ],
+ "caveat": "同批互比，不对其他资产外推；碎≠碎，可疑件多为发丝/裙褶薄壳（docs/712）。基准版 = 当前批次加工起点，非最终版、非最优版，可替换（docs/717）。名次带 freshness 标注：stale/missing/unpinned/rev_skew 的读数不参与「可信冠军」口径（docs/720）。",
+ "variants": [
+  {
+   "name": "所长-混元v1.obj",
+   "group": "樱花云-所长/生成源（混元3d-3.0）",
+   "source": "/_rigcheck/reports/part/樱花云-所长/所长-混元v1_parts.json",
+   "metrics": {
+    "parts": 1,
+    "n_suspect": 0,
+    "nonmanifold": 12,
+    "flip": 2,
+    "boundary": 0,
+    "components": 1,
+    "verts": 29725,
+    "faces": 59938
+   },
+   "uv_islands": 1742,
+   "uv_freshness": "fresh",
+   "uv_islands_basis": "welded",
+   "freshness": "fresh",
+   "freshness_note": "",
+   "dup_n": 1,
+   "dup_of": "所长-混元v1",
+   "rank": 1,
+   "is_baseline": true,
+   "rank_trusted": 1,
+   "trusted": true,
+   "registered_baseline": "",
+   "pointer_matches": false,
+   "basis": "按 docs/119 §五.2 焊接健康次序：非流形→绕向→碎裂率→焊后块（同批互比，无质量分）"
+  }
+ ]
+}

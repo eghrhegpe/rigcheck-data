@@ -1,0 +1,255 @@
+{
+ "schema": 2,
+ "asset": "永不枯萎的世界与终焉之花-莲",
+ "level": "topology",
+ "freshness_tally": {
+  "fresh": 7,
+  "stale": 0,
+  "missing": 0,
+  "unpinned": 0,
+  "rev_skew": 0
+ },
+ "warn": [
+  "永不枯萎的世界与终焉之花-莲/生成源（tripo3d-p2）: #1（莲-水手服2 (1)）与 莲-水手服2 (1) 排序键全等（同版派生件/重导出）——本组并列，名次实由文件名字典序决出，不是这些版互比出来的"
+ ],
+ "metrics": [
+  {
+   "key": "n_suspect",
+   "label": "可疑件",
+   "lower_better": true
+  },
+  {
+   "key": "nonmanifold",
+   "label": "非流形边",
+   "lower_better": true
+  },
+  {
+   "key": "flip",
+   "label": "绕向冲突边",
+   "lower_better": true
+  },
+  {
+   "key": "components",
+   "label": "焊后块",
+   "lower_better": true
+  },
+  {
+   "key": "boundary",
+   "label": "边界边",
+   "lower_better": true
+  }
+ ],
+ "order": [
+  "nonmanifold",
+  "flip",
+  "n_suspect",
+  "components"
+ ],
+ "tie_break": [
+  "boundary",
+  "name"
+ ],
+ "caveat": "同批互比，不对其他资产外推；碎≠碎，可疑件多为发丝/裙褶薄壳（docs/712）。基准版 = 当前批次加工起点，非最终版、非最优版，可替换（docs/717）。名次带 freshness 标注：stale/missing/unpinned/rev_skew 的读数不参与「可信冠军」口径（docs/720）。",
+ "variants": [
+  {
+   "name": "生成源（tripo3d-p2）/智能网格/3-blender拆四边面模型/莲-水手服2 (1).obj",
+   "group": "永不枯萎的世界与终焉之花-莲/生成源（tripo3d-p2）",
+   "source": "/_rigcheck/reports/part/永不枯萎的世界与终焉之花-莲/永不枯萎的世界与终焉之花-莲__生成源（tripo3d-p2）__智能网格__3-blender拆四边面模型__莲-水手服2 (1)_parts.json",
+   "metrics": {
+    "parts": 61,
+    "n_suspect": 6,
+    "nonmanifold": 236,
+    "flip": 48,
+    "boundary": 3190,
+    "components": 61,
+    "verts": 32449,
+    "faces": 27257
+   },
+   "freshness": "fresh",
+   "freshness_note": "",
+   "dup_n": 2,
+   "dup_of": "莲-水手服2 (1)",
+   "rank": 2,
+   "is_baseline": false,
+   "rank_trusted": 2,
+   "trusted": true,
+   "registered_baseline": "",
+   "pointer_matches": false,
+   "basis": "按 docs/119 §五.2 焊接健康次序：非流形→绕向→碎裂率→焊后块（同批互比，无质量分）"
+  },
+  {
+   "name": "贴图生成（2Kpbr）/莲-水手服-v1-2kpbr.obj",
+   "group": "永不枯萎的世界与终焉之花-莲/生成源（tripo3d-p2）",
+   "source": "/_rigcheck/reports/part/永不枯萎的世界与终焉之花-莲/莲-水手服-v1-2kpbr_parts.json",
+   "metrics": {
+    "parts": 67,
+    "n_suspect": 11,
+    "nonmanifold": 1246,
+    "flip": 158,
+    "boundary": 2345,
+    "components": 67,
+    "verts": 25557,
+    "faces": 48273
+   },
+   "uv_islands": 6571,
+   "uv_freshness": "fresh",
+   "uv_islands_basis": "welded",
+   "freshness": "fresh",
+   "freshness_note": "",
+   "dup_n": 2,
+   "dup_of": "莲-水手服三角面_带动作",
+   "rank": 5,
+   "is_baseline": false,
+   "rank_trusted": 5,
+   "trusted": true,
+   "registered_baseline": "",
+   "pointer_matches": false,
+   "basis": "按 docs/119 §五.2 焊接健康次序：非流形→绕向→碎裂率→焊后块（同批互比，无质量分）"
+  },
+  {
+   "name": "原始/莲-水手服三角面.glb",
+   "group": "永不枯萎的世界与终焉之花-莲/生成源（tripo3d-p2）",
+   "source": "/_rigcheck/reports/part/永不枯萎的世界与终焉之花-莲/莲-水手服三角面_parts.json",
+   "metrics": {
+    "parts": 67,
+    "n_suspect": 11,
+    "nonmanifold": 1246,
+    "flip": 158,
+    "boundary": 2337,
+    "components": 67,
+    "verts": 25018,
+    "faces": 48273
+   },
+   "uv_islands": 0,
+   "uv_freshness": "unpinned",
+   "uv_islands_basis": "raw",
+   "freshness": "fresh",
+   "freshness_note": "",
+   "dup_n": 1,
+   "dup_of": "莲-水手服三角面",
+   "rank": 3,
+   "is_baseline": false,
+   "rank_trusted": 3,
+   "trusted": true,
+   "registered_baseline": "",
+   "pointer_matches": false,
+   "basis": "按 docs/119 §五.2 焊接健康次序：非流形→绕向→碎裂率→焊后块（同批互比，无质量分）"
+  },
+  {
+   "name": "原始/莲-水手服三角面_已拆分.glb",
+   "group": "永不枯萎的世界与终焉之花-莲/生成源（tripo3d-p2）",
+   "source": "/_rigcheck/reports/part/永不枯萎的世界与终焉之花-莲/莲-水手服三角面_已拆分_parts.json",
+   "metrics": {
+    "parts": 67,
+    "n_suspect": 11,
+    "nonmanifold": 1246,
+    "flip": 158,
+    "boundary": 2357,
+    "components": 67,
+    "verts": 25554,
+    "faces": 48273
+   },
+   "uv_islands": 0,
+   "uv_freshness": "unpinned",
+   "uv_islands_basis": "raw",
+   "freshness": "fresh",
+   "freshness_note": "",
+   "dup_n": 2,
+   "dup_of": "莲-水手服三角面_贴图",
+   "rank": 6,
+   "is_baseline": false,
+   "rank_trusted": 6,
+   "trusted": true,
+   "registered_baseline": "",
+   "pointer_matches": false,
+   "basis": "按 docs/119 §五.2 焊接健康次序：非流形→绕向→碎裂率→焊后块（同批互比，无质量分）"
+  },
+  {
+   "name": "原始/莲-水手服三角面_带动作.glb",
+   "group": "永不枯萎的世界与终焉之花-莲/生成源（tripo3d-p2）",
+   "source": "/_rigcheck/reports/part/永不枯萎的世界与终焉之花-莲/莲-水手服三角面_带动作_parts.json",
+   "metrics": {
+    "parts": 67,
+    "n_suspect": 11,
+    "nonmanifold": 1246,
+    "flip": 158,
+    "boundary": 2345,
+    "components": 67,
+    "verts": 54477,
+    "faces": 48273
+   },
+   "uv_islands": 6571,
+   "uv_freshness": "unpinned",
+   "uv_islands_basis": "raw",
+   "freshness": "fresh",
+   "freshness_note": "",
+   "dup_n": 2,
+   "dup_of": "莲-水手服三角面_带动作",
+   "rank": 4,
+   "is_baseline": false,
+   "rank_trusted": 4,
+   "trusted": true,
+   "registered_baseline": "",
+   "pointer_matches": false,
+   "basis": "按 docs/119 §五.2 焊接健康次序：非流形→绕向→碎裂率→焊后块（同批互比，无质量分）"
+  },
+  {
+   "name": "原始/莲-水手服三角面_贴图.glb",
+   "group": "永不枯萎的世界与终焉之花-莲/生成源（tripo3d-p2）",
+   "source": "/_rigcheck/reports/part/永不枯萎的世界与终焉之花-莲/莲-水手服三角面_贴图_parts.json",
+   "metrics": {
+    "parts": 67,
+    "n_suspect": 11,
+    "nonmanifold": 1246,
+    "flip": 158,
+    "boundary": 2357,
+    "components": 67,
+    "verts": 54149,
+    "faces": 48273
+   },
+   "uv_islands": 6569,
+   "uv_freshness": "unpinned",
+   "uv_islands_basis": "raw",
+   "freshness": "fresh",
+   "freshness_note": "",
+   "dup_n": 2,
+   "dup_of": "莲-水手服三角面_贴图",
+   "rank": 7,
+   "is_baseline": false,
+   "rank_trusted": 7,
+   "trusted": true,
+   "registered_baseline": "",
+   "pointer_matches": false,
+   "basis": "按 docs/119 §五.2 焊接健康次序：非流形→绕向→碎裂率→焊后块（同批互比，无质量分）"
+  },
+  {
+   "name": "生成源（tripo3d-p2）/智能网格/2-智能拓扑重生成-前一个与后一个哪个好/莲-水手服2 (1).glb",
+   "group": "永不枯萎的世界与终焉之花-莲/生成源（tripo3d-p2）",
+   "source": "/_rigcheck/reports/part/永不枯萎的世界与终焉之花-莲/永不枯萎的世界与终焉之花-莲__生成源（tripo3d-p2）__智能网格__2-智能拓扑重生成-前一个与后一个哪个好__莲-水手服2 (1)_parts.json",
+   "metrics": {
+    "parts": 61,
+    "n_suspect": 6,
+    "nonmanifold": 236,
+    "flip": 48,
+    "boundary": 3190,
+    "components": 61,
+    "verts": 26398,
+    "faces": 49634
+   },
+   "uv_islands": 0,
+   "uv_freshness": "unpinned",
+   "uv_islands_basis": "raw",
+   "freshness": "fresh",
+   "freshness_note": "",
+   "dup_n": 2,
+   "dup_of": "莲-水手服2 (1)",
+   "rank": 1,
+   "is_baseline": true,
+   "rank_trusted": 1,
+   "trusted": true,
+   "registered_baseline": "",
+   "pointer_matches": false,
+   "basis": "按 docs/119 §五.2 焊接健康次序：非流形→绕向→碎裂率→焊后块（同批互比，无质量分）"
+  }
+ ]
+}

@@ -1,0 +1,47 @@
+{
+ "file": "闪耀星骑士-静羽-心愿/生成源（tripo3d-p2）/局部重绘/静羽-心愿-v2-局部重绘1.obj",
+ "edge_margin": 0.0001,
+ "verts": 28732,
+ "tris": 53048,
+ "parts": 106,
+ "bbox_span": [
+  0.702,
+  1.0,
+  0.897
+ ],
+ "candidate_pairs": 240014,
+ "selfint_pairs": 7731,
+ "depth_ge_0p5mm": 7542,
+ "depth_ge_2mm": 5566,
+ "depth_ge_10mm": 775,
+ "depth_max_mm": 100.6,
+ "angle_median_deg": 37.5,
+ "same_part": 1615,
+ "cross_part": 6116,
+ "rate_per_1k_tris": 145.74,
+ "worst_parts": [
+  {
+   "part": 2,
+   "verts": 2829,
+   "same_part_of": 1,
+   "topo": "multi",
+   "hits": 1657
+  },
+  {
+   "part": 0,
+   "verts": 6263,
+   "same_part_of": 1,
+   "topo": "multi",
+   "hits": 1582
+  },
+  {
+   "part": 1,
+   "verts": 3713,
+   "same_part_of": 1,
+   "topo": "multi",
+   "hits": 1251
+  }
+ ],
+ "sec": 49.1,
+ "audit_rows": []
+}

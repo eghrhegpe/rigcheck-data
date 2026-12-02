@@ -1,0 +1,133 @@
+{
+ "a": "丛雨-神刀服-v1.obj",
+ "b": "丛雨-神刀服-v3.obj",
+ "src_sha_a": "3bb9a59a3d58488f",
+ "src_sha_b": "210561248b70642f",
+ "tool_rev": 1,
+ "metrics": [
+  {
+   "key": "verts",
+   "label": "顶点",
+   "a": 26710,
+   "b": 27089,
+   "delta": 379,
+   "direction": 0,
+   "worse": false
+  },
+  {
+   "key": "faces",
+   "label": "面数",
+   "a": 26928,
+   "b": 28815,
+   "delta": 1887,
+   "direction": 0,
+   "worse": false
+  },
+  {
+   "key": "tri_equiv",
+   "label": "三角≈",
+   "a": 48271,
+   "b": 51333,
+   "delta": 3062,
+   "direction": -1,
+   "worse": true
+  },
+  {
+   "key": "components",
+   "label": "连通块",
+   "a": 66,
+   "b": 90,
+   "delta": 24,
+   "direction": -1,
+   "worse": true
+  },
+  {
+   "key": "weld_components",
+   "label": "焊后块数",
+   "a": 66,
+   "b": 90,
+   "delta": 24,
+   "direction": -1,
+   "worse": true
+  },
+  {
+   "key": "dup_verts",
+   "label": "重合顶点",
+   "a": 0,
+   "b": 0,
+   "delta": 0,
+   "direction": -1,
+   "worse": false
+  },
+  {
+   "key": "boundary_edges",
+   "label": "边界边",
+   "a": 5349,
+   "b": 2854,
+   "delta": -2495,
+   "direction": -1,
+   "worse": false
+  },
+  {
+   "key": "weld_boundary_edges",
+   "label": "焊后边界边",
+   "a": 5349,
+   "b": 2854,
+   "delta": -2495,
+   "direction": -1,
+   "worse": false
+  },
+  {
+   "key": "nonmanifold_edges",
+   "label": "非流形边",
+   "a": 195,
+   "b": 149,
+   "delta": -46,
+   "direction": -1,
+   "worse": false
+  },
+  {
+   "key": "flip_edges",
+   "label": "绕向冲突边",
+   "a": 110,
+   "b": 20,
+   "delta": -90,
+   "direction": -1,
+   "worse": false
+  },
+  {
+   "key": "sheet_comps",
+   "label": "薄片块",
+   "a": 1,
+   "b": 0,
+   "delta": -1,
+   "direction": -1,
+   "worse": false
+  },
+  {
+   "key": "uv",
+   "label": "vt 条数",
+   "a": 0,
+   "b": 0,
+   "delta": 0,
+   "direction": 1,
+   "worse": false
+  }
+ ],
+ "size_m_a": [
+  0.344,
+  1.0,
+  0.755
+ ],
+ "size_m_b": [
+  0.336,
+  1.0,
+  0.75
+ ],
+ "axes_swapped": false,
+ "mb_a": 1.35,
+ "mb_b": 1.4,
+ "mtllib_a": false,
+ "mtllib_b": false,
+ "same_topology": false
+}

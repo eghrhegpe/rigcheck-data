@@ -1,0 +1,215 @@
+{
+ "schema": 2,
+ "asset": "碧蓝航线-独角兽",
+ "level": "topology",
+ "freshness_tally": {
+  "fresh": 6,
+  "stale": 0,
+  "missing": 0,
+  "unpinned": 0,
+  "rev_skew": 0
+ },
+ "warn": [],
+ "metrics": [
+  {
+   "key": "n_suspect",
+   "label": "可疑件",
+   "lower_better": true
+  },
+  {
+   "key": "nonmanifold",
+   "label": "非流形边",
+   "lower_better": true
+  },
+  {
+   "key": "flip",
+   "label": "绕向冲突边",
+   "lower_better": true
+  },
+  {
+   "key": "components",
+   "label": "焊后块",
+   "lower_better": true
+  },
+  {
+   "key": "boundary",
+   "label": "边界边",
+   "lower_better": true
+  }
+ ],
+ "order": [
+  "nonmanifold",
+  "flip",
+  "n_suspect",
+  "components"
+ ],
+ "tie_break": [
+  "boundary",
+  "name"
+ ],
+ "caveat": "同批互比，不对其他资产外推；碎≠碎，可疑件多为发丝/裙褶薄壳（docs/712）。基准版 = 当前批次加工起点，非最终版、非最优版，可替换（docs/717）。名次带 freshness 标注：stale/missing/unpinned/rev_skew 的读数不参与「可信冠军」口径（docs/720）。",
+ "variants": [
+  {
+   "name": "高精度/独角兽_幸福乐章.glb",
+   "group": "碧蓝航线-独角兽/生成源（tripo3d-h3.1）",
+   "source": "/_rigcheck/reports/part/碧蓝航线-独角兽/独角兽_幸福乐章_parts.json",
+   "metrics": {
+    "parts": 1,
+    "n_suspect": 0,
+    "nonmanifold": 1060,
+    "flip": 22,
+    "boundary": 0,
+    "components": 1,
+    "verts": 785094,
+    "faces": 1494542
+   },
+   "uv_islands": 486,
+   "uv_freshness": "unpinned",
+   "uv_islands_basis": "raw",
+   "freshness": "fresh",
+   "freshness_note": "",
+   "dup_n": 1,
+   "dup_of": "独角兽_幸福乐章",
+   "rank": 1,
+   "is_baseline": true,
+   "rank_trusted": 1,
+   "trusted": true,
+   "registered_baseline": "",
+   "pointer_matches": false,
+   "basis": "按 docs/119 §五.2 焊接健康次序：非流形→绕向→碎裂率→焊后块（同批互比，无质量分）"
+  },
+  {
+   "name": "智能网格/独角兽-幸福乐章1.obj",
+   "group": "碧蓝航线-独角兽/生成源（tripo3d-p2）",
+   "source": "/_rigcheck/reports/part/碧蓝航线-独角兽/独角兽-幸福乐章1_parts.json",
+   "metrics": {
+    "parts": 70,
+    "n_suspect": 11,
+    "nonmanifold": 932,
+    "flip": 50,
+    "boundary": 3387,
+    "components": 70,
+    "verts": 36294,
+    "faces": 29621
+   },
+   "freshness": "fresh",
+   "freshness_note": "",
+   "dup_n": 1,
+   "dup_of": "独角兽-幸福乐章1",
+   "rank": 4,
+   "is_baseline": false,
+   "rank_trusted": 4,
+   "trusted": true,
+   "registered_baseline": "",
+   "pointer_matches": false,
+   "basis": "按 docs/119 §五.2 焊接健康次序：非流形→绕向→碎裂率→焊后块（同批互比，无质量分）"
+  },
+  {
+   "name": "智能网格/独角兽-幸福乐章2.obj",
+   "group": "碧蓝航线-独角兽/生成源（tripo3d-p2）",
+   "source": "/_rigcheck/reports/part/碧蓝航线-独角兽/独角兽-幸福乐章2_parts.json",
+   "metrics": {
+    "parts": 78,
+    "n_suspect": 11,
+    "nonmanifold": 832,
+    "flip": 110,
+    "boundary": 3504,
+    "components": 78,
+    "verts": 39705,
+    "faces": 31539
+   },
+   "freshness": "fresh",
+   "freshness_note": "",
+   "dup_n": 1,
+   "dup_of": "独角兽-幸福乐章2",
+   "rank": 3,
+   "is_baseline": false,
+   "rank_trusted": 3,
+   "trusted": true,
+   "registered_baseline": "",
+   "pointer_matches": false,
+   "basis": "按 docs/119 §五.2 焊接健康次序：非流形→绕向→碎裂率→焊后块（同批互比，无质量分）"
+  },
+  {
+   "name": "智能网格/独角兽-幸福乐章3.obj",
+   "group": "碧蓝航线-独角兽/生成源（tripo3d-p2）",
+   "source": "/_rigcheck/reports/part/碧蓝航线-独角兽/独角兽-幸福乐章3_parts.json",
+   "metrics": {
+    "parts": 77,
+    "n_suspect": 18,
+    "nonmanifold": 788,
+    "flip": 64,
+    "boundary": 3672,
+    "components": 77,
+    "verts": 39798,
+    "faces": 31769
+   },
+   "freshness": "fresh",
+   "freshness_note": "",
+   "dup_n": 1,
+   "dup_of": "独角兽-幸福乐章3",
+   "rank": 2,
+   "is_baseline": false,
+   "rank_trusted": 2,
+   "trusted": true,
+   "registered_baseline": "",
+   "pointer_matches": false,
+   "basis": "按 docs/119 §五.2 焊接健康次序：非流形→绕向→碎裂率→焊后块（同批互比，无质量分）"
+  },
+  {
+   "name": "智能网格/独角兽-幸福乐章4.obj",
+   "group": "碧蓝航线-独角兽/生成源（tripo3d-p2）",
+   "source": "/_rigcheck/reports/part/碧蓝航线-独角兽/独角兽-幸福乐章4_parts.json",
+   "metrics": {
+    "parts": 92,
+    "n_suspect": 14,
+    "nonmanifold": 8243,
+    "flip": 692,
+    "boundary": 4156,
+    "components": 92,
+    "verts": 39270,
+    "faces": 33477
+   },
+   "freshness": "fresh",
+   "freshness_note": "",
+   "dup_n": 1,
+   "dup_of": "独角兽-幸福乐章4",
+   "rank": 5,
+   "is_baseline": false,
+   "rank_trusted": 5,
+   "trusted": true,
+   "registered_baseline": "",
+   "pointer_matches": false,
+   "basis": "按 docs/119 §五.2 焊接健康次序：非流形→绕向→碎裂率→焊后块（同批互比，无质量分）"
+  },
+  {
+   "name": "贴图生成（4Kpbr）/独角兽-幸福乐章3-v1.obj",
+   "group": "碧蓝航线-独角兽/生成源（tripo3d-p2）",
+   "source": "/_rigcheck/reports/part/碧蓝航线-独角兽/独角兽-幸福乐章3-v1_parts.json",
+   "metrics": {
+    "parts": 77,
+    "n_suspect": 18,
+    "nonmanifold": 727,
+    "flip": 64,
+    "boundary": 3673,
+    "components": 77,
+    "verts": 156156,
+    "faces": 52052
+   },
+   "uv_islands": 665,
+   "uv_freshness": "fresh",
+   "uv_islands_basis": "welded",
+   "freshness": "fresh",
+   "freshness_note": "",
+   "dup_n": 1,
+   "dup_of": "独角兽-幸福乐章3-v1",
+   "rank": 1,
+   "is_baseline": true,
+   "rank_trusted": 1,
+   "trusted": true,
+   "registered_baseline": "",
+   "pointer_matches": false,
+   "basis": "按 docs/119 §五.2 焊接健康次序：非流形→绕向→碎裂率→焊后块（同批互比，无质量分）"
+  }
+ ]
+}

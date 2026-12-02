@@ -1,0 +1,133 @@
+{
+ "a": "独角兽1.obj",
+ "b": "独角兽3.obj",
+ "src_sha_a": "db5ce022343a5cde",
+ "src_sha_b": "65a7153ec2c287bc",
+ "tool_rev": 1,
+ "metrics": [
+  {
+   "key": "verts",
+   "label": "顶点",
+   "a": 38415,
+   "b": 39180,
+   "delta": 765,
+   "direction": 0,
+   "worse": false
+  },
+  {
+   "key": "faces",
+   "label": "面数",
+   "a": 29827,
+   "b": 29607,
+   "delta": -220,
+   "direction": 0,
+   "worse": false
+  },
+  {
+   "key": "tri_equiv",
+   "label": "三角≈",
+   "a": 44065,
+   "b": 45830,
+   "delta": 1765,
+   "direction": -1,
+   "worse": true
+  },
+  {
+   "key": "components",
+   "label": "连通块",
+   "a": 1448,
+   "b": 1825,
+   "delta": 377,
+   "direction": -1,
+   "worse": true
+  },
+  {
+   "key": "weld_components",
+   "label": "焊后块数",
+   "a": 256,
+   "b": 332,
+   "delta": 76,
+   "direction": -1,
+   "worse": true
+  },
+  {
+   "key": "dup_verts",
+   "label": "重合顶点",
+   "a": 11482,
+   "b": 11223,
+   "delta": -259,
+   "direction": -1,
+   "worse": false
+  },
+  {
+   "key": "boundary_edges",
+   "label": "边界边",
+   "a": 32992,
+   "b": 31207,
+   "delta": -1785,
+   "direction": -1,
+   "worse": false
+  },
+  {
+   "key": "weld_boundary_edges",
+   "label": "焊后边界边",
+   "a": 9795,
+   "b": 9534,
+   "delta": -261,
+   "direction": -1,
+   "worse": false
+  },
+  {
+   "key": "nonmanifold_edges",
+   "label": "非流形边",
+   "a": 170,
+   "b": 39,
+   "delta": -131,
+   "direction": -1,
+   "worse": false
+  },
+  {
+   "key": "flip_edges",
+   "label": "绕向冲突边",
+   "a": 45,
+   "b": 54,
+   "delta": 9,
+   "direction": -1,
+   "worse": true
+  },
+  {
+   "key": "sheet_comps",
+   "label": "薄片块",
+   "a": 1,
+   "b": 11,
+   "delta": 10,
+   "direction": -1,
+   "worse": true
+  },
+  {
+   "key": "uv",
+   "label": "vt 条数",
+   "a": 0,
+   "b": 0,
+   "delta": 0,
+   "direction": 1,
+   "worse": false
+  }
+ ],
+ "size_m_a": [
+  0.321,
+  1.0,
+  0.535
+ ],
+ "size_m_b": [
+  0.304,
+  1.0,
+  0.534
+ ],
+ "axes_swapped": false,
+ "mb_a": 3.54,
+ "mb_b": 3.63,
+ "mtllib_a": true,
+ "mtllib_b": true,
+ "same_topology": false
+}
