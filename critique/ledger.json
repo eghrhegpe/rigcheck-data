@@ -5851,7 +5851,157 @@
         "工具",
         "流程"
       ],
-      "findings": []
+      "findings": [
+        {
+          "id": "R33-F1",
+          "category": "工具",
+          "tier": "已复核",
+          "claim": "status_scan.py 两处（原 945-948 与 1192）对素材标记件重复打同一行动行，所长在 status 输出出现两行相同提示",
+          "status": "采纳",
+          "evidence": [
+            "_rigcheck/status_scan.py",
+            "docs/725-external_review_R33_2026-12-02.md"
+          ],
+          "landed": "status_scan.py 943 段删素材行动行（只留黄旗消音），行动清单段（原 1188）为素材行动行唯一出口；重跑 status 所长行动行只剩一条；selftest 18/18 全绿",
+          "status_at": "2026-12-02",
+          "status_history": [
+            {
+              "status": "采纳",
+              "at": "2026-12-02",
+              "by": "cli"
+            },
+            {
+              "status": "采纳",
+              "at": "2026-12-02",
+              "by": "cli"
+            }
+          ]
+        },
+        {
+          "id": "R33-F2",
+          "category": "文档",
+          "tier": "已复核",
+          "claim": "AGENTS.md 410-413 行 riglib.import_model 规则段完全重复（复制粘贴冗余）",
+          "status": "采纳",
+          "evidence": [
+            "AGENTS.md",
+            "docs/725-external_review_R33_2026-12-02.md"
+          ],
+          "landed": "删除 AGENTS.md :412-413 重复段，437→435 行",
+          "status_at": "2026-12-02",
+          "status_history": [
+            {
+              "status": "采纳",
+              "at": "2026-12-02",
+              "by": "cli"
+            }
+          ]
+        },
+        {
+          "id": "R33-F3",
+          "category": "流程",
+          "tier": "已复核",
+          "claim": "PASS_WITH_LIMITS 语义过载：既表示'中间件结构完整'又暗示'可投入游戏使用'，全部 8 件交付件都是这个状态时已无区分度",
+          "status": "挂起",
+          "evidence": [
+            "_rigcheck/reports/status.json",
+            "docs/1005-project_limitations_census_2026-12-02.md",
+            "docs/725-external_review_R33_2026-12-02.md"
+          ],
+          "plan": "拆 RIGGED_INTERMEDIATE / ENGINE_READY / VALIDATED_WITH_LIMITS / QUALITY_BLOCKED / NOT_EVALUATED 五态；需用户决策是否改验收语义；与 ADR-001 合并拍板",
+          "status_at": "2026-12-02",
+          "status_history": [
+            {
+              "status": "挂起",
+              "at": "2026-12-02",
+              "by": "cli"
+            }
+          ]
+        },
+        {
+          "id": "R33-F4",
+          "category": "流程",
+          "tier": "已复核",
+          "claim": "S6=0 是产品定义缺口，不是普通待办；继续扩 S0-S1 供给只会扩大中间件库存",
+          "status": "挂起",
+          "evidence": [
+            "_rigcheck/reports/status.json",
+            "docs/1005-project_limitations_census_2026-12-02.md",
+            "docs/725-external_review_R33_2026-12-02.md"
+          ],
+          "plan": "先做垂直样板：一个角色+一个平台+一套动作+完整通过；建议 VRM 单角色样板补齐 Humanoid/blink/物理/单图集/引擎验收；与 ADR-001 合并拍板",
+          "status_at": "2026-12-02",
+          "status_history": [
+            {
+              "status": "挂起",
+              "at": "2026-12-02",
+              "by": "cli"
+            }
+          ]
+        },
+        {
+          "id": "R33-F5",
+          "category": "工具",
+          "tier": "已复核",
+          "claim": "验收体系容易形成'自制尺子、自己判卷、自己解释成绩'：单骨极限旋转测试多但真实动作覆盖不足，极限姿态不合格可写进 known_limits 绕过",
+          "status": "挂起",
+          "evidence": [
+            "docs/1005-project_limitations_census_2026-12-02.md",
+            "docs/725-external_review_R33_2026-12-02.md"
+          ],
+          "plan": "验收分三类：结构完整性 / 用途适配性 / 质量回归；增加真实动作集、典型镜头视觉检查、外部商用样本、目标引擎运行验收",
+          "status_at": "2026-12-02",
+          "status_history": [
+            {
+              "status": "挂起",
+              "at": "2026-12-02",
+              "by": "cli"
+            }
+          ]
+        },
+        {
+          "id": "R33-F6",
+          "category": "工具",
+          "tier": "已复核",
+          "claim": "工具链是'脚本群岛'：大量 Python 平铺、每个脚本自己处理 sys.path、上千处 print 无统一 logging、治理代码比核心接口更成熟",
+          "status": "挂起",
+          "evidence": [
+            "_rigcheck",
+            "docs/220-code_design_audit_2026-12-02.md",
+            "docs/725-external_review_R33_2026-12-02.md"
+          ],
+          "plan": "先做三个基础抽象：ProbeResult / ReportWriter / AssetRelease；按领域拆目录 probe/pipeline/release/viewer/governance/tests；保留 run.py 作为薄 CLI；与 docs/220 既有 backlog 合并",
+          "status_at": "2026-12-02",
+          "status_history": [
+            {
+              "status": "挂起",
+              "at": "2026-12-02",
+              "by": "cli"
+            }
+          ]
+        },
+        {
+          "id": "R33-F7",
+          "category": "流程",
+          "tier": "已复核",
+          "claim": "三仓设计把'物理路径不变'误认为'系统没有拆分'：版本、提交、恢复和引用关系都拆开了，对 AI 自动操作尤其昂贵",
+          "status": "挂起",
+          "evidence": [
+            "_rigcheck/reports",
+            "docs/decisions/ADR-005-两仓分治复盘.md",
+            "docs/725-external_review_R33_2026-12-02.md"
+          ],
+          "plan": "收成单工程仓：文档+工具+manifest+测试+轻量验收摘要统一版本管理；大二进制继续外部存储；用 manifest 记录内容哈希；与 ADR-005 合并拍板",
+          "status_at": "2026-12-02",
+          "status_history": [
+            {
+              "status": "挂起",
+              "at": "2026-12-02",
+              "by": "cli"
+            }
+          ]
+        }
+      ]
     }
   ]
 }
