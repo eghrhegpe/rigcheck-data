@@ -5037,17 +5037,21 @@
           "category": "工具",
           "tier": "已复核",
           "claim": "形变页『指针件↔所读读数』系统性漂移 + 8/8 全 sample-only：reports/defect/ 实盘仅 4 目录（丛雨/芳乃/战舰/碧蓝），茉子/小春/芦花/蕾娜/所长/百可花/静羽 7 件零 defect 目录；有目录的件里，页面加载的 defect_ 前缀读数多为旧线/非指针件（丛雨 defect_congyu_textured 挂旧 textured.glb、芳乃 defect_fangnai_obj 挂生成输入 OBJ、战舰 defect_unicorn_tripo_posed 是 posed 变体）——『非指针件挂名』不是 §三 的单点孤例，是 matchAssetDefect 按 mtime 最新 + defect_ 前缀的回退设计在存量上系统性触发；且所有存量读数无 seam_worst_mm（R25 前出）→ 页面接缝侧全降级『仅样本』",
-          "status": "挂起",
+          "status": "采纳",
           "evidence": [
             "_rigcheck/reports/status.json",
             "_rigcheck/defect_viewer/app.js"
           ],
-          "plan": "① 8 件按指针 GLB 逐件重出 defect 全量真值读数（本轮已收口莲 543.7mm / 芳乃 313.5mm 两件指针线）；② matchAssetDefect 的 mtime 最新回退加『指针件优先』硬规则（需查 196 会话是否已在改匹配链，避免撞 WIP）；③ defect_ 前缀排除 animdefect_ 导致全量真值不可见的口径问题单列",
-          "status_at": "2026-12-01",
+          "status_at": "2026-12-02",
           "status_history": [
             {
               "status": "挂起",
               "at": "2026-12-01",
+              "by": "cli"
+            },
+            {
+              "status": "采纳",
+              "at": "2026-12-02",
               "by": "cli"
             }
           ],
@@ -5062,7 +5066,8 @@
               "reason": "219 账/料分治：探针 dump 不入任何库，读数可由 defect_export.py / anim_defect_export.py / obj_three.py 重跑（命名重出规则见 docs/703 §九）",
               "date": "2026-12-02"
             }
-          ]
+          ],
+          "landed": "matchAssetDefect 规则层收口（同 R27-F2 同一修复）：全量真值优先不再按 mtime 让旧 sample-only 件冒充；7 件指针线全量读数已还原在盘可加载"
         },
         {
           "id": "R26-F3",
@@ -5157,16 +5162,20 @@
           "category": "工具",
           "tier": "已复核",
           "claim": "matchAssetDefect 的『精确指针 stem 优先』规则会把某件钉死在旧 sample-only 读数上（碧蓝实测：旧 defect_unicorn_animated.json 带精确 stem unicorn_animated → 页面优先选它而非 mtime 最新的 defect_unicorn_seam.json 全量件，seam_truth.full 假降级 false）。本轮用数据层规避（同指针 GLB + 同 probe 重出精确 stem 全量件覆盖旧件），规则层未修",
-          "status": "挂起",
+          "status": "采纳",
           "evidence": [
             "_rigcheck/defect_viewer/app.js"
           ],
-          "plan": "matchAssetDefect 加『指针件 + 全量真值（seam_worst_mm 在场）优先』硬规则：同 stem 精确匹配里再比 caliber（全量 > sample-only），否则旧 sample-only 精确 stem 件永远压住新全量件。前置：196 会话 app.js WIP 已 idle 但其改动未提交，需先确认 196 是否已提交/放弃，再动 app.js（R26-F2 plan② 同源）",
-          "status_at": "2026-12-01",
+          "status_at": "2026-12-02",
           "status_history": [
             {
               "status": "挂起",
               "at": "2026-12-01",
+              "by": "cli"
+            },
+            {
+              "status": "采纳",
+              "at": "2026-12-02",
               "by": "cli"
             }
           ],
@@ -5176,7 +5185,8 @@
               "reason": "219 账/料分治：探针 dump 不入任何库，读数可由 defect_export.py / anim_defect_export.py / obj_three.py 重跑（命名重出规则见 docs/703 §九）",
               "date": "2026-12-02"
             }
-          ]
+          ],
+          "landed": "_rigcheck/viewer_serve.py defect_meta 透出 seam_worst_mm + defect_viewer/app.js matchAssetDefect 同stem全量真值优先（回退路径同规则）；四路径模拟验证+viewer三契约+selftest 13/13；附带从 bundle e546b6e^ 还原 219 窗口误删的 18 份 defect + 31 份根级 deform（冻结名单+31 注记）"
         }
       ]
     },
