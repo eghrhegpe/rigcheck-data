@@ -22,3 +22,6 @@ defect/**/*.log
 *.jpeg
 *.webp
 !unicompare/*.jpg
+# 点名例外（219 账/料判据）：three-vrm 引擎实测读数（docs/733 引用的唯一存放处；
+# 脚本在莲 .work/ 不进库，读数不可由仓内脚本重跑 → 算账不算料）
+!defect/永不枯萎的世界与终焉之花-莲/lian_vrm_engine.json

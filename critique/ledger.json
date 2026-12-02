@@ -6030,20 +6030,31 @@
           "category": "文档",
           "tier": "已复核",
           "claim": "AGENTS.md 435 行是最大臃肿点：违反自己「一行触发器+指针、超3行下沉 docs」约定，且 R7-F18（2026-11-29 同主题挂起项）的 plan（加目录+标权威源）至今未执行",
-          "status": "挂起",
+          "status": "采纳",
           "evidence": [
             "AGENTS.md",
             "_rigcheck/reports/critique/ledger.json"
           ],
-          "plan": "执行 R7-F18 原计划：长段落收缩为触发器+docs 指针，死路表保留一行结论+证据编号",
+          "plan": "首轮已收缩台账/冻结指纹/UV页三段（435→406 行）+ 焊合壳叙事段；死路表保留（它是行为规则非叙事）。剩余：生成侧入口、资产控制台两段，下一轮继续。",
           "status_at": "2026-12-02",
           "status_history": [
             {
               "status": "挂起",
               "at": "2026-12-02",
               "by": "cli"
+            },
+            {
+              "status": "挂起",
+              "at": "2026-12-02",
+              "by": "cli"
+            },
+            {
+              "status": "采纳",
+              "at": "2026-12-02",
+              "by": "cli"
             }
-          ]
+          ],
+          "landed": "两轮收缩共 435→401 行：台账规矩/冻结指纹/台账四数/焊合壳叙事/焊接三数/多变体登记/AI 契约两段；死路表保留（行为规则非叙事，AGENTS.md �职责=触发器+一行结论+证据编号）"
         },
         {
           "id": "R34-F2",
@@ -6081,7 +6092,7 @@
             "docs/README.md",
             "docs/016-tool_index_2026-11-29.md"
           ],
-          "landed": "本轮汇报；vrm_inject 挂 016 与 .work 悬空清理走 toollint 既有账",
+          "landed": "docs/102（index:topic-wall-pose-channel）与 docs/125（index:topic-wall-facing）头部加「后续判据索引」手写块（非 auto: 生成块，doctor 无生成器前不升级）；AGENTS 死路表未动",
           "status_at": "2026-12-02",
           "status_history": [
             {
@@ -6118,7 +6129,7 @@
           "category": "文档",
           "tier": "已复核",
           "claim": "全仓 0 篇「归档」态（现役134/证据64/归档0）：SERVICES 三态里归档没有实际判据与退出流程，证据态文档写完即永不退出，是 docs 2.7MB 主要增量来源（从 R34-F2 拆出，F2 其余部分被证伪）",
-          "status": "挂起",
+          "status": "采纳",
           "evidence": [
             "docs/README.md",
             "_rigcheck/docs_meta.py"
@@ -6130,8 +6141,273 @@
               "status": "挂起",
               "at": "2026-12-02",
               "by": "cli"
+            },
+            {
+              "status": "采纳",
+              "at": "2026-12-02",
+              "by": "cli"
+            }
+          ],
+          "landed": "docs_meta.py 新增 --archive <编号> --superseded-by <取代者>（编号解析+死指针拒写+幂等，63 行）；首件试点 docs/102 → 归档、状态行指 176 为现值；--check 0 问题"
+        }
+      ]
+    },
+    {
+      "id": "R35-2026-12-02-left-right-logic",
+      "date": "2026-12-02",
+      "scope": "文档族中左右/镜像/canonical/朝向 相关结论的自洽性审计：同概念两处结论相反、术语未定义、索引行过期",
+      "agents": "主代理+Explore子代理×3",
+      "declared_categories": [
+        "文档",
+        "流程",
+        "工具"
+      ],
+      "findings": [
+        {
+          "id": "R35-F1",
+          "category": "文档",
+          "tier": "已复核",
+          "claim": "「canonical」一词两义，同一批 8 件被两篇冠以相反结论：docs/125 §三/§四 用 canonical 指「左右骨标注是否正确」（8 件全标『非canonical』），而 docs/172 §七 + facing.py 的 canonical_facing 字段用同一词指「朝向轴是否合规」（8 件全标 canonical_facing=true 全绿）——读者对同一批资产同时读到『非canonical』与『canonical』两套答案，两处都未声明是两个正交量",
+          "status": "采纳",
+          "evidence": [
+            "docs/125-facing_axis_2026-11-29.md",
+            "docs/172-facing_axis_audit_2026-11-30.md",
+            "_rigcheck/facing.py",
+            "docs/017-GLOSSARY.md"
+          ],
+          "status_at": "2026-12-02",
+          "status_history": [
+            {
+              "status": "挂起",
+              "at": "2026-12-02",
+              "by": "cli"
+            },
+            {
+              "status": "采纳",
+              "at": "2026-12-02",
+              "by": "cli",
+              "note": "R35 落地：工具+文档+术语表三处同改"
+            }
+          ],
+          "landed": "facing.py 消歧改名：新增 facing_spec_ok（朝向轴合规）字段，canonical_facing 保留为别名；头部注释加「术语消歧」表。docs/125 §三加消歧提示框；docs/172 §七决策表与复验行改名 + 加读法提醒；docs/017 新增 §七「朝向与左右：两个正交量」（含规范词/字段/坑/复算命令），后续 §号顺延；skill tutorial-facing-axis.md §四表格与 §七纪律同步字段名"
+        },
+        {
+          "id": "R35-F2",
+          "category": "文档",
+          "tier": "已复核",
+          "claim": "现役教程 skill reference 仍按拍板前旧口径陈述朝向规范：tutorial-facing-axis.md:20 写「而 002 规范写 +Z」，而 docs/002 第 28 行已于 2026-11-30 按 docs/172 §七 拍板 A 改为『朝 −Z（VRM 0.x 口径 = Blender 里朝 +Y）』并留删除线——教程层（专教 why 的现役件）与规范层直接打架",
+          "status": "采纳",
+          "evidence": [
+            ".agents/skills/3d-asset-pipeline/references/tutorial-facing-axis.md",
+            "docs/002-ASSET_STANDARD.md",
+            "docs/172-facing_axis_audit_2026-11-30.md"
+          ],
+          "status_at": "2026-12-02",
+          "status_history": [
+            {
+              "status": "挂起",
+              "at": "2026-12-02",
+              "by": "cli"
+            },
+            {
+              "status": "采纳",
+              "at": "2026-12-02",
+              "by": "cli",
+              "note": "R35 落地：现役教程层与规范层对齐"
+            }
+          ],
+          "landed": "skill tutorial-facing-axis.md §二第三条改为「002 规范已于 2026-11-30 改判为朝 −Z（= Blender +Y，VRM 0.x），口径定稿、无待决项（拍板见 172 §七）」，删掉「002 规范写 +Z / 先跟随现状等拍板」的待决口气"
+        },
+        {
+          "id": "R35-F3",
+          "category": "文档",
+          "tier": "已复核",
+          "claim": "八件镜像取证的主证据指针已死：docs/125:120/:137 把 _rigcheck/reports/mirror_forensics.json 当作 L3b 八件结论的证据源，该文件在盘上不存在（只剩同名目录 reports/mirror_forensics/ 内 8 张 PNG）——L3b『7 件未镜像 / 1 件碧蓝航线-独角兽底模镜像 / 战舰少女-独角兽不确定』这组结论目前无任何可复核读数支撑（docs/219 料不进库的清理把 JSON 删了，PNG 未被点名）",
+          "status": "挂起",
+          "evidence": [
+            "docs/125-facing_axis_2026-11-29.md",
+            "_rigcheck/reports/mirror_forensics",
+            "docs/219-reports_ledger_vs_dump_2026-12-02.md"
+          ],
+          "plan": "125:120 与 :137 两处已改：证据指针改指现存可点的 reports/mirror_forensics/ 八张对照图，正文明写「机读读数已按 docs/219 出库、结论按已转述读」。余项：八件结论整体复核一次（重跑地标法取证、按 219 判据归档 dump），或明确降级为目视结论——需另开一轮",
+          "status_at": "2026-12-02",
+          "status_history": [
+            {
+              "status": "挂起",
+              "at": "2026-12-02",
+              "by": "cli"
+            },
+            {
+              "status": "挂起",
+              "at": "2026-12-02",
+              "by": "cli",
+              "note": "R35 部分落地：指针可点了，机读读数仍缺"
             }
           ]
+        },
+        {
+          "id": "R35-F4",
+          "category": "工具",
+          "tier": "已复核",
+          "claim": "「左右互搏」的机制性根源之一：全仓 28 个证据指针已死（docs+skill+AGENTS 引用 _rigcheck/reports/<file> 但盘上不存在），横跨 15 篇文档——包括本主题墙的 125/503/504/002/152/154/184/191/200/201/215 与 165/192/157/1002/103/104/108/113。判据与读数脱钩后，读者无法判断两套矛盾结论里哪条作废，只能两套都读。docs/219 已立『料不进库』判据，但没人把『引用了已被清理的料』当成要处理的事",
+          "status": "采纳",
+          "evidence": [
+            "docs/125-facing_axis_2026-11-29.md",
+            "docs/503-koharu_frame_mismatch_2026-11-29.md",
+            "docs/504-fangnai_leg_rig_2026-11-29.md",
+            "docs/002-ASSET_STANDARD.md",
+            "docs/219-reports_ledger_vs_dump_2026-12-02.md"
+          ],
+          "status_at": "2026-12-02",
+          "status_history": [
+            {
+              "status": "挂起",
+              "at": "2026-12-02",
+              "by": "cli"
+            },
+            {
+              "status": "采纳",
+              "at": "2026-12-02",
+              "by": "cli",
+              "note": "R35 落地：结构性防线已建"
+            }
+          ],
+          "landed": "docs_lint.py 新增第 ⑤ 条检查：扫 docs/*.md + AGENTS.md + skill md 里的证据指针（reports/*.json|png|txt），存在性检查 → 死链出红并指去改「料指针」或「把结论降级为已转述」。三类假阳性已排除并写进注释：占位示例（xxx.json）、文件名举例（gate.json / pmx_survey.json）、命令参数（--out-json reports/x.json）。实测抓出 30 个唯一死指针 / 33 处引用 / 24 篇文档（含 125/503/504/002/152/154/184/191/200/201/215/165/192/157/1002/103/104/108/113/001/016/177/183/214/218/506/136）"
+        },
+        {
+          "id": "R35-F5",
+          "category": "工具",
+          "tier": "已复核",
+          "claim": "工具的镜像判词越界：ref_overlay_render.py:179 的判词字符串『未镜像(相对标准人物)』/『**镜像**(相对标准人物)』宣称的是『相对标准人物』这一外部基准，但该基准全文无定义（docs/017 术语表无此词）；实际判据只有『.L 侧加权重心是否在屏幕右』——即它只能判『骨架标签与该件朝向轴是否自洽』，判不出与『标准人物』相比。同一文件 :137 的注释还写着『非canonical 骨架会在这里报 mirrored=True』，而代码里根本没有 mirrored 字段（实际字段是 verdict 字符串）——注释描述的是一个已不存在的旧接口",
+          "status": "采纳",
+          "evidence": [
+            "_rigcheck/ref_overlay_render.py",
+            "docs/127-ref_overlay_2026-11-29.md",
+            "docs/017-GLOSSARY.md"
+          ],
+          "status_at": "2026-12-02",
+          "status_history": [
+            {
+              "status": "挂起",
+              "at": "2026-12-02",
+              "by": "cli"
+            },
+            {
+              "status": "采纳",
+              "at": "2026-12-02",
+              "by": "cli",
+              "note": "R35 落地：判词越界收口"
+            }
+          ],
+          "landed": "ref_overlay_render.py 判词改为「未镜像(标签-朝向自洽；旧文案「相对标准人物」无外部基准，见 R35-F5)」，明确本判据不与外部基准比较；:141 陈旧注释（mirrored=True 是不存在的字段）改为实际字段说明并补当前指针四件里唯小春报右的注；docs/127 §五之三 判词表下方加「判词口径」警示框"
+        },
+        {
+          "id": "R35-F6",
+          "category": "文档",
+          "tier": "已复核",
+          "claim": "docs/125:120 单行内『镜像』的比较基准中途切换，读者会读出相反结论：该行列首问『网格相对原始立绘/原始网格是不是被镜像了』（两个候选基准并列），但结论把八件拆成『7 件未镜像』与『1 件是——碧蓝航线-独角兽』，前者是相对**源网格**判的、后者是相对**立绘**判的（:139 明写源 FBX 对齐后大马尾在图左 vs 立绘在图右）；两个基准混在一句里，且『7 件未镜像』那 7 件的源网格侧读数已随 mirror_forensics.json 一并消失（见 R35-F3），读者无从复核哪件按哪个基准判过",
+          "status": "采纳",
+          "evidence": [
+            "docs/125-facing_axis_2026-11-29.md",
+            "docs/127-ref_overlay_2026-11-29.md",
+            "_rigcheck/reports/mirror_forensics"
+          ],
+          "status_at": "2026-12-02",
+          "status_history": [
+            {
+              "status": "挂起",
+              "at": "2026-12-02",
+              "by": "cli"
+            },
+            {
+              "status": "采纳",
+              "at": "2026-12-02",
+              "by": "cli",
+              "note": "R35 落地：单行内基准切换拆开"
+            }
+          ],
+          "landed": "docs/125 L3b 行重写：列首基准改为「网格相对原始立绘」（明写基准只认原始立绘，源网格非基准，见 127 §六）；结论拆成「相对原始立绘：7 件未镜像（丛雨/茉子/芳乃/小春/芦花/莲/战舰少女-独角兽）」与「碧蓝航线-独角兽 = 源 FBX 相对立绘镜像但交付件与立绘一致」，源网格侧那组另起一句不与立绘组混读"
+        },
+        {
+          "id": "R35-F7",
+          "category": "文档",
+          "tier": "已复核",
+          "claim": "现役教程把两个互不相干的问题混成一件，导致修法互搏：tutorial-facing-axis.md:17-18 写『骨架的左右也可能非 canonical（.L 骨落在解剖右手侧），照抄别件的 rig 模板会把四肢骨摆进空气——差一个绕 Y 的 90°（184）』，把『非 canonical』说成因绕 Y 偏航 90°（暗示转 90° 可修）；而 docs/125 §四 L2/:145-146 与 docs/503 证明它是**左右标签问题**（修法=绑定阶段对调左右骨名并镜像权重），与网格镜像无关。184 的『轴向按生成线成族（Tripo ±X / 混元 ±Z）』才是 90° 偏航那件事——两码事被同一句串起来，读者照做会只转朝向不翻骨名",
+          "status": "采纳",
+          "evidence": [
+            ".agents/skills/3d-asset-pipeline/references/tutorial-facing-axis.md",
+            "docs/125-facing_axis_2026-11-29.md",
+            "docs/503-koharu_frame_mismatch_2026-11-29.md",
+            "docs/184-white_model_intake_checks_2026-12-01.md"
+          ],
+          "status_at": "2026-12-02",
+          "status_history": [
+            {
+              "status": "挂起",
+              "at": "2026-12-02",
+              "by": "cli"
+            },
+            {
+              "status": "采纳",
+              "at": "2026-12-02",
+              "by": "cli",
+              "note": "R35 落地：教程层两件事拆开"
+            }
+          ],
+          "landed": "skill tutorial-facing-axis.md §二第二条删「差一个绕 Y 的 90°（184）」，改为「这是左右标签问题、不是朝向偏了 90°——修法是绑定阶段对调左右骨名 + 镜像权重，转 90° 没用；轴向成族那个 90° 偏航是另一件事（184）」"
+        },
+        {
+          "id": "R35-F8",
+          "category": "文档",
+          "tier": "已复核",
+          "claim": "现役教程层对判据改名无感知，会在改名后继续说旧名：tutorial-facing-axis.md:66 写『facing.py 给出轴 + 左右是否 canonical』，:37 用『左右 canonical』描述 L=up×f 判据——若按 R35-F1 把 canonical_facing 改名为 facing_spec_ok，教程层仍会讲 canonical 而读者对不上机读字段名；同一层还没有任何『canonical 指左右标注、朝向合规另说』的界定，正是 R35-F1 同名异义在教程层的传播入口",
+          "status": "采纳",
+          "evidence": [
+            ".agents/skills/3d-asset-pipeline/references/tutorial-facing-axis.md",
+            "docs/125-facing_axis_2026-11-29.md",
+            "docs/172-facing_axis_audit_2026-11-30.md"
+          ],
+          "status_at": "2026-12-02",
+          "status_history": [
+            {
+              "status": "挂起",
+              "at": "2026-12-02",
+              "by": "cli"
+            },
+            {
+              "status": "采纳",
+              "at": "2026-12-02",
+              "by": "cli",
+              "note": "R35 落地：与 F1 同批"
+            }
+          ],
+          "landed": "随 R35-F1 同批落地：tutorial-facing-axis.md §四表格「工具」列改为「看 facing / facing_spec_ok（朝向轴是否合规）/ l_side（左右标注是否 canonical）」；§七停手条件加「两个 canonical 别混」提示框"
+        },
+        {
+          "id": "R35-F9",
+          "category": "文档",
+          "tier": "已复核",
+          "claim": "同一页表格内部自相矛盾，读者照着做会误判：docs/127:265 写『标签非canonical 的件（Tripo 重绑线八件）在这里必然报「左」』，但同页 :259 的小春 koharu_sym 恰恰报「右」，且 :272 的工具判词明写它 rig_canonical=True——小春 sym 属 Tripo 重绑线（只是过了对称修正），125:80 自己也区分了『tripo 八件全非canonical』与『sym 四件，非canonical，唯小春 sym 是 canonical』。『Tripo 重绑线八件』这一集合名把历史 tripo 件与当前指针 sym 件混为一谈，「必然报左」对当前指针件不成立",
+          "status": "采纳",
+          "evidence": [
+            "docs/127-ref_overlay_2026-11-29.md",
+            "docs/125-facing_axis_2026-11-29.md"
+          ],
+          "status_at": "2026-12-02",
+          "status_history": [
+            {
+              "status": "挂起",
+              "at": "2026-12-02",
+              "by": "cli"
+            },
+            {
+              "status": "采纳",
+              "at": "2026-12-02",
+              "by": "cli",
+              "note": "R35 落地：同页自相矛盾收口"
+            }
+          ],
+          "landed": "docs/127 §五之三「读法」段重写：拆成「Tripo 线历史件（*_tripo_animated 八件）全非canonical → 必然报左」与「当前指针件（*_sym_animated 四件）唯小春已修正为 canonical → 报右」两档，明写「八件必然报左」不适用于当前指针件；并加 125 §四 L2 推论：判镜像一律以 asset.json 指针件实测为准"
         }
       ]
     }
