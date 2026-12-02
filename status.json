@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-02T08:17:12+08:00",
+ "generated": "2026-12-02T10:47:27+08:00",
  "root": ".",
  "assets": [
   {
@@ -307,6 +307,8 @@
      "dir": "千恋万花-丛雨/绑定成品"
     }
    ],
+   "candidates": [],
+   "pending_decisions": [],
    "uv_reports": 2,
    "texture_reports": 0,
    "obj_count": 19,
@@ -865,6 +867,8 @@
      "dir": "千恋万花-常陆茉子/绑定成品"
     }
    ],
+   "candidates": [],
+   "pending_decisions": [],
    "uv_reports": 2,
    "texture_reports": 0,
    "obj_count": 22,
@@ -1160,7 +1164,13 @@
   },
   {
    "dir": "千恋万花-朝武芳乃",
-   "flags": [],
+   "flags": [
+    {
+     "level": "yellow",
+     "code": "ADR_PENDING",
+     "msg": "ADR-003 状态待拍板且点名本资产（ADR-003 · 芳乃：眼部细节走 A（局部重绘重生成）还是 B（保留贴图区））：见 docs/decisions/ADR-003-芳乃眼部AB.md"
+    }
+   ],
    "actions": [
     "版本链有 S5 件 fangnai_rigged_tex 高于交付指针（asset.json 交付指针在 S4 件；说明.md 声称 S4）：若 S5 已完，翻 asset.json 指针到该件"
    ],
@@ -1414,6 +1424,14 @@
      "referenced": false,
      "outfit": "校服",
      "dir": "千恋万花-朝武芳乃/绑定成品"
+    }
+   ],
+   "candidates": [],
+   "pending_decisions": [
+    {
+     "adr": "ADR-003",
+     "file": "docs/decisions/ADR-003-芳乃眼部AB.md",
+     "title": "ADR-003 · 芳乃：眼部细节走 A（局部重绘重生成）还是 B（保留贴图区）"
     }
    ],
    "uv_reports": 3,
@@ -2119,6 +2137,8 @@
    "outfit_files": {},
    "outfit_limits_n": {},
    "versions": [],
+   "candidates": [],
+   "pending_decisions": [],
    "uv_reports": 0,
    "texture_reports": 0,
    "obj_count": 1,
@@ -2241,6 +2261,11 @@
      "level": "yellow",
      "code": "STAMPED_BASELINE",
      "msg": "files.glb 内容 = 补写指纹（0e2720c2，建于 2026-12-01T07:59:15+08:00），但固化在 2026-11-29T17:42:24+08:00、文件 mtime 2026-11-29T18:58:59+08:00：冻结→mtime 之间是否重导过，事后指纹查不出来。要真自证就重跑 deliver/manifest 一起冻结。"
+    },
+    {
+     "level": "yellow",
+     "code": "ADR_PENDING",
+     "msg": "ADR-004 状态待拍板且点名本资产（ADR-004 · 小春：PBR 版是否转正为主指针）：见 docs/decisions/ADR-004-小春PBR转正.md"
     }
    ],
    "actions": [
@@ -2339,6 +2364,14 @@
      "referenced": false,
      "outfit": "和服",
      "dir": "千恋万花-鞍马小春/绑定成品"
+    }
+   ],
+   "candidates": [],
+   "pending_decisions": [
+    {
+     "adr": "ADR-004",
+     "file": "docs/decisions/ADR-004-小春PBR转正.md",
+     "title": "ADR-004 · 小春：PBR 版是否转正为主指针"
     }
    ],
    "uv_reports": 2,
@@ -2710,6 +2743,8 @@
      "dir": "千恋万花-马庭芦花/绑定成品"
     }
    ],
+   "candidates": [],
+   "pending_decisions": [],
    "uv_reports": 6,
    "texture_reports": 0,
    "obj_count": 7,
@@ -3001,6 +3036,8 @@
      "dir": "战舰少女-独角兽/绑定成品"
     }
    ],
+   "candidates": [],
+   "pending_decisions": [],
    "uv_reports": 1,
    "texture_reports": 0,
    "obj_count": 6,
@@ -3262,6 +3299,8 @@
    "outfit_files": {},
    "outfit_limits_n": {},
    "versions": [],
+   "candidates": [],
+   "pending_decisions": [],
    "uv_reports": 0,
    "texture_reports": 0,
    "obj_count": 1,
@@ -3384,6 +3423,16 @@
      "level": "yellow",
      "code": "STAMPED_BASELINE",
      "msg": "files.glb 内容 = 补写指纹（a8e2e08f，建于 2026-12-01T07:59:15+08:00），但固化在 2026-11-29T03:54:23+08:00、文件 mtime 2026-11-29T18:55:56+08:00：冻结→mtime 之间是否重导过，事后指纹查不出来。要真自证就重跑 deliver/manifest 一起冻结。"
+    },
+    {
+     "level": "yellow",
+     "code": "POINTER_CANDIDATE",
+     "msg": "永不枯萎的世界与终焉之花-莲/asset_atlas_candidate.json 是已固化的候选指针件（PASS_WITH_LIMITS，lian_tri_atlas_animated.glb，tri=48248 / 材质 1 / 图 1），但主指针仍是 lian_tri_animated：翻不翻是待拍板事项，别读成「没做」"
+    },
+    {
+     "level": "yellow",
+     "code": "ADR_PENDING",
+     "msg": "ADR-002 状态待拍板且点名本资产（ADR-002 · 莲：图集版是否翻主指针）：见 docs/decisions/ADR-002-莲图集翻指针.md"
     }
    ],
    "actions": [],
@@ -3460,6 +3509,26 @@
      "dir": "永不枯萎的世界与终焉之花-莲/绑定成品"
     }
    ],
+   "candidates": [
+    {
+     "file": "永不枯萎的世界与终焉之花-莲/asset_atlas_candidate.json",
+     "outfit": null,
+     "status": "PASS_WITH_LIMITS",
+     "glb": "永不枯萎的世界与终焉之花-莲/绑定成品/lian_tri_atlas_animated.glb",
+     "generated": "2026-11-29T09:52:44+08:00",
+     "tri": 48248,
+     "joints": 73,
+     "materials": 1,
+     "images": 1
+    }
+   ],
+   "pending_decisions": [
+    {
+     "adr": "ADR-002",
+     "file": "docs/decisions/ADR-002-莲图集翻指针.md",
+     "title": "ADR-002 · 莲：图集版是否翻主指针"
+    }
+   ],
    "uv_reports": 1,
    "texture_reports": 0,
    "obj_count": 2,
@@ -3467,7 +3536,7 @@
     {
      "dir": "永不枯萎的世界与终焉之花-莲/水手服/生成源（tripo3d-p2）",
      "objs": [
-      "贴图生成（2Kpbr）/tripo_convert_16802e21-b258-451d-bafb-b3707ff659bb-v1.obj"
+      "贴图生成（2Kpbr）/莲-水手服-v1-2kpbr.obj"
      ],
      "glbs": []
     },
@@ -3967,7 +4036,7 @@
      "url": "/_rigcheck/reports/part/永不枯萎的世界与终焉之花-莲/永不枯萎的世界与终焉之花-莲__生成源（tripo3d-p2）__智能网格__2-智能拓扑重生成-前一个与后一个哪个好__莲-水手服2 (1)_parts.json",
      "available": true,
      "note": null,
-     "count": 6
+     "count": 7
     },
     {
      "stage": "S2-S3",
@@ -4099,6 +4168,8 @@
      "dir": "碧蓝航线-独角兽/绑定成品"
     }
    ],
+   "candidates": [],
+   "pending_decisions": [],
    "uv_reports": 1,
    "texture_reports": 0,
    "obj_count": 5,
@@ -4352,6 +4423,8 @@
    "outfit_files": {},
    "outfit_limits_n": {},
    "versions": [],
+   "candidates": [],
+   "pending_decisions": [],
    "uv_reports": 0,
    "texture_reports": 0,
    "obj_count": 2,
@@ -4522,6 +4595,8 @@
    "outfit_files": {},
    "outfit_limits_n": {},
    "versions": [],
+   "candidates": [],
+   "pending_decisions": [],
    "uv_reports": 0,
    "texture_reports": 0,
    "obj_count": 7,
@@ -4658,5 +4733,5 @@
  ],
  "md_dangling": [],
  "red": 0,
- "yellow": 16
+ "yellow": 20
 }
