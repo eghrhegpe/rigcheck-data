@@ -1,0 +1,100 @@
+{
+ "rev": "2026-12-01b",
+ "glb_sha256": "ce900ebde7c9bea7",
+ "file": "unicorn_girl.glb",
+ "vt": 762268,
+ "uv_tri": 1431104,
+ "uv_islands": 751,
+ "texel_density_px_per_m": {
+  "median": 33608.7,
+  "p10": 10407.6,
+  "p90": 69989.3,
+  "spread_x": 6.7
+ },
+ "island_density": {
+  "n": 751,
+  "median": 44887.1,
+  "worst": 2390.2,
+  "blurred_lt500": 0,
+  "blur_area_pct": 0.0,
+  "worst_major": 9071.5,
+  "blur_px_per_m": 500,
+  "major_island_area_pct": 0.5,
+  "ample_px_per_m": 2000,
+  "over_px_per_m": 10000
+ },
+ "worst_islands_world": [
+  {
+   "px_per_m": 2390.2,
+   "center_xyz_m": [
+    0.076,
+    0.305,
+    -0.045
+   ],
+   "area_pct": 0.0
+  },
+  {
+   "px_per_m": 2455.2,
+   "center_xyz_m": [
+    -0.058,
+    -0.067,
+    -0.158
+   ],
+   "area_pct": 0.0
+  },
+  {
+   "px_per_m": 3134.5,
+   "center_xyz_m": [
+    0.026,
+    -0.021,
+    -0.189
+   ],
+   "area_pct": 0.029
+  },
+  {
+   "px_per_m": 3296.8,
+   "center_xyz_m": [
+    0.037,
+    0.125,
+    -0.088
+   ],
+   "area_pct": 0.0
+  },
+  {
+   "px_per_m": 4884.6,
+   "center_xyz_m": [
+    -0.031,
+    0.079,
+    -0.006
+   ],
+   "area_pct": 0.086
+  }
+ ],
+ "uv_area_sum": 151.1788,
+ "degenerate_tri": 0,
+ "materials": 1,
+ "textures": 3,
+ "tex_desc": "4096x4096",
+ "total_texels": 50331648,
+ "images": 3,
+ "pot_ok": true,
+ "vram_mb": 201.3,
+ "uvmap": null,
+ "uvmap_bytes": null,
+ "uvmap_note": null,
+ "mat_note": "50.3M texel ≈ 201 MB 显存(RGBA8) · 1 材质（单图集 ✓）",
+ "verdict": "PASS（观感与成本无红线；取色方法见「①方法」）",
+ "verdict_code": "PASS",
+ "check_method": {
+  "text": "岛数 751 > 200：本地采样型取色（立绘投影/岛均值/反投烘）禁做（602 四条全灭）；结构型逐岛平涂与直接用生成端贴图不受限",
+  "code": "SAMPLE_FORBIDDEN"
+ },
+ "check_quality": {
+  "text": "无 <500px/m 岛（岛级 median 44887.1、最糊 2390.2）→ 观感过；极差 6.7× >3.0 → 局部糊/过密并存，反投不可",
+  "code": "OK"
+ },
+ "check_cost": {
+  "text": "50.3M texel ≈ 201 MB 显存(RGBA8) · 1 材质（单图集 ✓）",
+  "code": "OK"
+ }
+}

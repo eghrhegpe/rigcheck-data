@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-02T15:54:59+08:00",
+ "generated": "2026-12-02T16:38:15+08:00",
  "root": ".",
  "assets": [
   {
@@ -27,16 +27,8 @@
    "joints": 73,
    "morph": 0,
    "refs": {
-    "character_art": "常服/参考图/原始立绘/congyu.png",
+    "character_art": "和服/参考图/原始立绘/丛雨-和服-原始立绘.png",
     "outfits": {
-     "常服": {
-      "character_art": "常服/参考图/原始立绘/congyu.png",
-      "views": {
-       "front": "常服/参考图/views/front.png",
-       "back": "常服/参考图/views/back.png",
-       "left": "常服/参考图/views/left.png"
-      }
-     },
      "和服": {
       "character_art": "和服/参考图/原始立绘/丛雨-和服-原始立绘.png",
       "views": {
@@ -310,7 +302,7 @@
    ],
    "candidates": [],
    "pending_decisions": [],
-   "uv_reports": 2,
+   "uv_reports": 21,
    "texture_reports": 0,
    "obj_count": 19,
    "model_dirs": [
@@ -446,10 +438,10 @@
      "stage": "S0",
      "role": "design_basis",
      "label": "基准立绘（设计意图）",
-     "path": null,
-     "url": null,
-     "available": false,
-     "note": "无登记立绘，也无三视图目录候选"
+     "path": "千恋万花-丛雨/和服/参考图/原始立绘/丛雨-和服-原始立绘.png",
+     "url": "/千恋万花-丛雨/和服/参考图/原始立绘/丛雨-和服-原始立绘.png",
+     "available": true,
+     "note": null
     },
     {
      "stage": "S1",
@@ -489,7 +481,7 @@
      "url": "/_rigcheck/reports/uv/千恋万花-丛雨/congyu_sym_animated_uv.json",
      "available": true,
      "note": null,
-     "count": 2
+     "count": 21
     },
     {
      "stage": "S4",
@@ -513,9 +505,9 @@
    "outfits": [
     {
      "name": "常服",
-     "art": null,
-     "url": null,
-     "has_art": false,
+     "art": "和服/参考图/原始立绘/丛雨-和服-原始立绘.png",
+     "url": "/千恋万花-丛雨/和服/参考图/原始立绘/丛雨-和服-原始立绘.png",
+     "has_art": true,
      "delivered": true,
      "source": "asset.json"
     },
@@ -1433,7 +1425,7 @@
      "title": "ADR-003 · 芳乃：眼部细节走 A（局部重绘重生成）还是 B（保留贴图区）"
     }
    ],
-   "uv_reports": 3,
+   "uv_reports": 27,
    "texture_reports": 0,
    "obj_count": 24,
    "model_dirs": [
@@ -2014,7 +2006,7 @@
      "url": "/_rigcheck/reports/uv/千恋万花-朝武芳乃/fangnai_rigged_tex_uv.json",
      "available": true,
      "note": null,
-     "count": 3
+     "count": 27
     },
     {
      "stage": "S4",
@@ -2104,9 +2096,7 @@
      "msg": "有外来 GLB（生成源（混元3d-3.0）/ 等 1 个）但无 asset.json：未过闸门"
     }
    ],
-   "actions": [
-    "外来件未过闸门：S1 起验收（obj_peek / glb_gate），或标为素材：python _rigcheck\\run.py material --asset 千恋万花-蕾娜"
-   ],
+   "actions": [],
    "asset_id": "-",
    "status": null,
    "generated": null,
@@ -2142,7 +2132,7 @@
    "versions": [],
    "candidates": [],
    "pending_decisions": [],
-   "uv_reports": 0,
+   "uv_reports": 1,
    "texture_reports": 0,
    "obj_count": 1,
    "model_dirs": [
@@ -2210,10 +2200,11 @@
      "stage": "S5",
      "role": "uv",
      "label": "UV 读数 JSON",
-     "path": null,
-     "url": null,
-     "available": false,
-     "note": "无 uv 读数：uv 目录为空"
+     "path": "_rigcheck/reports/uv/千恋万花-蕾娜/蕾娜-混元v1_uv.json",
+     "url": "/_rigcheck/reports/uv/千恋万花-蕾娜/蕾娜-混元v1_uv.json",
+     "available": true,
+     "note": null,
+     "count": 1
     },
     {
      "stage": "S4",
@@ -2380,7 +2371,7 @@
      "title": "ADR-004 · 小春：PBR 版是否转正为主指针"
     }
    ],
-   "uv_reports": 2,
+   "uv_reports": 4,
    "texture_reports": 0,
    "obj_count": 1,
    "model_dirs": [
@@ -2548,7 +2539,7 @@
      "url": "/_rigcheck/reports/uv/千恋万花-鞍马小春/koharu_sym_animated_uv.json",
      "available": true,
      "note": null,
-     "count": 2
+     "count": 4
     },
     {
      "stage": "S4",
@@ -3052,7 +3043,7 @@
    ],
    "candidates": [],
    "pending_decisions": [],
-   "uv_reports": 1,
+   "uv_reports": 8,
    "texture_reports": 0,
    "obj_count": 6,
    "model_dirs": [
@@ -3215,11 +3206,11 @@
      "stage": "S5",
      "role": "uv",
      "label": "UV 读数 JSON",
-     "path": "_rigcheck/reports/uv/战舰少女-独角兽/unicorn_tripo_animated_uv.json",
-     "url": "/_rigcheck/reports/uv/战舰少女-独角兽/unicorn_tripo_animated_uv.json",
+     "path": "_rigcheck/reports/uv/战舰少女-独角兽/unicorn_girl_uv.json",
+     "url": "/_rigcheck/reports/uv/战舰少女-独角兽/unicorn_girl_uv.json",
      "available": true,
      "note": null,
-     "count": 1
+     "count": 8
     },
     {
      "stage": "S4",
@@ -3276,7 +3267,6 @@
    "dir": "樱花云-所长",
    "flags": [],
    "actions": [
-    "生成件已标素材（素材.json），不走验收——出库前需删掉该标记重新过闸",
     "生成件已标素材（素材.json），不走验收——出库前需删掉该标记重新过闸"
    ],
    "asset_id": "-",
@@ -3319,7 +3309,7 @@
    "versions": [],
    "candidates": [],
    "pending_decisions": [],
-   "uv_reports": 0,
+   "uv_reports": 1,
    "texture_reports": 0,
    "obj_count": 1,
    "model_dirs": [
@@ -3387,10 +3377,11 @@
      "stage": "S5",
      "role": "uv",
      "label": "UV 读数 JSON",
-     "path": null,
-     "url": null,
-     "available": false,
-     "note": "无 uv 读数：uv 目录为空"
+     "path": "_rigcheck/reports/uv/樱花云-所长/所长-混元v1_uv.json",
+     "url": "/_rigcheck/reports/uv/樱花云-所长/所长-混元v1_uv.json",
+     "available": true,
+     "note": null,
+     "count": 1
     },
     {
      "stage": "S4",
@@ -3551,7 +3542,7 @@
      "title": "ADR-002 · 莲：图集版是否翻主指针"
     }
    ],
-   "uv_reports": 1,
+   "uv_reports": 8,
    "texture_reports": 0,
    "obj_count": 2,
    "model_dirs": [
@@ -4073,7 +4064,7 @@
      "url": "/_rigcheck/reports/uv/永不枯萎的世界与终焉之花-莲/lian_tri_animated_uv.json",
      "available": true,
      "note": null,
-     "count": 1
+     "count": 8
     },
     {
      "stage": "S4",
@@ -4184,7 +4175,7 @@
    ],
    "candidates": [],
    "pending_decisions": [],
-   "uv_reports": 1,
+   "uv_reports": 7,
    "texture_reports": 0,
    "obj_count": 5,
    "model_dirs": [
@@ -4349,7 +4340,7 @@
      "url": "/_rigcheck/reports/uv/碧蓝航线-独角兽/unicorn_animated_uv.json",
      "available": true,
      "note": null,
-     "count": 1
+     "count": 7
     },
     {
      "stage": "S4",
@@ -4405,9 +4396,7 @@
      "msg": "有外来 GLB（智能网格/ 等 6 个）但无 asset.json：未过闸门"
     }
    ],
-   "actions": [
-    "外来件未过闸门：S1 起验收（obj_peek / glb_gate），或标为素材：python _rigcheck\\run.py material --asset 闪耀星骑士-百可花"
-   ],
+   "actions": [],
    "asset_id": "-",
    "status": null,
    "generated": null,
@@ -4443,7 +4432,7 @@
    "versions": [],
    "candidates": [],
    "pending_decisions": [],
-   "uv_reports": 0,
+   "uv_reports": 6,
    "texture_reports": 0,
    "obj_count": 2,
    "model_dirs": [
@@ -4522,10 +4511,11 @@
      "stage": "S5",
      "role": "uv",
      "label": "UV 读数 JSON",
-     "path": null,
-     "url": null,
-     "available": false,
-     "note": "无 uv 读数：uv 目录为空"
+     "path": "_rigcheck/reports/uv/闪耀星骑士-百可花/百可花-v1_uv.json",
+     "url": "/_rigcheck/reports/uv/闪耀星骑士-百可花/百可花-v1_uv.json",
+     "available": true,
+     "note": null,
+     "count": 6
     },
     {
      "stage": "S4",
@@ -4580,9 +4570,7 @@
      "msg": "有外来 GLB（生成源（混元3d-3.0）/ 等 1 个）但无 asset.json：未过闸门"
     }
    ],
-   "actions": [
-    "外来件未过闸门：S1 起验收（obj_peek / glb_gate），或标为素材：python _rigcheck\\run.py material --asset 闪耀星骑士-静羽-心愿"
-   ],
+   "actions": [],
    "asset_id": "-",
    "status": null,
    "generated": null,
@@ -4618,7 +4606,7 @@
    "versions": [],
    "candidates": [],
    "pending_decisions": [],
-   "uv_reports": 0,
+   "uv_reports": 7,
    "texture_reports": 0,
    "obj_count": 7,
    "model_dirs": [
@@ -4698,10 +4686,11 @@
      "stage": "S5",
      "role": "uv",
      "label": "UV 读数 JSON",
-     "path": null,
-     "url": null,
-     "available": false,
-     "note": "无 uv 读数：uv 目录为空"
+     "path": "_rigcheck/reports/uv/闪耀星骑士-静羽-心愿/静羽-心愿-v1-局部重绘1_uv.json",
+     "url": "/_rigcheck/reports/uv/闪耀星骑士-静羽-心愿/静羽-心愿-v1-局部重绘1_uv.json",
+     "available": true,
+     "note": null,
+     "count": 7
     },
     {
      "stage": "S4",
