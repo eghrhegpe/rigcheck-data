@@ -6459,6 +6459,112 @@
               "by": "cli"
             }
           ]
+        },
+        {
+          "id": "R36-F3",
+          "category": "工具",
+          "tier": "已复核",
+          "claim": "自陈豁免的判据有三个实测坑：① 反引号导致漏认——文档真写「按「docs/219」账/料判据」（docs/219 带反引号），而措辞表登记的是「按 docs/219」（无反引号）→ 明明写了已出库的文档被误报死链；② 剥路径时把文件名一起剥掉 → 点名信息随路径消失，真点名反而认不出来；③ 集合式自陈（「这两个读数已出库」「q1/q2/q3 已出库」）人读得懂但机器判红。三坑都在同一处真实文档（docs/125 L137）上暴露。",
+          "status": "采纳",
+          "evidence": [
+            "_rigcheck/docs_lint.py",
+            "_rigcheck/test_docs_lint_evidence.py"
+          ],
+          "landed": "_has_self_wording() 先剥反引号；_strip_other_pointer_paths() 只剥目录留文件名且只剥别人的指针；_collective_self_declared() 认集合词+逐个点名；_named_in() 加 stem 写法与词边界。单测 21→28 例",
+          "status_at": "2026-12-02",
+          "status_history": [
+            {
+              "status": "采纳",
+              "at": "2026-12-02",
+              "by": "cli"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "R37-2026-12-02-baseline-retire",
+      "date": "2026-12-02",
+      "scope": "死证据指针清账收官：42 条存量逐条销完 → 机器侧冻结名单退休（闸门改常驻体检）；机制侧补兄弟裸名死链盲区（同一行清单里没重复写目录的裸名）",
+      "agents": "主代理（复核 4 个子代理分片的落地）+ 闸门判据自修",
+      "declared_categories": [
+        "文档",
+        "工具"
+      ],
+      "findings": [
+        {
+          "id": "R37-F1",
+          "category": "工具",
+          "tier": "已复核",
+          "claim": "死证据闸门的机器侧冻结名单已无存在理由：42 条存量逐条销完（改指活件 1 条 + 正文自陈 41 条）后，无未销账 → 名单清空退休。此后豁免只认『文档正文自陈』，机器与读者读同一句话；闸门改常驻体检（run.py dead-evidence .，未销账 >0 即退出码 1），不再有兜底名单。新增死指针一律出红。",
+          "status": "采纳",
+          "evidence": [
+            "_rigcheck/docs_lint.py",
+            "_rigcheck/dead_evidence_report.py",
+            "_rigcheck/test_docs_lint_evidence.py"
+          ],
+          "landed": "docs_lint.py：DEAD_EVIDENCE_BASELINE 清空 + 删 reap_zombie_baseline/baseline_stale_entries；lint 第 ⑧ 条改为常驻体检（scan_all 全量 + 未销账计数）；dead_evidence_report.py 重写为 scan_all/scan_unsettled 双视图；test_docs_lint_evidence.py 34 例（含『基线非空即红』回归钉）；docs/149 与 AGENTS.md 同步；docs/016 工具索引更新",
+          "assets": [
+            "全仓"
+          ],
+          "status_at": "2026-12-02",
+          "status_history": [
+            {
+              "status": "采纳",
+              "at": "2026-12-02",
+              "by": "cli"
+            }
+          ]
+        },
+        {
+          "id": "R37-F2",
+          "category": "工具",
+          "tier": "已复核",
+          "claim": "死证据闸门有个结构性盲区：只认带 reports/ 前缀的指针，于是同一行清单里没重复写目录的兄弟裸名（b.json）完全看不见——读者照样要点开，点不开同样是死链。实测 5 处（docs/201 三处、docs/214 两处），且其中 3 处正是上一轮子代理「改指活替代」时改过的那一行（改指时漏看了并列的兄弟名）。",
+          "status": "采纳",
+          "evidence": [
+            "_rigcheck/docs_lint.py",
+            "docs/201-congyu_rigify_redo_2026-11-28.md",
+            "docs/214-reports_disk_cleanup_2026-12-02.md"
+          ],
+          "landed": "docs_lint.py：加 RE_BARE_SIBLING + _resolve_sibling（目录型指针→该目录 / 文件型指针→reports 根 / 全仓递归兜底）+ _self_declared_line（按小句作用域判自陈：括号内容算进所属名字的句子）；docs/201 L13、docs/214 L41 两处兄弟裸名就地自陈；测试补 6 例（含『行内无 reports 指针时不认裸名』防 asset.json 误报）",
+          "assets": [
+            "docs/201",
+            "docs/214"
+          ],
+          "status_at": "2026-12-02",
+          "status_history": [
+            {
+              "status": "采纳",
+              "at": "2026-12-02",
+              "by": "cli"
+            }
+          ]
+        },
+        {
+          "id": "R37-F3",
+          "category": "文档",
+          "tier": "已复核",
+          "claim": "四个子代理分片改文档时，只盯住了任务清单里点名的那个指针，同一行并列的兄弟裸名漏改——改指活替代时尤其容易漏（改完一个名字就以为整行清干净了）。这类漏改闸门当时看不见，因为闸门本身没有兄弟裸名口径（R37-F2），所以是主代理复核时才发现的。",
+          "status": "采纳",
+          "evidence": [
+            "_rigcheck/docs_lint.py",
+            "docs/201-congyu_rigify_redo_2026-11-28.md",
+            "docs/214-reports_disk_cleanup_2026-12-02.md"
+          ],
+          "landed": "docs/201 L13、docs/214 L41 就地补自陈（保留结论不变：214 那格的结论是 e1 目录非空，PNG 仍在盘，只是两份 JSON 已被清出）；闸门补上兄弟裸名口径后同类漏改当场可见",
+          "assets": [
+            "docs/201",
+            "docs/214"
+          ],
+          "status_at": "2026-12-02",
+          "status_history": [
+            {
+              "status": "采纳",
+              "at": "2026-12-02",
+              "by": "cli"
+            }
+          ]
         }
       ]
     }
