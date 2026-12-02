@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-02T11:59:48+08:00",
+ "generated": "2026-12-02T12:25:41+08:00",
  "root": ".",
  "assets": [
   {
@@ -4755,5 +4755,87 @@
  ],
  "md_dangling": [],
  "red": 0,
- "yellow": 20
+ "yellow": 20,
+ "pending_adrs": [
+  {
+   "adr": "ADR-001",
+   "file": "docs/decisions/ADR-001-s6-终产物定调.md",
+   "title": "ADR-001 · S6 出库终产物定调（语义骨名 / morph / lookAt / 减面 / 物理）",
+   "status": "待拍板（2026-11-28 起挂起，影响全树 8 件交付件）",
+   "pending": true,
+   "assets": []
+  },
+  {
+   "adr": "ADR-002",
+   "file": "docs/decisions/ADR-002-莲图集翻指针.md",
+   "title": "ADR-002 · 莲：图集版是否翻主指针",
+   "status": "待拍板",
+   "pending": true,
+   "assets": [
+    "永不枯萎的世界与终焉之花-莲"
+   ]
+  },
+  {
+   "adr": "ADR-003",
+   "file": "docs/decisions/ADR-003-芳乃眼部AB.md",
+   "title": "ADR-003 · 芳乃：眼部细节走 A（局部重绘重生成）还是 B（保留贴图区）",
+   "status": "待拍板（记录倾向 B）",
+   "pending": true,
+   "assets": [
+    "千恋万花-朝武芳乃"
+   ]
+  },
+  {
+   "adr": "ADR-004",
+   "file": "docs/decisions/ADR-004-小春PBR转正.md",
+   "title": "ADR-004 · 小春：PBR 版是否转正为主指针",
+   "status": "待拍板",
+   "pending": true,
+   "assets": [
+    "千恋万花-鞍马小春"
+   ]
+  },
+  {
+   "adr": "ADR-005",
+   "file": "docs/decisions/ADR-005-两仓分治复盘.md",
+   "title": "ADR-005 · 两仓分治复盘：文档与项目分开是否收为单仓",
+   "status": "待拍板（2026-11-30 用户倾向「文档与项目分开会带来严重负面影响」，未定案）",
+   "pending": true,
+   "assets": []
+  },
+  {
+   "adr": "ADR-006",
+   "file": "docs/decisions/ADR-006-文档收敛总则.md",
+   "title": "ADR-006 · 文档层要不要收敛（总则与三种强度）",
+   "status": "待拍板（2026-12-02 提出，附全量实测）",
+   "pending": true,
+   "assets": []
+  }
+ ],
+ "global_adrs": [
+  {
+   "adr": "ADR-001",
+   "file": "docs/decisions/ADR-001-s6-终产物定调.md",
+   "title": "ADR-001 · S6 出库终产物定调（语义骨名 / morph / lookAt / 减面 / 物理）",
+   "status": "待拍板（2026-11-28 起挂起，影响全树 8 件交付件）",
+   "pending": true,
+   "assets": []
+  },
+  {
+   "adr": "ADR-005",
+   "file": "docs/decisions/ADR-005-两仓分治复盘.md",
+   "title": "ADR-005 · 两仓分治复盘：文档与项目分开是否收为单仓",
+   "status": "待拍板（2026-11-30 用户倾向「文档与项目分开会带来严重负面影响」，未定案）",
+   "pending": true,
+   "assets": []
+  },
+  {
+   "adr": "ADR-006",
+   "file": "docs/decisions/ADR-006-文档收敛总则.md",
+   "title": "ADR-006 · 文档层要不要收敛（总则与三种强度）",
+   "status": "待拍板（2026-12-02 提出，附全量实测）",
+   "pending": true,
+   "assets": []
+  }
+ ]
 }
