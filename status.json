@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-02T13:03:14+08:00",
+ "generated": "2026-12-02T15:54:09+08:00",
  "root": ".",
  "assets": [
   {
@@ -46,9 +46,7 @@
       }
      },
      "校服": {
-      "character_art": "校服/参考图/原始立绘/丛雨-校服-原始立绘.png"
-     },
-     "校服.views": {
+      "character_art": "校服/参考图/原始立绘/丛雨-校服-原始立绘.png",
       "views": {
        "front": "校服/参考图/views/front.png",
        "back": "校服/参考图/views/back.png",
@@ -58,9 +56,7 @@
       }
      },
      "居家服": {
-      "character_art": "居家服/参考图/原始立绘/丛雨-居家服-原始立绘.png"
-     },
-     "居家服.views": {
+      "character_art": "居家服/参考图/原始立绘/丛雨-居家服-原始立绘.png",
       "views": {
        "sheet": "居家服/参考图/views/三视图.png",
        "tpose": "居家服/参考图/views/t姿标准版.png"
@@ -68,6 +64,7 @@
      }
     }
    },
+   "material": null,
    "primary_outfit": "常服",
    "files": {
     "blend": {
@@ -539,26 +536,10 @@
      "source": "derived:refs"
     },
     {
-     "name": "校服.views",
-     "art": null,
-     "url": null,
-     "has_art": false,
-     "delivered": false,
-     "source": "derived:refs"
-    },
-    {
      "name": "居家服",
      "art": "居家服/参考图/原始立绘/丛雨-居家服-原始立绘.png",
      "url": "/千恋万花-丛雨/居家服/参考图/原始立绘/丛雨-居家服-原始立绘.png",
      "has_art": true,
-     "delivered": false,
-     "source": "derived:refs"
-    },
-    {
-     "name": "居家服.views",
-     "art": null,
-     "url": null,
-     "has_art": false,
      "delivered": false,
      "source": "derived:refs"
     }
@@ -654,6 +635,7 @@
      }
     }
    },
+   "material": null,
    "primary_outfit": "校服",
    "files": {
     "blend": {
@@ -879,7 +861,7 @@
    ],
    "candidates": [],
    "pending_decisions": [],
-   "uv_reports": 2,
+   "uv_reports": 23,
    "texture_reports": 0,
    "obj_count": 22,
    "model_dirs": [
@@ -1085,7 +1067,7 @@
      "url": "/_rigcheck/reports/uv/千恋万花-常陆茉子/matsuri_tripo_animated_uv.json",
      "available": true,
      "note": null,
-     "count": 2
+     "count": 23
     },
     {
      "stage": "S4",
@@ -1227,6 +1209,7 @@
      }
     }
    },
+   "material": null,
    "primary_outfit": "校服",
    "files": {
     "blend": {
@@ -2122,7 +2105,7 @@
     }
    ],
    "actions": [
-    "外来件未过闸门：S1 起验收（obj_peek / glb_gate）或明确标为素材"
+    "外来件未过闸门：S1 起验收（obj_peek / glb_gate），或标为素材：python _rigcheck\\run.py material --asset 千恋万花-蕾娜"
    ],
    "asset_id": "-",
    "status": null,
@@ -2132,6 +2115,7 @@
    "joints": null,
    "morph": null,
    "refs": null,
+   "material": null,
    "primary_outfit": null,
    "files": {
     "blend": {
@@ -2301,6 +2285,7 @@
    "refs": {
     "character_art": "和服/参考图/原始立绘/鞍马小春-原立绘.png"
    },
+   "material": null,
    "primary_outfit": "和服",
    "files": {
     "blend": {
@@ -2626,6 +2611,7 @@
    "refs": {
     "character_art": "和服/参考图/原始立绘/马庭芦花立绘.png"
    },
+   "material": null,
    "primary_outfit": "和服",
    "files": {
     "blend": {
@@ -2769,7 +2755,7 @@
    ],
    "candidates": [],
    "pending_decisions": [],
-   "uv_reports": 6,
+   "uv_reports": 13,
    "texture_reports": 0,
    "obj_count": 7,
    "model_dirs": [
@@ -2918,7 +2904,7 @@
      "url": "/_rigcheck/reports/uv/千恋万花-马庭芦花/luhua_sym_animated_uv.json",
      "available": true,
      "note": null,
-     "count": 6
+     "count": 13
     },
     {
      "stage": "S4",
@@ -2989,6 +2975,7 @@
    "refs": {
     "character_art": "常服/参考图/原始立绘/L_NORMAL_127.png"
    },
+   "material": null,
    "primary_outfit": "常服",
    "files": {
     "blend": {
@@ -3287,15 +3274,10 @@
   },
   {
    "dir": "樱花云-所长",
-   "flags": [
-    {
-     "level": "yellow",
-     "code": "NOT_DELIVERED",
-     "msg": "有外来 GLB（生成源（混元3d-3.0）/ 等 1 个）但无 asset.json：未过闸门"
-    }
-   ],
+   "flags": [],
    "actions": [
-    "外来件未过闸门：S1 起验收（obj_peek / glb_gate）或明确标为素材"
+    "生成件已标素材（素材.json），不走验收——出库前需删掉该标记重新过闸",
+    "生成件已标素材（素材.json），不走验收——出库前需删掉该标记重新过闸"
    ],
    "asset_id": "-",
    "status": null,
@@ -3305,6 +3287,12 @@
    "joints": null,
    "morph": null,
    "refs": null,
+   "material": {
+    "asset": "樱花云-所长",
+    "material": true,
+    "reason": "混元生成件仅作对照参考，不走交付验收",
+    "marked": "2026-12-02T13:44:51+08:00"
+   },
    "primary_outfit": null,
    "files": {
     "blend": {
@@ -3477,6 +3465,7 @@
    "refs": {
     "character_art": "常服/参考图/原始立绘/莲-水手服.png"
    },
+   "material": null,
    "primary_outfit": "常服",
    "files": {
     "blend": {
@@ -4150,6 +4139,7 @@
    "refs": {
     "character_art": "参考图/原始立绘/独角兽_默认立绘.jpg"
    },
+   "material": null,
    "primary_outfit": null,
    "files": {
     "blend": {
@@ -4416,7 +4406,7 @@
     }
    ],
    "actions": [
-    "外来件未过闸门：S1 起验收（obj_peek / glb_gate）或明确标为素材"
+    "外来件未过闸门：S1 起验收（obj_peek / glb_gate），或标为素材：python _rigcheck\\run.py material --asset 闪耀星骑士-百可花"
    ],
    "asset_id": "-",
    "status": null,
@@ -4426,6 +4416,7 @@
    "joints": null,
    "morph": null,
    "refs": null,
+   "material": null,
    "primary_outfit": null,
    "files": {
     "blend": {
@@ -4590,7 +4581,7 @@
     }
    ],
    "actions": [
-    "外来件未过闸门：S1 起验收（obj_peek / glb_gate）或明确标为素材"
+    "外来件未过闸门：S1 起验收（obj_peek / glb_gate），或标为素材：python _rigcheck\\run.py material --asset 闪耀星骑士-静羽-心愿"
    ],
    "asset_id": "-",
    "status": null,
@@ -4600,6 +4591,7 @@
    "joints": null,
    "morph": null,
    "refs": null,
+   "material": null,
    "primary_outfit": null,
    "files": {
     "blend": {
@@ -4763,7 +4755,7 @@
  ],
  "md_dangling": [],
  "red": 0,
- "yellow": 20,
+ "yellow": 19,
  "pending_adrs": [
   {
    "adr": "ADR-001",
