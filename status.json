@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-02T11:55:52+08:00",
+ "generated": "2026-12-02T11:58:24+08:00",
  "root": ".",
  "assets": [
   {
@@ -14,16 +14,6 @@
      "level": "yellow",
      "code": "STAMPED_BASELINE",
      "msg": "files.glb 内容 = 补写指纹（ed005377，建于 2026-12-01T07:59:14+08:00），但固化在 2026-11-29T13:34:40+08:00、文件 mtime 2026-11-29T18:30:00+08:00：冻结→mtime 之间是否重导过，事后指纹查不出来。要真自证就重跑 deliver/manifest 一起冻结。"
-    },
-    {
-     "level": "yellow",
-     "code": "STAGE_LEDGER_MISSING",
-     "msg": "asset.json 没有 files.stage（阶段指针还只在 说明.md 散文里）：python _rigcheck\\manifest.py --out 千恋万花-丛雨\\asset.json --stage S5"
-    },
-    {
-     "level": "yellow",
-     "code": "STAGE_LEDGER_MISSING",
-     "msg": "服装层已建块却没写阶段：校服, 神刀服——多套服装的阶段互不相干，顶层指针代表不了它们（莲实测顶部 S4、水手服段 S3.5）：python _rigcheck\\manifest.py --out 千恋万花-丛雨\\asset.json --outfit <服装> --stage S<几>"
     }
    ],
    "actions": [
@@ -208,8 +198,8 @@
     "神刀服": 1
    },
    "outfit_stages": {
-    "校服": null,
-    "神刀服": null
+    "校服": "S4",
+    "神刀服": "S4"
    },
    "versions": [
     {
@@ -382,7 +372,7 @@
    "views": [],
    "pointer": 5,
    "pointer_src": "当前 S5 完",
-   "stage_ledger": null,
+   "stage_ledger": "S5",
    "gate_mm": 9.11,
    "height_m": 1.0123,
    "evidence": [
@@ -617,16 +607,6 @@
      "level": "yellow",
      "code": "STAMPED_BASELINE",
      "msg": "files.glb 内容 = 补写指纹（8a27c316，建于 2026-12-01T07:59:15+08:00），但固化在 2026-11-29T02:11:55+08:00、文件 mtime 2026-11-29T18:30:49+08:00：冻结→mtime 之间是否重导过，事后指纹查不出来。要真自证就重跑 deliver/manifest 一起冻结。"
-    },
-    {
-     "level": "yellow",
-     "code": "STAGE_LEDGER_MISSING",
-     "msg": "asset.json 没有 files.stage（阶段指针还只在 说明.md 散文里）：python _rigcheck\\manifest.py --out 千恋万花-常陆茉子\\asset.json --stage S5"
-    },
-    {
-     "level": "yellow",
-     "code": "STAGE_LEDGER_MISSING",
-     "msg": "服装层已建块却没写阶段：休闲服, 忍者服——多套服装的阶段互不相干，顶层指针代表不了它们（莲实测顶部 S4、水手服段 S3.5）：python _rigcheck\\manifest.py --out 千恋万花-常陆茉子\\asset.json --outfit <服装> --stage S<几>"
     }
    ],
    "actions": [
@@ -803,8 +783,8 @@
     "休闲服": 1
    },
    "outfit_stages": {
-    "忍者服": null,
-    "休闲服": null
+    "忍者服": "S4",
+    "休闲服": "S4"
    },
    "versions": [
     {
@@ -960,7 +940,7 @@
    "views": [],
    "pointer": 5,
    "pointer_src": "当前 S5 完",
-   "stage_ledger": null,
+   "stage_ledger": "S5",
    "gate_mm": 8.92,
    "height_m": 0.9906,
    "evidence": [
@@ -1199,16 +1179,6 @@
      "level": "yellow",
      "code": "ADR_PENDING",
      "msg": "ADR-003 状态待拍板且点名本资产（ADR-003 · 芳乃：眼部细节走 A（局部重绘重生成）还是 B（保留贴图区））：见 docs/decisions/ADR-003-芳乃眼部AB.md"
-    },
-    {
-     "level": "yellow",
-     "code": "STAGE_LEDGER_MISSING",
-     "msg": "asset.json 没有 files.stage（阶段指针还只在 说明.md 散文里）：python _rigcheck\\manifest.py --out 千恋万花-朝武芳乃\\asset.json --stage S4"
-    },
-    {
-     "level": "yellow",
-     "code": "STAGE_LEDGER_MISSING",
-     "msg": "服装层已建块却没写阶段：居家服, 私服——多套服装的阶段互不相干，顶层指针代表不了它们（莲实测顶部 S4、水手服段 S3.5）：python _rigcheck\\manifest.py --out 千恋万花-朝武芳乃\\asset.json --outfit <服装> --stage S<几>"
     }
    ],
    "actions": [
@@ -1399,8 +1369,8 @@
     "居家服": 1
    },
    "outfit_stages": {
-    "私服": null,
-    "居家服": null
+    "私服": "S4",
+    "居家服": "S4"
    },
    "versions": [
     {
@@ -1542,7 +1512,7 @@
    "views": [],
    "pointer": 4,
    "pointer_src": "当前 S4 完",
-   "stage_ledger": null,
+   "stage_ledger": "S4",
    "gate_mm": 9.01,
    "height_m": 1.0012,
    "evidence": [
@@ -2313,11 +2283,6 @@
      "level": "yellow",
      "code": "ADR_PENDING",
      "msg": "ADR-004 状态待拍板且点名本资产（ADR-004 · 小春：PBR 版是否转正为主指针）：见 docs/decisions/ADR-004-小春PBR转正.md"
-    },
-    {
-     "level": "yellow",
-     "code": "STAGE_LEDGER_MISSING",
-     "msg": "asset.json 没有 files.stage（阶段指针还只在 说明.md 散文里）：python _rigcheck\\manifest.py --out 千恋万花-鞍马小春\\asset.json --stage S4"
     }
    ],
    "actions": [
@@ -2451,7 +2416,7 @@
    "views": [],
    "pointer": 4,
    "pointer_src": "当前 S4 完",
-   "stage_ledger": null,
+   "stage_ledger": "S4",
    "gate_mm": 10.51,
    "height_m": 1.1673,
    "evidence": [
@@ -2643,13 +2608,7 @@
   },
   {
    "dir": "千恋万花-马庭芦花",
-   "flags": [
-    {
-     "level": "yellow",
-     "code": "STAGE_LEDGER_MISSING",
-     "msg": "asset.json 没有 files.stage（阶段指针还只在 说明.md 散文里）：python _rigcheck\\manifest.py --out 千恋万花-马庭芦花\\asset.json --stage S5"
-    }
-   ],
+   "flags": [],
    "actions": [
     "版本链有 S5 件 luhua_textured_v7 高于交付指针（asset.json 交付指针在 S4 件；说明.md 声称 S5）：若 S5 已完，翻 asset.json 指针到该件"
    ],
@@ -2835,7 +2794,7 @@
    "views": [],
    "pointer": 5,
    "pointer_src": "当前 S5 完",
-   "stage_ledger": null,
+   "stage_ledger": "S5",
    "gate_mm": 8.95,
    "height_m": 0.9945,
    "evidence": [
@@ -3012,11 +2971,6 @@
      "level": "yellow",
      "code": "STAMPED_BASELINE",
      "msg": "files.glb 内容 = 补写指纹（ad315657，建于 2026-12-01T07:59:15+08:00），但固化在 2026-11-29T10:20:24+08:00、文件 mtime 2026-11-29T18:54:50+08:00：冻结→mtime 之间是否重导过，事后指纹查不出来。要真自证就重跑 deliver/manifest 一起冻结。"
-    },
-    {
-     "level": "yellow",
-     "code": "STAGE_LEDGER_MISSING",
-     "msg": "asset.json 没有 files.stage（阶段指针还只在 说明.md 散文里）：python _rigcheck\\manifest.py --out 战舰少女-独角兽\\asset.json --stage S4"
     }
    ],
    "actions": [],
@@ -3136,7 +3090,7 @@
    "views": [],
    "pointer": 4,
    "pointer_src": "当前 S4 完",
-   "stage_ledger": null,
+   "stage_ledger": "S4",
    "gate_mm": 9.0,
    "height_m": 0.9995,
    "evidence": [
@@ -3504,11 +3458,6 @@
      "level": "yellow",
      "code": "ADR_PENDING",
      "msg": "ADR-002 状态待拍板且点名本资产（ADR-002 · 莲：图集版是否翻主指针）：见 docs/decisions/ADR-002-莲图集翻指针.md"
-    },
-    {
-     "level": "yellow",
-     "code": "STAGE_LEDGER_MISSING",
-     "msg": "asset.json 没有 files.stage（阶段指针还只在 说明.md 散文里）：python _rigcheck\\manifest.py --out 永不枯萎的世界与终焉之花-莲\\asset.json --stage S4"
     }
    ],
    "actions": [],
@@ -3593,6 +3542,7 @@
      "status": "PASS_WITH_LIMITS",
      "glb": "永不枯萎的世界与终焉之花-莲/绑定成品/lian_tri_atlas_animated.glb",
      "generated": "2026-11-29T09:52:44+08:00",
+     "stage": null,
      "tri": 48248,
      "joints": 73,
      "materials": 1,
@@ -3630,7 +3580,7 @@
    "views": [],
    "pointer": 4,
    "pointer_src": "当前 S4 完",
-   "stage_ledger": null,
+   "stage_ledger": "S4",
    "gate_mm": 9.0,
    "height_m": 0.9995,
    "evidence": [
@@ -4180,11 +4130,6 @@
      "level": "yellow",
      "code": "STAMPED_BASELINE",
      "msg": "files.glb 内容 = 补写指纹（5cc98710，建于 2026-12-01T07:59:16+08:00），但固化在 2026-11-29T09:47:11+08:00、文件 mtime 2026-11-29T18:55:29+08:00：冻结→mtime 之间是否重导过，事后指纹查不出来。要真自证就重跑 deliver/manifest 一起冻结。"
-    },
-    {
-     "level": "yellow",
-     "code": "STAGE_LEDGER_MISSING",
-     "msg": "asset.json 没有 files.stage（阶段指针还只在 说明.md 散文里）：python _rigcheck\\manifest.py --out 碧蓝航线-独角兽\\asset.json --stage S4"
     }
    ],
    "actions": [],
@@ -4270,7 +4215,7 @@
    "views": [],
    "pointer": 4,
    "pointer_src": "当前 S4 完",
-   "stage_ledger": null,
+   "stage_ledger": "S4",
    "gate_mm": 9.0,
    "height_m": 0.9995,
    "evidence": [
@@ -4810,5 +4755,5 @@
  ],
  "md_dangling": [],
  "red": 0,
- "yellow": 31
+ "yellow": 20
 }
