@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-02T17:56:01+08:00",
+ "generated": "2026-12-02T18:38:20+08:00",
  "root": ".",
  "assets": [
   {
@@ -3430,7 +3430,7 @@
    "asset_id": "ch_lian",
    "status": "PASS_WITH_LIMITS",
    "generated": "2026-12-02T17:25:24+08:00",
-   "known_limits_n": 6,
+   "known_limits_n": 7,
    "tri": 48248,
    "joints": 73,
    "morph": 0,
@@ -3468,6 +3468,16 @@
    "outfit_limits_n": {},
    "outfit_stages": {},
    "versions": [
+    {
+     "name": "lian_tri_atlas_vrm",
+     "stage": 0,
+     "exts": [
+      ".glb"
+     ],
+     "referenced": false,
+     "outfit": "常服",
+     "dir": "永不枯萎的世界与终焉之花-莲/绑定成品"
+    },
     {
      "name": "lian_tri_animated",
      "stage": 4,
@@ -3542,7 +3552,8 @@
     "2,377 顶点离骨>5cm 刚性吸附(包头壳头发/头饰, 岛骨链 v2 试验已证伪回退, docs/117 附)",
     "arm_raise 80-99mm/leg_raise 63-70mm; 肘/膝/握拳 5-13mm 优秀",
     "UV 岛 6,549 (>200, 禁采样型取色/反投, 602 闸门照卡); 顶点 54,577=glTF 拆共位(按 UV 缝拆分), 真实坐标 39,942, 面 48,248",
-    "糊点原样: 头部 texel 密度 ~378-478px/m 全资产最糊(docs/116/117); 像素预算未变, 糊点不是形变缺陷, 不进形变 known_limits"
+    "糊点原样: 头部 texel 密度 ~378-478px/m 全资产最糊(docs/116/117); 像素预算未变, 糊点不是形变缺陷, 不进形变 known_limits",
+    "VRM 交付件（files.vrm）= humanoid-only VRM1.0（52骨映射/15必需全覆盖，docs/728）；探针与图集指针件逐毫一致（docs/731 §四）；贴图型表情三条通道判负（碎壳脸/单材质无表情格），回生成端（docs/731）"
    ],
    "deform_summary": {
     "poses_run": 438,
