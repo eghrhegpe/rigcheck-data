@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-02T17:10:46+08:00",
+ "generated": "2026-12-02T17:19:04+08:00",
  "root": ".",
  "assets": [
   {
@@ -3440,11 +3440,6 @@
      "level": "yellow",
      "code": "POINTER_CANDIDATE",
      "msg": "永不枯萎的世界与终焉之花-莲/asset_atlas_candidate.json 是已固化的候选指针件（PASS_WITH_LIMITS，lian_tri_atlas_animated.glb，tri=48248 / 材质 1 / 图 1），但主指针仍是 lian_tri_animated：翻不翻是待拍板事项，别读成「没做」"
-    },
-    {
-     "level": "yellow",
-     "code": "ADR_PENDING",
-     "msg": "ADR-002 状态待拍板且点名本资产（ADR-002 · 莲：图集版是否翻主指针）：见 docs/decisions/ADR-002-莲图集翻指针.md"
     }
    ],
    "actions": [],
@@ -3537,13 +3532,7 @@
      "images": 1
     }
    ],
-   "pending_decisions": [
-    {
-     "adr": "ADR-002",
-     "file": "docs/decisions/ADR-002-莲图集翻指针.md",
-     "title": "ADR-002 · 莲：图集版是否翻主指针"
-    }
-   ],
+   "pending_decisions": [],
    "uv_reports": 8,
    "texture_reports": 0,
    "obj_count": 2,
@@ -4750,26 +4739,8 @@
  ],
  "md_dangling": [],
  "red": 0,
- "yellow": 19,
+ "yellow": 18,
  "pending_adrs": [
-  {
-   "adr": "ADR-001",
-   "file": "docs/decisions/ADR-001-s6-终产物定调.md",
-   "title": "ADR-001 · S6 出库终产物定调（语义骨名 / morph / lookAt / 减面 / 物理）",
-   "status": "待拍板（2026-11-28 起挂起，影响全树 8 件交付件）",
-   "pending": true,
-   "assets": []
-  },
-  {
-   "adr": "ADR-002",
-   "file": "docs/decisions/ADR-002-莲图集翻指针.md",
-   "title": "ADR-002 · 莲：图集版是否翻主指针",
-   "status": "待拍板",
-   "pending": true,
-   "assets": [
-    "永不枯萎的世界与终焉之花-莲"
-   ]
-  },
   {
    "adr": "ADR-003",
    "file": "docs/decisions/ADR-003-芳乃眼部AB.md",
@@ -4800,14 +4771,6 @@
   }
  ],
  "global_adrs": [
-  {
-   "adr": "ADR-001",
-   "file": "docs/decisions/ADR-001-s6-终产物定调.md",
-   "title": "ADR-001 · S6 出库终产物定调（语义骨名 / morph / lookAt / 减面 / 物理）",
-   "status": "待拍板（2026-11-28 起挂起，影响全树 8 件交付件）",
-   "pending": true,
-   "assets": []
-  },
   {
    "adr": "ADR-005",
    "file": "docs/decisions/ADR-005-两仓分治复盘.md",

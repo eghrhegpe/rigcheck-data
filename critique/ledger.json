@@ -4729,39 +4729,51 @@
           "category": "工具",
           "tier": "已复核",
           "claim": "跨资产检索只能全文搜：api_view产出的finding无asset字段(critique_log.py:366注入round/date/open等无资产维度),UI finding表无资产筛选,只能靠q=搜证据文本里的目录名;轮次索引表critRounds(app.js:1656)纯静态无onclick跳转",
-          "status": "挂起",
+          "status": "采纳",
           "evidence": [
             "_rigcheck/critique_log.py:317",
             "_rigcheck/defect_viewer/app.js:1656"
           ],
-          "plan": "finding按evidence/landed路径反解asset名补字段,UI加资产下拉筛选,轮次行可点筛该轮",
           "status_history": [
             {
               "status": "挂起",
               "at": "2026-12-01",
               "by": "migrate"
+            },
+            {
+              "status": "采纳",
+              "at": "2026-12-02",
+              "by": "cli",
+              "note": "F1 收口：显式/推断双源 + 资产筛选 + 轮次点筛"
             }
           ],
-          "status_at": "2026-12-01"
+          "status_at": "2026-12-02",
+          "landed": "critique_log.py add_finding 收 --assets 并落盘显式归属；api_view 输出 assets/assets_source(explicit|inferred) 与 with_explicit_assets；控制台锐评页加资产下拉(vw-crit-asset)与轮次行点筛(vw-crit-round-link)；顺带修 renderCritQueue 覆盖同级 details 致 critRounds 恒 null 的老 bug；viewer_contract_check.py 增资产筛选与轮次点筛两条活路径断言"
         },
         {
           "id": "R23-F8",
           "category": "工具",
           "tier": "已复核",
           "claim": "轮次id前缀不唯一+裸id混用：23轮中6轮裸R14/R16/R18-21(无日期后缀),R14与R14-2026-12-01-viewer-deform-reliability同前缀,按id字符串排序错序;check()只查精确重复不查前缀(critique_log.py:158),按前缀取轮会命中两轮",
-          "status": "挂起",
+          "status": "采纳",
           "evidence": [
             "_rigcheck/critique_log.py:158"
           ],
-          "plan": "排序认独立date字段(23/23齐全,R14两轮date分别11-30/12-01可区分);check增前缀冲突告警或统一带日期后缀",
           "status_history": [
             {
               "status": "挂起",
               "at": "2026-12-01",
               "by": "migrate"
+            },
+            {
+              "status": "采纳",
+              "at": "2026-12-02",
+              "by": "cli",
+              "note": "F2 收口：前缀冲突只告警、新轮写侧硬拦、排序认 date"
             }
           ],
-          "status_at": "2026-12-01"
+          "status_at": "2026-12-02",
+          "landed": "critique_log.py 新增 round_prefix_groups/round_key：check 对 R<n> 前缀冲突与裸发现 id 出 info；api_view 按 date 排序并暴露 round_id_collisions；add_round 拒绝复用既有 R<n> 前缀（新轮强制日期后缀，存量裸 id 不改名以免断 docs 引用）。test_ledger_metrics.py 补 5 条回归"
         },
         {
           "id": "R23-F9",
