@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-02T12:25:41+08:00",
+ "generated": "2026-12-02T13:03:14+08:00",
  "root": ".",
  "assets": [
   {
@@ -478,10 +478,11 @@
      "stage": "S2-S3",
      "role": "defect",
      "label": "形变读数 JSON",
-     "path": null,
-     "url": null,
-     "available": false,
-     "note": "无 defect 读数：defect 目录为空"
+     "path": "_rigcheck/reports/defect/千恋万花-丛雨/defect_congyu_quad.json",
+     "url": "/_rigcheck/reports/defect/千恋万花-丛雨/defect_congyu_quad.json",
+     "available": true,
+     "note": null,
+     "count": 3
     },
     {
      "stage": "S5",
@@ -1070,10 +1071,11 @@
      "stage": "S2-S3",
      "role": "defect",
      "label": "形变读数 JSON",
-     "path": null,
-     "url": null,
-     "available": false,
-     "note": "无 defect 读数：defect 目录为空"
+     "path": "_rigcheck/reports/defect/千恋万花-常陆茉子/defect_matsuri_tri.json",
+     "url": "/_rigcheck/reports/defect/千恋万花-常陆茉子/defect_matsuri_tri.json",
+     "available": true,
+     "note": null,
+     "count": 1
     },
     {
      "stage": "S5",
@@ -2015,10 +2017,11 @@
      "stage": "S2-S3",
      "role": "defect",
      "label": "形变读数 JSON",
-     "path": null,
-     "url": null,
-     "available": false,
-     "note": "无 defect 读数：defect 目录为空"
+     "path": "_rigcheck/reports/defect/千恋万花-朝武芳乃/defect_fangnai_obj.json",
+     "url": "/_rigcheck/reports/defect/千恋万花-朝武芳乃/defect_fangnai_obj.json",
+     "available": true,
+     "note": null,
+     "count": 2
     },
     {
      "stage": "S5",
@@ -2546,10 +2549,11 @@
      "stage": "S2-S3",
      "role": "defect",
      "label": "形变读数 JSON",
-     "path": null,
-     "url": null,
-     "available": false,
-     "note": "无 defect 读数：defect 目录为空"
+     "path": "_rigcheck/reports/defect/千恋万花-鞍马小春/defect_koharu_sym.json",
+     "url": "/_rigcheck/reports/defect/千恋万花-鞍马小春/defect_koharu_sym.json",
+     "available": true,
+     "note": null,
+     "count": 1
     },
     {
      "stage": "S5",
@@ -2900,10 +2904,11 @@
      "stage": "S2-S3",
      "role": "defect",
      "label": "形变读数 JSON",
-     "path": null,
-     "url": null,
-     "available": false,
-     "note": "无 defect 读数：defect 目录为空"
+     "path": "_rigcheck/reports/defect/千恋万花-马庭芦花/defect_luhua_sym.json",
+     "url": "/_rigcheck/reports/defect/千恋万花-马庭芦花/defect_luhua_sym.json",
+     "available": true,
+     "note": null,
+     "count": 1
     },
     {
      "stage": "S5",
@@ -3213,10 +3218,11 @@
      "stage": "S2-S3",
      "role": "defect",
      "label": "形变读数 JSON",
-     "path": null,
-     "url": null,
-     "available": false,
-     "note": "无 defect 读数：defect 目录为空"
+     "path": "_rigcheck/reports/defect/战舰少女-独角兽/defect_unicorn_tripo.json",
+     "url": "/_rigcheck/reports/defect/战舰少女-独角兽/defect_unicorn_tripo.json",
+     "available": true,
+     "note": null,
+     "count": 3
     },
     {
      "stage": "S5",
@@ -4064,10 +4070,11 @@
      "stage": "S2-S3",
      "role": "defect",
      "label": "形变读数 JSON",
-     "path": null,
-     "url": null,
-     "available": false,
-     "note": "无 defect 读数：defect 目录为空"
+     "path": "_rigcheck/reports/defect/永不枯萎的世界与终焉之花-莲/defect_lian_tri.json",
+     "url": "/_rigcheck/reports/defect/永不枯萎的世界与终焉之花-莲/defect_lian_tri.json",
+     "available": true,
+     "note": null,
+     "count": 1
     },
     {
      "stage": "S5",
@@ -4338,10 +4345,11 @@
      "stage": "S2-S3",
      "role": "defect",
      "label": "形变读数 JSON",
-     "path": null,
-     "url": null,
-     "available": false,
-     "note": "无 defect 读数：defect 目录为空"
+     "path": "_rigcheck/reports/defect/碧蓝航线-独角兽/defect_unicorn.json",
+     "url": "/_rigcheck/reports/defect/碧蓝航线-独角兽/defect_unicorn.json",
+     "available": true,
+     "note": null,
+     "count": 2
     },
     {
      "stage": "S5",
@@ -4802,14 +4810,6 @@
    "status": "待拍板（2026-11-30 用户倾向「文档与项目分开会带来严重负面影响」，未定案）",
    "pending": true,
    "assets": []
-  },
-  {
-   "adr": "ADR-006",
-   "file": "docs/decisions/ADR-006-文档收敛总则.md",
-   "title": "ADR-006 · 文档层要不要收敛（总则与三种强度）",
-   "status": "待拍板（2026-12-02 提出，附全量实测）",
-   "pending": true,
-   "assets": []
   }
  ],
  "global_adrs": [
@@ -4826,14 +4826,6 @@
    "file": "docs/decisions/ADR-005-两仓分治复盘.md",
    "title": "ADR-005 · 两仓分治复盘：文档与项目分开是否收为单仓",
    "status": "待拍板（2026-11-30 用户倾向「文档与项目分开会带来严重负面影响」，未定案）",
-   "pending": true,
-   "assets": []
-  },
-  {
-   "adr": "ADR-006",
-   "file": "docs/decisions/ADR-006-文档收敛总则.md",
-   "title": "ADR-006 · 文档层要不要收敛（总则与三种强度）",
-   "status": "待拍板（2026-12-02 提出，附全量实测）",
    "pending": true,
    "assets": []
   }
