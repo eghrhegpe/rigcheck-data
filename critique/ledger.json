@@ -2367,8 +2367,6 @@
           "status": "采纳",
           "evidence": [
             "_rigcheck/viewer_serve.py",
-            "_rigcheck/reports/defect/碧蓝航线-独角兽/defect_unicorn.json",
-            "_rigcheck/reports/defect/碧蓝航线-独角兽/defect_unicorn_animated.json",
             "_rigcheck/reports/part",
             "_rigcheck/reports/uv"
           ],
@@ -2381,7 +2379,19 @@
               "by": "migrate"
             }
           ],
-          "status_at": "2026-11-30"
+          "status_at": "2026-11-30",
+          "evidence_retired": [
+            {
+              "path": "_rigcheck/reports/defect/碧蓝航线-独角兽/defect_unicorn.json",
+              "reason": "219 账/料分治：探针 dump 不入任何库，读数可由 defect_export.py / anim_defect_export.py / obj_three.py 重跑（命名重出规则见 docs/703 §九）",
+              "date": "2026-12-02"
+            },
+            {
+              "path": "_rigcheck/reports/defect/碧蓝航线-独角兽/defect_unicorn_animated.json",
+              "reason": "219 账/料分治：探针 dump 不入任何库，读数可由 defect_export.py / anim_defect_export.py / obj_three.py 重跑（命名重出规则见 docs/703 §九）",
+              "date": "2026-12-02"
+            }
+          ]
         },
         {
           "id": "R13-F3",
@@ -2392,9 +2402,6 @@
           "evidence": [
             "_rigcheck/defect_viewer/app.js",
             "_rigcheck/viewer_serve.py",
-            "_rigcheck/reports/defect/碧蓝航线-独角兽/defect_unicorn.json",
-            "_rigcheck/reports/defect/千恋万花-丛雨/defect_congyu_textured.json",
-            "_rigcheck/reports/defect/千恋万花-朝武芳乃/defect_fangnai_obj.json",
             "_rigcheck/reports/status.json"
           ],
           "landed": "已落地：_rigcheck/defect_viewer/app.js 的 matchAssetDefect 重写为「先按资产归属过滤，再只认完整指针 GLB stem」，落空走空态给 deliver 命令；srcNoteFor 六态标签（MATCH_NOTE/matchNote）。八件指针真机复刻见 docs/146-viewer-codedesign_fix_2026-11-30.md §六。",
@@ -2405,7 +2412,24 @@
               "by": "migrate"
             }
           ],
-          "status_at": "2026-11-30"
+          "status_at": "2026-11-30",
+          "evidence_retired": [
+            {
+              "path": "_rigcheck/reports/defect/碧蓝航线-独角兽/defect_unicorn.json",
+              "reason": "219 账/料分治：探针 dump 不入任何库，读数可由 defect_export.py / anim_defect_export.py / obj_three.py 重跑（命名重出规则见 docs/703 §九）",
+              "date": "2026-12-02"
+            },
+            {
+              "path": "_rigcheck/reports/defect/千恋万花-丛雨/defect_congyu_textured.json",
+              "reason": "219 账/料分治：探针 dump 不入任何库，读数可由 defect_export.py / anim_defect_export.py / obj_three.py 重跑（命名重出规则见 docs/703 §九）",
+              "date": "2026-12-02"
+            },
+            {
+              "path": "_rigcheck/reports/defect/千恋万花-朝武芳乃/defect_fangnai_obj.json",
+              "reason": "219 账/料分治：探针 dump 不入任何库，读数可由 defect_export.py / anim_defect_export.py / obj_three.py 重跑（命名重出规则见 docs/703 §九）",
+              "date": "2026-12-02"
+            }
+          ]
         },
         {
           "id": "R13-F4",
@@ -2415,7 +2439,6 @@
           "status": "采纳",
           "evidence": [
             "_rigcheck/defect_viewer/app.js",
-            "_rigcheck/reports/defect/千恋万花-丛雨/defect_congyu_textured.json",
             "_rigcheck/reports/status.json"
           ],
           "landed": "已落地：_rigcheck/defect_viewer/app.js gate 单源取「当前资产指针件」的 gate_mm（status_scan 带出），json 自带 gate 仅在 stats 的「口径差」行作对照显示。实测丛雨 9.11 vs 9mm 差已上屏，见 docs/146-viewer-codedesign_fix_2026-11-30.md §二 F4 行。",
@@ -2426,7 +2449,14 @@
               "by": "migrate"
             }
           ],
-          "status_at": "2026-11-30"
+          "status_at": "2026-11-30",
+          "evidence_retired": [
+            {
+              "path": "_rigcheck/reports/defect/千恋万花-丛雨/defect_congyu_textured.json",
+              "reason": "219 账/料分治：探针 dump 不入任何库，读数可由 defect_export.py / anim_defect_export.py / obj_three.py 重跑（命名重出规则见 docs/703 §九）",
+              "date": "2026-12-02"
+            }
+          ]
         },
         {
           "id": "R13-F5",
@@ -2436,8 +2466,7 @@
           "status": "采纳",
           "evidence": [
             "_rigcheck/viewer_serve.py",
-            "_rigcheck/defect_export.py",
-            "_rigcheck/reports/luhua_tripo_deform.json"
+            "_rigcheck/defect_export.py"
           ],
           "landed": "已落地：_rigcheck/viewer_serve.py 新增 _glb_skins（纯 stdlib 读 GLB JSON chunk）+ _probe_match（认 GLB 皮肤名 == 探针 armature，命不中就不传 --probe 并回「无匹配探针」）；_rigcheck/defect_export.py 把 probe_poses/poses_selected/skips 写进读数并在日志尾打警示行；前端 stats 显「探针=?·跳过 N」。无判别力方案的否定实测见 docs/146-viewer-codedesign_fix_2026-11-30.md §三。",
           "status_history": [
@@ -2447,7 +2476,14 @@
               "by": "migrate"
             }
           ],
-          "status_at": "2026-11-30"
+          "status_at": "2026-11-30",
+          "evidence_retired": [
+            {
+              "path": "_rigcheck/reports/luhua_tripo_deform.json",
+              "reason": "219 账/料分治：探针 dump 不入任何库，读数可由 defect_export.py / anim_defect_export.py / obj_three.py 重跑（命名重出规则见 docs/703 §九）",
+              "date": "2026-12-02"
+            }
+          ]
         },
         {
           "id": "R13-F6",
@@ -4375,7 +4411,6 @@
           "claim": "存量老读数 defect_congyu_textured.json 缺 mode 字段（None）：数据源页该行 mode 显示「—」；查看器宽松落到 deform 分支不白屏，但与同目录 defect_congyu_quad（mode=structure）并排时缺「结构/形变」区分。重出一版即补全",
           "status": "采纳",
           "evidence": [
-            "_rigcheck/reports/defect/千恋万花-丛雨/",
             "docs/193-viewer_deform_ui_review_2026-12-01.md",
             "_rigcheck/defect_viewer/js/util.js",
             "_rigcheck/viewer_serve.py"
@@ -4393,7 +4428,14 @@
               "by": "cli"
             }
           ],
-          "landed": "util.js normalizeD 补 mode 兜底（poses.length→deform/structure）；viewer_serve.py defect_meta 同口径兜底（重启实测老读数 congyu_textured mode=None→deform）。前后端两侧都补，数据源页与已加载读数都不再显「—」"
+          "landed": "util.js normalizeD 补 mode 兜底（poses.length→deform/structure）；viewer_serve.py defect_meta 同口径兜底（重启实测老读数 congyu_textured mode=None→deform）。前后端两侧都补，数据源页与已加载读数都不再显「—」",
+          "evidence_retired": [
+            {
+              "path": "_rigcheck/reports/defect/千恋万花-丛雨/",
+              "reason": "219 账/料分治：探针 dump 不入任何库，读数可由 defect_export.py / anim_defect_export.py / obj_three.py 重跑（命名重出规则见 docs/703 §九）",
+              "date": "2026-12-02"
+            }
+          ]
         }
       ]
     },
@@ -4807,8 +4849,7 @@
             "_rigcheck/defect_export.py",
             "_rigcheck/seam_slip.py",
             "_rigcheck/reports/lian_seam_slip.json",
-            "_rigcheck/reports/ch_fangnai_seam.json",
-            "_rigcheck/reports/defect/碧蓝航线-独角兽/defect_unicorn.json"
+            "_rigcheck/reports/ch_fangnai_seam.json"
           ],
           "status_at": "2026-12-01",
           "status_history": [
@@ -4823,7 +4864,14 @@
               "by": "cli"
             }
           ],
-          "landed": "status_scan.py 扫 reports/*_seam*.json，归属只认 source 绝对路径的资产目录段（不猜文件名，ch_/裸名两套兼容）；指针匹配优先+组内 mtime 最新（实测莲 ch_lian 68.74mm 不再盖 lian 指针 272.08mm）；defect_viewer 概览加「接缝错位（seam_slip · 报告项）」块（util.js seamSlipHtml，testid vw-seam-slip）成对读 峰值+p95+超线对数+超线姿态/总数，非指针件打「旧线≠指针件」徽章；snapshot().asset_level.seam_slip 机读。实测：莲 272.08/p95 266.17/28383 对 指针件出数；碧蓝独角兽显「无归属读数」空态+补跑命令。seam_slip 汇总进 defect_export schema 与 anim 通道补接缝池仍在 plan（未做）"
+          "landed": "status_scan.py 扫 reports/*_seam*.json，归属只认 source 绝对路径的资产目录段（不猜文件名，ch_/裸名两套兼容）；指针匹配优先+组内 mtime 最新（实测莲 ch_lian 68.74mm 不再盖 lian 指针 272.08mm）；defect_viewer 概览加「接缝错位（seam_slip · 报告项）」块（util.js seamSlipHtml，testid vw-seam-slip）成对读 峰值+p95+超线对数+超线姿态/总数，非指针件打「旧线≠指针件」徽章；snapshot().asset_level.seam_slip 机读。实测：莲 272.08/p95 266.17/28383 对 指针件出数；碧蓝独角兽显「无归属读数」空态+补跑命令。seam_slip 汇总进 defect_export schema 与 anim 通道补接缝池仍在 plan（未做）",
+          "evidence_retired": [
+            {
+              "path": "_rigcheck/reports/defect/碧蓝航线-独角兽/defect_unicorn.json",
+              "reason": "219 账/料分治：探针 dump 不入任何库，读数可由 defect_export.py / anim_defect_export.py / obj_three.py 重跑（命名重出规则见 docs/703 §九）",
+              "date": "2026-12-02"
+            }
+          ]
         },
         {
           "id": "R24-F3",
@@ -4858,7 +4906,6 @@
           "claim": "结构模式读数(mode=structure, poses=0, seam_pairs_total=0, 实锤 defect_congyu_quad.json)在形变页显示「接缝对(静息)0」且无『这不是形变读数』警示(app.js:3226 只标『结构模式』字样)——与 F16 同族:页面数字缺口径警示,结构模式页被当形变页读",
           "status": "采纳",
           "evidence": [
-            "_rigcheck/reports/defect/千恋万花-丛雨/defect_congyu_quad.json",
             "_rigcheck/defect_viewer/app.js"
           ],
           "status_at": "2026-12-01",
@@ -4874,7 +4921,14 @@
               "by": "cli"
             }
           ],
-          "landed": "renderAssetLevel 在已加载 DATA mode==='structure' 时渲染黄边警示行（testid vw-defect-structnote，复用 193 第4步 dstep-note 范式，独立于操作指引）；实测丛雨 defect_congyu_quad.json 深链直达该警示行显形"
+          "landed": "renderAssetLevel 在已加载 DATA mode==='structure' 时渲染黄边警示行（testid vw-defect-structnote，复用 193 第4步 dstep-note 范式，独立于操作指引）；实测丛雨 defect_congyu_quad.json 深链直达该警示行显形",
+          "evidence_retired": [
+            {
+              "path": "_rigcheck/reports/defect/千恋万花-丛雨/defect_congyu_quad.json",
+              "reason": "219 账/料分治：探针 dump 不入任何库，读数可由 defect_export.py / anim_defect_export.py / obj_three.py 重跑（命名重出规则见 docs/703 §九）",
+              "date": "2026-12-02"
+            }
+          ]
         }
       ]
     },
@@ -4894,7 +4948,6 @@
           "claim": "R24-F2 挂起 plan①『seam_slip 全姿态真值（in_over/cross_over 汇总）没进 defect_export schema，形变页接缝侧只读 top-N 导出样本』已收口：defect_export.py 每姿态算 seam_over（全量超线接缝对数）+ seam_p95_mm，顶层补 seam_over_total/seam_worst_mm；前端 seamWorst 改『全量真值优先、老读数仅样本降级』两态标注，姿态表加『接缝超线（真值）』列，snapshot().seam_truth 机读",
           "status": "采纳",
           "evidence": [
-            "_rigcheck/reports/defect/千恋万花-丛雨/defect_congyu_sym_seamverify.json",
             "_rigcheck/defect_export.py",
             "_rigcheck/defect_viewer/app.js"
           ],
@@ -4906,6 +4959,13 @@
               "at": "2026-12-01",
               "by": "cli"
             }
+          ],
+          "evidence_retired": [
+            {
+              "path": "_rigcheck/reports/defect/千恋万花-丛雨/defect_congyu_sym_seamverify.json",
+              "reason": "219 账/料分治：探针 dump 不入任何库，读数可由 defect_export.py / anim_defect_export.py / obj_three.py 重跑（命名重出规则见 docs/703 §九）",
+              "date": "2026-12-02"
+            }
           ]
         },
         {
@@ -4915,7 +4975,6 @@
           "claim": "R24-F2 挂起 plan②『anim_defect_export 接缝池恒空（旧版硬写 seam_pairs_total:0，85 帧 seam 非空=0，动作通道里同壳错位在动画里没数）』已收口：补 seam_slip.build_pairs 接缝池 + 每帧 seam_over/p95 真值 + 保留条件改为 over∪seam_over（『边干净、缝错开』的帧不再静默丢）+ --top-seam 参数",
           "status": "采纳",
           "evidence": [
-            "_rigcheck/reports/defect/千恋万花-朝武芳乃/animdefect_fangnai_seamverify.json",
             "_rigcheck/anim_defect_export.py"
           ],
           "landed": "blender -b 重跑 anim_defect_export（芳乃 5 动作 step2）：顶层 seam_pairs_total=56880（旧版 0）、seam_over_total=982704、seam_worst_mm=34.0，angry_01 f53 帧 seam 非空（12093 对超线、seam[0]=DEF-shoulder.R↔DEF-spine.001 34.0mm 同壳），『接缝恒空』坐实消掉；保留帧 123 个",
@@ -4925,6 +4984,13 @@
               "status": "采纳",
               "at": "2026-12-01",
               "by": "cli"
+            }
+          ],
+          "evidence_retired": [
+            {
+              "path": "_rigcheck/reports/defect/千恋万花-朝武芳乃/animdefect_fangnai_seamverify.json",
+              "reason": "219 账/料分治：探针 dump 不入任何库，读数可由 defect_export.py / anim_defect_export.py / obj_three.py 重跑（命名重出规则见 docs/703 §九）",
+              "date": "2026-12-02"
             }
           ]
         }
@@ -4947,7 +5013,6 @@
           "status": "采纳",
           "evidence": [
             "_rigcheck/defect_export.py",
-            "_rigcheck/reports/defect/永不枯萎的世界与终焉之花-莲/defect_lian_tri.json",
             "_rigcheck/reports/lian_tri_anim_probe_v2.json"
           ],
           "landed": "defect_export.py 写盘前加 REFUSED_EMPTY_DEFORM 守卫：deform 模式选定姿态却全 skip → 拒出件、退 2（同 NO_POSES 口径）。blender -b 重放旧骨架调用实测：13 SKIP → REFUSED_EMPTY_DEFORM → 退出码 2、未写文件；改指 ch_lian_deform(Lian_Rig/DEF) 同 GLB 重跑则 13/13 skips=0 出 543.7mm 全量真值。判别口径：选 probe 先对 armature/骨名 = 目标 GLB 的骨架，别按文件名猜（AGENTS『别按文件名猜指针』死路第三变体）",
@@ -4957,6 +5022,13 @@
               "status": "采纳",
               "at": "2026-12-01",
               "by": "cli"
+            }
+          ],
+          "evidence_retired": [
+            {
+              "path": "_rigcheck/reports/defect/永不枯萎的世界与终焉之花-莲/defect_lian_tri.json",
+              "reason": "219 账/料分治：探针 dump 不入任何库，读数可由 defect_export.py / anim_defect_export.py / obj_three.py 重跑（命名重出规则见 docs/703 §九）",
+              "date": "2026-12-02"
             }
           ]
         },
@@ -4968,9 +5040,7 @@
           "status": "挂起",
           "evidence": [
             "_rigcheck/reports/status.json",
-            "_rigcheck/defect_viewer/app.js",
-            "_rigcheck/reports/defect/千恋万花-丛雨/defect_congyu_textured.json",
-            "_rigcheck/reports/defect/千恋万花-朝武芳乃/defect_fangnai_obj.json"
+            "_rigcheck/defect_viewer/app.js"
           ],
           "plan": "① 8 件按指针 GLB 逐件重出 defect 全量真值读数（本轮已收口莲 543.7mm / 芳乃 313.5mm 两件指针线）；② matchAssetDefect 的 mtime 最新回退加『指针件优先』硬规则（需查 196 会话是否已在改匹配链，避免撞 WIP）；③ defect_ 前缀排除 animdefect_ 导致全量真值不可见的口径问题单列",
           "status_at": "2026-12-01",
@@ -4979,6 +5049,18 @@
               "status": "挂起",
               "at": "2026-12-01",
               "by": "cli"
+            }
+          ],
+          "evidence_retired": [
+            {
+              "path": "_rigcheck/reports/defect/千恋万花-丛雨/defect_congyu_textured.json",
+              "reason": "219 账/料分治：探针 dump 不入任何库，读数可由 defect_export.py / anim_defect_export.py / obj_three.py 重跑（命名重出规则见 docs/703 §九）",
+              "date": "2026-12-02"
+            },
+            {
+              "path": "_rigcheck/reports/defect/千恋万花-朝武芳乃/defect_fangnai_obj.json",
+              "reason": "219 账/料分治：探针 dump 不入任何库，读数可由 defect_export.py / anim_defect_export.py / obj_three.py 重跑（命名重出规则见 docs/703 §九）",
+              "date": "2026-12-02"
             }
           ]
         },
@@ -4989,8 +5071,6 @@
           "claim": "指针件全量真值收口：莲 §三『0 读数危险件』与芳乃唯一真漂移件（页面挂生成输入 OBJ）本轮各出一条指针线 defect 全量真值读数，最危险件缝病从『页面零读数/仅样本』升级到『指针件全量真值可点可高亮』",
           "status": "采纳",
           "evidence": [
-            "_rigcheck/reports/defect/永不枯萎的世界与终焉之花-莲/defect_lian_tri.json",
-            "_rigcheck/reports/defect/千恋万花-朝武芳乃/defect_fangnai_sym.json",
             "docs/703-viewer_probe_wiring_gap_2026-12-01.md"
           ],
           "landed": "blender -b 串行重跑（指针 GLB + 指针线 probe，骨架名先核对）：莲 defect_lian_tri.json（ch_lian_deform/Lian_Rig）13/13 skips=0、seam_worst_mm=543.7/seam_over_total=373852（对照独立 seam_slip 全量基线 DEF-spine 272.08mm 已放大坐实）；芳乃 defect_fangnai_sym.json（ch_fangnai_deform/RIG-Fangnai_Sym_Rig）13/13 skips=0、seam_worst_mm=313.5/seam_over_total=131459。浏览器 --data 干净深链确认画布认指针读数、seam_truth.full=true 两态渲染。锐评只读红线守住（只出读数、不改交付件/asset.json、不升级报告项为闸门）",
@@ -5000,6 +5080,18 @@
               "status": "采纳",
               "at": "2026-12-01",
               "by": "cli"
+            }
+          ],
+          "evidence_retired": [
+            {
+              "path": "_rigcheck/reports/defect/永不枯萎的世界与终焉之花-莲/defect_lian_tri.json",
+              "reason": "219 账/料分治：探针 dump 不入任何库，读数可由 defect_export.py / anim_defect_export.py / obj_three.py 重跑（命名重出规则见 docs/703 §九）",
+              "date": "2026-12-02"
+            },
+            {
+              "path": "_rigcheck/reports/defect/千恋万花-朝武芳乃/defect_fangnai_sym.json",
+              "reason": "219 账/料分治：探针 dump 不入任何库，读数可由 defect_export.py / anim_defect_export.py / obj_three.py 重跑（命名重出规则见 docs/703 §九）",
+              "date": "2026-12-02"
             }
           ]
         }
@@ -5021,11 +5113,6 @@
           "claim": "R26-F2 plan① 销账：8 件可动交付件指针线全量真值全收口（所长无指针 glb 除外）。茉子 575.1mm / 小春 172.5 / 芦花 314.4 / 战舰 536.7 / 碧蓝 448.3，加上 R25 丛雨 245.5 / R26 莲 543.7 / 芳乃 313.5，7 件指针件 seam_worst_mm 全量真值在 reports/defect/ 落位；§三 反例数（碧蓝 448.3 / 战舰 536.7）由全量真值坐实放大",
           "status": "采纳",
           "evidence": [
-            "_rigcheck/reports/defect/千恋万花-常陆茉子/defect_matsuri_tri.json",
-            "_rigcheck/reports/defect/千恋万花-鞍马小春/defect_koharu_sym.json",
-            "_rigcheck/reports/defect/千恋万花-马庭芦花/defect_luhua_sym.json",
-            "_rigcheck/reports/defect/战舰少女-独角兽/defect_unicorn_tripo_seam.json",
-            "_rigcheck/reports/defect/碧蓝航线-独角兽/defect_unicorn_animated.json",
             "docs/703-viewer_probe_wiring_gap_2026-12-01.md"
           ],
           "landed": "blender -b 串行 6 批（5 件批跑 + 碧蓝精确 stem 重出），全 13/13 skips=0、指针件 source 全✓。浏览器 matchAssetDefect 默认加载路径 5/5 自动落到新全量件（小春/战舰/茉子/芦花走 mtime 最新回退、碧蓝走精确指针 stem）；seam_truth.full=true 全坐实。本轮零前端改动（R25 渲染逻辑已通用，新读数落地即被接住）→ 绕开 196 会话 app.js WIP 冲突；锐评只读红线守住（只出读数，不改交付件/asset.json）",
@@ -5036,6 +5123,33 @@
               "at": "2026-12-01",
               "by": "cli"
             }
+          ],
+          "evidence_retired": [
+            {
+              "path": "_rigcheck/reports/defect/千恋万花-常陆茉子/defect_matsuri_tri.json",
+              "reason": "219 账/料分治：探针 dump 不入任何库，读数可由 defect_export.py / anim_defect_export.py / obj_three.py 重跑（命名重出规则见 docs/703 §九）",
+              "date": "2026-12-02"
+            },
+            {
+              "path": "_rigcheck/reports/defect/千恋万花-鞍马小春/defect_koharu_sym.json",
+              "reason": "219 账/料分治：探针 dump 不入任何库，读数可由 defect_export.py / anim_defect_export.py / obj_three.py 重跑（命名重出规则见 docs/703 §九）",
+              "date": "2026-12-02"
+            },
+            {
+              "path": "_rigcheck/reports/defect/千恋万花-马庭芦花/defect_luhua_sym.json",
+              "reason": "219 账/料分治：探针 dump 不入任何库，读数可由 defect_export.py / anim_defect_export.py / obj_three.py 重跑（命名重出规则见 docs/703 §九）",
+              "date": "2026-12-02"
+            },
+            {
+              "path": "_rigcheck/reports/defect/战舰少女-独角兽/defect_unicorn_tripo_seam.json",
+              "reason": "219 账/料分治：探针 dump 不入任何库，读数可由 defect_export.py / anim_defect_export.py / obj_three.py 重跑（命名重出规则见 docs/703 §九）",
+              "date": "2026-12-02"
+            },
+            {
+              "path": "_rigcheck/reports/defect/碧蓝航线-独角兽/defect_unicorn_animated.json",
+              "reason": "219 账/料分治：探针 dump 不入任何库，读数可由 defect_export.py / anim_defect_export.py / obj_three.py 重跑（命名重出规则见 docs/703 §九）",
+              "date": "2026-12-02"
+            }
           ]
         },
         {
@@ -5045,8 +5159,7 @@
           "claim": "matchAssetDefect 的『精确指针 stem 优先』规则会把某件钉死在旧 sample-only 读数上（碧蓝实测：旧 defect_unicorn_animated.json 带精确 stem unicorn_animated → 页面优先选它而非 mtime 最新的 defect_unicorn_seam.json 全量件，seam_truth.full 假降级 false）。本轮用数据层规避（同指针 GLB + 同 probe 重出精确 stem 全量件覆盖旧件），规则层未修",
           "status": "挂起",
           "evidence": [
-            "_rigcheck/defect_viewer/app.js",
-            "_rigcheck/reports/defect/碧蓝航线-独角兽/defect_unicorn_animated.json"
+            "_rigcheck/defect_viewer/app.js"
           ],
           "plan": "matchAssetDefect 加『指针件 + 全量真值（seam_worst_mm 在场）优先』硬规则：同 stem 精确匹配里再比 caliber（全量 > sample-only），否则旧 sample-only 精确 stem 件永远压住新全量件。前置：196 会话 app.js WIP 已 idle 但其改动未提交，需先确认 196 是否已提交/放弃，再动 app.js（R26-F2 plan② 同源）",
           "status_at": "2026-12-01",
@@ -5055,6 +5168,13 @@
               "status": "挂起",
               "at": "2026-12-01",
               "by": "cli"
+            }
+          ],
+          "evidence_retired": [
+            {
+              "path": "_rigcheck/reports/defect/碧蓝航线-独角兽/defect_unicorn_animated.json",
+              "reason": "219 账/料分治：探针 dump 不入任何库，读数可由 defect_export.py / anim_defect_export.py / obj_three.py 重跑（命名重出规则见 docs/703 §九）",
+              "date": "2026-12-02"
             }
           ]
         }
@@ -5264,8 +5384,7 @@
           "evidence": [
             "_rigcheck/viewer_serve.py:876",
             "_rigcheck/obj_three.py:71",
-            "docs/709-mesh_defect_criteria_vs_literature_2026-12-01.md",
-            "_rigcheck/reports/part/千恋万花-丛雨/智能网格__丛雨-和服1_three.json"
+            "docs/709-mesh_defect_criteria_vs_literature_2026-12-01.md"
           ],
           "status_at": "2026-12-01",
           "status_history": [
@@ -5280,7 +5399,14 @@
               "by": "cli"
             }
           ],
-          "landed": "权威=part_peek parts.json；viewer_serve.py 缓存键并入 parts.json mtime + obj_three.build(parts_override) 按权威判据铺色；app.js 指导栏改读 partmap；toollint/three-cache-fresh 闸；docs/1000 §七。49 组活跃变体 suspect 全对齐，真浏览器 12=12=12。"
+          "landed": "权威=part_peek parts.json；viewer_serve.py 缓存键并入 parts.json mtime + obj_three.build(parts_override) 按权威判据铺色；app.js 指导栏改读 partmap；toollint/three-cache-fresh 闸；docs/1000 §七。49 组活跃变体 suspect 全对齐，真浏览器 12=12=12。",
+          "evidence_retired": [
+            {
+              "path": "_rigcheck/reports/part/千恋万花-丛雨/智能网格__丛雨-和服1_three.json",
+              "reason": "219 账/料分治：探针 dump 不入任何库，读数可由 defect_export.py / anim_defect_export.py / obj_three.py 重跑（命名重出规则见 docs/703 §九）",
+              "date": "2026-12-02"
+            }
+          ]
         },
         {
           "id": "R28-F10",
@@ -5289,7 +5415,6 @@
           "claim": "平铺 *_three.json 共 9 个，但只有 6 个是孤儿（丛雨和服1-4、常陆茉子校服1、朝武芳乃v1，均 00:33 旧判据且存在 __ 路径限定新副本）；另外 3 个（蕾娜/所长/静羽 混元v1）本身就是活跃键——混元变体路径无斜杠，partmap 派生的 stem 不含 __，平铺即正确键。原发现把 9 个一律称孤儿是过度概括，清理闸必须按 partmap 活跃键判定，不能按 stem 是否含 __ 一刀切。",
           "status": "采纳",
           "evidence": [
-            "_rigcheck/reports/part/千恋万花-朝武芳乃/智能网格__朝武芳乃-v1_three.json",
             "_rigcheck/reports/part/千恋万花-朝武芳乃/朝武芳乃-v1_parts.json",
             "_rigcheck/viewer_serve.py:925"
           ],
@@ -5311,7 +5436,14 @@
               "by": "cli"
             }
           ],
-          "landed": "按 partmap 活跃键复扫坐实 6 孤儿（丛雨和服1-4/茉子校服1/芳乃v1，均 00:33 旧平铺副本；混元 v1 三件确属活跃键未动），已 git rm；活跃副本 22:53 由现行键规则重生成"
+          "landed": "按 partmap 活跃键复扫坐实 6 孤儿（丛雨和服1-4/茉子校服1/芳乃v1，均 00:33 旧平铺副本；混元 v1 三件确属活跃键未动），已 git rm；活跃副本 22:53 由现行键规则重生成",
+          "evidence_retired": [
+            {
+              "path": "_rigcheck/reports/part/千恋万花-朝武芳乃/智能网格__朝武芳乃-v1_three.json",
+              "reason": "219 账/料分治：探针 dump 不入任何库，读数可由 defect_export.py / anim_defect_export.py / obj_three.py 重跑（命名重出规则见 docs/703 §九）",
+              "date": "2026-12-02"
+            }
+          ]
         },
         {
           "id": "R28-F11",
@@ -5655,6 +5787,39 @@
           ],
           "landed": "证据判据不再依赖 ignore 命中，改按仓库归属三分：账（代码/主仓跟踪）484 / 账仓（reports/ 独立仓跟踪）30 / 料（三仓都没有，可重跑的 dump）37 / 判不了 0，整条只剩料才红；一次报全并打三类计数。剥行号收进 critique_log.evidence_path 单源，两处调用改它。补账指针：R26-F3/R27-F1 各加 docs/703、R14-F18 加 docs/193 + util.js + viewer_serve.py（原证据全保留）。死白名单本身暂不清理",
           "plan": "等账仓口径拍板后，把 .gitignore 里已失效的 `!reports/...` 删干净或改指账仓；并考虑给「例外是否还有效」加一条 toollint 检查（规则 16 候选）",
+          "status_at": "2026-12-02",
+          "status_history": [
+            {
+              "status": "采纳",
+              "at": "2026-12-02",
+              "by": "cli"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "R32-2026-12-02-ledger-evidence-dedump",
+      "date": "2026-12-02",
+      "scope": "台账证据指向「料」造成的 25 条死路径：分类、退役出口、账/料判据落机读",
+      "agents": "主代理实跑 + docs/219 判据",
+      "declared_categories": [
+        "工具",
+        "文档"
+      ],
+      "findings": [
+        {
+          "id": "R32-F1",
+          "category": "工具",
+          "tier": "已复核",
+          "claim": "run.py critique 长期红 25 条，全部是「证据指向可重跑 dump」而非真断链：16 条发现的 evidence[] 里 25 个路径落在 _rigcheck/reports/（defect/ 与 part/ 探针导出件），而 docs/219 的账/料判据规定 dump 不进任何库——判据与台账写法互斥，红灯永远挂着就把真漂移（如 R28-F9 那类改名）淹在旧红里。reports/defect/ 实测只剩 4 个资产目录（朝武芳乃/战舰/莲/碧蓝），丛雨·茉子·小春·芦花 四目录不存在，R14-F18 那条以目录当证据必然红",
+          "status": "采纳",
+          "evidence": [
+            "_rigcheck/critique_log.py",
+            "docs/219-reports_ledger_vs_dump_2026-12-02.md",
+            "_rigcheck/reports/critique/ledger.json"
+          ],
+          "landed": "critique_log.py 新增 --prune-evidence/--reason 受约束出口：只准退役指向 _rigcheck/reports/ 的死路径（指代码/docs 的死链仍判真漂移），退役项移入 evidence_retired[] 带 path/reason/date 留痕、不静默删；退役后必须仍留 ≥1 条活证据，否则拒写并要求降档。16 条发现 25 处 dump 证据已按此退役；判据与普查记录见 docs/1005 §七",
           "status_at": "2026-12-02",
           "status_history": [
             {
