@@ -1,0 +1,53 @@
+{
+ "tag": "碧蓝独角兽-乐章3",
+ "obj": {
+  "path": "碧蓝航线-独角兽/生成源（tripo3d-p2）/贴图生成（4Kpbr）/独角兽-幸福乐章3-v1.obj",
+  "uniq_verts": 27751,
+  "raw_verts": 156156,
+  "tris": 52052,
+  "bbox": [
+   0.4966,
+   0.5874,
+   0.9995
+  ]
+ },
+ "glb": {
+  "path": "碧蓝航线-独角兽/绑定成品/unicorn_animated.glb",
+  "uniq_verts": 27264,
+  "raw_verts": 34248,
+  "tris": 51239,
+  "bbox": [
+   0.5874,
+   0.4966,
+   0.9995
+  ]
+ },
+ "maxdist_mm": 10,
+ "tri_ratio": 0.9844,
+ "bbox_dims_sorted_equal": true,
+ "axis_hits": {
+  "0": {
+   "fwd": 2767,
+   "rev": 3229,
+   "score": 0.1091
+  },
+  "Z90": {
+   "fwd": 27750,
+   "rev": 27264,
+   "score": 1.0
+  },
+  "Z180": {
+   "fwd": 3277,
+   "rev": 2735,
+   "score": 0.1092
+  },
+  "Z-90": {
+   "fwd": 3034,
+   "rev": 2988,
+   "score": 0.1095
+  }
+ },
+ "best": "Z90",
+ "best_score": 1.0,
+ "verdict": "near"
+}
