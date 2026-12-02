@@ -1,0 +1,64 @@
+{
+ "tool": "uv_peek.py + uv_island_stats.py",
+ "rev": 1,
+ "date": "2026-12-02",
+ "note": "A/B 同几何只差索引连通性；A=42 原始索引连通块，B=1568。两件都经 Tripo Studio Smart UV（Save 后导出）。welded=uv_peek 0.1mm 虚拟焊后口径；islands_uvspace=uv_island_stats 的 UV 空间连通岛；unique_coverage=2048 栅格唯一覆盖（利用率代理）。",
+ "question": "Tripo Smart UV 是否按输入索引连通性工作？",
+ "A_clean_connectivity": {
+  "input": "常陆茉子-休闲服-v3-A-干净连通.obj",
+  "raw_components": 42,
+  "export": "千恋万花-常陆茉子/.work/uv_conncomp_20261202/exports_20261202_1816/zip/extracted/export_0.obj",
+  "vt": 30344,
+  "uv_islands": 1551,
+  "uv_islands_welded": 415,
+  "weld_shells": 42,
+  "dup_vert_pct": 29.2,
+  "degenerate_vt": 0,
+  "uv_overlap": 0.997,
+  "islands_uvspace": 407,
+  "unique_coverage": 0.8045,
+  "topN_coverage": {
+   "1": 0.1946,
+   "5": 0.4993,
+   "10": 0.7359,
+   "20": 0.8288,
+   "50": 0.9272
+  },
+  "islands_ge_2pct": 9,
+  "largest_island_pct": 0.1946
+ },
+ "B_raw_index": {
+  "input": "常陆茉子-休闲服-v3-B-原始索引.obj",
+  "raw_components": 1568,
+  "export": "千恋万花-常陆茉子/.work/uv_conncomp_20261202/exports_20261202_1837/ext/常陆茉子-休闲服-v3-B-原始索引.obj.obj",
+  "vt": 29352,
+  "uv_islands": 24373,
+  "uv_islands_welded": 283,
+  "weld_shells": 42,
+  "dup_vert_pct": 73.8,
+  "degenerate_vt": 0,
+  "uv_overlap": 0.997,
+  "islands_uvspace": 274,
+  "unique_coverage": 0.795,
+  "topN_coverage": {
+   "1": 0.1942,
+   "5": 0.5701,
+   "10": 0.7455,
+   "20": 0.8523,
+   "50": 0.9403
+  },
+  "islands_ge_2pct": 9,
+  "largest_island_pct": 0.1942
+ },
+ "verdict": {
+  "answer": "Tripo Smart UV 不按输入索引连通性工作——导入侧已按位置焊接（推测），A/B 输出同档。",
+  "evidence": "输入索引连通块 42 vs 1568（37×），输出焊后岛 415 vs 283（1.47×，B 反而更少）、唯一覆盖 80.5% vs 79.5%、Top-20 覆盖 82.9% vs 85.2%、大岛数同为 9、最大岛占比 19.5% vs 19.4%。",
+  "raw_count_trap": "B 原始 uv_islands 24373 是导出件保留同坐标重复顶点所致（dup 73.8%），与 A 的 1551 不可直接比；必须比焊后口径。",
+  "scope_limit": "本实验测的是 Tripo 的行为，不能推广成『连通性对 UV 质量无影响』；本地 PartUV 式试验另算。",
+  "next": "转向选缝策略/语义部件（PartUV 式），或直接沿用当前布局进贴图。"
+ },
+ "src_sha": {
+  "A": "dd8f228fc5840e4e",
+  "B": "e1fec0cfd8d5da7a"
+ }
+}
