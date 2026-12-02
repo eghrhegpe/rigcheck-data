@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-02T17:19:04+08:00",
+ "generated": "2026-12-02T17:30:47+08:00",
  "root": ".",
  "assets": [
   {
@@ -3425,28 +3425,12 @@
   },
   {
    "dir": "永不枯萎的世界与终焉之花-莲",
-   "flags": [
-    {
-     "level": "yellow",
-     "code": "STAMPED_BASELINE",
-     "msg": "files.blend 内容 = 补写指纹（82b744b9，建于 2026-12-01T07:59:15+08:00），但固化在 2026-11-29T03:54:23+08:00、文件 mtime 2026-11-29T18:55:56+08:00：冻结→mtime 之间是否重导过，事后指纹查不出来。要真自证就重跑 deliver/manifest 一起冻结。"
-    },
-    {
-     "level": "yellow",
-     "code": "STAMPED_BASELINE",
-     "msg": "files.glb 内容 = 补写指纹（a8e2e08f，建于 2026-12-01T07:59:15+08:00），但固化在 2026-11-29T03:54:23+08:00、文件 mtime 2026-11-29T18:55:56+08:00：冻结→mtime 之间是否重导过，事后指纹查不出来。要真自证就重跑 deliver/manifest 一起冻结。"
-    },
-    {
-     "level": "yellow",
-     "code": "POINTER_CANDIDATE",
-     "msg": "永不枯萎的世界与终焉之花-莲/asset_atlas_candidate.json 是已固化的候选指针件（PASS_WITH_LIMITS，lian_tri_atlas_animated.glb，tri=48248 / 材质 1 / 图 1），但主指针仍是 lian_tri_animated：翻不翻是待拍板事项，别读成「没做」"
-    }
-   ],
+   "flags": [],
    "actions": [],
    "asset_id": "ch_lian",
    "status": "PASS_WITH_LIMITS",
-   "generated": "2026-11-29T03:54:23+08:00",
-   "known_limits_n": 1,
+   "generated": "2026-12-02T17:25:24+08:00",
+   "known_limits_n": 6,
    "tri": 48248,
    "joints": 73,
    "morph": 0,
@@ -3457,25 +3441,25 @@
    "primary_outfit": "常服",
    "files": {
     "blend": {
-     "raw": "永不枯萎的世界与终焉之花-莲/绑定成品/lian_tri_animated.blend",
+     "raw": "永不枯萎的世界与终焉之花-莲/绑定成品/lian_tri_atlas_animated.blend",
      "exists": true,
-     "mb": 8.2,
-     "mtime": "2026-11-29T18:55:56+08:00",
-     "path": "永不枯萎的世界与终焉之花-莲/绑定成品/lian_tri_animated.blend",
-     "stale": "copy_only",
-     "freeze_sha": "82b744b9b8b77bc40369d25b4f9cce7ef92ed71b72ae30c53fe497fab6657ef8",
-     "sha_src": "stamped",
+     "mb": 11.4,
+     "mtime": "2026-12-02T17:22:55+08:00",
+     "path": "永不枯萎的世界与终焉之花-莲/绑定成品/lian_tri_atlas_animated.blend",
+     "stale": null,
+     "freeze_sha": "41a8d2a4774873b2c67d9643f84412632fc0942302a16bea041f359e327b88e1",
+     "sha_src": "freeze",
      "stale_baseline": "freeze"
     },
     "glb": {
-     "raw": "永不枯萎的世界与终焉之花-莲/绑定成品/lian_tri_animated.glb",
+     "raw": "永不枯萎的世界与终焉之花-莲/绑定成品/lian_tri_atlas_animated.glb",
      "exists": true,
-     "mb": 4.9,
-     "mtime": "2026-11-29T18:55:56+08:00",
-     "path": "永不枯萎的世界与终焉之花-莲/绑定成品/lian_tri_animated.glb",
-     "stale": "copy_only",
-     "freeze_sha": "a8e2e08f1843d774e0002c00c64252363b572aa32131d63e67ed41dbf5af0af7",
-     "sha_src": "stamped",
+     "mb": 6.7,
+     "mtime": "2026-12-02T17:22:55+08:00",
+     "path": "永不枯萎的世界与终焉之花-莲/绑定成品/lian_tri_atlas_animated.glb",
+     "stale": null,
+     "freeze_sha": "0a62e9c059514884a66716bebb8e7170f67908204d83e9c994412f7b9e3ccdfc",
+     "sha_src": "freeze",
      "stale_baseline": "freeze"
     },
     "outfits": {}
@@ -3491,7 +3475,7 @@
       ".blend",
       ".glb"
      ],
-     "referenced": true,
+     "referenced": false,
      "outfit": "常服",
      "dir": "永不枯萎的世界与终焉之花-莲/绑定成品"
     },
@@ -3502,7 +3486,7 @@
       ".blend",
       ".glb"
      ],
-     "referenced": false,
+     "referenced": true,
      "outfit": "常服",
      "dir": "永不枯萎的世界与终焉之花-莲/绑定成品"
     },
@@ -3518,20 +3502,7 @@
      "dir": "永不枯萎的世界与终焉之花-莲/绑定成品"
     }
    ],
-   "candidates": [
-    {
-     "file": "永不枯萎的世界与终焉之花-莲/asset_atlas_candidate.json",
-     "outfit": null,
-     "status": "PASS_WITH_LIMITS",
-     "glb": "永不枯萎的世界与终焉之花-莲/绑定成品/lian_tri_atlas_animated.glb",
-     "generated": "2026-11-29T09:52:44+08:00",
-     "stage": null,
-     "tri": 48248,
-     "joints": 73,
-     "materials": 1,
-     "images": 1
-    }
-   ],
+   "candidates": [],
    "pending_decisions": [],
    "uv_reports": 8,
    "texture_reports": 0,
@@ -3566,7 +3537,12 @@
     5
    ],
    "known_limits": [
-    "Tripo tri 路线 v1 (2026-11-29, 最终版): 网格=莲-水手服三角面_贴图(48,273 tri,103件焊接为67块/25,011顶点), -90°Z校正, ARP smart metarig + Rigify 73 deform; 动画=Tripo库存 agree/afraid/angry_01 重定向(rtt 22对全中); known_limits: (1)DEF-spine系±45°最坏268mm/超线边823——全家族脊柱几何极限(docs/300), (2)2,377顶点离骨>5cm——其中大部分是包着头壳的头发/头饰, 离短头骨线段远属正常(岛骨链v2试验实测替换混合权重反致spine+77mm, 已回退, docs/117附), (3)arm_raise 80-99mm/leg_raise 63-70mm, (4)头部texel密度478px/m全资产最糊(docs/116), (5)肘/膝/握拳5-13mm优秀; 单骨失败率141/438=32%家族区间; seam_slip跨件0.0; v2留档绑定成品/lian_tri_animated_v2(数值回归, 不采用)"
+    "图集版(lian_tri_atlas, 2026-12-02 重生成): 几何/骨架/权重与 v1 逐毫一致(438姿态/peak 268.47mm/over_total 13037); 5动作全带(fear 23.86/agree 22.60/angry 24.76/idle 7.60/walk 46.87mm); 单材质单图集(draw call 103→1)",
+    "DEF-spine 系 ±45° 最坏 268mm/超线边 823 —— 全家族脊柱几何极限(docs/300)",
+    "2,377 顶点离骨>5cm 刚性吸附(包头壳头发/头饰, 岛骨链 v2 试验已证伪回退, docs/117 附)",
+    "arm_raise 80-99mm/leg_raise 63-70mm; 肘/膝/握拳 5-13mm 优秀",
+    "UV 岛 6,549 (>200, 禁采样型取色/反投, 602 闸门照卡); 顶点 54,577=glTF 拆共位(按 UV 缝拆分), 真实坐标 39,942, 面 48,248",
+    "糊点原样: 头部 texel 密度 ~378-478px/m 全资产最糊(docs/116/117); 像素预算未变, 糊点不是形变缺陷, 不进形变 known_limits"
    ],
    "deform_summary": {
     "poses_run": 438,
@@ -3586,28 +3562,42 @@
    "anim_summary": {
     "afraid_retarget": {
      "max_mm": 23.86,
-     "frames": 16,
-     "frames_sampled": 16,
-     "edges_over_gate": null,
-     "worst_frame": 56
+     "frames": 13,
+     "frames_sampled": 13,
+     "edges_over_gate": 161,
+     "worst_frame": 44
     },
     "agree_retarget": {
-     "max_mm": 22.63,
-     "frames": 25,
-     "frames_sampled": 25,
-     "edges_over_gate": null,
-     "worst_frame": 84
+     "max_mm": 22.6,
+     "frames": 20,
+     "frames_sampled": 20,
+     "edges_over_gate": 132,
+     "worst_frame": 68
     },
     "angry_01_retarget": {
-     "max_mm": 24.58,
-     "frames": 22,
-     "frames_sampled": 22,
-     "edges_over_gate": null,
-     "worst_frame": 8
+     "max_mm": 24.76,
+     "frames": 17,
+     "frames_sampled": 17,
+     "edges_over_gate": 186,
+     "worst_frame": 64
+    },
+    "idle": {
+     "max_mm": 7.6,
+     "frames": 25,
+     "frames_sampled": 25,
+     "edges_over_gate": 0,
+     "worst_frame": 28
+    },
+    "walk_cycle": {
+     "max_mm": 46.87,
+     "frames": 13,
+     "frames_sampled": 13,
+     "edges_over_gate": 242,
+     "worst_frame": 12
     }
    },
    "reasons": [
-    "文件自带动作本身超线：angry_01_retarget 帧 8 达 25mm（gate 9.0mm）"
+    "文件自带动作本身超线：walk_cycle 帧 12 达 47mm（gate 9.0mm）"
    ],
    "bone_axis": [
     {
@@ -3655,7 +3645,7 @@
     "file": "lian_seam_slip.json",
     "source": "永不枯萎的世界与终焉之花-莲/绑定成品/lian_tri_animated.glb",
     "source_basename": "lian_tri_animated.glb",
-    "pointer_match": true,
+    "pointer_match": false,
     "generated": "2026-11-29T01:52:57+08:00",
     "mtime": "2026-12-02T03:40:30+08:00",
     "deg": 45.0,
@@ -4065,7 +4055,7 @@
      "url": null,
      "available": false,
      "note": "无落点：逐帧读数在 anim_summary，最坏帧仅供 3D 复核；序列帧见 reports/anim_video（非专图）",
-     "worst_frame": 56
+     "worst_frame": 44
     },
     {
      "stage": "S6",
@@ -4739,7 +4729,7 @@
  ],
  "md_dangling": [],
  "red": 0,
- "yellow": 18,
+ "yellow": 15,
  "pending_adrs": [
   {
    "adr": "ADR-003",
