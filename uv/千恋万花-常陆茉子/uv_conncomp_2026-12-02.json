@@ -1,0 +1,1705 @@
+{
+ "tool": "uv_conncomp_probe + uv_peek/obj_peek",
+ "rev": 1,
+ "date": "2026-12-02",
+ "note": "raw=原始索引口径；welded=0.1mm 位置焊后口径；conncomp=焊后逐壳 unwrap",
+ "samples": [
+  {
+   "name": "私服 v4",
+   "raw": {
+    "file": "千恋万花-常陆茉子/私服/.work/uv_retry/v4/常陆茉子-私服-v4.obj",
+    "verts": 38976,
+    "faces": 27247,
+    "components": 2039,
+    "dup_verts": 13377,
+    "uv_islands": 2039,
+    "uv_islands_welded": 629,
+    "weld_shells": 82,
+    "dup_vert_pct": 34.3,
+    "degenerate_vt": 0,
+    "uv_overlap": 0.9941,
+    "src_sha": "4d900f837873efdf"
+   },
+   "welded": {
+    "file": "千恋万花-常陆茉子/.work/uv_samecal/priv-v4/私服-v4_welded.obj",
+    "verts": 25599,
+    "faces": 27247,
+    "components": 82,
+    "boundary_edges": 2533,
+    "nonmanifold_edges": 493,
+    "uv_islands": 629,
+    "uv_islands_welded": 629,
+    "weld_shells": 82,
+    "dup_vert_pct": 0.0
+   },
+   "conncomp": {
+    "components_with_faces": 82,
+    "total_uv_islands_after": 428,
+    "single_island_components": 50,
+    "multi_island_components": 32,
+    "open_components": 74,
+    "nonmanifold_components": 74,
+    "top10_island_share": 0.729,
+    "top10": [
+     {
+      "component": 24,
+      "faces": 2007,
+      "uv_islands": 79,
+      "boundary_edges": 79,
+      "nonmanifold_edges": 194
+     },
+     {
+      "component": 52,
+      "faces": 657,
+      "uv_islands": 68,
+      "boundary_edges": 46,
+      "nonmanifold_edges": 129
+     },
+     {
+      "component": 4,
+      "faces": 637,
+      "uv_islands": 46,
+      "boundary_edges": 35,
+      "nonmanifold_edges": 92
+     },
+     {
+      "component": 15,
+      "faces": 5715,
+      "uv_islands": 35,
+      "boundary_edges": 213,
+      "nonmanifold_edges": 287
+     },
+     {
+      "component": 25,
+      "faces": 4195,
+      "uv_islands": 19,
+      "boundary_edges": 124,
+      "nonmanifold_edges": 147
+     },
+     {
+      "component": 60,
+      "faces": 246,
+      "uv_islands": 18,
+      "boundary_edges": 10,
+      "nonmanifold_edges": 37
+     },
+     {
+      "component": 1,
+      "faces": 1256,
+      "uv_islands": 15,
+      "boundary_edges": 294,
+      "nonmanifold_edges": 316
+     },
+     {
+      "component": 17,
+      "faces": 421,
+      "uv_islands": 13,
+      "boundary_edges": 38,
+      "nonmanifold_edges": 53
+     },
+     {
+      "component": 51,
+      "faces": 603,
+      "uv_islands": 12,
+      "boundary_edges": 209,
+      "nonmanifold_edges": 211
+     },
+     {
+      "component": 14,
+      "faces": 1389,
+      "uv_islands": 7,
+      "boundary_edges": 112,
+      "nonmanifold_edges": 123
+     }
+    ],
+    "components": [
+     {
+      "component": 0,
+      "verts": 162,
+      "faces": 148,
+      "boundary_edges": 40,
+      "nonmanifold_edges": 40,
+      "unwrap_error": null,
+      "uv_islands": 1
+     },
+     {
+      "component": 1,
+      "verts": 1247,
+      "faces": 1256,
+      "boundary_edges": 294,
+      "nonmanifold_edges": 316,
+      "unwrap_error": null,
+      "uv_islands": 15
+     },
+     {
+      "component": 2,
+      "verts": 132,
+      "faces": 134,
+      "boundary_edges": 22,
+      "nonmanifold_edges": 22,
+      "unwrap_error": null,
+      "uv_islands": 2
+     },
+     {
+      "component": 3,
+      "verts": 56,
+      "faces": 45,
+      "boundary_edges": 27,
+      "nonmanifold_edges": 27,
+      "unwrap_error": null,
+      "uv_islands": 1
+     },
+     {
+      "component": 4,
+      "verts": 561,
+      "faces": 637,
+      "boundary_edges": 35,
+      "nonmanifold_edges": 92,
+      "unwrap_error": null,
+      "uv_islands": 46
+     },
+     {
+      "component": 5,
+      "verts": 55,
+      "faces": 42,
+      "boundary_edges": 27,
+      "nonmanifold_edges": 27,
+      "unwrap_error": null,
+      "uv_islands": 1
+     },
+     {
+      "component": 6,
+      "verts": 86,
+      "faces": 91,
+      "boundary_edges": 10,
+      "nonmanifold_edges": 10,
+      "unwrap_error": null,
+      "uv_islands": 1
+     },
+     {
+      "component": 7,
+      "verts": 81,
+      "faces": 83,
+      "boundary_edges": 21,
+      "nonmanifold_edges": 23,
+      "unwrap_error": null,
+      "uv_islands": 2
+     },
+     {
+      "component": 8,
+      "verts": 57,
+      "faces": 44,
+      "boundary_edges": 27,
+      "nonmanifold_edges": 27,
+      "unwrap_error": null,
+      "uv_islands": 1
+     },
+     {
+      "component": 9,
+      "verts": 57,
+      "faces": 46,
+      "boundary_edges": 28,
+      "nonmanifold_edges": 28,
+      "unwrap_error": null,
+      "uv_islands": 1
+     },
+     {
+      "component": 10,
+      "verts": 54,
+      "faces": 43,
+      "boundary_edges": 26,
+      "nonmanifold_edges": 26,
+      "unwrap_error": null,
+      "uv_islands": 1
+     },
+     {
+      "component": 11,
+      "verts": 55,
+      "faces": 42,
+      "boundary_edges": 27,
+      "nonmanifold_edges": 27,
+      "unwrap_error": null,
+      "uv_islands": 1
+     },
+     {
+      "component": 12,
+      "verts": 55,
+      "faces": 46,
+      "boundary_edges": 25,
+      "nonmanifold_edges": 25,
+      "unwrap_error": null,
+      "uv_islands": 1
+     },
+     {
+      "component": 13,
+      "verts": 452,
+      "faces": 452,
+      "boundary_edges": 26,
+      "nonmanifold_edges": 26,
+      "unwrap_error": null,
+      "uv_islands": 1
+     },
+     {
+      "component": 14,
+      "verts": 1343,
+      "faces": 1389,
+      "boundary_edges": 112,
+      "nonmanifold_edges": 123,
+      "unwrap_error": null,
+      "uv_islands": 7
+     },
+     {
+      "component": 15,
+      "verts": 5271,
+      "faces": 5715,
+      "boundary_edges": 213,
+      "nonmanifold_edges": 287,
+      "unwrap_error": null,
+      "uv_islands": 35
+     },
+     {
+      "component": 16,
+      "verts": 268,
+      "faces": 297,
+      "boundary_edges": 14,
+      "nonmanifold_edges": 22,
+      "unwrap_error": null,
+      "uv_islands": 5
+     },
+     {
+      "component": 17,
+      "verts": 365,
+      "faces": 421,
+      "boundary_edges": 38,
+      "nonmanifold_edges": 53,
+      "unwrap_error": null,
+      "uv_islands": 13
+     },
+     {
+      "component": 18,
+      "verts": 55,
+      "faces": 53,
+      "boundary_edges": 7,
+      "nonmanifold_edges": 7,
+      "unwrap_error": null,
+      "uv_islands": 1
+     },
+     {
+      "component": 19,
+      "verts": 268,
+      "faces": 255,
+      "boundary_edges": 67,
+      "nonmanifold_edges": 67,
+      "unwrap_error": null,
+      "uv_islands": 1
+     },
+     {
+      "component": 20,
+      "verts": 74,
+      "faces": 75,
+      "boundary_edges": 8,
+      "nonmanifold_edges": 8,
+      "unwrap_error": null,
+      "uv_islands": 1
+     },
+     {
+      "component": 21,
+      "verts": 201,
+      "faces": 235,
+      "boundary_edges": 6,
+      "nonmanifold_edges": 9,
+      "unwrap_error": null,
+      "uv_islands": 3
+     },
+     {
+      "component": 22,
+      "verts": 172,
+      "faces": 176,
+      "boundary_edges": 14,
+      "nonmanifold_edges": 14,
+      "unwrap_error": null,
+      "uv_islands": 1
+     },
+     {
+      "component": 23,
+      "verts": 171,
+      "faces": 169,
+      "boundary_edges": 16,
+      "nonmanifold_edges": 16,
+      "unwrap_error": null,
+      "uv_islands": 1
+     },
+     {
+      "component": 24,
+      "verts": 1694,
+      "faces": 2007,
+      "boundary_edges": 79,
+      "nonmanifold_edges": 194,
+      "unwrap_error": null,
+      "uv_islands": 79
+     },
+     {
+      "component": 25,
+      "verts": 3854,
+      "faces": 4195,
+      "boundary_edges": 124,
+      "nonmanifold_edges": 147,
+      "unwrap_error": null,
+      "uv_islands": 19
+     },
+     {
+      "component": 26,
+      "verts": 236,
+      "faces": 240,
+      "boundary_edges": 11,
+      "nonmanifold_edges": 11,
+      "unwrap_error": null,
+      "uv_islands": 1
+     },
+     {
+      "component": 27,
+      "verts": 9,
+      "faces": 6,
+      "boundary_edges": 9,
+      "nonmanifold_edges": 9,
+      "unwrap_error": null,
+      "uv_islands": 1
+     },
+     {
+      "component": 28,
+      "verts": 21,
+      "faces": 20,
+      "boundary_edges": 20,
+      "nonmanifold_edges": 20,
+      "unwrap_error": null,
+      "uv_islands": 1
+     },
+     {
+      "component": 29,
+      "verts": 100,
+      "faces": 80,
+      "boundary_edges": 56,
+      "nonmanifold_edges": 64,
+      "unwrap_error": null,
+      "uv_islands": 3
+     },
+     {
+      "component": 30,
+      "verts": 127,
+      "faces": 120,
+      "boundary_edges": 14,
+      "nonmanifold_edges": 14,
+      "unwrap_error": null,
+      "uv_islands": 1
+     },
+     {
+      "component": 31,
+      "verts": 25,
+      "faces": 14,
+      "boundary_edges": 26,
+      "nonmanifold_edges": 26,
+      "unwrap_error": null,
+      "uv_islands": 2
+     },
+     {
+      "component": 32,
+      "verts": 384,
+      "faces": 450,
+      "boundary_edges": 3,
+      "nonmanifold_edges": 3,
+      "unwrap_error": null,
+      "uv_islands": 1
+     },
+     {
+      "component": 33,
+      "verts": 137,
+      "faces": 159,
+      "boundary_edges": 3,
+      "nonmanifold_edges": 3,
+      "unwrap_error": null,
+      "uv_islands": 1
+     },
+     {
+      "component": 34,
+      "verts": 154,
+      "faces": 166,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "unwrap_error": null,
+      "uv_islands": 1
+     },
+     {
+      "component": 35,
+      "verts": 94,
+      "faces": 103,
+      "boundary_edges": 9,
+      "nonmanifold_edges": 9,
+      "unwrap_error": null,
+      "uv_islands": 1
+     },
+     {
+      "component": 36,
+      "verts": 35,
+      "faces": 26,
+      "boundary_edges": 30,
+      "nonmanifold_edges": 30,
+      "unwrap_error": null,
+      "uv_islands": 2
+     },
+     {
+      "component": 37,
+      "verts": 93,
+      "faces": 102,
+      "boundary_edges": 9,
+      "nonmanifold_edges": 9,
+      "unwrap_error": null,
+      "uv_islands": 1
+     },
+     {
+      "component": 38,
+      "verts": 27,
+      "faces": 38,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "unwrap_error": null,
+      "uv_islands": 1
+     },
+     {
+      "component": 39,
+      "verts": 204,
+      "faces": 232,
+      "boundary_edges": 6,
+      "nonmanifold_edges": 7,
+      "unwrap_error": null,
+      "uv_islands": 1
+     },
+     {
+      "component": 40,
+      "verts": 56,
+      "faces": 56,
+      "boundary_edges": 8,
+      "nonmanifold_edges": 8,
+      "unwrap_error": null,
+      "uv_islands": 1
+     },
+     {
+      "component": 41,
+      "verts": 428,
+      "faces": 495,
+      "boundary_edges": 16,
+      "nonmanifold_edges": 23,
+      "unwrap_error": null,
+      "uv_islands": 5
+     },
+     {
+      "component": 42,
+      "verts": 60,
+      "faces": 67,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "unwrap_error": null,
+      "uv_islands": 3
+     },
+     {
+      "component": 43,
+      "verts": 170,
+      "faces": 170,
+      "boundary_edges": 16,
+      "nonmanifold_edges": 16,
+      "unwrap_error": null,
+      "uv_islands": 1
+     },
+     {
+      "component": 44,
+      "verts": 53,
+      "faces": 54,
+      "boundary_edges": 12,
+      "nonmanifold_edges": 12,
+      "unwrap_error": null,
+      "uv_islands": 1
+     },
+     {
+      "component": 45,
+      "verts": 58,
+      "faces": 55,
+      "boundary_edges": 16,
+      "nonmanifold_edges": 16,
+      "unwrap_error": null,
+      "uv_islands": 1
+     },
+     {
+      "component": 46,
+      "verts": 226,
+      "faces": 219,
+      "boundary_edges": 34,
+      "nonmanifold_edges": 34,
+      "unwrap_error": null,
+      "uv_islands": 1
+     },
+     {
+      "component": 47,
+      "verts": 854,
+      "faces": 866,
+      "boundary_edges": 178,
+      "nonmanifold_edges": 192,
+      "unwrap_error": null,
+      "uv_islands": 4
+     },
+     {
+      "component": 48,
+      "verts": 162,
+      "faces": 148,
+      "boundary_edges": 40,
+      "nonmanifold_edges": 40,
+      "unwrap_error": null,
+      "uv_islands": 1
+     },
+     {
+      "component": 49,
+      "verts": 56,
+      "faces": 45,
+      "boundary_edges": 27,
+      "nonmanifold_edges": 27,
+      "unwrap_error": null,
+      "uv_islands": 1
+     },
+     {
+      "component": 50,
+      "verts": 129,
+      "faces": 134,
+      "boundary_edges": 22,
+      "nonmanifold_edges": 24,
+      "unwrap_error": null,
+      "uv_islands": 3
+     },
+     {
+      "component": 51,
+      "verts": 643,
+      "faces": 603,
+      "boundary_edges": 209,
+      "nonmanifold_edges": 211,
+      "unwrap_error": null,
+      "uv_islands": 12
+     },
+     {
+      "component": 52,
+      "verts": 559,
+      "faces": 657,
+      "boundary_edges": 46,
+      "nonmanifold_edges": 129,
+      "unwrap_error": null,
+      "uv_islands": 68
+     },
+     {
+      "component": 53,
+      "verts": 86,
+      "faces": 92,
+      "boundary_edges": 13,
+      "nonmanifold_edges": 17,
+      "unwrap_error": null,
+      "uv_islands": 6
+     },
+     {
+      "component": 54,
+      "verts": 55,
+      "faces": 42,
+      "boundary_edges": 27,
+      "nonmanifold_edges": 27,
+      "unwrap_error": null,
+      "uv_islands": 1
+     },
+     {
+      "component": 55,
+      "verts": 54,
+      "faces": 42,
+      "boundary_edges": 26,
+      "nonmanifold_edges": 26,
+      "unwrap_error": null,
+      "uv_islands": 1
+     },
+     {
+      "component": 56,
+      "verts": 452,
+      "faces": 452,
+      "boundary_edges": 26,
+      "nonmanifold_edges": 26,
+      "unwrap_error": null,
+      "uv_islands": 1
+     },
+     {
+      "component": 57,
+      "verts": 118,
+      "faces": 121,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "unwrap_error": null,
+      "uv_islands": 2
+     },
+     {
+      "component": 58,
+      "verts": 126,
+      "faces": 129,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "unwrap_error": null,
+      "uv_islands": 2
+     },
+     {
+      "component": 59,
+      "verts": 238,
+      "faces": 270,
+      "boundary_edges": 16,
+      "nonmanifold_edges": 16,
+      "unwrap_error": null,
+      "uv_islands": 2
+     },
+     {
+      "component": 60,
+      "verts": 193,
+      "faces": 246,
+      "boundary_edges": 10,
+      "nonmanifold_edges": 37,
+      "unwrap_error": null,
+      "uv_islands": 18
+     },
+     {
+      "component": 61,
+      "verts": 57,
+      "faces": 57,
+      "boundary_edges": 10,
+      "nonmanifold_edges": 10,
+      "unwrap_error": null,
+      "uv_islands": 1
+     },
+     {
+      "component": 62,
+      "verts": 270,
+      "faces": 289,
+      "boundary_edges": 18,
+      "nonmanifold_edges": 23,
+      "unwrap_error": null,
+      "uv_islands": 3
+     },
+     {
+      "component": 63,
+      "verts": 55,
+      "faces": 53,
+      "boundary_edges": 7,
+      "nonmanifold_edges": 7,
+      "unwrap_error": null,
+      "uv_islands": 1
+     },
+     {
+      "component": 64,
+      "verts": 67,
+      "faces": 75,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "unwrap_error": null,
+      "uv_islands": 1
+     },
+     {
+      "component": 65,
+      "verts": 55,
+      "faces": 50,
+      "boundary_edges": 15,
+      "nonmanifold_edges": 15,
+      "unwrap_error": null,
+      "uv_islands": 1
+     },
+     {
+      "component": 66,
+      "verts": 173,
+      "faces": 175,
+      "boundary_edges": 17,
+      "nonmanifold_edges": 17,
+      "unwrap_error": null,
+      "uv_islands": 1
+     },
+     {
+      "component": 67,
+      "verts": 308,
+      "faces": 319,
+      "boundary_edges": 9,
+      "nonmanifold_edges": 10,
+      "unwrap_error": null,
+      "uv_islands": 2
+     },
+     {
+      "component": 68,
+      "verts": 21,
+      "faces": 20,
+      "boundary_edges": 20,
+      "nonmanifold_edges": 20,
+      "unwrap_error": null,
+      "uv_islands": 1
+     },
+     {
+      "component": 69,
+      "verts": 35,
+      "faces": 26,
+      "boundary_edges": 30,
+      "nonmanifold_edges": 30,
+      "unwrap_error": null,
+      "uv_islands": 2
+     },
+     {
+      "component": 70,
+      "verts": 26,
+      "faces": 17,
+      "boundary_edges": 25,
+      "nonmanifold_edges": 25,
+      "unwrap_error": null,
+      "uv_islands": 2
+     },
+     {
+      "component": 71,
+      "verts": 3,
+      "faces": 1,
+      "boundary_edges": 3,
+      "nonmanifold_edges": 3,
+      "unwrap_error": null,
+      "uv_islands": 1
+     },
+     {
+      "component": 72,
+      "verts": 260,
+      "faces": 323,
+      "boundary_edges": 11,
+      "nonmanifold_edges": 17,
+      "unwrap_error": null,
+      "uv_islands": 6
+     },
+     {
+      "component": 73,
+      "verts": 172,
+      "faces": 182,
+      "boundary_edges": 8,
+      "nonmanifold_edges": 8,
+      "unwrap_error": null,
+      "uv_islands": 1
+     },
+     {
+      "component": 74,
+      "verts": 57,
+      "faces": 57,
+      "boundary_edges": 8,
+      "nonmanifold_edges": 8,
+      "unwrap_error": null,
+      "uv_islands": 1
+     },
+     {
+      "component": 75,
+      "verts": 59,
+      "faces": 69,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "unwrap_error": null,
+      "uv_islands": 3
+     },
+     {
+      "component": 76,
+      "verts": 212,
+      "faces": 237,
+      "boundary_edges": 5,
+      "nonmanifold_edges": 8,
+      "unwrap_error": null,
+      "uv_islands": 1
+     },
+     {
+      "component": 77,
+      "verts": 172,
+      "faces": 174,
+      "boundary_edges": 16,
+      "nonmanifold_edges": 16,
+      "unwrap_error": null,
+      "uv_islands": 1
+     },
+     {
+      "component": 78,
+      "verts": 62,
+      "faces": 57,
+      "boundary_edges": 18,
+      "nonmanifold_edges": 18,
+      "unwrap_error": null,
+      "uv_islands": 1
+     },
+     {
+      "component": 79,
+      "verts": 55,
+      "faces": 53,
+      "boundary_edges": 14,
+      "nonmanifold_edges": 14,
+      "unwrap_error": null,
+      "uv_islands": 1
+     },
+     {
+      "component": 80,
+      "verts": 56,
+      "faces": 42,
+      "boundary_edges": 28,
+      "nonmanifold_edges": 28,
+      "unwrap_error": null,
+      "uv_islands": 1
+     },
+     {
+      "component": 81,
+      "verts": 156,
+      "faces": 156,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "unwrap_error": null,
+      "uv_islands": 2
+     }
+    ]
+   }
+  },
+  {
+   "name": "休闲 v1su",
+   "raw": {
+    "file": "千恋万花-常陆茉子/休闲服/生成源（tripo3d-p2）/贴图生成（4Kpbr-v1su）/常陆茉子-休闲服-v1su_4K.obj",
+    "verts": 36608,
+    "faces": 28262,
+    "components": 1408,
+    "dup_verts": 10258,
+    "uv_islands": 1408,
+    "uv_islands_welded": 278,
+    "weld_shells": 26,
+    "dup_vert_pct": 28.0,
+    "degenerate_vt": 0,
+    "uv_overlap": 0.9976,
+    "src_sha": "9d0adc91f0d8120a"
+   },
+   "welded": {
+    "file": "千恋万花-常陆茉子/.work/v1copy/smartuv/weld/休闲-v1su_welded.obj",
+    "verts": 26350,
+    "faces": 28262,
+    "components": 26,
+    "boundary_edges": 1694,
+    "nonmanifold_edges": 211,
+    "uv_islands": 278,
+    "uv_islands_welded": 278,
+    "weld_shells": 26,
+    "dup_vert_pct": 0.0
+   },
+   "conncomp": {
+    "components_with_faces": 26,
+    "total_uv_islands_after": 180,
+    "single_island_components": 11,
+    "multi_island_components": 15,
+    "open_components": 19,
+    "nonmanifold_components": 19,
+    "top10_island_share": 0.883,
+    "top10": [
+     {
+      "component": 14,
+      "faces": 2228,
+      "uv_islands": 68,
+      "boundary_edges": 107,
+      "nonmanifold_edges": 220
+     },
+     {
+      "component": 0,
+      "faces": 6477,
+      "uv_islands": 41,
+      "boundary_edges": 264,
+      "nonmanifold_edges": 306
+     },
+     {
+      "component": 3,
+      "faces": 13381,
+      "uv_islands": 30,
+      "boundary_edges": 597,
+      "nonmanifold_edges": 642
+     },
+     {
+      "component": 13,
+      "faces": 449,
+      "uv_islands": 5,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0
+     },
+     {
+      "component": 1,
+      "faces": 1830,
+      "uv_islands": 4,
+      "boundary_edges": 341,
+      "nonmanifold_edges": 346
+     },
+     {
+      "component": 2,
+      "faces": 1002,
+      "uv_islands": 3,
+      "boundary_edges": 29,
+      "nonmanifold_edges": 33
+     },
+     {
+      "component": 4,
+      "faces": 100,
+      "uv_islands": 2,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0
+     },
+     {
+      "component": 5,
+      "faces": 100,
+      "uv_islands": 2,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0
+     },
+     {
+      "component": 6,
+      "faces": 100,
+      "uv_islands": 2,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0
+     },
+     {
+      "component": 8,
+      "faces": 88,
+      "uv_islands": 2,
+      "boundary_edges": 40,
+      "nonmanifold_edges": 40
+     }
+    ],
+    "components": [
+     {
+      "component": 0,
+      "verts": 6117,
+      "faces": 6477,
+      "boundary_edges": 264,
+      "nonmanifold_edges": 306,
+      "unwrap_error": null,
+      "uv_islands": 41
+     },
+     {
+      "component": 1,
+      "verts": 1961,
+      "faces": 1830,
+      "boundary_edges": 341,
+      "nonmanifold_edges": 346,
+      "unwrap_error": null,
+      "uv_islands": 4
+     },
+     {
+      "component": 2,
+      "verts": 969,
+      "faces": 1002,
+      "boundary_edges": 29,
+      "nonmanifold_edges": 33,
+      "unwrap_error": null,
+      "uv_islands": 3
+     },
+     {
+      "component": 3,
+      "verts": 12329,
+      "faces": 13381,
+      "boundary_edges": 597,
+      "nonmanifold_edges": 642,
+      "unwrap_error": null,
+      "uv_islands": 30
+     },
+     {
+      "component": 4,
+      "verts": 82,
+      "faces": 100,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "unwrap_error": null,
+      "uv_islands": 2
+     },
+     {
+      "component": 5,
+      "verts": 82,
+      "faces": 100,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "unwrap_error": null,
+      "uv_islands": 2
+     },
+     {
+      "component": 6,
+      "verts": 82,
+      "faces": 100,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "unwrap_error": null,
+      "uv_islands": 2
+     },
+     {
+      "component": 7,
+      "verts": 27,
+      "faces": 26,
+      "boundary_edges": 26,
+      "nonmanifold_edges": 26,
+      "unwrap_error": null,
+      "uv_islands": 1
+     },
+     {
+      "component": 8,
+      "verts": 89,
+      "faces": 88,
+      "boundary_edges": 40,
+      "nonmanifold_edges": 40,
+      "unwrap_error": null,
+      "uv_islands": 2
+     },
+     {
+      "component": 9,
+      "verts": 143,
+      "faces": 136,
+      "boundary_edges": 16,
+      "nonmanifold_edges": 16,
+      "unwrap_error": null,
+      "uv_islands": 1
+     },
+     {
+      "component": 10,
+      "verts": 38,
+      "faces": 25,
+      "boundary_edges": 27,
+      "nonmanifold_edges": 27,
+      "unwrap_error": null,
+      "uv_islands": 1
+     },
+     {
+      "component": 11,
+      "verts": 40,
+      "faces": 34,
+      "boundary_edges": 26,
+      "nonmanifold_edges": 26,
+      "unwrap_error": null,
+      "uv_islands": 1
+     },
+     {
+      "component": 12,
+      "verts": 200,
+      "faces": 200,
+      "boundary_edges": 8,
+      "nonmanifold_edges": 8,
+      "unwrap_error": null,
+      "uv_islands": 1
+     },
+     {
+      "component": 13,
+      "verts": 406,
+      "faces": 449,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "unwrap_error": null,
+      "uv_islands": 5
+     },
+     {
+      "component": 14,
+      "verts": 1763,
+      "faces": 2228,
+      "boundary_edges": 107,
+      "nonmanifold_edges": 220,
+      "unwrap_error": null,
+      "uv_islands": 68
+     },
+     {
+      "component": 15,
+      "verts": 191,
+      "faces": 190,
+      "boundary_edges": 10,
+      "nonmanifold_edges": 10,
+      "unwrap_error": null,
+      "uv_islands": 1
+     },
+     {
+      "component": 16,
+      "verts": 312,
+      "faces": 345,
+      "boundary_edges": 10,
+      "nonmanifold_edges": 10,
+      "unwrap_error": null,
+      "uv_islands": 1
+     },
+     {
+      "component": 17,
+      "verts": 82,
+      "faces": 100,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "unwrap_error": null,
+      "uv_islands": 2
+     },
+     {
+      "component": 18,
+      "verts": 82,
+      "faces": 100,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "unwrap_error": null,
+      "uv_islands": 2
+     },
+     {
+      "component": 19,
+      "verts": 88,
+      "faces": 87,
+      "boundary_edges": 39,
+      "nonmanifold_edges": 39,
+      "unwrap_error": null,
+      "uv_islands": 2
+     },
+     {
+      "component": 20,
+      "verts": 38,
+      "faces": 25,
+      "boundary_edges": 27,
+      "nonmanifold_edges": 27,
+      "unwrap_error": null,
+      "uv_islands": 1
+     },
+     {
+      "component": 21,
+      "verts": 38,
+      "faces": 31,
+      "boundary_edges": 26,
+      "nonmanifold_edges": 26,
+      "unwrap_error": null,
+      "uv_islands": 1
+     },
+     {
+      "component": 22,
+      "verts": 82,
+      "faces": 100,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "unwrap_error": null,
+      "uv_islands": 2
+     },
+     {
+      "component": 23,
+      "verts": 973,
+      "faces": 1012,
+      "boundary_edges": 25,
+      "nonmanifold_edges": 27,
+      "unwrap_error": null,
+      "uv_islands": 2
+     },
+     {
+      "component": 24,
+      "verts": 68,
+      "faces": 48,
+      "boundary_edges": 38,
+      "nonmanifold_edges": 38,
+      "unwrap_error": null,
+      "uv_islands": 1
+     },
+     {
+      "component": 25,
+      "verts": 68,
+      "faces": 48,
+      "boundary_edges": 38,
+      "nonmanifold_edges": 38,
+      "unwrap_error": null,
+      "uv_islands": 1
+     }
+    ]
+   }
+  },
+  {
+   "name": "休闲 v3 4K",
+   "raw": {
+    "file": "千恋万花-常陆茉子/休闲服/生成源（tripo3d-p2）/贴图生成（4Kpbr）/常陆茉子-休闲服-v3_4K.obj",
+    "verts": 36374,
+    "faces": 26489,
+    "components": 1568,
+    "dup_verts": 10845,
+    "uv_islands": 1568,
+    "uv_islands_welded": 432,
+    "weld_shells": 42,
+    "dup_vert_pct": 29.8,
+    "degenerate_vt": 0,
+    "uv_overlap": 0.998,
+    "src_sha": "56853838cd74c251"
+   },
+   "welded": {
+    "file": "千恋万花-常陆茉子/.work/uv_samecal/v3/休闲-v3-4k_welded.obj",
+    "verts": 25529,
+    "faces": 26489,
+    "components": 42,
+    "boundary_edges": 2250,
+    "nonmanifold_edges": 105,
+    "uv_islands": 432,
+    "uv_islands_welded": 432,
+    "weld_shells": 42,
+    "dup_vert_pct": 0.0
+   },
+   "conncomp": {
+    "components_with_faces": 42,
+    "total_uv_islands_after": 135,
+    "single_island_components": 26,
+    "multi_island_components": 16,
+    "open_components": 34,
+    "nonmanifold_components": 34,
+    "top10_island_share": 0.719,
+    "top10": [
+     {
+      "component": 11,
+      "faces": 4356,
+      "uv_islands": 29,
+      "boundary_edges": 338,
+      "nonmanifold_edges": 390
+     },
+     {
+      "component": 22,
+      "faces": 1293,
+      "uv_islands": 24,
+      "boundary_edges": 94,
+      "nonmanifold_edges": 123
+     },
+     {
+      "component": 21,
+      "faces": 1124,
+      "uv_islands": 10,
+      "boundary_edges": 73,
+      "nonmanifold_edges": 78
+     },
+     {
+      "component": 32,
+      "faces": 1195,
+      "uv_islands": 8,
+      "boundary_edges": 57,
+      "nonmanifold_edges": 57
+     },
+     {
+      "component": 0,
+      "faces": 1196,
+      "uv_islands": 7,
+      "boundary_edges": 58,
+      "nonmanifold_edges": 59
+     },
+     {
+      "component": 1,
+      "faces": 4332,
+      "uv_islands": 6,
+      "boundary_edges": 220,
+      "nonmanifold_edges": 221
+     },
+     {
+      "component": 6,
+      "faces": 6214,
+      "uv_islands": 6,
+      "boundary_edges": 539,
+      "nonmanifold_edges": 550
+     },
+     {
+      "component": 20,
+      "faces": 248,
+      "uv_islands": 3,
+      "boundary_edges": 12,
+      "nonmanifold_edges": 12
+     },
+     {
+      "component": 7,
+      "faces": 80,
+      "uv_islands": 2,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0
+     },
+     {
+      "component": 9,
+      "faces": 80,
+      "uv_islands": 2,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0
+     }
+    ],
+    "components": [
+     {
+      "component": 0,
+      "verts": 1169,
+      "faces": 1196,
+      "boundary_edges": 58,
+      "nonmanifold_edges": 59,
+      "unwrap_error": null,
+      "uv_islands": 7
+     },
+     {
+      "component": 1,
+      "verts": 4253,
+      "faces": 4332,
+      "boundary_edges": 220,
+      "nonmanifold_edges": 221,
+      "unwrap_error": null,
+      "uv_islands": 6
+     },
+     {
+      "component": 2,
+      "verts": 125,
+      "faces": 118,
+      "boundary_edges": 20,
+      "nonmanifold_edges": 20,
+      "unwrap_error": null,
+      "uv_islands": 1
+     },
+     {
+      "component": 3,
+      "verts": 2126,
+      "faces": 2102,
+      "boundary_edges": 281,
+      "nonmanifold_edges": 284,
+      "unwrap_error": null,
+      "uv_islands": 1
+     },
+     {
+      "component": 4,
+      "verts": 249,
+      "faces": 248,
+      "boundary_edges": 16,
+      "nonmanifold_edges": 16,
+      "unwrap_error": null,
+      "uv_islands": 1
+     },
+     {
+      "component": 5,
+      "verts": 827,
+      "faces": 887,
+      "boundary_edges": 17,
+      "nonmanifold_edges": 17,
+      "unwrap_error": null,
+      "uv_islands": 1
+     },
+     {
+      "component": 6,
+      "verts": 5979,
+      "faces": 6214,
+      "boundary_edges": 539,
+      "nonmanifold_edges": 550,
+      "unwrap_error": null,
+      "uv_islands": 6
+     },
+     {
+      "component": 7,
+      "verts": 66,
+      "faces": 80,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "unwrap_error": null,
+      "uv_islands": 2
+     },
+     {
+      "component": 8,
+      "verts": 83,
+      "faces": 82,
+      "boundary_edges": 6,
+      "nonmanifold_edges": 6,
+      "unwrap_error": null,
+      "uv_islands": 1
+     },
+     {
+      "component": 9,
+      "verts": 66,
+      "faces": 80,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "unwrap_error": null,
+      "uv_islands": 2
+     },
+     {
+      "component": 10,
+      "verts": 225,
+      "faces": 226,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "unwrap_error": null,
+      "uv_islands": 1
+     },
+     {
+      "component": 11,
+      "verts": 4114,
+      "faces": 4356,
+      "boundary_edges": 338,
+      "nonmanifold_edges": 390,
+      "unwrap_error": null,
+      "uv_islands": 29
+     },
+     {
+      "component": 12,
+      "verts": 102,
+      "faces": 104,
+      "boundary_edges": 36,
+      "nonmanifold_edges": 36,
+      "unwrap_error": null,
+      "uv_islands": 1
+     },
+     {
+      "component": 13,
+      "verts": 25,
+      "faces": 24,
+      "boundary_edges": 24,
+      "nonmanifold_edges": 24,
+      "unwrap_error": null,
+      "uv_islands": 1
+     },
+     {
+      "component": 14,
+      "verts": 105,
+      "faces": 108,
+      "boundary_edges": 36,
+      "nonmanifold_edges": 36,
+      "unwrap_error": null,
+      "uv_islands": 1
+     },
+     {
+      "component": 15,
+      "verts": 108,
+      "faces": 120,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "unwrap_error": null,
+      "uv_islands": 2
+     },
+     {
+      "component": 16,
+      "verts": 156,
+      "faces": 156,
+      "boundary_edges": 9,
+      "nonmanifold_edges": 9,
+      "unwrap_error": null,
+      "uv_islands": 1
+     },
+     {
+      "component": 17,
+      "verts": 86,
+      "faces": 85,
+      "boundary_edges": 5,
+      "nonmanifold_edges": 5,
+      "unwrap_error": null,
+      "uv_islands": 1
+     },
+     {
+      "component": 18,
+      "verts": 56,
+      "faces": 36,
+      "boundary_edges": 39,
+      "nonmanifold_edges": 39,
+      "unwrap_error": null,
+      "uv_islands": 1
+     },
+     {
+      "component": 19,
+      "verts": 47,
+      "faces": 23,
+      "boundary_edges": 47,
+      "nonmanifold_edges": 47,
+      "unwrap_error": null,
+      "uv_islands": 1
+     },
+     {
+      "component": 20,
+      "verts": 234,
+      "faces": 248,
+      "boundary_edges": 12,
+      "nonmanifold_edges": 12,
+      "unwrap_error": null,
+      "uv_islands": 3
+     },
+     {
+      "component": 21,
+      "verts": 1025,
+      "faces": 1124,
+      "boundary_edges": 73,
+      "nonmanifold_edges": 78,
+      "unwrap_error": null,
+      "uv_islands": 10
+     },
+     {
+      "component": 22,
+      "verts": 1113,
+      "faces": 1293,
+      "boundary_edges": 94,
+      "nonmanifold_edges": 123,
+      "unwrap_error": null,
+      "uv_islands": 24
+     },
+     {
+      "component": 23,
+      "verts": 50,
+      "faces": 44,
+      "boundary_edges": 22,
+      "nonmanifold_edges": 22,
+      "unwrap_error": null,
+      "uv_islands": 1
+     },
+     {
+      "component": 24,
+      "verts": 40,
+      "faces": 54,
+      "boundary_edges": 4,
+      "nonmanifold_edges": 6,
+      "unwrap_error": null,
+      "uv_islands": 2
+     },
+     {
+      "component": 25,
+      "verts": 112,
+      "faces": 110,
+      "boundary_edges": 12,
+      "nonmanifold_edges": 13,
+      "unwrap_error": null,
+      "uv_islands": 2
+     },
+     {
+      "component": 26,
+      "verts": 48,
+      "faces": 43,
+      "boundary_edges": 21,
+      "nonmanifold_edges": 21,
+      "unwrap_error": null,
+      "uv_islands": 1
+     },
+     {
+      "component": 27,
+      "verts": 45,
+      "faces": 62,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "unwrap_error": null,
+      "uv_islands": 2
+     },
+     {
+      "component": 28,
+      "verts": 43,
+      "faces": 42,
+      "boundary_edges": 18,
+      "nonmanifold_edges": 18,
+      "unwrap_error": null,
+      "uv_islands": 1
+     },
+     {
+      "component": 29,
+      "verts": 48,
+      "faces": 41,
+      "boundary_edges": 20,
+      "nonmanifold_edges": 20,
+      "unwrap_error": null,
+      "uv_islands": 1
+     },
+     {
+      "component": 30,
+      "verts": 41,
+      "faces": 29,
+      "boundary_edges": 35,
+      "nonmanifold_edges": 35,
+      "unwrap_error": null,
+      "uv_islands": 1
+     },
+     {
+      "component": 31,
+      "verts": 153,
+      "faces": 155,
+      "boundary_edges": 9,
+      "nonmanifold_edges": 9,
+      "unwrap_error": null,
+      "uv_islands": 1
+     },
+     {
+      "component": 32,
+      "verts": 1170,
+      "faces": 1195,
+      "boundary_edges": 57,
+      "nonmanifold_edges": 57,
+      "unwrap_error": null,
+      "uv_islands": 8
+     },
+     {
+      "component": 33,
+      "verts": 125,
+      "faces": 118,
+      "boundary_edges": 20,
+      "nonmanifold_edges": 20,
+      "unwrap_error": null,
+      "uv_islands": 1
+     },
+     {
+      "component": 34,
+      "verts": 66,
+      "faces": 80,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "unwrap_error": null,
+      "uv_islands": 1
+     },
+     {
+      "component": 35,
+      "verts": 66,
+      "faces": 80,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "unwrap_error": null,
+      "uv_islands": 2
+     },
+     {
+      "component": 36,
+      "verts": 25,
+      "faces": 24,
+      "boundary_edges": 24,
+      "nonmanifold_edges": 24,
+      "unwrap_error": null,
+      "uv_islands": 1
+     },
+     {
+      "component": 37,
+      "verts": 55,
+      "faces": 36,
+      "boundary_edges": 38,
+      "nonmanifold_edges": 38,
+      "unwrap_error": null,
+      "uv_islands": 1
+     },
+     {
+      "component": 38,
+      "verts": 826,
+      "faces": 880,
+      "boundary_edges": 17,
+      "nonmanifold_edges": 17,
+      "unwrap_error": null,
+      "uv_islands": 1
+     },
+     {
+      "component": 39,
+      "verts": 66,
+      "faces": 80,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "unwrap_error": null,
+      "uv_islands": 2
+     },
+     {
+      "component": 40,
+      "verts": 165,
+      "faces": 152,
+      "boundary_edges": 37,
+      "nonmanifold_edges": 37,
+      "unwrap_error": null,
+      "uv_islands": 1
+     },
+     {
+      "component": 41,
+      "verts": 46,
+      "faces": 22,
+      "boundary_edges": 46,
+      "nonmanifold_edges": 46,
+      "unwrap_error": null,
+      "uv_islands": 1
+     }
+    ]
+   }
+  }
+ ],
+ "smartuv_welded_v4": {
+  "src": "千恋万花-常陆茉子/.work/uv_samecal/priv-v4/私服-v4_welded.obj",
+  "uv_islands": 2475,
+  "faces": 27247,
+  "verts": 25599
+ },
+ "src_sha": {
+  "私服 v4": "4d900f837873efdf",
+  "休闲 v1su": "9d0adc91f0d8120a",
+  "休闲 v3 4K": "56853838cd74c251"
+ }
+}
