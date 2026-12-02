@@ -6420,7 +6420,47 @@
         "文档",
         "工具"
       ],
-      "findings": []
+      "findings": [
+        {
+          "id": "R36-F1",
+          "category": "工具",
+          "tier": "已复核",
+          "claim": "死证据指针闸门的机器侧豁免（冻结名单）让读者与机器读的不是同一句话——读者按图索骥扑空却不知为何。改为『文档正文自陈』口径：指针处明说已出库/已转述才放行，措辞白名单登记，未登记措辞一律红。",
+          "status": "采纳",
+          "evidence": [
+            "_rigcheck/docs_lint.py",
+            "_rigcheck/test_docs_lint_evidence.py"
+          ],
+          "landed": "docs_lint.py 加 _self_declared（点名豁免：窗口前后各 1 行且点名该指针 / 整段豁免：本行或前 1 行且该段唯一 reports 指针）；AGENTS.md 加一行触发器；docs/219 §一 补正『料的文件本身也删了』",
+          "status_at": "2026-12-02",
+          "status_history": [
+            {
+              "status": "采纳",
+              "at": "2026-12-02",
+              "by": "cli"
+            }
+          ]
+        },
+        {
+          "id": "R36-F2",
+          "category": "文档",
+          "tier": "已复核",
+          "claim": "docs/219 的总则写『料不进库、本地保留』，但实测 42 条 docs 死指针在本机 reports/ 下完全不存在——执行时连文件一起删了。219 自己的总则与执行不一致，且『保留』二字会让后来人以为本机还能重跑复核。",
+          "status": "采纳",
+          "evidence": [
+            "docs/219-reports_ledger_vs_dump_2026-12-02.md"
+          ],
+          "landed": "docs/219 §一 总则下加补正框：写明『料的文件本身也删了』、两条处置（改指活读数 / 正文自陈）、以及『§二 说的本地文件一个没删指那次 git rm --cached 分家，与 218 真删是两件事』",
+          "status_at": "2026-12-02",
+          "status_history": [
+            {
+              "status": "采纳",
+              "at": "2026-12-02",
+              "by": "cli"
+            }
+          ]
+        }
+      ]
     }
   ]
 }
