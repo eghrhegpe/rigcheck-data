@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T07:43:31+08:00",
+ "generated": "2026-12-04T07:49:52+08:00",
  "root": ".",
  "invar": false,
  "binding_root": "rigcheck-dist",
@@ -3566,21 +3566,13 @@
   },
   {
    "dir": "闪耀星骑士-百可花",
-   "flags": [
-    {
-     "level": "yellow",
-     "code": "NOT_DELIVERED",
-     "msg": "有外来 GLB（智能网格/ 等 6 个）但无 asset.json：未过闸门"
-    }
-   ],
-   "actions": [
-    "外来件未过闸门：S1 起验收（obj_peek / glb_gate），或标为素材：python _rigcheck\\run.py material --asset 闪耀星骑士-百可花"
-   ],
+   "flags": [],
+   "actions": [],
    "out_of_layer": 0,
-   "asset_id": "-",
-   "status": null,
-   "generated": null,
-   "known_limits_n": null,
+   "asset_id": "闪耀星骑士-百可花",
+   "status": "PASS",
+   "generated": "2026-12-04T07:49:30+08:00",
+   "known_limits_n": 1,
    "tri": null,
    "joints": null,
    "morph": null,
@@ -3597,12 +3589,15 @@
      "stale": null
     },
     "glb": {
-     "raw": null,
-     "exists": null,
-     "mb": null,
-     "mtime": null,
-     "path": null,
-     "stale": null
+     "raw": "闪耀星骑士-百可花/生成源（混元3d-3.0）/原始/百可花-混元v1.glb",
+     "exists": true,
+     "mb": 31.5,
+     "mtime": "2026-11-29T16:47:34+08:00",
+     "path": "rigcheck-assets/闪耀星骑士-百可花/生成源（混元3d-3.0）/原始/百可花-混元v1.glb",
+     "stale": null,
+     "freeze_sha": "2b8e579a38cc4a379f996fcd72f971889a6753c5cd7cbbd8e6563076378efa43",
+     "sha_src": "freeze",
+     "stale_baseline": "freeze"
     },
     "vrm": {
      "raw": null,
@@ -3653,9 +3648,11 @@
    "diary": "rigcheck-assets/闪耀星骑士-百可花/说明.md",
    "ledger": "rigcheck-assets/闪耀星骑士-百可花/asset.json",
    "stage_gen": "G4",
-   "stage_ledger": null,
+   "stage_ledger": "S1",
    "evidence": [],
-   "known_limits": [],
+   "known_limits": [
+    "G4 台账化：三版全登记（tripo v1/v3/v4 + v2 拆件贴图动作版），定版=v2 多视图版（帽子已修、岛最少 1,560、连通块 1）；绑骨后由 deliver 链整份重建"
+   ],
    "reasons": [],
    "bone_axis": [],
    "glb_gate_brief": null,
@@ -3733,7 +3730,7 @@
      "art": null,
      "url": null,
      "has_art": false,
-     "delivered": false,
+     "delivered": true,
      "source": "derived:default"
     }
    ],
@@ -3751,25 +3748,17 @@
      "obj_count": 2
     }
    ],
-   "status_class": "NOT_EVALUATED"
+   "status_class": "PASS"
   },
   {
    "dir": "闪耀星骑士-静羽-心愿",
-   "flags": [
-    {
-     "level": "yellow",
-     "code": "NOT_DELIVERED",
-     "msg": "有外来 GLB（生成源（混元3d-3.0）/ 等 1 个）但无 asset.json：未过闸门"
-    }
-   ],
-   "actions": [
-    "外来件未过闸门：S1 起验收（obj_peek / glb_gate），或标为素材：python _rigcheck\\run.py material --asset 闪耀星骑士-静羽-心愿"
-   ],
+   "flags": [],
+   "actions": [],
    "out_of_layer": 0,
-   "asset_id": "-",
-   "status": null,
-   "generated": null,
-   "known_limits_n": null,
+   "asset_id": "闪耀星骑士-静羽-心愿",
+   "status": "PASS",
+   "generated": "2026-12-04T07:49:25+08:00",
+   "known_limits_n": 1,
    "tri": null,
    "joints": null,
    "morph": null,
@@ -3786,12 +3775,15 @@
      "stale": null
     },
     "glb": {
-     "raw": null,
-     "exists": null,
-     "mb": null,
-     "mtime": null,
-     "path": null,
-     "stale": null
+     "raw": "闪耀星骑士-静羽-心愿/生成源（混元3d-3.0）/静羽-混元v1.glb",
+     "exists": true,
+     "mb": 27.0,
+     "mtime": "2026-11-29T16:43:36+08:00",
+     "path": "rigcheck-assets/闪耀星骑士-静羽-心愿/生成源（混元3d-3.0）/静羽-混元v1.glb",
+     "stale": null,
+     "freeze_sha": "089e3cf62ee81264379e02e930752cdea3659282c60567c15dce89638718cd59",
+     "sha_src": "freeze",
+     "stale_baseline": "freeze"
     },
     "vrm": {
      "raw": null,
@@ -3843,9 +3835,11 @@
    "diary": "rigcheck-assets/闪耀星骑士-静羽-心愿/说明.md",
    "ledger": "rigcheck-assets/闪耀星骑士-静羽-心愿/asset.json",
    "stage_gen": "G4",
-   "stage_ledger": null,
+   "stage_ledger": "S1",
    "evidence": [],
-   "known_limits": [],
+   "known_limits": [
+    "G4 台账化：四变体已登记（.work/variants 读数链），定版=绑骨换 v3（重绘1 观感第一但绑不动）；本 asset.json 由 G4 补入库建立，绑骨后由 deliver 链整份重建"
+   ],
    "reasons": [],
    "bone_axis": [],
    "glb_gate_brief": null,
@@ -3923,7 +3917,7 @@
      "art": null,
      "url": null,
      "has_art": false,
-     "delivered": false,
+     "delivered": true,
      "source": "derived:default"
     }
    ],
@@ -3941,7 +3935,7 @@
      "obj_count": 1
     }
    ],
-   "status_class": "NOT_EVALUATED"
+   "status_class": "PASS"
   }
  ],
  "other_dirs": [
@@ -4347,7 +4341,7 @@
   }
  ],
  "red": 4,
- "yellow": 92,
+ "yellow": 90,
  "pending_adrs": [
   {
    "adr": "ADR-003",
