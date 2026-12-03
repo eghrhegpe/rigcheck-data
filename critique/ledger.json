@@ -6744,7 +6744,7 @@
           "category": "工具",
           "tier": "已复核",
           "claim": "toollint 规则 13（读数里不许出现仓内绝对路径）的仓根前缀是**硬编码字面量**：toollint.py:863 的 REPO_PREFIXES 只认本机那一个仓根字面量——全文件零处引用 rigcheck_util.REPO_ROOT（那是运行时按 __file__ 算的、换机自适应）。于是这条『为可移植性而设』的闸门本身绑死了一台机器：仓若 clone 到别的盘符/别的目录（或 Linux 上别的路径），新写进读数与 asset.json 的仓内绝对路径**全部漏检**。实测：造两份读数分别含『非本机仓根』与『本机仓根』的绝对路径，规则 13 只判红后者。方向与 AGENTS『路径只写仓库相对路径（绝对路径换机即废）』完全相反——写侧单源 repo_rel() 是自适应的，闸门却按一台机器的字面量判。顺带：仓根整值的那条特判（toollint.py:894）同样写死。",
-          "status": "挂起",
+          "status": "采纳",
           "evidence": [
             "_rigcheck/toollint.py:894"
           ],
@@ -6754,8 +6754,15 @@
               "status": "挂起",
               "at": "2026-12-03",
               "by": "cli"
+            },
+            {
+              "status": "采纳",
+              "at": "2026-12-03",
+              "by": "cli",
+              "note": "2026-12-03 实施轮：闸门不再绑死一台机器"
             }
-          ]
+          ],
+          "landed": "_rigcheck/toollint.py:_repo_prefixes（仓根前缀运行时算，含短名/长名两形态）+ check_readout_abs_paths 按传入 root 判；回归 _rigcheck/test_path_portability.py"
         },
         {
           "id": "R38-F11",
@@ -7014,7 +7021,7 @@
           "category": "工具",
           "tier": "已复核",
           "claim": "relocate_paths.py 的 --root 只改扫描目录、不改相对化基准 → 干跑全 0、--write 静默不动仓内绝对路径。main()（relocate_paths.py:83-95）用 root 决定 glob 范围，但 _in_repo（:51-54）与 walk_transform（:57-77）里的 repo_rel 都硬编码用 rigcheck_util.REPO_ROOT（运行时按 __file__ 算的仓根），与 --root 无关。后果：①仓库被拷到别处（换机/假仓/测试夹具）时，指向假仓内的绝对路径不命中 _in_repo → 干跑报 0 处、--write 不改任何值（实测假仓 reports/x.json 含假仓内 a.glb → 干跑 0 处）；②反向（真仓用 --root 指别处）会把仓内路径当仓外保留，并把真仓的绝对路径改写成相对串写进假仓文件。",
-          "status": "挂起",
+          "status": "采纳",
           "evidence": [
             "_rigcheck/relocate_paths.py:83"
           ],
@@ -7024,8 +7031,15 @@
               "status": "挂起",
               "at": "2026-12-03",
               "by": "cli"
+            },
+            {
+              "status": "采纳",
+              "at": "2026-12-03",
+              "by": "cli",
+              "note": "2026-12-03 实施轮：--root 不再只改扫描目录"
             }
-          ]
+          ],
+          "landed": "_rigcheck/relocate_paths.py：_in_repo/_rel/walk_transform/_has_in_repo 全带 root 基准（--root 驱动相对化，字符串前缀判，短名/长名两形态）；回归 _rigcheck/test_path_portability.py"
         },
         {
           "id": "R38-F26",
