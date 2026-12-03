@@ -7910,7 +7910,7 @@
           "category": "工具",
           "tier": "已复核",
           "claim": "rigcheck_util.duplicate_variant_scope 不区分扩展名：同一目录里同一变体的 .obj 与 .glb 被算成重名 → 两件写进**同一个读数文件**，先写的被后写的覆盖。rigcheck_util.py:250-253 `for n in (md.get('objs') or []) + (md.get('glbs') or [])`：只按 stem 计数，跨扩展名不分开。消费方 variant_scan.py:61-66 用该 stem 拼 `reports/part/<资产>/<stem>_parts.json`、:131 拼 `reports/uv/<资产>/<stem>_uv.json`。实测：model_dirs=[{dir:d1, objs:[x.obj], glbs:[x.glb]}] → dups={'x'}、inner={'d1':{'x'}} → 两件算出**同一个** stem 'd1__x' → 读数文件名都是 d1__x_parts.json / d1__x_uv.json（2 个源文件 → 1 个读数文件，后写覆盖先写）。实测全仓 8 件 asset.json 当前无此形态（0 命中）→ 属潜伏，但 generate 一份新变体若同目录同时留 obj 与 glb 即触发。",
-          "status": "挂起",
+          "status": "采纳",
           "evidence": [
             "_rigcheck/variant_scan.py:63"
           ],
@@ -7920,8 +7920,14 @@
               "status": "挂起",
               "at": "2026-12-03",
               "by": "cli"
+            },
+            {
+              "status": "采纳",
+              "at": "2026-12-03",
+              "by": "cli"
             }
-          ]
+          ],
+          "landed": "rigcheck_util.duplicate_variant_scope 重名改按(stem,扩展名)计数（原只按stem，同变体v1.obj与v1.glb被互判重名→加错前缀）；variant_scan._iter_source_variants 同stem双格式读数名加.obj/.glb格式标记（原obj+glb落同一<stem>_parts.json，后扫覆盖先扫）；variant_select与viewer_serve(两处)读侧对称加格式标记否则找不到文件，R38-F61；回归 test_regression.py::test_same_stem_obj_and_glb_get_distinct_readout_stems"
         },
         {
           "id": "R38-F62",
@@ -8180,7 +8186,7 @@
           "category": "工具",
           "tier": "已复核",
           "claim": "home_shot.py 的输出文件名**不含 --tab** → 同一资产的不同页签截图互相覆盖，且多数资产的文件名不在 reports 根级冻结名单 → 跑一次就让 toollint 规则 14 转红。home_shot.py:35 `out = a.out or os.path.join(HERE, \"reports\", f\"home_shot_{a.asset}.png\")` —— tab 参数只进 URL（:38），**不进文件名**。实测：--tab overview/defect/refimg/ledger 四者落盘路径完全相同（reports\\home_shot_千恋万花-丛雨.png）⇒ 每次跑只剩最后一个页签的图，前三个被覆盖。第二重：reports_root_baseline.FROZEN 里 home_shot_* 只有 3 条（home_shot_congyu_defect.png / home_shot_dedup_refimg.png / home_shot_千恋万花-丛雨.png）⇒ 对**朝武芳乃/芦花/莲**等资产跑一次 home_shot 就多出一个根级散件 → toollint 规则 14（reports/ 根级只减不增）转红、退出码 1。与 R38-F2 同族但根因不同：F2 是『文件名不在名单』，本条还多一层『页签间互相覆盖』的数据丢失。",
-          "status": "挂起",
+          "status": "采纳",
           "evidence": [
             "_rigcheck/reports_root_baseline.py:21"
           ],
@@ -8190,8 +8196,14 @@
               "status": "挂起",
               "at": "2026-12-03",
               "by": "cli"
+            },
+            {
+              "status": "采纳",
+              "at": "2026-12-03",
+              "by": "cli"
             }
-          ]
+          ],
+          "landed": "home_shot.py 默认名原home_shot_<资产>.png不含tab（同资产切--tab=ledger与overview互相覆盖）且落reports/根级触发toollint规则14；改reports/home_shot/<资产>_<tab>.png（文件名区分tab+落专用子目录），R38-F73；回归 test_regression.py::test_home_shot_default_name_includes_tab"
         },
         {
           "id": "R38-F74",
