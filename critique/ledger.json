@@ -6612,18 +6612,25 @@
           "category": "工具",
           "tier": "已复核",
           "claim": "G10 组的 uv_hot_check.py / vtabs_config_check.py / render_registry_check.py / variant_redesign_check.py / variant_selection_check.py 把读数写进 reports/ 根级，但这些文件名不在 reports_root_baseline.FROZEN 名单里 → 跑一次就让 toollint 规则 14 转红、退出码 1（实测：造 reports/uv_hot.png 后 toollint 报「根级新增散件 1 个」rc=1）。已在盘的同类文件（dimension_*/vtabs_config_*/render_registry_*/variant_redesign_*）都进了名单，唯独这几件漏了。",
-          "status": "挂起",
+          "status": "采纳",
           "evidence": [
             "_rigcheck/uv_hot_check.py:85"
           ],
-          "status_at": "2026-12-03",
+          "status_at": "2026-12-04",
           "status_history": [
             {
               "status": "挂起",
               "at": "2026-12-03",
               "by": "cli"
+            },
+            {
+              "status": "采纳",
+              "at": "2026-12-04",
+              "by": "cli",
+              "note": "第 10 批：4 个产物名 + 防复发扫描"
             }
-          ]
+          ],
+          "landed": "五支 CDP 脚本（uv_hot_check/variant_redesign_check/variant_selection_check/vtabs_config_check/render_registry_check）把读数写进 reports/ 根级，其中 4 个产物名不在 reports_root_baseline.FROZEN：uv_hot.png、variant_redesign_quad.png、variant_selection_fail.png、vtabs_config_check.json → 跑一次脚本 toollint 规则 14 即转红退出 1；按「加条目需写明理由」并入冻结名单（uv_hot.png 与 variant_redesign_quad.png 本就在账仓 .gitignore 用 ! 点名放行，docs/165、192、155 按根级路径引用，改落点要连带动 docs 与 viewer，风险大于收益），并加回归 test_regression.py::test_reports_root_baseline_covers_cdp_outputs 扫根级脚本写死的 reports/ 产物名，名单外即红（防下一支脚本再漏）；R38-F2"
         },
         {
           "id": "R38-F3",
@@ -8108,18 +8115,25 @@
           "category": "工具",
           "tier": "已复核",
           "claim": "uv_hot_check.py 的空态检查 F 段：JS 异常被 cdp.ev 吞成 None 后直接下标 → TypeError 崩溃，且「页面没就绪」与「面板真隐藏」被混为一谈。uv_hot_check.py:91-96 `empty = await ev(...)` 后立刻 `empty[\"ready\"] and empty[\"hidden\"]`；而 cdp_harness.Cdp.ev 默认 on_error=\"value\"（cdp_harness.py:89-97）—— JS 抛错时**返回 None**（不是抛异常）。⇒ `empty[\"ready\"]` → TypeError: 'NoneType' object is not subscriptable（实测），asyncio.run 抛异常、无 JSON 无 VERDICT 输出、退出码是 Python 的 1（恰好撞「PASS→0」语义，但错误路径没有任何诊断）。更隐蔽的一面：uv_hot_check.py:88-90 的 F 段只 `await asyncio.sleep(2.5)`，**不等就绪标志**（A 段用 cdp.wait 带 __viewerReady，F 段没有）⇒ 慢机/首载下读到 ready=false，F 项判 FAIL —— 但那是「页面没就绪」不是「面板真隐藏」，即把环境超时当业务失败。根因见 R38-F75（ev 默认语义）。",
-          "status": "挂起",
+          "status": "采纳",
           "evidence": [
             "_rigcheck/cdp_harness.py:89"
           ],
-          "status_at": "2026-12-03",
+          "status_at": "2026-12-04",
           "status_history": [
             {
               "status": "挂起",
               "at": "2026-12-03",
               "by": "cli"
+            },
+            {
+              "status": "采纳",
+              "at": "2026-12-04",
+              "by": "cli",
+              "note": "第 10 批：与 F74 同点同修（先等就绪再取值）"
             }
-          ]
+          ],
+          "landed": "uv_hot_check F 段原 `empty = await ev(...)` 后直接 empty[\"ready\"] 下标——JS 抛错时 ev 返回 None（on_error=\"value\"）⇒ TypeError: NoneType not subscriptable，asyncio.run 抛异常、无 JSON 无 VERDICT；抽 judge_empty_state(env_ready, sample) 做三态判定（未就绪/取值异常/业务隐藏），F 段取值改 on_error=\"dict\" 判 __error__，并先 cdp.wait(\"!!window.__viewerReady\",30) 再下标。回归 test_regression.py::test_uv_hot_empty_state_judge；R38-F69"
         },
         {
           "id": "R38-F70",
@@ -8220,38 +8234,52 @@
         {
           "id": "R38-F74",
           "category": "工具",
-          "tier": "待复核",
+          "tier": "已复核",
           "claim": "uv_hot_check.py 的 F 段**不等就绪标志**（裸 sleep 2.5s），把『页面未就绪』误判成『面板未隐藏』的假红。uv_hot_check.py:88-90：`await cdp.go(...蕾娜?tab=uv)` → `await asyncio.sleep(2.5)` → 直接取值；而同文件 A 段用 `cdp.wait(\"!!window.__viewerReady\")` 等就绪 —— 两段口径不一致。触发：换资产后首屏要拉数 MB defect json + 立绘，慢机/冷加载下 2.5s 不够。后果：读到 __viewerReady=false → F 项判 FAIL（check 的 ok=False），但真实原因是页面没就绪而非面板该隐藏却没隐藏 —— 这是环境超时被当成业务失败，人会去查错方向。标注待复核：需真浏览器在慢机/首载场景下复现（硬约束不起服务）；复核命令 = `python _rigcheck/uv_hot_check.py --asset 千恋万花-蕾娜 --serve-port 8123`，看 F 项在冷启动下是否误红。",
-          "status": "挂起",
+          "status": "采纳",
           "evidence": [
             "_rigcheck/uv_hot_check.py:89"
           ],
-          "status_at": "2026-12-03",
+          "status_at": "2026-12-04",
           "status_history": [
             {
               "status": "挂起",
               "at": "2026-12-03",
               "by": "cli"
+            },
+            {
+              "status": "采纳",
+              "at": "2026-12-04",
+              "by": "cli",
+              "note": "第 10 批：待复核→已复核（静态链已闭，UNKNOWN 出口即判据）"
             }
-          ]
+          ],
+          "landed": "uv_hot_check F 段原裸 sleep(2.5) 不等就绪（同文件 A 段却用 cdp.wait 带 __viewerReady）→ 慢机/冷首载下读到 ready=false，被当成「面板该隐藏却没隐藏」的业务假红；改为等 __viewerReady（30s），并把「环境未就绪」单列为 verdict=UNKNOWN + 退出码 2（PASS 0 / FAIL 1），不再混进业务 FAIL；判据抽成 judge_empty_state 返回 env_blocked 三态。回归 test_regression.py::test_uv_hot_empty_state_judge（未就绪/None/__error__ 三种 env_blocked=True，hidden 真值两态）；真机复核仍待 `uv_hot_check --serve-port` 冷启动场景；R38-F74"
         },
         {
           "id": "R38-F75",
           "category": "工具",
-          "tier": "待复核",
+          "tier": "已复核",
           "claim": "cdp_harness.Cdp.ev 的默认 on_error=\"value\" 把『页面 JS 抛错』与『求值成功但值为 falsy』混为一谈 —— 这是 G10 组 4 个脚本 None 崩溃的共同根因。cdp_harness.py:89-97：`async def ev(self, expr, await_promise=True, on_error=\"value\", err_max=1200)`；分支里只有 on_error==\"raise\" 才抛、on_error==\"dict\" 才返回带 __error__ 的 dict，**默认的 \"value\" 直接落到 `return r.get(\"result\", {}).get(\"value\")`** —— JS 抛错时该字段不存在 → 返回 None。后果：① 调用方无法区分「页面坏了」与「页面正常但该值为空」；② 多个脚本直接 `ev = cdp.ev` 别名（uv_hot_check.py:26 / variant_redesign_check.py:23 等）继承了默认语义；③ cdp.wait 内部用 ev 做轮询谓词 → JS 抛错返回 None → 谓词恒 falsy → 超时返回 False，调用方把「超时」误判成「业务 FAIL」。实测根因链：R38-F69（uv_hot_check None 下标）、R38-F72（variant_redesign / parts_tab None.get）都由这条派生。标注待复核（静态确认代码路径）：需真浏览器触发 JS 异常才能完整演示 —— 任一用默认 ev 的脚本在页面 JS 抛错时观察返回 None 而非异常。建议：默认改 on_error=\"dict\"（调用方可判 __error__），或至少在 docstring 明写『默认值在 JS 异常时返回 None，调用方必须先验 None』。",
-          "status": "挂起",
+          "status": "采纳",
           "evidence": [
             "_rigcheck/cdp_harness.py:97"
           ],
-          "status_at": "2026-12-03",
+          "status_at": "2026-12-04",
           "status_history": [
             {
               "status": "挂起",
               "at": "2026-12-03",
               "by": "cli"
+            },
+            {
+              "status": "采纳",
+              "at": "2026-12-04",
+              "by": "cli",
+              "note": "第 10 批：根因先收，派生点（F69/F74）同批"
             }
-          ]
+          ],
+          "landed": "cdp_harness.Cdp.ev 默认 on_error=\"value\" 原把 JS 异常静默降级成 None——与「求值成功但值为空」同一个返回值，上层无从区分（R38-F69/F72 两处崩溃都由此派生）；改为吞异常时写 cdp.last_error + error_count 并往 stderr 打一行「[cdp] JS 异常已吞（on_error=value → None）」，返回值仍 None 不动既有判据；wait() 超时若谓词抛过异常再补一行「超时≠业务失败」，避免把「页面坏了」读成「业务没达成」。回归 test_regression.py::test_cdp_ev_swallowed_error_is_loud_and_recorded / test_cdp_ev_dict_and_raise_modes_still_work / test_cdp_wait_timeout_flags_predicate_crash；R38-F75"
         },
         {
           "id": "R38-F76",
