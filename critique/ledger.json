@@ -766,8 +766,8 @@
           "tier": "已复核",
           "claim": "千恋万花-鞍马小春/说明.md:15 手写「known_limits 7 条」、:68「已写 asset.json known_limits #8」，与机读事实块（3 条）及 asset.json（len=3）矛盾",
           "evidence": [
-            "千恋万花-鞍马小春/说明.md",
-            "千恋万花-鞍马小春/asset.json"
+            "rigcheck-assets/千恋万花-鞍马小春/说明.md",
+            "rigcheck-assets/千恋万花-鞍马小春/asset.json"
           ],
           "status": "采纳",
           "landed": "千恋万花-鞍马小春/说明.md:15/:68 改为机读口径",
@@ -786,7 +786,7 @@
           "tier": "已复核",
           "claim": "千恋万花-朝武芳乃/说明.md:26 手写「指向 fangnai_animated.*」，真指针是 fangnai_sym_animated.glb",
           "evidence": [
-            "千恋万花-朝武芳乃/说明.md"
+            "rigcheck-assets/千恋万花-朝武芳乃/说明.md"
           ],
           "status": "采纳",
           "landed": "千恋万花-朝武芳乃/说明.md:26 改为 fangnai_sym_animated.glb",
@@ -805,7 +805,7 @@
           "tier": "已复核",
           "claim": "千恋万花-朝武芳乃/说明.md:98-99 的「成品 绑定成品/_tripo_animated.*」「asset.json 指针 _tripo」是占位符文本，同文件 :110 的 sym 节才是真指针——同文件两节都自称「当前指针」，权威源不明",
           "evidence": [
-            "千恋万花-朝武芳乃/说明.md"
+            "rigcheck-assets/千恋万花-朝武芳乃/说明.md"
           ],
           "status": "采纳",
           "landed": "千恋万花-朝武芳乃/说明.md:98-99 改为「Tripo 线里程碑件（存档，非指针）」",
@@ -824,7 +824,7 @@
           "tier": "已复核",
           "claim": "千恋万花-丛雨/说明.md:23「49,692 三角面」是旧 quad-remesh 底模数，机读指针件是 49,777",
           "evidence": [
-            "千恋万花-丛雨/说明.md"
+            "rigcheck-assets/千恋万花-丛雨/说明.md"
           ],
           "status": "采纳",
           "landed": "千恋万花-丛雨/说明.md:23 改为机读口径 49,777",
@@ -843,7 +843,7 @@
           "tier": "已复核",
           "claim": "永不枯萎的世界与终焉之花-莲/说明.md:40-45 复述 known_limits 4 条，asset.json 实为 1 条（一条长文含 4 个分项），与同文件 :3 的机读事实块「1 条」打架",
           "evidence": [
-            "永不枯萎的世界与终焉之花-莲/说明.md"
+            "rigcheck-assets/永不枯萎的世界与终焉之花-莲/说明.md"
           ],
           "status": "采纳",
           "landed": "永不枯萎的世界与终焉之花-莲/说明.md:40-45 改为「1 条，内含 4 个分项」，全文见 asset.json",
@@ -862,7 +862,7 @@
           "tier": "已复核",
           "claim": "战舰少女-独角兽/说明.md:7「status 见根目录 asset.json」——仓库根没有 asset.json，真源在本资产目录内",
           "evidence": [
-            "战舰少女-独角兽/说明.md"
+            "rigcheck-assets/战舰少女-独角兽/说明.md"
           ],
           "status": "采纳",
           "landed": "战舰少女-独角兽/说明.md:7 改为「本目录 asset.json」",
@@ -881,7 +881,7 @@
           "tier": "已复核",
           "claim": "千恋万花-鞍马小春/说明.md:9 声称当前指针件「73 形变骨 + PBR 贴图 + idle/walk 动作」，实测 koharu_sym_animated.glb textures=0/images=0（灰模单材质），PBR 贴图在 koharu_textured_pbr.glb（未转正）——与 ADR-004「待拍板」一致，但正文说的是当前指针件",
           "evidence": [
-            "千恋万花-鞍马小春/说明.md"
+            "rigcheck-assets/千恋万花-鞍马小春/说明.md"
           ],
           "status": "采纳",
           "landed": "千恋万花-鞍马小春/说明.md:9 改为「73 形变骨 + 5 段动作（当前指针件无贴图，PBR 版待 ADR-004 拍板）」",
@@ -1213,7 +1213,7 @@
           "tier": "已复核",
           "claim": "子代理 E6 声称「AGENTS.md 要求 说明.md 必须写阶段指针，实际 12 份只有 9 份有同名段落，蕾娜/莲/碧蓝/樱花云未达标」——「缺失」部分不成立：12/12 全部命中「下一步/阶段指针/当前 S几」段落",
           "evidence": [
-            "千恋万花-丛雨/说明.md",
+            "rigcheck-assets/千恋万花-丛雨/说明.md",
             "docs/003-PIPELINE.md"
           ],
           "status": "证伪",
@@ -1253,7 +1253,7 @@
           "tier": "已复核",
           "claim": "千恋万花-常陆茉子/说明.md:104「asset.json files 当前指 `matsuri_animated`（S4 动画版）」与同文件 :3 的机读指针（matsuri_tripo_animated.glb）及 asset.json 矛盾——顶部对、中部错",
           "evidence": [
-            "千恋万花-常陆茉子/说明.md"
+            "rigcheck-assets/千恋万花-常陆茉子/说明.md"
           ],
           "status": "采纳",
           "landed": "千恋万花-常陆茉子/说明.md:104 改为「files 指针已随 Tripo 重做线翻到 matsuri_tripo_animated」",
@@ -1272,7 +1272,7 @@
           "tier": "已复核",
           "claim": "永不枯萎的世界与终焉之花-莲/说明.md:11「docs/116 的 quad 路线仍是大方向」与 AGENTS.md:121「本地 quad remesh 不是默认步骤」及 docs/003:118「S5 投影/反投主路已废弃」直接冲突；且 `docs/116` 裸引用会落到 UV 对照文档（R7-F16）",
           "evidence": [
-            "永不枯萎的世界与终焉之花-莲/说明.md",
+            "rigcheck-assets/永不枯萎的世界与终焉之花-莲/说明.md",
             "AGENTS.md"
           ],
           "status": "采纳",
@@ -1879,11 +1879,11 @@
           "evidence": [
             "_rigcheck/run.py",
             "_rigcheck/manifest.py",
-            "千恋万花-常陆茉子/asset.json",
-            "千恋万花-朝武芳乃/asset.json",
-            "战舰少女-独角兽/asset.json",
-            "永不枯萎的世界与终焉之花-莲/asset.json",
-            "碧蓝航线-独角兽/asset.json"
+            "rigcheck-assets/千恋万花-常陆茉子/asset.json",
+            "rigcheck-assets/千恋万花-朝武芳乃/asset.json",
+            "rigcheck-assets/战舰少女-独角兽/asset.json",
+            "rigcheck-assets/永不枯萎的世界与终焉之花-莲/asset.json",
+            "rigcheck-assets/碧蓝航线-独角兽/asset.json"
           ],
           "plan": "二选一拍板：① 动作超线也进 BLOCKED（manifest 判定 + deliver 退出码计入）；② 明确动作超线归 known_limits 可接受，并把 AGENTS 动作闸门行的『不是风格问题』改成『记为 known_limits』。改前确认 6 件存量是否重判。",
           "status_history": [
@@ -1903,14 +1903,14 @@
           "claim": "manifest._norm 用 os.path.relpath 写 files.glb/blend，Windows 上产出反斜杠相对路径；实测 8/8 个 asset.json 的 files.glb 都是 `作品\\绑定成品\\x.glb`。注释说存相对路径为『换机器/挪目录不失效』，但反斜杠路径在 POSIX 上被 Path 当普通字符，跨平台消费者（Linux 渲染机、网页 viewer）解不开——相对路径的可移植性只做到一半。",
           "evidence": [
             "_rigcheck/manifest.py",
-            "千恋万花-丛雨/asset.json",
-            "千恋万花-常陆茉子/asset.json",
-            "千恋万花-朝武芳乃/asset.json",
-            "千恋万花-鞍马小春/asset.json",
-            "千恋万花-马庭芦花/asset.json",
-            "战舰少女-独角兽/asset.json",
-            "永不枯萎的世界与终焉之花-莲/asset.json",
-            "碧蓝航线-独角兽/asset.json"
+            "rigcheck-assets/千恋万花-丛雨/asset.json",
+            "rigcheck-assets/千恋万花-常陆茉子/asset.json",
+            "rigcheck-assets/千恋万花-朝武芳乃/asset.json",
+            "rigcheck-assets/千恋万花-鞍马小春/asset.json",
+            "rigcheck-assets/千恋万花-马庭芦花/asset.json",
+            "rigcheck-assets/战舰少女-独角兽/asset.json",
+            "rigcheck-assets/永不枯萎的世界与终焉之花-莲/asset.json",
+            "rigcheck-assets/碧蓝航线-独角兽/asset.json"
           ],
           "landed": "manifest._norm 输出末尾 .replace(os.sep,\"/\")（manifest.py）；B 代理实测仓库内路径输出正斜杠、仓库外原样保留。",
           "plan": "存量 8 个 asset.json 仍反斜杠（跨平台消费仍会断），需随下次 deliver/manifest 重跑归一；normalize_asset_paths.py 也仍是反斜杠口径，待与 _norm 对齐（锐评/优化不手改 asset.json）。",
@@ -2106,7 +2106,7 @@
           "tier": "已复核",
           "claim": "R10-F4 的跨平台修复只做了一半：_norm 只影响新交付，存量 8 件 asset.json 的 files.glb/blend 仍是反斜杠，Linux 渲染机/网页 viewer 解不开；normalize_asset_paths.py 也仍是反斜杠口径。",
           "evidence": [
-            "千恋万花-丛雨/asset.json",
+            "rigcheck-assets/千恋万花-丛雨/asset.json",
             "_rigcheck/manifest.py"
           ],
           "status": "采纳",
@@ -3595,8 +3595,8 @@
           "claim": "12 份资产 说明.md 活文档里仍留 24 行旧目录名引用（丛雨:19 马庭芦花:21 蕾娜:8,64 小春:18,50 芦花 等），旧目录已不在盘上——与 docs/148 §六之二「仅 6 条历史记录不改写」不同，这些是活文档断指针（下一步入口/命令行示例指向不存在路径）。status 的 docs 悬空指针检测只扫 docs/NNN 不扫资产 说明.md，此病灶静默",
           "status": "挂起",
           "evidence": [
-            "千恋万花-丛雨/说明.md",
-            "闪耀星骑士-百可花/说明.md"
+            "rigcheck-assets/千恋万花-丛雨/说明.md",
+            "rigcheck-assets/闪耀星骑士-百可花/说明.md"
           ],
           "plan": "逐资产把活指针改新命名（生成源（…）/智能网格|原始/…），历史段落（所长:12,54 丢件记录）保留原文",
           "status_history": [
@@ -3966,7 +3966,7 @@
           "status": "采纳",
           "evidence": [
             "_rigcheck/status_scan.py",
-            "千恋万花-常陆茉子/说明.md"
+            "rigcheck-assets/千恋万花-常陆茉子/说明.md"
           ],
           "plan": "下一轮：_stage_of 补规则或改读 asset.json versions 字段；先跑对照测试（命名启发式 vs 登记制）定口径",
           "landed": "status_scan.py 431-458：ev 兜底（pointer in ev → 行动提示替黄旗）；test_stage_strategies.py 13/13 验证",
@@ -6752,7 +6752,7 @@
           "claim": "manifest.py 重建 asset.json 的顶层 files 块时，保全名单只含 gen_* / primary_outfit / outfits 三类，**不含顶层 stage / vrm / vrm_mb / vrm_sha / sha_stamped / archived**，且 sha_src 的来源状态被改写（'stamped' → 'freeze'）。manifest.py:677 的 files 字典逐键手写：blend / glb / blend_mb / glb_mb / files_sha(...) / gen_* / primary_outfit / outfits —— 其余顶层键没有兜底保留。真件实测（莲 asset.json 拷到临时目录跑 `manifest.py --asset 莲 --blend <ptr> --glb <ptr> --out <tmp>`，rc=0）：**丢 6 个顶层 files 键** = archived / sha_stamped / stage / vrm / vrm_mb / vrm_sha；且 files.sha_src 由 'stamped' 漂成 'freeze'。后果：重跑 deliver 就把阶段指针（files.stage，机读真源，AGENTS 明写『阶段指针的机读真源在台账』）与 VRM 指针/指纹一起洗掉 —— status 随即报 STAGE_LEDGER_MISSING / 指针丢失，而 manifest 自己返回 0（无任何告警）。注意 --stage 是 metadata-only 分支（只改 stage 不重建 files），不触发本条；触发路径是 deliver 的全量重建。\n【A级独立复核裁定】证实。**但键数要按真实调用形态数**：复核报「7 键（多 primary_outfit）」是因它把 `--out` 指向**新**文件名 —— 而 manifest.py:595-599 的 `old_doc` 是从 `args.out` 读旧文件的，⇒ --out 指向不存在的新文件时 `old_doc={}`，保全名单整个失效（那是「新建 asset.json」，不是「重导」）。**deliver 的真实形态是 --out 覆盖已存在的 asset.json**；按该形态复验（真件拷贝到临时目录，不碰仓库 asset.json）：丢 **6 键** = `archived` / `sha_stamped` / `stage` / `vrm` / `vrm_mb` / `vrm_sha`，`sha_src` `stamped`→`freeze`，**`primary_outfit` 保住**（走 manifest.py:659 三段回退的第二段 `_old_files.get(\"primary_outfit\")`）。⇒ 原 claim 的「6 键」成立；A 级复核的「7 键」是复现形态不对。**本条的前提是 --out 已存在**，「新建」形态下丢的键更多（那是有意的）。",
           "status": "采纳",
           "evidence": [
-            "永不枯萎的世界与终焉之花-莲/asset.json"
+            "rigcheck-assets/永不枯萎的世界与终焉之花-莲/asset.json"
           ],
           "status_at": "2026-12-03",
           "status_history": [
@@ -8353,7 +8353,7 @@
           "claim": "产物目录的「维」没分开（前四个病灶都量不到的第五类臃肿）：8/8 交付件的 绑定成品/ 全是平铺，合计 107 个文件，一个目录里同时压着「服装 × 生成线 × 版本」三维，靠文件名约定区分。实测：8 份 asset.json 的 files.glb 全部指进平铺目录（如 千恋万花-丛雨/绑定成品/congyu_sym_animated.glb）；丛雨 18 件里混着 4 服装(sym_animated/school_v4/jindoufu_v4/...) × 2 线(sym/tripo) × N 版本(rigged_v2/rigged_v3/animated/textured) + 2 个 ARP 遗留(ARP绑骨参考坐标.blend / ARP绑骨成品.blend，ARP 已被死路表判死且 docs/100 判『骨架是负担』，却还躺在交付目录里)。⇒ AGENTS 硬规矩『文件名 ≠ 指针(*_sym_animated.glb vs *_tripo_animated.glb 同目录并存，骨架不同)』是本条的症状，不是孤立失误。另 5/8 资产已有服装层(和服/居家服/校服/神刀服…)却把 生成源（tripo3d-p2）/ 生成源（混元3d-3.1）/ 留在资产级 ⇒ AGENTS 的多服饰机制(files.outfits)在 5/8 资产上没有对应目录结构（实测 5/8 资产 asset.json 的 outfits 为空）；另有 4 个资产目录根本没有 asset.json（千恋万花-蕾娜 / 樱花云-所长 / 闪耀星骑士-百可花 / 闪耀星骑士-静羽-心愿），status 只能停在 S1。",
           "status": "挂起",
           "evidence": [
-            "千恋万花-丛雨/asset.json",
+            "rigcheck-assets/千恋万花-丛雨/asset.json",
             "docs/016-tool_index_2026-11-29.md"
           ],
           "plan": "按 docs/738 §四方案 F 分阶段：先立目录规约 + status 出黄旗 LAYOUT_FLAT；deliver 新件默认写 绑定成品/<服装>/<线>/ 且新件不经过平铺；存量只在『该资产要出第二套服装』时按需迁并同步改指针（迁移动机=业务需要，不是大扫除）；ARP 遗留移进该资产 .work/。不做一次性全迁 8 件。",
