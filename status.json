@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-03T17:41:31+08:00",
+ "generated": "2026-12-03T17:54:31+08:00",
  "root": ".",
  "invar": false,
  "binding_root": null,
@@ -1189,9 +1189,7 @@
      "msg": "ADR-003 状态待拍板且点名本资产（ADR-003 · 芳乃：眼部细节走 A（局部重绘重生成）还是 B（保留贴图区））：见 docs/decisions/ADR-003-芳乃眼部AB.md"
     }
    ],
-   "actions": [
-    "版本链有 S5 件 fangnai_rigged_tex 高于交付指针（asset.json 交付指针在 S4 件；说明.md 声称 S4）：若 S5 已完，翻 asset.json 指针到该件"
-   ],
+   "actions": [],
    "out_of_layer": 0,
    "asset_id": "千恋万花-朝武芳乃",
    "status": "PASS_WITH_LIMITS",
@@ -1331,18 +1329,18 @@
      }
     },
     "gen_fbx": {
-     "raw": "千恋万花-朝武芳乃/私服/生成源（tripo3d-p2）/智能网格/v4/朝武芳乃-私服-v4.fbx",
+     "raw": "千恋万花-朝武芳乃/校服/生成源（tripo3d-p2）/智能网格/朝武芳乃-校服-动作带贴图.fbx",
      "exists": true,
-     "mb": 1.1,
-     "mtime": "2026-12-01T19:26:20+08:00",
-     "path": "千恋万花-朝武芳乃/私服/生成源（tripo3d-p2）/智能网格/v4/朝武芳乃-私服-v4.fbx"
+     "mb": 2.4,
+     "mtime": "2026-11-28T22:58:26+08:00",
+     "path": "千恋万花-朝武芳乃/校服/生成源（tripo3d-p2）/智能网格/朝武芳乃-校服-动作带贴图.fbx"
     },
     "gen_obj": {
-     "raw": "千恋万花-朝武芳乃/私服/生成源（tripo3d-p2）/智能网格/v4/朝武芳乃-私服-v4.obj",
+     "raw": "千恋万花-朝武芳乃/校服/生成源（tripo3d-p2）/智能网格/朝武芳乃-v4.obj",
      "exists": true,
-     "mb": 3.6,
-     "mtime": "2026-12-01T20:41:23+08:00",
-     "path": "千恋万花-朝武芳乃/私服/生成源（tripo3d-p2）/智能网格/v4/朝武芳乃-私服-v4.obj"
+     "mb": 3.3,
+     "mtime": "2026-11-28T00:05:44+08:00",
+     "path": "千恋万花-朝武芳乃/校服/生成源（tripo3d-p2）/智能网格/朝武芳乃-v4.obj"
     }
    },
    "outfit_files": {
@@ -1443,17 +1441,6 @@
      "dir": "千恋万花-朝武芳乃/校服/绑定工作区（tripo-p2.0）"
     },
     {
-     "name": "fangnai_rigged_tex",
-     "stage": 5,
-     "exts": [
-      ".blend",
-      ".glb"
-     ],
-     "referenced": false,
-     "outfit": "校服",
-     "dir": "千恋万花-朝武芳乃/绑定成品"
-    },
-    {
      "name": "朝武芳乃-私服-v4-4k_rigged",
      "stage": 2,
      "exts": [
@@ -1485,7 +1472,8 @@
       "智能网格/朝武芳乃-居家服-v2.obj",
       "智能网格/朝武芳乃-居家服-v3.obj",
       "智能网格/朝武芳乃-居家服-v4.obj",
-      "贴图生成/朝武芳乃-居家服-v4_副本.obj"
+      "贴图生成/朝武芳乃-居家服-v4_副本.obj",
+      "贴图生成（4Kpbr）/朝武芳乃-居家服-v4_4K.obj"
      ],
      "glbs": []
     },
@@ -1526,7 +1514,6 @@
       "智能网格/v4/朝武芳乃-私服-v4.obj",
       "贴图生成（2Kpbr）/朝武芳乃-私服-v4_2K.obj",
       "贴图生成（2K）/朝武芳乃-私服-v4-2k.obj",
-      "贴图生成（4Kpbr）/朝武芳乃-居家服-v4_4K.obj",
       "贴图生成（4K）/朝武芳乃-私服-v4-4k.obj"
      ],
      "glbs": []
@@ -2107,7 +2094,7 @@
      "name": "居家服·tripo3d-p2",
      "dir": "千恋万花-朝武芳乃/居家服/生成源（tripo3d-p2）",
      "outfit": "居家服",
-     "obj_count": 6
+     "obj_count": 7
     },
     {
      "name": "居家服·混元3d-3.1",
@@ -2131,7 +2118,7 @@
      "name": "私服·tripo3d-p2",
      "dir": "千恋万花-朝武芳乃/私服/生成源（tripo3d-p2）",
      "outfit": "私服",
-     "obj_count": 11
+     "obj_count": 10
     }
    ],
    "status_class": "VALIDATED_WITH_LIMITS"

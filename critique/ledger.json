@@ -6666,7 +6666,7 @@
           "category": "工具",
           "tier": "已复核",
           "claim": "e1_gate.py 的闸门②「相对基线不恶化」用 uv_islands（**原始**索引口径）比，而项目铁律是排序/比较只认 uv_islands_welded（0.1mm 虚拟焊后口径，docs/723）——原始口径被同坐标重复顶点切碎虚高。盘上实证 38 份同时带双口径的读数里差距 4~85 倍（丛雨-和服3-v1 原始 50,956 / 焊后 600；uv_peek_B 原始 24,373 / 焊后 283；丛雨-居家服-v4 原始 1,572 / 焊后 371）。后果：5% 容差判据（cap=int(base*1.05)+1）拿虚高数比虚高数，同件不同重复顶点分布即判「岛数恶化 +1695」假红；基线与本轮口径不一致时更离谱。同一 bug 也在 docgen.py:578-586（表格出的是原始口径列）。\n【复核方法】复核：读盘上双口径读数对 —— `python -c \"import json,glob; [print(p, json.load(open(p,encoding='utf-8')).get('uv_islands'), json.load(open(p,encoding='utf-8')).get('uv_islands_welded')) for p in glob.glob('_rigcheck/reports/uv/**/*.json', recursive=True)][:5]\"`；并读 e1_gate.py 的比较处用 uv_islands 而非 uv_islands_welded",
-          "status": "挂起",
+          "status": "采纳",
           "evidence": [
             "_rigcheck/uv_peek.py:312"
           ],
@@ -6676,8 +6676,14 @@
               "status": "挂起",
               "at": "2026-12-03",
               "by": "cli"
+            },
+            {
+              "status": "采纳",
+              "at": "2026-12-03",
+              "by": "cli"
             }
-          ]
+          ],
+          "landed": "e1_gate 新增 _comparable_islands：基线读数优先 uv_islands_welded（docs/723），无 welded 键（GLB 读数，其岛定义按世界坐标+UV 建键已合并重复坐标）才用 uv_islands；docgen UV 表头改「焊后优先」并同口径取值。原实现拿原始口径比原始口径，同件重复顶点分布一变就假报恶化。"
         },
         {
           "id": "R38-F6",
@@ -7250,7 +7256,7 @@
           "category": "工具",
           "tier": "已复核",
           "claim": "flowcheck 单文件 GLB 模式**从不调 check_stage** → 对带骨架 GLB 一行都不判，恒「全绿」。flowcheck.py:210-213：`if not obj_path:` 直接落 row ('S0-S3','无 OBJ 可查','-',True,...) —— check_stage(obj_path, glb_path) 只在 else 分支里调，glb_path 被完全忽略。实测：`python _rigcheck/flowcheck.py \"永不枯萎的世界与终焉之花-莲/绑定成品/lian_tri_animated_v2.glb\"` 输出『flowcheck: 没找到 OBJ…只查 GLB 侧』+『结论：全绿』—— 骨架数、权重覆盖、主骨承载（TWIST_FED/EMPTY_CHAIN）**一行都没判**。而该 GLB 的姊妹件（生成源 Tripo 件）实测正是 『TWIST_FED: neck 0.0% / twist 2.16%』FAIL 家族 —— 判词完全没被 flowcheck 看到。\n【A级独立复核裁定】证实。复核补强触发面：**只有「直接给 .glb 路径」这一种调用方式触发**；给资产目录（目录模式）会走 check_stage，不受影响。复核真跑 `python _rigcheck/flowcheck.py \"永不枯萎的世界与终焉之花-莲/常服/绑定成品/lian_tri_atlas_animated.glb\"` ⇒ 输出 `[PASS] S0-S3  无 OBJ 可查: -`、rc=0；同一 GLB 走 glb_gate 判 `joints=73, skins=1`、verdict=PASS（证明它**确实有骨架**，flowcheck 却报全绿且只字未提骨架/权重/主骨承载）。根因：flowcheck.py:212-214 的 `if not obj_path:` 分支直接构造占位行并跳到打印，而 check_stage（flowcheck.py:73-170，唯一消费 glb_path 做骨架/权重/主骨承载判定的地方）**从不被调用**。",
-          "status": "挂起",
+          "status": "采纳",
           "evidence": [
             "_rigcheck/flowcheck.py:112"
           ],
@@ -7260,8 +7266,14 @@
               "status": "挂起",
               "at": "2026-12-03",
               "by": "cli"
+            },
+            {
+              "status": "采纳",
+              "at": "2026-12-03",
+              "by": "cli"
             }
-          ]
+          ],
+          "landed": "flowcheck.check_stage 允许 obj_st=None：单 GLB 模式跳过 OBJ 行、GLB 侧照判（骨架/主骨承载/贴图/动作）；显式路径不存在退 1（原先静默落占位 PASS）。实测 lian_tri_atlas_animated.glb 现有 4 行真判（joints=73 等）。中间件落到系统临时文件，不再往 reports/ 根写散件。"
         },
         {
           "id": "R38-F35",
@@ -7322,7 +7334,7 @@
           "category": "工具",
           "tier": "已复核",
           "claim": "run() 的 DIGEST keep 告警只在 returncode==0 时触发 → 探针判 FAIL（rc=1）时『keep 关键词 0 命中』被静默吞掉，而这正是最该让人看的场合。run.py:337 的条件是 `if keep and not verbose and shown == 0 and p.stdout.strip() and p.returncode == 0:`。探针正常判定不合格时 rc=1 → 整个告警被跳过；而 keep 0 命中恰恰说明『探针改了措辞，摘要失效』（R8-F3 的根治是 JSON 通道，keep 只是过渡警报）。\n【复核方法】复核：读 run.py:337 的 `if p.returncode == 0 and not hits:` —— 探针 rc=1 时不触发告警",
-          "status": "挂起",
+          "status": "采纳",
           "evidence": [
             "_rigcheck/run.py:337"
           ],
@@ -7332,8 +7344,14 @@
               "status": "挂起",
               "at": "2026-12-03",
               "by": "cli"
+            },
+            {
+              "status": "采纳",
+              "at": "2026-12-03",
+              "by": "cli"
             }
-          ]
+          ],
+          "landed": "run() 的 keep 0 命中告警去掉 returncode==0 条件：探针 rc=1（判 FAIL）时同样喊「文案可能改了」，不再把「措辞失效+判定不合格」同时发生的场合静默吞掉。"
         },
         {
           "id": "R38-F39",
@@ -7700,7 +7718,7 @@
           "category": "工具",
           "tier": "已复核",
           "claim": "rig_families.py 的 _suffix 正则要求分隔符，匹配不到无分隔符数字后缀（Spine01）→ 头颈回退指派依赖输入遍历顺序。rig_families.py:72 `m = re.search(r'[._](\\d+)$', bone)`：Spine01 → 无匹配 → 返回 0；Spine_01 → 1；spine.006 → 6。于是 classify_all:94-98 的 `spine.sort(key=_suffix)` 退化为稳定排序（保持输入序），末两骨判 head、倒数第二判 neck 的回退规则随之依赖传入顺序。实测：同一组脊柱链 Spine01..06，正序输入得 {Spine05:neck, Spine06:head}，打乱输入得 {Spine06:neck, Spine05:head} —— 指派完全颠倒，classify_all 结果 DIFFER=True。消费方 glb_gate.py:329 传 names=joint_names（来自 skins[0].joints 数组，通常恰为层级序故当前正确），但函数契约不保证排序，任何按字典序/任意序传骨名的消费方会静默把颈判成头、头判成颈（进而影响 EMPTY_CHAIN/TWIST_FED 的族归属）。",
-          "status": "挂起",
+          "status": "采纳",
           "evidence": [
             "_rigcheck/glb_gate.py:329"
           ],
@@ -7710,8 +7728,14 @@
               "status": "挂起",
               "at": "2026-12-03",
               "by": "cli"
+            },
+            {
+              "status": "采纳",
+              "at": "2026-12-03",
+              "by": "cli"
             }
-          ]
+          ],
+          "landed": "rig_families._suffix 改为 re.search(r'(\\d+)$')：Spine01 与 spine.006 同一把尺子；头颈回退的「末骨=head/倒数第二=neck」不再取决于传入顺序（Spine01..06 正序/倒序现给同一结果，test_regression 加回归钉）。RIG_FAMILIES_REV bump 2026-12-03b。"
         },
         {
           "id": "R38-F60",
@@ -7838,7 +7862,7 @@
           "category": "工具",
           "tier": "已复核",
           "claim": "rig_families 的 TWIST_FED 判据**阈值与自家口径文档不符**（代码 `hlp > 0`，口径写 `>5%`），且**对非 CORE 族也发 FAIL**。rig_families.py:135 `elif own < 1.0 and hlp > 0:` —— 任何非零 twist 子骨权重即触发；而同文件 docstring:12 明写『TWIST_FED 主骨自身 <1% 且同族 twist 子骨 **>5%**』，rig_anatomy.py 的判词表也写 `>5%`。实测：主骨 0.5% + twist 子骨 0.9%（远低于 5% 口径）→ 判『FAIL TWIST_FED: upperarm 主骨自身仅 0.45%，同族 twist 子骨吃 0.9%』——把正常解剖的微量 twist 承重误判成铰链失能。第二重：判词级别表（docstring:17-20）明写 TWIST_FED 的 FAIL 只属 CORE 铰链（upperarm/forearm/thigh/calf），但 verdict:138 对**所有族**一律发 FAIL —— 实测 head 主骨 0.15% + head_ik 0.75% → 『FAIL TWIST_FED: head 主骨自身仅 0.15%』，head/neck 不在 CORE 里。⇒ 族级判词与实现三处不一致（阈值/级别/文档）。",
-          "status": "挂起",
+          "status": "采纳",
           "evidence": [
             "_rigcheck/rig_anatomy.py:15"
           ],
@@ -7848,15 +7872,21 @@
               "status": "挂起",
               "at": "2026-12-03",
               "by": "cli"
+            },
+            {
+              "status": "采纳",
+              "at": "2026-12-03",
+              "by": "cli"
             }
-          ]
+          ],
+          "landed": "TWIST_FED 三处对齐：阈值 hlp>5.0（原 >0，口径文档写 >5%）、FAIL 只发 CORE 铰链（其余 WARN）、verdict 按 findings 级别算硬伤（原按 flag 前缀，非 CORE 的 WARN 也把骨架打成 SUSPECT）。rig_anatomy 口径注释同步；两个回归钉（0.9% 不判 / head 只 WARN）。"
         },
         {
           "id": "R38-F67",
           "category": "工具",
           "tier": "已复核",
           "claim": "rig_families.classify_all 的头颈回退被『名为 head/neck 的**辅助骨**』误触发失效 → Rigify 头颈整段判不出来。classify_all:92 `if any(c[0] in ('head','neck') for c in cls.values()): return cls` —— 该判据**不看 is_helper**。而 family_of:64 把含 'ik' 的骨判为辅助骨（is_helper=True），`head_ik` / `neck_ik` 是 IK 链常见命名。后果：这类骨架的首遍分类里 head/neck 已『命中』→ **回退规则整段跳过**（回退本是为『没有 head/neck 命名骨』的骨架准备的），于是 DEF-spine.005/.006 仍留 spine 族 → head 族整族 0 权重（EMPTY_CHAIN 误报）、spine 虚高。实测对照：classify_all(['DEF-spine','DEF-spine.004','DEF-spine.005','DEF-spine.006','head_ik']) → **.005/.006 都留在 ('spine', False)**；去掉 head_ik 后 → .005=('neck',False)、.006=('head',False)（回退正确生效）。",
-          "status": "挂起",
+          "status": "采纳",
           "evidence": [
             "_rigcheck/rig_families.py:64"
           ],
@@ -7866,8 +7896,14 @@
               "status": "挂起",
               "at": "2026-12-03",
               "by": "cli"
+            },
+            {
+              "status": "采纳",
+              "at": "2026-12-03",
+              "by": "cli"
             }
-          ]
+          ],
+          "landed": "classify_all 的头颈回退判据加 not c[1]：只有**非辅助**的 head/neck 命名骨才抑制回退；head_ik/neck_ik 这类 IK 辅助骨不再让 DEF-spine.005/.006 留在 spine 族。回归钉覆盖 head_ik 在场时 .005=neck/.006=head。"
         },
         {
           "id": "R38-F68",
