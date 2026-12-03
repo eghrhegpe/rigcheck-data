@@ -6752,7 +6752,7 @@
           "claim": "manifest.py 重建 asset.json 的顶层 files 块时，保全名单只含 gen_* / primary_outfit / outfits 三类，**不含顶层 stage / vrm / vrm_mb / vrm_sha / sha_stamped / archived**，且 sha_src 的来源状态被改写（'stamped' → 'freeze'）。manifest.py:677 的 files 字典逐键手写：blend / glb / blend_mb / glb_mb / files_sha(...) / gen_* / primary_outfit / outfits —— 其余顶层键没有兜底保留。真件实测（莲 asset.json 拷到临时目录跑 `manifest.py --asset 莲 --blend <ptr> --glb <ptr> --out <tmp>`，rc=0）：**丢 6 个顶层 files 键** = archived / sha_stamped / stage / vrm / vrm_mb / vrm_sha；且 files.sha_src 由 'stamped' 漂成 'freeze'。后果：重跑 deliver 就把阶段指针（files.stage，机读真源，AGENTS 明写『阶段指针的机读真源在台账』）与 VRM 指针/指纹一起洗掉 —— status 随即报 STAGE_LEDGER_MISSING / 指针丢失，而 manifest 自己返回 0（无任何告警）。注意 --stage 是 metadata-only 分支（只改 stage 不重建 files），不触发本条；触发路径是 deliver 的全量重建。\n【A级独立复核裁定】证实。**但键数要按真实调用形态数**：复核报「7 键（多 primary_outfit）」是因它把 `--out` 指向**新**文件名 —— 而 manifest.py:595-599 的 `old_doc` 是从 `args.out` 读旧文件的，⇒ --out 指向不存在的新文件时 `old_doc={}`，保全名单整个失效（那是「新建 asset.json」，不是「重导」）。**deliver 的真实形态是 --out 覆盖已存在的 asset.json**；按该形态复验（真件拷贝到临时目录，不碰仓库 asset.json）：丢 **6 键** = `archived` / `sha_stamped` / `stage` / `vrm` / `vrm_mb` / `vrm_sha`，`sha_src` `stamped`→`freeze`，**`primary_outfit` 保住**（走 manifest.py:659 三段回退的第二段 `_old_files.get(\"primary_outfit\")`）。⇒ 原 claim 的「6 键」成立；A 级复核的「7 键」是复现形态不对。**本条的前提是 --out 已存在**，「新建」形态下丢的键更多（那是有意的）。",
           "status": "采纳",
           "evidence": [
-            "rigcheck-assets/永不枯萎的世界与终焉之花-莲/asset.json"
+            "rigcheck-dist/永不枯萎的世界与终焉之花-莲/asset.json"
           ],
           "status_at": "2026-12-03",
           "status_history": [
