@@ -6738,7 +6738,7 @@
           "category": "工具",
           "tier": "已复核",
           "claim": "manifest.py 重建 asset.json 的顶层 files 块时，保全名单只含 gen_* / primary_outfit / outfits 三类，**不含顶层 stage / vrm / vrm_mb / vrm_sha / sha_stamped / archived**，且 sha_src 的来源状态被改写（'stamped' → 'freeze'）。manifest.py:677 的 files 字典逐键手写：blend / glb / blend_mb / glb_mb / files_sha(...) / gen_* / primary_outfit / outfits —— 其余顶层键没有兜底保留。真件实测（莲 asset.json 拷到临时目录跑 `manifest.py --asset 莲 --blend <ptr> --glb <ptr> --out <tmp>`，rc=0）：**丢 6 个顶层 files 键** = archived / sha_stamped / stage / vrm / vrm_mb / vrm_sha；且 files.sha_src 由 'stamped' 漂成 'freeze'。后果：重跑 deliver 就把阶段指针（files.stage，机读真源，AGENTS 明写『阶段指针的机读真源在台账』）与 VRM 指针/指纹一起洗掉 —— status 随即报 STAGE_LEDGER_MISSING / 指针丢失，而 manifest 自己返回 0（无任何告警）。注意 --stage 是 metadata-only 分支（只改 stage 不重建 files），不触发本条；触发路径是 deliver 的全量重建。\n【A级独立复核裁定】证实。**但键数要按真实调用形态数**：复核报「7 键（多 primary_outfit）」是因它把 `--out` 指向**新**文件名 —— 而 manifest.py:595-599 的 `old_doc` 是从 `args.out` 读旧文件的，⇒ --out 指向不存在的新文件时 `old_doc={}`，保全名单整个失效（那是「新建 asset.json」，不是「重导」）。**deliver 的真实形态是 --out 覆盖已存在的 asset.json**；按该形态复验（真件拷贝到临时目录，不碰仓库 asset.json）：丢 **6 键** = `archived` / `sha_stamped` / `stage` / `vrm` / `vrm_mb` / `vrm_sha`，`sha_src` `stamped`→`freeze`，**`primary_outfit` 保住**（走 manifest.py:659 三段回退的第二段 `_old_files.get(\"primary_outfit\")`）。⇒ 原 claim 的「6 键」成立；A 级复核的「7 键」是复现形态不对。**本条的前提是 --out 已存在**，「新建」形态下丢的键更多（那是有意的）。",
-          "status": "挂起",
+          "status": "采纳",
           "evidence": [
             "永不枯萎的世界与终焉之花-莲/asset.json"
           ],
@@ -6748,8 +6748,14 @@
               "status": "挂起",
               "at": "2026-12-03",
               "by": "cli"
+            },
+            {
+              "status": "采纳",
+              "at": "2026-12-03",
+              "by": "cli"
             }
-          ]
+          ],
+          "landed": "manifest.py 顶层 files 保全名单补 stage/archived/vrm/vrm_mb/vrm_sha/sha_stamped：_kept_files 插在 files_sha 之前（本次重算值优先），且不重算 vrm_sha——保留旧值才能继续抓到「vrm 在 stamp 后被换过」，重算会把漂移洗成新基线。"
         },
         {
           "id": "R38-F10",
@@ -6781,7 +6787,7 @@
           "category": "工具",
           "tier": "已复核",
           "claim": "docs_lint 死证据闸门的「点名豁免」判据恒真：同一句（甚至同一行）里有两个死指针、只自陈了其中一个时，另一个被静默豁免（假绿）。根因链：_strip_other_pointer_paths（docs_lint.py:233）把同一行/同一句里**其它**指针路径从残留文本里删掉，再判 _self_declared_line 是否命中 —— 于是「自陈 A」这一事实被借给同句的 B。实测（docs_lint.dead_evidence，5 例矩阵）：① 都不自陈 → ['dead_a.json','dead_b.json']（正确）；② 分句各写、只自陈第一个 → ['dead_b.json']（正确）；③ 集合词『均已出库』 → []（**假绿：集合词绕过小句作用域**，见 R38-F24）；④ 自陈措辞讲的是无关对象 → ['dead_b.json']（正确）；⑤ **同句两指针只自陈其一** → []（**假绿：同句也中招**）。⇒ 读者在一句话里看到「`reports/x.json`（已出库）与 `reports/y.json`」，以为 y 也已出库，实际 y 是死链且机器不报。\n【A级独立复核裁定】证实，**且比原 claim 更强**：复核跑 5 例矩阵（直接调 docs_lint.dead_evidence，指针写成 `reports/xxx.json` 形态）——问题不止「只自陈其一、另一个被豁免」，而是**任何**自陈措辞都会豁免**同行全部**指针（不点名 / 点名别的文件 / 点名另一个指针，三种情况都豁免）。根因（复核定位）：docs_lint.py:268 `_strip_other_pointer_paths` 里 `res = res.replace(keep, keep_base)` —— 把**当前指针自己**的路径还原成裸文件名并**保留在残文里**；于是 `_named_in(residue, base, ptr)`（docs_lint.py:183-196）对当前指针**恒 True**⇒ 「点名」判定退化成「本行有自陈措辞」，点名检查实际上没有区分度。⇒ 与 F24 同族：F11 是 `_self_declared` 路径①（全路径指针），F24 是 `_self_declared_line`（兄弟裸名路径）。",
-          "status": "挂起",
+          "status": "采纳",
           "evidence": [
             "_rigcheck/docs_lint.py:388"
           ],
@@ -6791,15 +6797,21 @@
               "status": "挂起",
               "at": "2026-12-03",
               "by": "cli"
+            },
+            {
+              "status": "采纳",
+              "at": "2026-12-03",
+              "by": "cli"
             }
-          ]
+          ],
+          "landed": "docs_lint 点名豁免改为小句作用域 + 指针跨度屏蔽：新增 _mask_pointer_spans/_declared_in_clause/_line_declares_name，删除恒真的 _strip_other_pointer_paths。同行两个死指针只自陈一个时，另一个现在出红；test_docs_lint_evidence 加 1 用例钉住。收紧后当场抓出 docs/200 四条真实未自陈死指针并补齐。"
         },
         {
           "id": "R38-F12",
           "category": "工具",
           "tier": "已复核",
           "claim": "glb_gate 按【文件级 OR】判 has_j/has_w：任一 primitive 有 JOINTS_0、另一 primitive 有 WEIGHTS_0 → 两个结构 FAIL（RIG_NO_WEIGHTS / RIG_NO_JOINTS）都不触发，该 GLB 判 PASS。合成件实测对照：单 primitive『只有 WEIGHTS_0 无 JOINTS_0』→ verdict=FAIL 且 RIG_NO_JOINTS=True；双 primitive（prim A 齐全 + prim B 只有 WEIGHTS_0）→ RIG_NO_JOINTS=False（该 FAIL 消失，只剩 EMPTY_CHAIN/TOO_DOMINANT 等权重质量项）。引擎里『有权重无关节』的块 = 权重全是无效引用，属结构闸门条目（docs/222 RIG_NO_SKIN 同族），被整文件其它健康 primitive 洗成绿灯。\n【A级独立复核裁定】证实。复核补强触发面：**只在「文件内有 ≥2 个 primitive 且其中之一缺 JOINTS_0/WEIGHTS_0」时触发**；单 primitive 或全 primitive 一致时不触发（真件 `lian_tri_atlas_animated.glb` 是单 primitive，实跑 PASS 不红）。复核自造双 primitive 夹具（prim A 齐全 = POSITION+JOINTS_0+WEIGHTS_0，prim B 只有 POSITION+WEIGHTS_0）⇒ **判 PASS**（findings 只有 NO_ANIM=INFO，has_JOINTS_0=True）；对照组（单 primitive 只有 WEIGHTS_0）⇒ `[FAIL] RIG_NO_JOINTS: 有 WEIGHTS_0 但没有 JOINTS_0` rc=1⇒ 证明闸门**能**检出，但只在全文件缺 JOINTS_0 时。根因：glb_gate.py:123-159 的 has_j/has_w 是**文件级**布尔（任一 primitive 置 True 即 OR），判定 :262-265 `if has_w and not has_j` 只在全文件无 JOINTS_0 时触发。修正方向 = 按 primitive 判 RIG_NO_JOINTS/RIG_NO_WEIGHTS（像 weighted_prim_no_skin 那样逐 primitive 报）。",
-          "status": "挂起",
+          "status": "采纳",
           "evidence": [
             "_rigcheck/glb_gate.py:262"
           ],
@@ -6809,8 +6821,14 @@
               "status": "挂起",
               "at": "2026-12-03",
               "by": "cli"
+            },
+            {
+              "status": "采纳",
+              "at": "2026-12-03",
+              "by": "cli"
             }
-          ]
+          ],
+          "landed": "glb_gate 逐 primitive 判结构：prim_j_no_w/prim_w_no_j 计数进 rec（primitives_j_no_w/primitives_w_no_j），任一 primitive 缺对侧属性即 FAIL，不再被文件级 OR 掩盖。test_regression 加 _build_multi_prims 三个用例（缺 J 红 / 缺 W 红 / 齐备绿）。"
         },
         {
           "id": "R38-F13",
@@ -6835,7 +6853,7 @@
           "category": "工具",
           "tier": "已复核",
           "claim": "pose_edge_by_obj.py 全程把 Blender 的【米】当【毫米】读数与判超线：edge_lengths 返回米（riglib.py:130-131 顶点坐标直接求范数），代码行 88 d=np.abs(l1-l0) 未乘 1000 就与 gate（mm，来自 gate_mm）比大小，行 94-95 用它判超线，行 102 按 mm 打印。后果：真实 50mm 拉伸显示成 max=0.05mm、gt=0（正确口径 max=50.00mm/gt=1）→ 主指标（边长绝对增量 mm）在此完全失守，会把 50mm 级撕裂报成『0.05mm 干净通过』；jump（接缝错位）同样少 1000 倍（20mm 错位显示 0.02mm）。该脚本是『按物体定位最坏边』的指定读数工具。\n【复核方法】复核：跑 `%TEMP%\\audit38\\work\\main\\repro_f14.py`（纯 Python、不开 Blender）—— 复刻 pose_edge_by_obj 的算式，证明 50mm 真实拉伸被判 0 超线、正确口径判 1 超线",
-          "status": "挂起",
+          "status": "采纳",
           "evidence": [
             "_rigcheck/pose_edge_by_obj.py:102"
           ],
@@ -6845,8 +6863,14 @@
               "status": "挂起",
               "at": "2026-12-03",
               "by": "cli"
+            },
+            {
+              "status": "采纳",
+              "at": "2026-12-03",
+              "by": "cli"
             }
-          ]
+          ],
+          "landed": "pose_edge_by_obj.py 把 riglib.edge_lengths 的米乘 1000 转 mm 后再与 gate 比、按 mm 打印：d 与 jump 两处都补了 *1000.0；原先把 50mm 撕裂显示成 0.05mm。"
         },
         {
           "id": "R38-F15",
@@ -6997,7 +7021,7 @@
           "category": "工具",
           "tier": "已复核",
           "claim": "docgen 行内生成块的闭合记号写成块级形态（`<!-- /auto -->` 带空格）→ 整块不受检，table --check 静默判绿。INLINE_RE（docgen.py:63-68）只认无空格的 `<!--/auto-->`：r\"(?P<open><!--auto:(?P<name>[\\w-]+)-->)…(?P<close><!--/auto-->)\"；而块级 BLOCK_RE 认带空格的 `<!-- /auto -->` —— 两套正则的容错度相反，照着块级写行内块就写不进去。假绿路径：docgen.check 的护栏 `if hits == 0 and re.search(r'(?m)^[ \t]*<!--\\s*(?:auto:|fact:)', text)` 只认**行首**记号，正文里（不在行首）的行内块既不命中 hits==0 护栏、也不被 INLINE_RE 解析 → 完全脱检。实测：写 `前面 <!--auto:tool-count-short--> 99 <!-- /auto -->` → docgen.check 返回 **([], [])**（零问题零信息）；对照组写 `<!--/auto-->`（无空格）→ 报出『生成块 auto:tool-count-short 真源塌缩』。⇒ 该文件的行内生成块**完全没在受检**，table --check 判绿、doctor 全绿，而内容早已与真源脱节。\n【A级独立复核裁定】证实，但**当前是潜伏项、尚未活跃**：复核实测 `INLINE_RE.search('共 <!-- auto:tool-count -->97<!-- /auto -->')` → 不匹配，而 `hits==0` 护栏的正则 `^[ \\t]*<!--\\s*(?:auto:|fact:)` 只认行首 ⇒ 非行首不触发 ⇒ 该块完全脱检且 table --check 静默判绿。但**全仓扫描 0 处**带空格的行内块（`grep -rn --include='*.md' -E '<!-- auto:[A-Za-z0-9_-]+ -->.*<!-- /auto -->' docs/` 无命中）⇒ 此刻没有活跃假绿。触发条件 = 有人把行内块写成带空格形（与 BLOCK_RE 同形）。",
-          "status": "挂起",
+          "status": "采纳",
           "evidence": [
             "_rigcheck/docgen.py:876"
           ],
@@ -7007,15 +7031,21 @@
               "status": "挂起",
               "at": "2026-12-03",
               "by": "cli"
+            },
+            {
+              "status": "采纳",
+              "at": "2026-12-03",
+              "by": "cli"
             }
-          ]
+          ],
+          "landed": "docgen.INLINE_RE 收带空格形态（open/close 都允许 \\s*）；check/write 两循环跳过与块级块重叠的行内匹配；「有记号没解析」护栏改为只屏蔽行内代码、不屏蔽围栏——反引号示例不再假红，真块被误关进围栏仍会红。test_adr_table 加 InlineMarkerTest 两用例。"
         },
         {
           "id": "R38-F24",
           "category": "工具",
           "tier": "已复核",
           "claim": "docs_lint 死证据闸门有**第二条**假绿路径：集合词（『均已/都已/全部/上述』）绕过小句作用域，把未点名的死指针一并放行。_self_declared_line（docs_lint.py:456）按小句判定自陈，而 _has_collective_wording（docs_lint.py:413）识别到集合词时短路 —— 集合词一命中，本行/本句里**所有**死指针都被判为已自陈，不管它自己有没有被点到。实测（dead_evidence 5 例矩阵）：写『读数落 `reports/dead_a.json` 与 `reports/dead_b.json` 均已出库。』→ 返回 []（两个死指针全放行）；对照分句写法『读数落 `reports/dead_a.json`（已出库）。』+『读数落 `reports/dead_b.json`。』→ 正确返回 ['dead_b.json']。⇒ 一句『均已出库』可以把该句里任意多条死链一次性洗成绿灯，而读者看到的与机器判的是同一句话（符合 AGENTS 要求）却拿到相反结论。\n【A级独立复核裁定】证实。复核补强：根因在 docs_lint.py:496 的**整行兜底** —— `_self_declared_line` 先按小句作用域判（`_CLAUSE_SPLIT` 切分，:488-491），但 `if _has_collective_wording(plain): return True` **按整行判**（只看词表、不看集合词挂在哪个名字的括号里）⇒ 「（均已出库）」写在 a 的括号里，b/c 仍被同行豁免。实测：'读数：`reports/zz_fa.json`（均已出库）、`reports/zz_fb.json`' → 期望红 fb，实际红 []；去掉集合词则 fb 应红且确实红 ⇒ 集合词是唯一变量。词表（docs_lint.py:413-419）11 个：上述/以上/这三个/这两个/这三个文件/这些读数/这些文件/全部/均已/都已/皆已。",
-          "status": "挂起",
+          "status": "采纳",
           "evidence": [
             "_rigcheck/docs_lint.py:456"
           ],
@@ -7025,8 +7055,14 @@
               "status": "挂起",
               "at": "2026-12-03",
               "by": "cli"
+            },
+            {
+              "status": "采纳",
+              "at": "2026-12-03",
+              "by": "cli"
             }
-          ]
+          ],
+          "landed": "_collective_self_declared 先 _strip_brackets 再认集合词：括号内「（均已出库）」不再豁免括号外的名字；括号外整句集合词仍覆盖全句。test_docs_lint_evidence 加两用例（括号内不豁免 / 括号外仍覆盖）。"
         },
         {
           "id": "R38-F25",
@@ -7058,7 +7094,7 @@
           "category": "工具",
           "tier": "已复核",
           "claim": "docs_lint 悬空引用正则不认 4 位编号 → 36 处 docs/1000+ 裸引用从不被检查。RE_REF_BT（docs_lint.py:20）= r\"`(\\d{3}(?:-[\\w\\-]+)?(?:\\.md)?)`\" 只收 3 位；RE_STAGETOK（:24）同样只认 `^\\d{3}`。实测 `` `1001` `` → RE_REF_BT 捕获 []，`` `200` `` → 捕获 ['200'] 正常解析。docs/ 现有 1000–1007 共 8 篇活件（docs/1001 多服饰交付 schema、docs/1003 部件拆分、docs/1005 限制普查、docs/1007 目视判定规范等，均被 AGENTS 与各文档引用），docs/ 内 36 处 4 位裸引用零覆盖 → 若某 100x 文档被删，引用它的文档静默悬空，lint 不红。",
-          "status": "挂起",
+          "status": "采纳",
           "evidence": [
             "_rigcheck/docs_lint.py:24"
           ],
@@ -7068,8 +7104,14 @@
               "status": "挂起",
               "at": "2026-12-03",
               "by": "cli"
+            },
+            {
+              "status": "采纳",
+              "at": "2026-12-03",
+              "by": "cli"
             }
-          ]
+          ],
+          "landed": "docs_lint 悬空引用收 4 位编号：RE_REF_BT/RE_REF_FILE/RE_STAGETOK 改 (?:\\d{3}|1\\d{3})，_resolve 认 1000–1999；排除 8123/2026-12-01 等非文档号。test_docs_lint_evidence 加 DocNumberRefTest 四用例。"
         },
         {
           "id": "R38-F27",
@@ -7730,7 +7772,7 @@
           "category": "工具",
           "tier": "已复核",
           "claim": "run.py selftest 报的『全绿』是**假绿**：4 个对照测试在真树上已检出真实漂移，却因 __main__ 丢弃失败返回值全部退 0。test_variant_scan.py / test_stage_strategies.py / test_anim_side.py / test_layout_names.py 的 __main__ 块只调 run(root, ...) / main() 而**不接返回值、也不 sys.exit** ⇒ 失败计数丢失。cmd_selftest（run.py:1767-1806）逐个 subprocess 跑、只认 rc==0（:1793 `mark = \"✓\" if rc == 0`）。**铁证（同一屏上自相矛盾）**：`python _rigcheck/run.py selftest --only stage_strategies` 输出 『✓ test_stage_strategies.py rc=0 0.1s  真树唯一反例茉子由 S2 救回；S3 在合成 C 上保守过头…』+『selftest：1/1 通过』——而**同一份 stdout 的上面几行**就写着『S1 名字链(现行) 9/13』（即 4/13 条策略判错）。即：判据漂移的数字与『✓ 通过』印在同一屏上，人只看最后一行。另实测四者真实退出码全为 0（各自单跑取 rc，不用管道后的 $?）：test_stage_strategies 9/13、test_variant_scan S1=4/6、test_anim_side 覆盖率 0/0、test_layout_names 全绿。⇒ selftest 对『判据漂移』零判别力：它只证明测试跑完了，不证明测试过了。对照：test_uv_verdict / test_pmx_peek / test_deliver_rc 有 `sys.exit(main())`，形态正确。\n【A级独立复核裁定】证实（复核人独立复现）。复核补强三处：① **当前 HEAD 的 selftest 报的是 24/24 通过**（24 个 test_*.py 全在串里）——「全绿」的规模随 HEAD 漂移，本条不锁具体数字；② 4 个问题测试的真实退出码**实测全是 0**（逐个跑取 rc），而同一 stdout 里印着 `S1 rglob全收 3/12`、`S2 3/12`、`S3 4/12`、`S4 3/12`、`S5 3/12`、`S1 名字链(现行) 9/13` —— **失败读数与 ✓ 出现在同一屏**；③ 根因更具体：这些测试的 `run()` 返回值全是 truthy 元组/dict/list（失败时也不为 None），且 `__main__` 不 `sys.exit()` 包装 ⇒ 子进程 rc 恒 0。run.py:1793 的 `mark = \"✓\" if rc == 0 else \"✗\"` 只看 rc ⇒ 判 ✓。注意 test_variant_scan 内有 `raise SystemExit(2)`，那是「root 指错」护栏，不是「判定失败」护栏。\n【2026-12-03 追加实测 · 比原 claim 更硬】复跑 `python _rigcheck/test_variant_scan.py`（真树，非合成）：**12 件资产 × 5 个策略 = 60 个格子全部 0，无一例外**（真值合计 30 件整模变体）。根因：资产目录已完成**服装层化**（如丛雨 = `和服/居家服/校服/神刀服/`，`生成源（tripo3d-p2）` 下沉到各服装层下），而该测试内置的 5 个候选策略只扫**资产根**下的 `生成源*` ⇒ 全部收 0。而生产扫描器（status_scan / genintake）**两种形状都吃**（AGENTS「服装层生成源目录形状」条）——即『生产侧已适配、测试侧副本没跟』，与本轮 F68 同族（夹具与生产脱钩）。更关键：**该测试没有任何断言**（全文唯一 `raise SystemExit(2)` 是『--root 指错』护栏，不是判定失败），`test_stage_strategies` / `test_anim_side` 同样 **0 个 assert / 0 个 exit**，`test_layout_names` 有真实判据（返回 drift 列表）但 `main()` 的返回值被丢弃。⇒ 这 4 个『测试』里 3 个本质上**是调查表不是测试**（只打印数字、无通过判据），第 4 个有判据但不外传。selftest 把它们计入「23/23 通过」⇒ **假绿的具体构成**。【复核方法】`python _rigcheck/test_variant_scan.py | head -20` 看 60 格全 0；`grep -c 'assert' _rigcheck/test_stage_strategies.py _rigcheck/test_anim_side.py` 看 0。",
-          "status": "挂起",
+          "status": "采纳",
           "evidence": [
             "_rigcheck/run.py:1793"
           ],
@@ -7740,8 +7782,14 @@
               "status": "挂起",
               "at": "2026-12-03",
               "by": "cli"
+            },
+            {
+              "status": "采纳",
+              "at": "2026-12-03",
+              "by": "cli"
             }
-          ]
+          ],
+          "landed": "四个对照测试补真实退出码：test_variant_scan/test_stage_strategies 真树全 0 退 1（不再 __main__ 丢弃返回值），test_anim_side 0 件 GLB 报告退 1（原 0<0 判 PASS），test_path_portability 已是 raise SystemExit(main())。selftest 现在如实报 32/34（红的正是 F64/F78 两个已登记问题）。"
         },
         {
           "id": "R38-F64",
@@ -7766,7 +7814,7 @@
           "category": "工具",
           "tier": "已复核",
           "claim": "test_status_class.py / test_brief_reads.py 是**脚本式测试却无 __main__ 守卫** → 导入即执行全部断言并在模块顶层 sys.exit。test_status_class.py:65 直接 `sys.exit(1)`（文件内无 if __name__ 块）；test_brief_reads.py:99 `sys.exit(1 if fails else 0)`（同样无守卫）。后果：任何 `import test_status_class`（例如 test_regression.py:9 文档化的 `python -m unittest discover -s _rigcheck -p \"test_*.py\"` 入口）都会在导入期执行整个测试体并抛 SystemExit —— 要么把 unittest 发现器一起带退出（实测 discover 报 rc=5『NO TESTS RAN』），要么脚本式测试在 discover 下静默贡献 0 个用例。⇒ 文档化的 unittest discover 路径对这两个文件不成立，而 selftest 走的是逐个 subprocess 路径（run.py 单独调），两者行为不一致、没人对账。",
-          "status": "挂起",
+          "status": "采纳",
           "evidence": [
             "_rigcheck/test_brief_reads.py:99"
           ],
@@ -7776,8 +7824,14 @@
               "status": "挂起",
               "at": "2026-12-03",
               "by": "cli"
+            },
+            {
+              "status": "采纳",
+              "at": "2026-12-03",
+              "by": "cli"
             }
-          ]
+          ],
+          "landed": "test_status_class / test_brief_reads 全部断言收进 main()，__main__ 用 sys.exit(main())：导入不再执行断言、不再在模块顶层 sys.exit；顺带补 ensure_utf8_stdio（toollint/stdio-guard 抓到两件缺兜底）。"
         },
         {
           "id": "R38-F66",
