@@ -6961,7 +6961,7 @@
           "category": "工具",
           "tier": "已复核",
           "claim": "frame_worst.py:24 与 pose_check.py:20 用无守卫 next(generator) 找骨架，打开无骨架/无大网格的 .blend（白模未绑、道具、纯网格）时 StopIteration 未捕获 → 后台 traceback、退出码非 0。同族其余探针（probe_deform:238 / anim_probe:35 / glb_probe:65 / worst_edges:45 / seam_slip:175 / asset_rig_frame:26）全部先判 'if arm is None: return 2'，这两支是漏网的。\n【复核方法】复核：`grep -n \"next(\" _rigcheck/frame_worst.py _rigcheck/pose_check.py` 看是否有 arm is None 守卫；对照 `grep -n \"arm is None\" _rigcheck/probe_deform.py _rigcheck/anim_probe.py _rigcheck/worst_edges.py`（同族都有守卫）",
-          "status": "挂起",
+          "status": "采纳",
           "evidence": [
             "_rigcheck/pose_check.py:20"
           ],
@@ -6971,8 +6971,14 @@
               "status": "挂起",
               "at": "2026-12-03",
               "by": "cli"
+            },
+            {
+              "status": "采纳",
+              "at": "2026-12-03",
+              "by": "cli"
             }
-          ]
+          ],
+          "landed": "frame_worst.py+pose_check.py 的裸 next() 找骨架/大网格改 next(gen,None)+「没有 ARMATURE/MESH」SystemExit 退出（无骨架件打开=裸 StopIteration traceback，R38-F18）；回归 test_regression.py::test_frame_worst_and_pose_check_guard_next"
         },
         {
           "id": "R38-F19",
@@ -6997,7 +7003,7 @@
           "category": "工具",
           "tier": "已复核",
           "claim": "variant_select.uv_islands_of 只比 tool_rev 不比 src_sha，把 stale 读数判成 fresh：同文件 readout_freshness（variant_select.py:55-75）按 docs/720 五态判 stale（源件 sha 不符→读数是旧件的），而 uv_islands_of（:90-128）在 tool_rev 相同就直接 return 'fresh'。uv_peek.py:305-306 写盘时两个字段都有（src_sha + tool_rev），仅读侧漏判。后果：源件被替换/重导（同路径新内容）后，UV 岛数仍标 fresh 上屏选版页，与 AGENTS『读数带指纹、跨版本比较前先跑 overlay --check』的时效纪律冲突；docs/720 明说 freshness 靠 src_sha+tool_rev 判。\n【复核方法】复核：读 variant_select.py:90 的 uv_islands_of（只比 tool_rev）与同文件 readout_freshness:55-75（比 src_sha）对比；再读 uv_peek.py:305-306 确认写数时两个字段都写了",
-          "status": "挂起",
+          "status": "采纳",
           "evidence": [
             "_rigcheck/variant_select.py:118"
           ],
@@ -7007,8 +7013,14 @@
               "status": "挂起",
               "at": "2026-12-03",
               "by": "cli"
+            },
+            {
+              "status": "采纳",
+              "at": "2026-12-03",
+              "by": "cli"
             }
-          ]
+          ],
+          "landed": "variant_select.py uv_islands_of 原只比 tool_rev 就判 fresh 漏 src_sha（源件被替换后岛数仍标 fresh 违反 docs/720），补 src_sha+tool_rev 同 readout_freshness 五态判据，build() 传入盘上源件路径，R38-F20；回归 test_regression.py::test_uv_islands_of_checks_src_sha_not_only_tool_rev"
         },
         {
           "id": "R38-F21",
@@ -7166,7 +7178,7 @@
           "category": "工具",
           "tier": "已复核",
           "claim": "critique_log.edit_finding 的『已复核必须挂证据』守卫读到旧档位 → 无证据也能升档，坏状态落库。edit_finding（critique_log.py:700-750）里 `if evidence is not None:` 块先写 f[\"evidence\"]=ev，再判 `if f.get(\"tier\") == \"已复核\" and not ev: raise`（:739），而 tier 真正写入在 :743（块外）——守卫读到的是**旧档位**，把『线索/待复核』升成『已复核』时根本不触发。实测：建一条 tier=线索 的发现，`--edit-finding RTEST-F1 --tier 已复核 --evidence ''` → rc=0 落库，落库状态 tier=已复核 + evidence=[]（非法组合，check 事后才红）。同族：--tier 线索 可把『采纳』条目改成『线索』（线索+采纳 是 check 明令禁止的组合），edit_finding 也不拦。这条正好打在台账自己的写入口上——本轮 22 条发现全部经它落账。",
-          "status": "挂起",
+          "status": "采纳",
           "evidence": [
             "_rigcheck/critique_log.py:743"
           ],
@@ -7176,15 +7188,21 @@
               "status": "挂起",
               "at": "2026-12-03",
               "by": "cli"
+            },
+            {
+              "status": "采纳",
+              "at": "2026-12-03",
+              "by": "cli"
             }
-          ]
+          ],
+          "landed": "critique_log.py edit_finding 证据守卫改判本调用即将写入的 new_tier 而非旧档位（原线索→已复核无证据静默落库非法组合），并补线索不能配采纳的组合守卫，R38-F28；回归 test_regression.py::test_edit_finding_promotion_requires_evidence 与 test_edit_finding_cannot_demote_adopted_to_clue"
         },
         {
           "id": "R38-F29",
           "category": "工具",
           "tier": "已复核",
           "claim": "docs_meta 的 reclass/archive/seed 用 Path.write_text 写回 → Windows 上 LF 文件被整体改写为 CRLF，真改动被全文假 diff 淹没。三处写回（docs_meta.py:191 / :239 / :305）都走 write_text，Windows 下按 os.linesep 翻译换行。同仓 docgen 已为同一问题写了防护 _dominant_eol（docgen.py:763-772，docstring 明写『本仓库的 md 行尾不统一……若一律用 newline=\"\n\"，CRLF 文件会被整体改成 LF，git diff 变成「全文重写」』）并按原行尾写回，docs_meta 三处没跟。注意本仓 .gitattributes 是 `* text=auto eol=lf`，git 归一后哈希层一致，但**工作区文件确实变 CRLF、归一前的 git diff 显示全文重写**。\n【复核方法】复核：读 docs_meta.py:191/239/305 三处 write_text 与 docgen.py:763-772 的 _dominant_eol 对照；`python -c \"from pathlib import Path; p=Path('$TEMP/t.txt'); p.write_text('a\\nb\\n', encoding='utf-8'); print(repr(p.read_bytes()))\"` 观察换行是否被改写",
-          "status": "挂起",
+          "status": "采纳",
           "evidence": [
             "_rigcheck/docs_meta.py:305"
           ],
@@ -7194,8 +7212,14 @@
               "status": "挂起",
               "at": "2026-12-03",
               "by": "cli"
+            },
+            {
+              "status": "采纳",
+              "at": "2026-12-03",
+              "by": "cli"
             }
-          ]
+          ],
+          "landed": "docs_meta.py 三处 write_text 改 _write_preserve_eol 按原主导行尾还原（Windows 上 LF 文件被整体改写 CRLF=全文假 diff，同 docgen._dominant_eol；本函数就地实现不 import docgen 避免循环，R38-F29）；回归 test_regression.py::test_docs_meta_write_preserves_eol 与 test_docs_meta_preserves_crlf_on_roundtrip"
         },
         {
           "id": "R38-F30",
@@ -7352,7 +7376,7 @@
           "category": "工具",
           "tier": "已复核",
           "claim": "docdup 的 SKIP_DIRS 用**子串**匹配路径 → 含 'upstream'/'vendor' 字样的正常文档整篇被排除出近重复扫描。_md_files（docdup.py:45-55）判 `if any(seg in rel for seg in SKIP_DIRS): continue`，SKIP_DIRS 含 'upstream' 与 'vendor'（:38-40），本意是跳过目录，但这判断作用在**整条相对路径字符串**上 → 文件名里含这些子串的文档被误杀。实测：`docs/735-upstream_inventory_2026-12-02.md`（上游清单，正文点名引用它）与 `docs/137-dual_vendor_ab_2026-11-29.md` 均 in scan=False。两篇都是被 AGENTS/其它文档引用的事实文档，被排除后近重复检测对它们零覆盖。",
-          "status": "挂起",
+          "status": "采纳",
           "evidence": [
             "_rigcheck/docdup.py:38"
           ],
@@ -7362,8 +7386,14 @@
               "status": "挂起",
               "at": "2026-12-03",
               "by": "cli"
+            },
+            {
+              "status": "采纳",
+              "at": "2026-12-03",
+              "by": "cli"
             }
-          ]
+          ],
+          "landed": "docdup.py SKIP_DIRS 从整条路径子串匹配改按路径段 split('/') 比（docs/735-upstream_notes.md 这种文件名含 upstream 的文档被整篇误排除漏扫，R38-F37）；回归 test_regression.py::test_docdup_skips_by_path_segment"
         },
         {
           "id": "R38-F38",
@@ -7454,7 +7484,7 @@
           "category": "工具",
           "tier": "已复核",
           "claim": "uv_area_budget.py 的 FACE_FRAGMENT_SHELL 判据硬编码 Z 轴 → Y-up 件上把『前部小壳』误标为『上部碎壳』，真正在头顶的碎壳反而漏标。判据（uv_area_budget.py:286）写死 `zmin, zmax = float(lo[2]), float(hi[2])` 并比 `r['centroid_z']` 的相对位置 >0.6，注释自陈本意是『模型**上部**（高度 >60%）且面积 <0.5% 的壳（脸/发丝碎壳）』——但第 3 轴在 Y-up 件上是**前后向**不是高度（仓库里 Y-up 与 Z-up 两套约定并存，AGENTS 明写别硬编码朝向）。同文件 _views（:333-347）已按 bbox 最长轴正确判 up（up = argmax(hi-lo)），判据却没用。实测 Y-up 件（身高沿 Y=1.6、深度 Z∈[-0.5,0.5]）中一个质心在 z=0.45、y=0.8（约 50% 身高）的小壳被标 FACE_FRAGMENT_SHELL。该 flag 决定 PNG 高亮与『别以为换 UV 能修』提示，会误导选版。",
-          "status": "挂起",
+          "status": "采纳",
           "evidence": [
             "_rigcheck/uv_area_budget.py:341"
           ],
@@ -7464,8 +7494,14 @@
               "status": "挂起",
               "at": "2026-12-03",
               "by": "cli"
+            },
+            {
+              "status": "采纳",
+              "at": "2026-12-03",
+              "by": "cli"
             }
-          ]
+          ],
+          "landed": "uv_area_budget.py 碎壳判据硬编码 Z 轴当高度（Y-up 件第 3 轴是前后向→上部碎壳误标/漏标），改 part_peek 同款动态 up 规则、centroid_z→centroid_up，R38-F42；回归 test_regression.py::test_uv_area_budget_uses_dynamic_up_axis"
         },
         {
           "id": "R38-F43",
@@ -7682,7 +7718,7 @@
           "category": "工具",
           "tier": "已复核",
           "claim": "crop_turnaround.py 的 --height-px 裁掉的是**头顶**而不是脚底，与注释意图相反。:41-43 注释自述『Blender 像素原点在左下，裁底部 = 保留上部』，但实现是 `y_end = h - args.height_px` + `crop = px[0:y_end, ...]` —— px 第 0 行是**底**行，保留的恰是底部区段、丢掉的是顶部（头/发）区段。实测区段颠倒：h=1024、hp=100 时代码保留 rows 0..923（底部），注释意图要保留 rows 100..1023（顶部）。对 T-pose 三视图，--height-px 会切掉头部而不是修脚底边。全仓 grep --height-px 无调用方，属潜伏参数。",
-          "status": "挂起",
+          "status": "采纳",
           "evidence": [
             "_rigcheck/crop_turnaround.py:42"
           ],
@@ -7692,15 +7728,21 @@
               "status": "挂起",
               "at": "2026-12-03",
               "by": "cli"
+            },
+            {
+              "status": "采纳",
+              "at": "2026-12-03",
+              "by": "cli"
             }
-          ]
+          ],
+          "landed": "crop_turnaround.py --height-px 裁剪写反（px 第 0 行是底行，旧 px[0:y_end] 保留的是底部、切掉头顶），改 px[y_begin:h] 保留上部，R38-F53；回归 test_regression.py::test_crop_turnaround_keeps_upper_rows"
         },
         {
           "id": "R38-F54",
           "category": "工具",
           "tier": "已复核",
           "claim": "bl_bridge.py 的 call() 超时抛 RuntimeError 不被 main() 捕获 → 裸 traceback、退出码错（应 2）。call()（:29-43）在 recv 循环耗尽 deadline 后 `raise RuntimeError(f'没有收到完整响应：{buf[:200]!r}')`，而 main() 的 except 元组只有 (ConnectionRefusedError, socket.timeout)（:77-78）→ RuntimeError 逃逸，Python 打印完整堆栈、退出码 1（不是约定的 2）。与『连不上返回 2 + 提示检查插件』的既有处理不一致。触发形态：--port 配错但端口被别的服务占用（响应非桥协议 JSON）、或插件半包/断包。\n【复核方法】复核：读 bl_bridge.py:29-43 的 `raise RuntimeError(...)` 与 :77-78 的 `except (ConnectionRefusedError, socket.timeout)` —— RuntimeError 不在元组里",
-          "status": "挂起",
+          "status": "采纳",
           "evidence": [
             "_rigcheck/bl_bridge.py:77"
           ],
@@ -7710,8 +7752,14 @@
               "status": "挂起",
               "at": "2026-12-03",
               "by": "cli"
+            },
+            {
+              "status": "采纳",
+              "at": "2026-12-03",
+              "by": "cli"
             }
-          ]
+          ],
+          "landed": "bl_bridge.py 的 main() except 元组补 RuntimeError（call() 超时抛 RuntimeError 不被接住=裸 traceback/退出码错，R38-F54）；回归 test_regression.py::test_bl_bridge_catches_runtime_error"
         },
         {
           "id": "R38-F55",
@@ -7826,7 +7874,7 @@
           "category": "工具",
           "tier": "已复核",
           "claim": "blender_path.py 的 Blender 版本目录按**字典序**取最大，跨 10 的版本号会让旧版压过新版 → 探针静默用旧 Blender 跑。blender_path.py:42 `cands += sorted(root.glob('Blender */blender.exe'), reverse=True)`：字符串比较下 'Blender 4.10' < 'Blender 4.9'（'1'<'9'）、'Blender 5.10' < 'Blender 5.9'。实测：目录含 4.9 与 4.10 → reverse=True 选中 **4.9**；含 5.9 与 5.10 → 选中 **5.9**。后果：机器上同时装过 4.10/5.10 时，所有探针用旧版 Blender 出读数（探针行为随 Blender 版本变），而 'C:\\Program Files\\Blender Foundation' 是 Windows 默认安装位、跨 10 的版本对很常见（4.9→4.10、5.9→5.10）。当前机器只装 5.2 故不暴露，属潜伏项（AGENTS 记「本机已有 blender」，换版即触发）。",
-          "status": "挂起",
+          "status": "采纳",
           "evidence": [
             "_rigcheck/blender_path.py:42"
           ],
@@ -7836,8 +7884,14 @@
               "status": "挂起",
               "at": "2026-12-03",
               "by": "cli"
+            },
+            {
+              "status": "采纳",
+              "at": "2026-12-03",
+              "by": "cli"
             }
-          ]
+          ],
+          "landed": "blender_path.py Blender 版本目录按字典序取最大（Blender 4.10 < 4.9 字典序，跨 10 的版本压不赢旧版），加 _ver_key 数字段降序，R38-F60；回归 test_regression.py::test_blender_path_version_sort"
         },
         {
           "id": "R38-F61",
