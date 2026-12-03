@@ -7160,7 +7160,7 @@
           "category": "工具",
           "tier": "已复核",
           "claim": "file_dedup.collect_refs 漏掉『路径限定文件名』引用 → 副本被活引用却判 A 级可删（误删风险）。组合正则（file_dedup.py:104-106）的前后防护类含 `/` 与 `.`，所以路径限定形式（`绑定成品/unicorn_tripo_basecolor.jpg`）因『前面是 /』被防护类挡掉 → 引用 0 命中 → 该副本被判『可清理』。而该正则的 docstring（:95-97）自陈『尤其 textures[].img 是 viewer 同目录读图的硬引用』，文件头（:17-23）更明写『docs 里也会被声明为交付件（如 docs/121 的 unicorn_tripo_basecolor.jpg）……宁可漏删不误删』——这条没真堵住。docs/121:47 正是 `绑定成品/unicorn_tripo_basecolor.jpg` 这一形态，viewer 读数 reports/*.json 的 textures[].img 同形态。\n【复核方法】复核：`grep -n \"GUARD\\|guard\" _rigcheck/file_dedup.py` 看前后防护类是否含 '/' 与 '.'；构造 'path/to/x.py' 形式的引用看是否被 collect_refs 收集",
-          "status": "挂起",
+          "status": "采纳",
           "evidence": [
             "_rigcheck/file_dedup.py:104"
           ],
@@ -7170,8 +7170,14 @@
               "status": "挂起",
               "at": "2026-12-03",
               "by": "cli"
+            },
+            {
+              "status": "采纳",
+              "at": "2026-12-03",
+              "by": "cli"
             }
-          ]
+          ],
+          "landed": "file_dedup.collect_refs 正则前向断言原把 / \\ 列入「文件名前不能出现的字符」→路径限定引用 refs/x.png（x前是/）判不命中→副本被误判无引用可删（误删风险）；前向字符类移除路径分隔符 / \\，后向断言保留（x.png/ 是目录名、x.png.bak 是别的文件前缀都不算文件引用），R38-F27；回归 test_regression.py::test_file_dedup_collects_path_qualified_refs"
         },
         {
           "id": "R38-F28",
@@ -8120,7 +8126,7 @@
           "category": "工具",
           "tier": "已复核",
           "claim": "viewer_contract_check.py 的贴图页 tex_assets 扫描遇 reports/texture/ 下的**松散文件**直接 NotADirectoryError 崩溃 → 整段贴图页检查跑不到、无 JSON 报告。viewer_contract_check.py:205-210 的生成器表达式：`sorted(d for d in (os.listdir(tex_root) if os.path.isdir(tex_root) else []) if any(f.endswith('.json') for f in os.listdir(os.path.join(tex_root, d)) if os.path.isdir(os.path.join(tex_root, d))))`。**求值顺序陷阱**：外层生成器的 `for` 迭代器（os.listdir(tex_root)）先求值，内层 `any(...)` 又是生成器 —— 它的 `for` 体 `os.listdir(os.path.join(tex_root, d))` 在 `if` 过滤**之前**执行（生成器表达式里 for-迭代器先于 if 求值），⇒ 对非目录条目 d 先 listdir → 抛 NotADirectoryError。实测（临时目录放 loose.json + 一个真子目录）：`CRASH: NotADirectoryError [WinError 267] 目录名称无效。`后果：asyncio.run 崩溃 → 贴图页检查段整体跑不到（后续锐评台账页检查也丢），退出码 1 且无诊断。当前盘上 reports/texture/ 不存在（实测 exists: False）故属潜伏，一旦有件登记贴图读数即触发。",
-          "status": "挂起",
+          "status": "采纳",
           "evidence": [
             "_rigcheck/viewer_contract_check.py:205"
           ],
@@ -8130,8 +8136,14 @@
               "status": "挂起",
               "at": "2026-12-03",
               "by": "cli"
+            },
+            {
+              "status": "采纳",
+              "at": "2026-12-03",
+              "by": "cli"
             }
-          ]
+          ],
+          "landed": "viewer_contract_check.py 贴图页 tex_assets 扫描原外层 listdir 不分目录/文件就当候选，内层 os.listdir(tex_root,d) 遇 reports/texture/ 下的松散文件抛 NotADirectoryError→整段贴图页检查崩跑不到；加 isdir 过滤非目录项，R38-F70；回归 test_regression.py::test_viewer_contract_tex_scan_skips_loose_files"
         },
         {
           "id": "R38-F71",
