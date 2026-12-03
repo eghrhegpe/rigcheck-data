@@ -7711,7 +7711,7 @@
           "id": "R38-F63",
           "category": "工具",
           "tier": "已复核",
-          "claim": "run.py selftest 报的『全绿』是**假绿**：4 个对照测试在真树上已检出真实漂移，却因 __main__ 丢弃失败返回值全部退 0。test_variant_scan.py / test_stage_strategies.py / test_anim_side.py / test_layout_names.py 的 __main__ 块只调 run(root, ...) / main() 而**不接返回值、也不 sys.exit** ⇒ 失败计数丢失。cmd_selftest（run.py:1767-1806）逐个 subprocess 跑、只认 rc==0（:1793 `mark = \"✓\" if rc == 0`）。**铁证（同一屏上自相矛盾）**：`python _rigcheck/run.py selftest --only stage_strategies` 输出 『✓ test_stage_strategies.py rc=0 0.1s  真树唯一反例茉子由 S2 救回；S3 在合成 C 上保守过头…』+『selftest：1/1 通过』——而**同一份 stdout 的上面几行**就写着『S1 名字链(现行) 9/13』（即 4/13 条策略判错）。即：判据漂移的数字与『✓ 通过』印在同一屏上，人只看最后一行。另实测四者真实退出码全为 0（各自单跑取 rc，不用管道后的 $?）：test_stage_strategies 9/13、test_variant_scan S1=4/6、test_anim_side 覆盖率 0/0、test_layout_names 全绿。⇒ selftest 对『判据漂移』零判别力：它只证明测试跑完了，不证明测试过了。对照：test_uv_verdict / test_pmx_peek / test_deliver_rc 有 `sys.exit(main())`，形态正确。\n【A级独立复核裁定】证实（复核人独立复现）。复核补强三处：① **当前 HEAD 的 selftest 报的是 24/24 通过**（24 个 test_*.py 全在串里）——「全绿」的规模随 HEAD 漂移，本条不锁具体数字；② 4 个问题测试的真实退出码**实测全是 0**（逐个跑取 rc），而同一 stdout 里印着 `S1 rglob全收 3/12`、`S2 3/12`、`S3 4/12`、`S4 3/12`、`S5 3/12`、`S1 名字链(现行) 9/13` —— **失败读数与 ✓ 出现在同一屏**；③ 根因更具体：这些测试的 `run()` 返回值全是 truthy 元组/dict/list（失败时也不为 None），且 `__main__` 不 `sys.exit()` 包装 ⇒ 子进程 rc 恒 0。run.py:1793 的 `mark = \"✓\" if rc == 0 else \"✗\"` 只看 rc ⇒ 判 ✓。注意 test_variant_scan 内有 `raise SystemExit(2)`，那是「root 指错」护栏，不是「判定失败」护栏。",
+          "claim": "run.py selftest 报的『全绿』是**假绿**：4 个对照测试在真树上已检出真实漂移，却因 __main__ 丢弃失败返回值全部退 0。test_variant_scan.py / test_stage_strategies.py / test_anim_side.py / test_layout_names.py 的 __main__ 块只调 run(root, ...) / main() 而**不接返回值、也不 sys.exit** ⇒ 失败计数丢失。cmd_selftest（run.py:1767-1806）逐个 subprocess 跑、只认 rc==0（:1793 `mark = \"✓\" if rc == 0`）。**铁证（同一屏上自相矛盾）**：`python _rigcheck/run.py selftest --only stage_strategies` 输出 『✓ test_stage_strategies.py rc=0 0.1s  真树唯一反例茉子由 S2 救回；S3 在合成 C 上保守过头…』+『selftest：1/1 通过』——而**同一份 stdout 的上面几行**就写着『S1 名字链(现行) 9/13』（即 4/13 条策略判错）。即：判据漂移的数字与『✓ 通过』印在同一屏上，人只看最后一行。另实测四者真实退出码全为 0（各自单跑取 rc，不用管道后的 $?）：test_stage_strategies 9/13、test_variant_scan S1=4/6、test_anim_side 覆盖率 0/0、test_layout_names 全绿。⇒ selftest 对『判据漂移』零判别力：它只证明测试跑完了，不证明测试过了。对照：test_uv_verdict / test_pmx_peek / test_deliver_rc 有 `sys.exit(main())`，形态正确。\n【A级独立复核裁定】证实（复核人独立复现）。复核补强三处：① **当前 HEAD 的 selftest 报的是 24/24 通过**（24 个 test_*.py 全在串里）——「全绿」的规模随 HEAD 漂移，本条不锁具体数字；② 4 个问题测试的真实退出码**实测全是 0**（逐个跑取 rc），而同一 stdout 里印着 `S1 rglob全收 3/12`、`S2 3/12`、`S3 4/12`、`S4 3/12`、`S5 3/12`、`S1 名字链(现行) 9/13` —— **失败读数与 ✓ 出现在同一屏**；③ 根因更具体：这些测试的 `run()` 返回值全是 truthy 元组/dict/list（失败时也不为 None），且 `__main__` 不 `sys.exit()` 包装 ⇒ 子进程 rc 恒 0。run.py:1793 的 `mark = \"✓\" if rc == 0 else \"✗\"` 只看 rc ⇒ 判 ✓。注意 test_variant_scan 内有 `raise SystemExit(2)`，那是「root 指错」护栏，不是「判定失败」护栏。\n【2026-12-03 追加实测 · 比原 claim 更硬】复跑 `python _rigcheck/test_variant_scan.py`（真树，非合成）：**12 件资产 × 5 个策略 = 60 个格子全部 0，无一例外**（真值合计 30 件整模变体）。根因：资产目录已完成**服装层化**（如丛雨 = `和服/居家服/校服/神刀服/`，`生成源（tripo3d-p2）` 下沉到各服装层下），而该测试内置的 5 个候选策略只扫**资产根**下的 `生成源*` ⇒ 全部收 0。而生产扫描器（status_scan / genintake）**两种形状都吃**（AGENTS「服装层生成源目录形状」条）——即『生产侧已适配、测试侧副本没跟』，与本轮 F68 同族（夹具与生产脱钩）。更关键：**该测试没有任何断言**（全文唯一 `raise SystemExit(2)` 是『--root 指错』护栏，不是判定失败），`test_stage_strategies` / `test_anim_side` 同样 **0 个 assert / 0 个 exit**，`test_layout_names` 有真实判据（返回 drift 列表）但 `main()` 的返回值被丢弃。⇒ 这 4 个『测试』里 3 个本质上**是调查表不是测试**（只打印数字、无通过判据），第 4 个有判据但不外传。selftest 把它们计入「23/23 通过」⇒ **假绿的具体构成**。【复核方法】`python _rigcheck/test_variant_scan.py | head -20` 看 60 格全 0；`grep -c 'assert' _rigcheck/test_stage_strategies.py _rigcheck/test_anim_side.py` 看 0。",
           "status": "挂起",
           "evidence": [
             "_rigcheck/run.py:1793"
@@ -7990,6 +7990,43 @@
           "status_history": [
             {
               "status": "挂起",
+              "at": "2026-12-03",
+              "by": "cli"
+            }
+          ]
+        },
+        {
+          "id": "R38-F78",
+          "category": "工具",
+          "tier": "已复核",
+          "claim": "test_variant_scan 的 5 个候选策略与**服装层化后的资产树不匹配** —— 真树 12 件 × 5 策略 = **60 格全部 0**，而该测试此前一直退 0、selftest 打 ✓，这个结构性回归无人知道。根因：`_src_dirs(asset)`（test_variant_scan.py:44-47）只 `asset.iterdir()` 找资产**根**下的 `生成源*`；而资产已完成服装层化（丛雨 = `和服/居家服/校服/神刀服/`，各服装层下才有 `生成源（tripo3d-p2）/`），⇒ 5 个策略全部返回空列表 ⇒ 判定表 60 格全 ✗0。实测（真树，非合成）：`python _rigcheck/test_variant_scan.py` 输出 12 行全 `✗0`，判定段 `S1 0/12 / S2 0/12 / S3 0/12 / S4 0/12 / S5 0/12`，真值合计 30 件；而生产扫描器（status_scan / genintake）**两种形状都吃**（AGENTS「服装层生成源目录形状」条）⇒ 又一次「生产已适配、测试侧副本没跟」（与 R38-F68 同族）。**未单方面修的原因（设计题需拍板）**：让 `_src_dirs` 下探一层很容易，但随之而来的是 **GROUND_TRUTH 的语义变了** ——`丛雨=4` 是「扁平时代整资产的整模变体数」；服装层化后丛雨有 4 套服装，「变体」到底按整资产算（4 套服装各 N 变体求和）还是按每服装层算（每层一份真值）没有定论。乱改会把真值表改成猜的。**本条只做两件事**：① 已给测试加「真树全 0 ⇒ 退 1」的护栏（不再假绿）；② 把语义问题留给人拍板。【复核方法】`python _rigcheck/test_variant_scan.py | head -20`（现 rc=1 并打印结构性提示）；`ls 千恋万花-丛雨/` 看服装层；`sed -n '44,47p' _rigcheck/test_variant_scan.py` 看 `_src_dirs`。",
+          "status": "挂起",
+          "evidence": [
+            "_rigcheck/test_stage_strategies.py:138"
+          ],
+          "status_at": "2026-12-03",
+          "status_history": [
+            {
+              "status": "挂起",
+              "at": "2026-12-03",
+              "by": "cli"
+            }
+          ]
+        },
+        {
+          "id": "R38-F79",
+          "category": "流程",
+          "tier": "已复核",
+          "claim": "`碧蓝航线-独角兽/asset.json` 的 `files.blend`/`files.glb` 被写成**资产目录相对**（`幸福乐章/绑定成品/unicorn_animated.glb`），而全库口径是**仓根相对**（`docs/714:128`「路径口径同 files.blend/glb：仓库根相对」；`manifest._norm`、`deliver_layout` 输出、`normalize_asset_paths` 三处写侧全产仓根相对；其余 7/8 资产亦全仓根相对）。来源可定位：服装层化迁移 commit `c7677ad` 把`碧蓝航线-独角兽/绑定成品/…` 改成 `幸福乐章/绑定成品/…` 时剥掉了资产前缀。**两类归一化工具都抓不到它**：`normalize_asset_paths` 只治「绝对→相对」、`relocate_paths` 只治「整串以仓根开头」——「资产目录相对」是第三种形态，无人认领。而 `status_scan._resolve_ptr`（status_scan.py:457）三态容错（先 root/raw、再 d/raw）让 status 照常 PASS_WITH_LIMITS、无任何红旗——**唯一抓到它的是 test_glb_cloud（ROOT/raw 单口径），selftest 红**。隐患不止「能解析」：`_resolve_ptr` 先试 root/raw，若仓根哪天出现同名顶层目录（如 `幸福乐章/`），指针会静默解析到别的文件；且该形态与 refs.* 的合法资产相对约定同形，人读无法区分两类指针。【已修】指针改回仓根相对（2 行），test_glb_cloud rc 1→0，status 结论不变。【复核方法】① `git show c7677ad -- 碧蓝航线-独角兽/asset.json` 看前缀被剥；② 扫全树 `ROOT/raw` 不命中而 `d/raw` 命中的 files.* 条数（修前 2、修后 0）；③ `python _rigcheck/test_glb_cloud.py`（修前 rc=1 FAIL 碧蓝航线-独角兽，修后 rc=0）。",
+          "status": "采纳",
+          "evidence": [
+            "docs/714-fbx_vs_obj_whitemesh_equivalence_2026-12-01.md:128"
+          ],
+          "landed": "碧蓝航线-独角兽/asset.json files.blend/glb 改回仓根相对；test_glb_cloud 由红转绿",
+          "status_at": "2026-12-03",
+          "status_history": [
+            {
+              "status": "采纳",
               "at": "2026-12-03",
               "by": "cli"
             }

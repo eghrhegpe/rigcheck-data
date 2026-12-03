@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-03T15:36:30+08:00",
+ "generated": "2026-12-03T16:51:58+08:00",
  "root": ".",
  "assets": [
   {
@@ -45,26 +45,35 @@
      "和服": {
       "character_art": "和服/参考图/权威源立绘/丛雨-和服-原始立绘.png",
       "views": {
-       "front": "和服/参考图/三视图输入源/front.png",
        "back": "和服/参考图/三视图输入源/back.png",
+       "front": "和服/参考图/三视图输入源/front.png",
        "left": "和服/参考图/三视图输入源/left.png"
       }
      },
      "校服": {
       "character_art": "校服/参考图/权威源立绘/丛雨-校服-原始立绘.png",
       "views": {
-       "front": "校服/参考图/三视图输入源/front.png",
        "back": "校服/参考图/三视图输入源/back.png",
+       "front": "校服/参考图/三视图输入源/front.png",
        "left": "校服/参考图/三视图输入源/left.png",
-       "tpose": "校服/参考图/三视图输入源/t姿标准版.png",
-       "sheet": "校服/参考图/三视图输入源/三视图.png"
+       "tpose": "校服/参考图/三视图输入源/tpose.png"
       }
      },
      "居家服": {
       "character_art": "居家服/参考图/权威源立绘/丛雨-居家服-原始立绘.png",
       "views": {
-       "sheet": "居家服/参考图/三视图输入源/三视图.png",
-       "tpose": "居家服/参考图/三视图输入源/t姿标准版.png"
+       "tpose": "居家服/参考图/三视图输入源/tpose.png",
+       "left": "居家服/参考图/三视图输入源/left.png",
+       "front": "居家服/参考图/三视图输入源/front.png",
+       "back": "居家服/参考图/三视图输入源/back.png"
+      }
+     },
+     "神刀服": {
+      "views": {
+       "tpose": "神刀服/参考图/三视图输入源/tpose.png",
+       "left": "神刀服/参考图/三视图输入源/left.png",
+       "front": "神刀服/参考图/三视图输入源/front.png",
+       "back": "神刀服/参考图/三视图输入源/back.png"
       }
      }
     }
@@ -478,6 +487,14 @@
      "has_art": true,
      "delivered": false,
      "source": "derived:refs"
+    },
+    {
+     "name": "神刀服",
+     "art": null,
+     "url": null,
+     "has_art": false,
+     "delivered": true,
+     "source": "derived:refs"
     }
    ],
    "generations": [
@@ -562,30 +579,34 @@
      "休闲服": {
       "character_art": "休闲服/参考图/权威源立绘/常陆茉子-休闲服-原始立绘.png",
       "views": {
+       "back": "休闲服/参考图/三视图输入源/back.png",
        "front": "休闲服/参考图/三视图输入源/front.png",
        "right": "休闲服/参考图/三视图输入源/right.png",
-       "back": "休闲服/参考图/三视图输入源/back.png",
-       "tpose": "休闲服/参考图/三视图输入源/t-pose.png",
-       "sheet": "休闲服/参考图/三视图输入源/常陆茉子-休闲服-三视图.png"
+       "tpose": "休闲服/参考图/三视图输入源/tpose.png"
       }
      },
      "忍者服": {
       "character_art": "忍者服/参考图/权威源立绘/常陆茉子-忍者服-原始立绘.png",
       "views": {
+       "back": "忍者服/参考图/三视图输入源/back.png",
        "front": "忍者服/参考图/三视图输入源/front.png",
        "right": "忍者服/参考图/三视图输入源/right.png",
-       "back": "忍者服/参考图/三视图输入源/back.png",
-       "tpose": "忍者服/参考图/三视图输入源/t-pose.png",
-       "sheet": "忍者服/参考图/三视图输入源/常陆茉子-忍者服-三视图.png"
+       "tpose": "忍者服/参考图/三视图输入源/tpose.png"
       }
      },
      "私服": {
       "character_art": "私服/参考图/权威源立绘/常陆茉子-私服-原始立绘.png",
       "views": {
-       "front": "私服/参考图/三视图输入源/front.png",
        "back": "私服/参考图/三视图输入源/back.png",
-       "left": "私服/参考图/三视图输入源/left.png",
-       "sheet": "私服/参考图/三视图输入源/常陆茉子-私服-三视图.png"
+       "front": "私服/参考图/三视图输入源/front.png",
+       "left": "私服/参考图/三视图输入源/left.png"
+      }
+     },
+     "校服": {
+      "views": {
+       "left": "校服/参考图/三视图输入源/left.png",
+       "front": "校服/参考图/三视图输入源/front.png",
+       "back": "校服/参考图/三视图输入源/back.png"
       }
      }
     }
@@ -998,9 +1019,9 @@
    "outfits": [
     {
      "name": "校服",
-     "art": "校服/参考图/权威源立绘/常陆茉子-原立绘.png",
-     "url": "/千恋万花-常陆茉子/校服/参考图/权威源立绘/常陆茉子-原立绘.png",
-     "has_art": true,
+     "art": null,
+     "url": null,
+     "has_art": false,
      "delivered": true,
      "source": "asset.json"
     },
@@ -1108,30 +1129,27 @@
      "私服": {
       "character_art": "私服/参考图/权威源立绘/朝武芳乃-私服-原始立绘.png",
       "views": {
+       "back": "私服/参考图/三视图输入源/back.png",
        "front": "私服/参考图/三视图输入源/front.png",
        "right": "私服/参考图/三视图输入源/right.png",
-       "back": "私服/参考图/三视图输入源/back.png",
-       "tpose": "私服/参考图/三视图输入源/t-pose.png",
-       "sheet": "私服/参考图/三视图输入源/三视图2.png"
+       "tpose": "私服/参考图/三视图输入源/tpose.png"
       }
      },
      "居家服": {
       "character_art": "居家服/参考图/权威源立绘/朝武芳乃-居家服-原始立绘.png",
       "views": {
+       "back": "居家服/参考图/三视图输入源/back.png",
        "front": "居家服/参考图/三视图输入源/front.png",
        "right": "居家服/参考图/三视图输入源/right.png",
-       "back": "居家服/参考图/三视图输入源/back.png",
-       "tpose": "居家服/参考图/三视图输入源/t-pose.png",
-       "sheet": "居家服/参考图/三视图输入源/三视图.png"
+       "tpose": "居家服/参考图/三视图输入源/tpose.png"
       }
      },
      "校服": {
       "character_art": "校服/参考图/权威源立绘/朝武芳乃-原始立绘.png",
       "views": {
-       "front": "校服/参考图/三视图输入源/朝武芳乃_T姿势_front.png",
-       "right": "校服/参考图/三视图输入源/朝武芳乃_T姿势_side.png",
-       "back": "校服/参考图/三视图输入源/朝武芳乃_T姿势_back.png",
-       "sheet": "校服/参考图/三视图输入源/朝武芳乃-T姿三视图.png"
+       "back": "校服/参考图/三视图输入源/back.png",
+       "front": "校服/参考图/三视图输入源/front.png",
+       "left": "校服/参考图/三视图输入源/left.png"
       }
      }
     }
@@ -2010,26 +2028,31 @@
   },
   {
    "dir": "千恋万花-蕾娜",
-   "flags": [
-    {
-     "level": "yellow",
-     "code": "NOT_DELIVERED",
-     "msg": "有外来 GLB（生成源（混元3d-3.0）/ 等 1 个）但无 asset.json：未过闸门"
-    }
-   ],
-   "actions": [
-    "外来件未过闸门：S1 起验收（obj_peek / glb_gate），或标为素材：python _rigcheck\\run.py material --asset 千恋万花-蕾娜"
-   ],
-   "asset_id": "-",
+   "flags": [],
+   "actions": [],
+   "asset_id": "千恋万花-蕾娜",
    "status": null,
    "generated": null,
    "known_limits_n": null,
    "tri": null,
    "joints": null,
    "morph": null,
-   "refs": null,
+   "refs": {
+    "outfits": {
+     "和服": {
+      "views": {
+       "back": "和服/参考图/三视图输入源/back.png",
+       "front": "和服/参考图/三视图输入源/front.png",
+       "left": "和服/参考图/三视图输入源/left.png",
+       "tpose": "和服/参考图/三视图输入源/tpose.png"
+      },
+      "character_art": "和服/参考图/权威源立绘/蕾娜-原始立绘.png"
+     }
+    },
+    "character_art": "和服/参考图/权威源立绘/蕾娜-原始立绘.png"
+   },
    "material": null,
-   "primary_outfit": null,
+   "primary_outfit": "和服",
    "files": {
     "blend": {
      "raw": null,
@@ -2068,7 +2091,7 @@
    "obj_count": 1,
    "model_dirs": [
     {
-     "dir": "千恋万花-蕾娜/生成源（混元3d-3.0）",
+     "dir": "千恋万花-蕾娜/和服/生成源（混元3d-3.0）",
      "objs": [
       "蕾娜-混元v1.obj"
      ],
@@ -2080,7 +2103,7 @@
    "views": [],
    "pointer": 1,
    "pointer_src": "当前阶段：S1",
-   "stage_ledger": null,
+   "stage_ledger": "S1",
    "evidence": [],
    "known_limits": [],
    "reasons": [],
@@ -2093,10 +2116,10 @@
      "stage": "S0",
      "role": "design_basis",
      "label": "基准立绘（设计意图）",
-     "path": null,
-     "url": null,
-     "available": false,
-     "note": "无登记立绘，也无三视图目录候选"
+     "path": "千恋万花-蕾娜/和服/参考图/权威源立绘/蕾娜-原始立绘.png",
+     "url": "/千恋万花-蕾娜/和服/参考图/权威源立绘/蕾娜-原始立绘.png",
+     "available": true,
+     "note": null
     },
     {
      "stage": "S1",
@@ -2158,19 +2181,19 @@
    ],
    "outfits": [
     {
-     "name": "默认",
-     "art": null,
-     "url": null,
-     "has_art": false,
+     "name": "和服",
+     "art": "和服/参考图/权威源立绘/蕾娜-原始立绘.png",
+     "url": "/千恋万花-蕾娜/和服/参考图/权威源立绘/蕾娜-原始立绘.png",
+     "has_art": true,
      "delivered": false,
-     "source": "derived:default"
+     "source": "asset.json"
     }
    ],
    "generations": [
     {
-     "name": "混元3d-3.0",
-     "dir": "千恋万花-蕾娜/生成源（混元3d-3.0）",
-     "outfit": null,
+     "name": "和服·混元3d-3.0",
+     "dir": "千恋万花-蕾娜/和服/生成源（混元3d-3.0）",
+     "outfit": "和服",
      "obj_count": 1
     }
    ],
@@ -2231,7 +2254,17 @@
    "joints": 73,
    "morph": 0,
    "refs": {
-    "character_art": "和服/参考图/权威源立绘/鞍马小春-原立绘.png"
+    "character_art": "和服/参考图/权威源立绘/鞍马小春-原立绘.png",
+    "outfits": {
+     "和服": {
+      "views": {
+       "left": "和服/参考图/三视图输入源/left.png",
+       "front": "和服/参考图/三视图输入源/front.png",
+       "back": "和服/参考图/三视图输入源/back.png",
+       "tpose": "和服/参考图/三视图输入源/tpose.png"
+      }
+     }
+    }
    },
    "material": null,
    "primary_outfit": "和服",
@@ -2529,9 +2562,9 @@
    "outfits": [
     {
      "name": "和服",
-     "art": "和服/参考图/权威源立绘/鞍马小春-原立绘.png",
-     "url": "/千恋万花-鞍马小春/和服/参考图/权威源立绘/鞍马小春-原立绘.png",
-     "has_art": true,
+     "art": null,
+     "url": null,
+     "has_art": false,
      "delivered": true,
      "source": "asset.json"
     }
@@ -2587,7 +2620,16 @@
    "joints": 73,
    "morph": 0,
    "refs": {
-    "character_art": "和服/参考图/权威源立绘/马庭芦花立绘.png"
+    "character_art": "和服/参考图/权威源立绘/马庭芦花立绘.png",
+    "outfits": {
+     "和服": {
+      "views": {
+       "back": "和服/参考图/三视图输入源/back.png",
+       "front": "和服/参考图/三视图输入源/front.png",
+       "left": "和服/参考图/三视图输入源/left.png"
+      }
+     }
+    }
    },
    "material": null,
    "primary_outfit": "和服",
@@ -2914,9 +2956,9 @@
    "outfits": [
     {
      "name": "和服",
-     "art": "和服/参考图/权威源立绘/马庭芦花立绘.png",
-     "url": "/千恋万花-马庭芦花/和服/参考图/权威源立绘/马庭芦花立绘.png",
-     "has_art": true,
+     "art": null,
+     "url": null,
+     "has_art": false,
      "delivered": true,
      "source": "asset.json"
     }
@@ -2985,7 +3027,16 @@
    "joints": 73,
    "morph": 0,
    "refs": {
-    "character_art": "常服/参考图/权威源立绘/L_NORMAL_127.png"
+    "character_art": "常服/参考图/权威源立绘/L_NORMAL_127.png",
+    "outfits": {
+     "常服": {
+      "views": {
+       "back": "常服/参考图/三视图输入源/back.png",
+       "front": "常服/参考图/三视图输入源/front.png",
+       "left": "常服/参考图/三视图输入源/left.png"
+      }
+     }
+    }
    },
    "material": null,
    "primary_outfit": "常服",
@@ -3264,9 +3315,9 @@
    "outfits": [
     {
      "name": "常服",
-     "art": "常服/参考图/权威源立绘/L_NORMAL_127.png",
-     "url": "/战舰少女-独角兽/常服/参考图/权威源立绘/L_NORMAL_127.png",
-     "has_art": true,
+     "art": null,
+     "url": null,
+     "has_art": false,
      "delivered": true,
      "source": "asset.json"
     }
@@ -3296,24 +3347,30 @@
   {
    "dir": "樱花云-所长",
    "flags": [],
-   "actions": [
-    "生成件已标素材（素材.json），不走验收——出库前需删掉该标记重新过闸"
-   ],
-   "asset_id": "-",
+   "actions": [],
+   "asset_id": "樱花云-所长",
    "status": null,
    "generated": null,
    "known_limits_n": null,
    "tri": null,
    "joints": null,
    "morph": null,
-   "refs": null,
-   "material": {
-    "asset": "樱花云-所长",
-    "material": true,
-    "reason": "混元生成件仅作对照参考，不走交付验收",
-    "marked": "2026-12-02T13:44:51+08:00"
+   "refs": {
+    "outfits": {
+     "常服": {
+      "views": {
+       "back": "常服/参考图/三视图输入源/back.png",
+       "front": "常服/参考图/三视图输入源/front.png",
+       "left": "常服/参考图/三视图输入源/left.png",
+       "tpose": "常服/参考图/三视图输入源/tpose.png"
+      },
+      "character_art": "常服/参考图/权威源立绘/所长-常服-权威立绘.jpeg"
+     }
+    },
+    "character_art": "常服/参考图/权威源立绘/所长-常服-权威立绘.jpeg"
    },
-   "primary_outfit": null,
+   "material": null,
+   "primary_outfit": "常服",
    "files": {
     "blend": {
      "raw": null,
@@ -3352,7 +3409,7 @@
    "obj_count": 1,
    "model_dirs": [
     {
-     "dir": "樱花云-所长/生成源（混元3d-3.0）",
+     "dir": "樱花云-所长/常服/生成源（混元3d-3.0）",
      "objs": [
       "所长-混元v1.obj"
      ],
@@ -3364,7 +3421,7 @@
    "views": [],
    "pointer": 1,
    "pointer_src": "当前阶段：S1",
-   "stage_ledger": null,
+   "stage_ledger": "S1",
    "evidence": [],
    "known_limits": [],
    "reasons": [],
@@ -3377,10 +3434,10 @@
      "stage": "S0",
      "role": "design_basis",
      "label": "基准立绘（设计意图）",
-     "path": null,
-     "url": null,
-     "available": false,
-     "note": "无登记立绘，也无三视图目录候选"
+     "path": "樱花云-所长/常服/参考图/权威源立绘/所长-常服-权威立绘.jpeg",
+     "url": "/樱花云-所长/常服/参考图/权威源立绘/所长-常服-权威立绘.jpeg",
+     "available": true,
+     "note": null
     },
     {
      "stage": "S1",
@@ -3442,19 +3499,19 @@
    ],
    "outfits": [
     {
-     "name": "默认",
-     "art": null,
-     "url": null,
-     "has_art": false,
+     "name": "常服",
+     "art": "常服/参考图/权威源立绘/所长-常服-权威立绘.jpeg",
+     "url": "/樱花云-所长/常服/参考图/权威源立绘/所长-常服-权威立绘.jpeg",
+     "has_art": true,
      "delivered": false,
-     "source": "derived:default"
+     "source": "asset.json"
     }
    ],
    "generations": [
     {
-     "name": "混元3d-3.0",
-     "dir": "樱花云-所长/生成源（混元3d-3.0）",
-     "outfit": null,
+     "name": "常服·混元3d-3.0",
+     "dir": "樱花云-所长/常服/生成源（混元3d-3.0）",
+     "outfit": "常服",
      "obj_count": 1
     }
    ],
@@ -3498,7 +3555,17 @@
    "joints": 73,
    "morph": 0,
    "refs": {
-    "character_art": "常服/参考图/权威源立绘/莲-水手服.png"
+    "character_art": "常服/参考图/权威源立绘/莲-水手服.png",
+    "outfits": {
+     "常服": {
+      "views": {
+       "back": "常服/参考图/三视图输入源/back.png",
+       "front": "常服/参考图/三视图输入源/front.png",
+       "left": "常服/参考图/三视图输入源/left.png",
+       "tpose": "常服/参考图/三视图输入源/tpose.png"
+      }
+     }
+    }
    },
    "material": null,
    "primary_outfit": "常服",
@@ -4152,9 +4219,9 @@
    "outfits": [
     {
      "name": "常服",
-     "art": "常服/参考图/权威源立绘/莲-水手服.png",
-     "url": "/永不枯萎的世界与终焉之花-莲/常服/参考图/权威源立绘/莲-水手服.png",
-     "has_art": true,
+     "art": null,
+     "url": null,
+     "has_art": false,
      "delivered": true,
      "source": "asset.json"
     }
@@ -4185,7 +4252,7 @@
     {
      "level": "yellow",
      "code": "LAYOUT_FLAT",
-     "msg": "交付指针落在**平铺**的 绑定成品/ 里（服装 × 生成线 × 版本三维压在一层，只能靠文件名约定区分）：files.blend=碧蓝航线-独角兽/绑定成品/unicorn_animated.blend；files.glb=碧蓝航线-独角兽/绑定成品/unicorn_animated.glb。新规约 = 绑定成品/<服装>/<生成线>/（docs/738 方案 F）。**老件不迁**（指针逐位不动、不批量改既有 asset.json）；只有该资产要出第二套服装时才按需迁 + 同步改指针"
+     "msg": "交付指针落在**平铺**的 绑定成品/ 里（服装 × 生成线 × 版本三维压在一层，只能靠文件名约定区分）：files.blend=碧蓝航线-独角兽/幸福乐章/绑定成品/unicorn_animated.blend；files.glb=碧蓝航线-独角兽/幸福乐章/绑定成品/unicorn_animated.glb。新规约 = 绑定成品/<服装>/<生成线>/（docs/738 方案 F）。**老件不迁**（指针逐位不动、不批量改既有 asset.json）；只有该资产要出第二套服装时才按需迁 + 同步改指针"
     },
     {
      "level": "yellow",
@@ -4217,28 +4284,38 @@
    "joints": 73,
    "morph": 0,
    "refs": {
-    "character_art": "参考图/权威源立绘/独角兽_默认立绘.jpg"
+    "character_art": "幸福乐章/参考图/权威源立绘/独角兽_换装8.jpg",
+    "outfits": {
+     "幸福乐章": {
+      "views": {
+       "left": "幸福乐章/参考图/三视图输入源/left.jpg",
+       "front": "幸福乐章/参考图/三视图输入源/front.jpg",
+       "back": "幸福乐章/参考图/三视图输入源/back.jpg"
+      },
+      "character_art": "幸福乐章/参考图/权威源立绘/独角兽_换装8.jpg"
+     }
+    }
    },
    "material": null,
-   "primary_outfit": null,
+   "primary_outfit": "幸福乐章",
    "files": {
     "blend": {
-     "raw": "碧蓝航线-独角兽/绑定成品/unicorn_animated.blend",
+     "raw": "碧蓝航线-独角兽/幸福乐章/绑定成品/unicorn_animated.blend",
      "exists": true,
      "mb": 48.2,
      "mtime": "2026-11-29T18:55:29+08:00",
-     "path": "碧蓝航线-独角兽/绑定成品/unicorn_animated.blend",
+     "path": "碧蓝航线-独角兽/幸福乐章/绑定成品/unicorn_animated.blend",
      "stale": "copy_only",
      "freeze_sha": "28c4e83fca60f4e98dc4ded3fc32e3aa710c375c2c4255319d1d42c03d0cfc19",
      "sha_src": "stamped",
      "stale_baseline": "freeze"
     },
     "glb": {
-     "raw": "碧蓝航线-独角兽/绑定成品/unicorn_animated.glb",
+     "raw": "碧蓝航线-独角兽/幸福乐章/绑定成品/unicorn_animated.glb",
      "exists": true,
      "mb": 42.3,
      "mtime": "2026-11-29T18:55:29+08:00",
-     "path": "碧蓝航线-独角兽/绑定成品/unicorn_animated.glb",
+     "path": "碧蓝航线-独角兽/幸福乐章/绑定成品/unicorn_animated.glb",
      "stale": "copy_only",
      "freeze_sha": "5cc987106f6f8fed1544c0b004b009d2bcbbf4541bc5d864ace677b665cee03a",
      "sha_src": "stamped",
@@ -4266,8 +4343,8 @@
       ".glb"
      ],
      "referenced": true,
-     "outfit": null,
-     "dir": "碧蓝航线-独角兽/绑定成品"
+     "outfit": "幸福乐章",
+     "dir": "碧蓝航线-独角兽/幸福乐章/绑定成品"
     }
    ],
    "candidates": [],
@@ -4277,14 +4354,14 @@
    "obj_count": 5,
    "model_dirs": [
     {
-     "dir": "碧蓝航线-独角兽/生成源（tripo3d-h3.1）",
+     "dir": "碧蓝航线-独角兽/幸福乐章/生成源（tripo3d-h3.1）",
      "objs": [],
      "glbs": [
       "高精度/独角兽_幸福乐章.glb"
      ]
     },
     {
-     "dir": "碧蓝航线-独角兽/生成源（tripo3d-p2）",
+     "dir": "碧蓝航线-独角兽/幸福乐章/生成源（tripo3d-p2）",
      "objs": [
       "智能网格/独角兽-幸福乐章1.obj",
       "智能网格/独角兽-幸福乐章2.obj",
@@ -4394,8 +4471,8 @@
      "stage": "S0",
      "role": "design_basis",
      "label": "基准立绘（设计意图）",
-     "path": "碧蓝航线-独角兽/参考图/权威源立绘/独角兽_默认立绘.jpg",
-     "url": "/碧蓝航线-独角兽/参考图/权威源立绘/独角兽_默认立绘.jpg",
+     "path": "碧蓝航线-独角兽/幸福乐章/参考图/权威源立绘/独角兽_换装8.jpg",
+     "url": "/碧蓝航线-独角兽/幸福乐章/参考图/权威源立绘/独角兽_换装8.jpg",
      "available": true,
      "note": null
     },
@@ -4461,25 +4538,25 @@
    ],
    "outfits": [
     {
-     "name": "默认",
-     "art": "参考图/权威源立绘/独角兽_默认立绘.jpg",
-     "url": "/碧蓝航线-独角兽/参考图/权威源立绘/独角兽_默认立绘.jpg",
+     "name": "幸福乐章",
+     "art": "幸福乐章/参考图/权威源立绘/独角兽_换装8.jpg",
+     "url": "/碧蓝航线-独角兽/幸福乐章/参考图/权威源立绘/独角兽_换装8.jpg",
      "has_art": true,
      "delivered": true,
-     "source": "derived:default"
+     "source": "asset.json"
     }
    ],
    "generations": [
     {
-     "name": "tripo3d-h3.1",
-     "dir": "碧蓝航线-独角兽/生成源（tripo3d-h3.1）",
-     "outfit": null,
+     "name": "幸福乐章·tripo3d-h3.1",
+     "dir": "碧蓝航线-独角兽/幸福乐章/生成源（tripo3d-h3.1）",
+     "outfit": "幸福乐章",
      "obj_count": 0
     },
     {
-     "name": "tripo3d-p2",
-     "dir": "碧蓝航线-独角兽/生成源（tripo3d-p2）",
-     "outfit": null,
+     "name": "幸福乐章·tripo3d-p2",
+     "dir": "碧蓝航线-独角兽/幸福乐章/生成源（tripo3d-p2）",
+     "outfit": "幸福乐章",
      "obj_count": 5
     }
    ],
@@ -4487,24 +4564,27 @@
   },
   {
    "dir": "闪耀星骑士-百可花",
-   "flags": [
-    {
-     "level": "yellow",
-     "code": "NOT_DELIVERED",
-     "msg": "有外来 GLB（智能网格/ 等 6 个）但无 asset.json：未过闸门"
-    }
-   ],
-   "actions": [
-    "外来件未过闸门：S1 起验收（obj_peek / glb_gate），或标为素材：python _rigcheck\\run.py material --asset 闪耀星骑士-百可花"
-   ],
-   "asset_id": "-",
+   "flags": [],
+   "actions": [],
+   "asset_id": "闪耀星骑士-百可花",
    "status": null,
    "generated": null,
    "known_limits_n": null,
    "tri": null,
    "joints": null,
    "morph": null,
-   "refs": null,
+   "refs": {
+    "outfits": {
+     "和服": {
+      "views": {
+       "back": "和服/参考图/三视图输入源/back.png",
+       "front": "和服/参考图/三视图输入源/front.png",
+       "left": "和服/参考图/三视图输入源/left.png"
+      },
+      "character_art": "和服/参考图/权威源立绘/百可花-原始立绘.png"
+     }
+    }
+   },
    "material": null,
    "primary_outfit": null,
    "files": {
@@ -4545,7 +4625,7 @@
    "obj_count": 2,
    "model_dirs": [
     {
-     "dir": "闪耀星骑士-百可花/生成源（tripo3d-p2）",
+     "dir": "闪耀星骑士-百可花/和服/生成源（tripo3d-p2）",
      "objs": [],
      "glbs": [
       "智能网格/百可花-v1.glb",
@@ -4555,7 +4635,7 @@
      ]
     },
     {
-     "dir": "闪耀星骑士-百可花/生成源（混元3d-3.0）",
+     "dir": "闪耀星骑士-百可花/和服/生成源（混元3d-3.0）",
      "objs": [
       "原始/百可花-混元v1.obj",
       "原始/百可花-混元v2-多视图.obj"
@@ -4568,7 +4648,7 @@
    "views": [],
    "pointer": 1,
    "pointer_src": "当前阶段：S1",
-   "stage_ledger": null,
+   "stage_ledger": "S1",
    "evidence": [],
    "known_limits": [],
    "reasons": [],
@@ -4581,10 +4661,10 @@
      "stage": "S0",
      "role": "design_basis",
      "label": "基准立绘（设计意图）",
-     "path": null,
-     "url": null,
-     "available": false,
-     "note": "无登记立绘，也无三视图目录候选"
+     "path": "闪耀星骑士-百可花/和服/参考图/权威源立绘/百可花-原始立绘.png",
+     "url": "/闪耀星骑士-百可花/和服/参考图/权威源立绘/百可花-原始立绘.png",
+     "available": true,
+     "note": null
     },
     {
      "stage": "S1",
@@ -4646,25 +4726,25 @@
    ],
    "outfits": [
     {
-     "name": "默认",
-     "art": null,
-     "url": null,
-     "has_art": false,
+     "name": "和服",
+     "art": "和服/参考图/权威源立绘/百可花-原始立绘.png",
+     "url": "/闪耀星骑士-百可花/和服/参考图/权威源立绘/百可花-原始立绘.png",
+     "has_art": true,
      "delivered": false,
-     "source": "derived:default"
+     "source": "derived:refs"
     }
    ],
    "generations": [
     {
-     "name": "tripo3d-p2",
-     "dir": "闪耀星骑士-百可花/生成源（tripo3d-p2）",
-     "outfit": null,
+     "name": "和服·tripo3d-p2",
+     "dir": "闪耀星骑士-百可花/和服/生成源（tripo3d-p2）",
+     "outfit": "和服",
      "obj_count": 0
     },
     {
-     "name": "混元3d-3.0",
-     "dir": "闪耀星骑士-百可花/生成源（混元3d-3.0）",
-     "outfit": null,
+     "name": "和服·混元3d-3.0",
+     "dir": "闪耀星骑士-百可花/和服/生成源（混元3d-3.0）",
+     "outfit": "和服",
      "obj_count": 2
     }
    ],
@@ -4672,24 +4752,25 @@
   },
   {
    "dir": "闪耀星骑士-静羽-心愿",
-   "flags": [
-    {
-     "level": "yellow",
-     "code": "NOT_DELIVERED",
-     "msg": "有外来 GLB（生成源（混元3d-3.0）/ 等 1 个）但无 asset.json：未过闸门"
-    }
-   ],
-   "actions": [
-    "外来件未过闸门：S1 起验收（obj_peek / glb_gate），或标为素材：python _rigcheck\\run.py material --asset 闪耀星骑士-静羽-心愿"
-   ],
-   "asset_id": "-",
+   "flags": [],
+   "actions": [],
+   "asset_id": "闪耀星骑士-静羽-心愿",
    "status": null,
    "generated": null,
    "known_limits_n": null,
    "tri": null,
    "joints": null,
    "morph": null,
-   "refs": null,
+   "refs": {
+    "outfits": {
+     "魔法少女": {
+      "views": {
+       "tpose": "魔法少女/参考图/三视图输入源/tpose.png"
+      },
+      "character_art": "魔法少女/参考图/权威源立绘/静羽-心愿-原始立绘.png"
+     }
+    }
+   },
    "material": null,
    "primary_outfit": null,
    "files": {
@@ -4730,7 +4811,7 @@
    "obj_count": 7,
    "model_dirs": [
     {
-     "dir": "闪耀星骑士-静羽-心愿/生成源（tripo3d-p2）",
+     "dir": "闪耀星骑士-静羽-心愿/魔法少女/生成源（tripo3d-p2）",
      "objs": [
       "局部重绘/静羽-心愿-v1-局部重绘1.obj",
       "局部重绘/静羽-心愿-v2-局部重绘1.obj",
@@ -4742,7 +4823,7 @@
      "glbs": []
     },
     {
-     "dir": "闪耀星骑士-静羽-心愿/生成源（混元3d-3.0）",
+     "dir": "闪耀星骑士-静羽-心愿/魔法少女/生成源（混元3d-3.0）",
      "objs": [
       "静羽-混元v1.obj"
      ],
@@ -4754,7 +4835,7 @@
    "views": [],
    "pointer": 1,
    "pointer_src": "当前阶段：S1",
-   "stage_ledger": null,
+   "stage_ledger": "S1",
    "evidence": [],
    "known_limits": [],
    "reasons": [],
@@ -4767,10 +4848,10 @@
      "stage": "S0",
      "role": "design_basis",
      "label": "基准立绘（设计意图）",
-     "path": null,
-     "url": null,
-     "available": false,
-     "note": "无登记立绘，也无三视图目录候选"
+     "path": "闪耀星骑士-静羽-心愿/魔法少女/参考图/权威源立绘/静羽-心愿-原始立绘.png",
+     "url": "/闪耀星骑士-静羽-心愿/魔法少女/参考图/权威源立绘/静羽-心愿-原始立绘.png",
+     "available": true,
+     "note": null
     },
     {
      "stage": "S1",
@@ -4832,25 +4913,25 @@
    ],
    "outfits": [
     {
-     "name": "默认",
-     "art": null,
-     "url": null,
-     "has_art": false,
+     "name": "魔法少女",
+     "art": "魔法少女/参考图/权威源立绘/静羽-心愿-原始立绘.png",
+     "url": "/闪耀星骑士-静羽-心愿/魔法少女/参考图/权威源立绘/静羽-心愿-原始立绘.png",
+     "has_art": true,
      "delivered": false,
-     "source": "derived:default"
+     "source": "derived:refs"
     }
    ],
    "generations": [
     {
-     "name": "tripo3d-p2",
-     "dir": "闪耀星骑士-静羽-心愿/生成源（tripo3d-p2）",
-     "outfit": null,
+     "name": "魔法少女·tripo3d-p2",
+     "dir": "闪耀星骑士-静羽-心愿/魔法少女/生成源（tripo3d-p2）",
+     "outfit": "魔法少女",
      "obj_count": 6
     },
     {
-     "name": "混元3d-3.0",
-     "dir": "闪耀星骑士-静羽-心愿/生成源（混元3d-3.0）",
-     "outfit": null,
+     "name": "魔法少女·混元3d-3.0",
+     "dir": "闪耀星骑士-静羽-心愿/魔法少女/生成源（混元3d-3.0）",
+     "outfit": "魔法少女",
      "obj_count": 1
     }
    ],
@@ -4888,7 +4969,7 @@
    "misses": [
     {
      "ref": "千恋万花-鞍马小春/生成源（tripo3d-p2）/智能网格/鞍马小春-带贴图.glb",
-     "kind": "file_missing"
+     "kind": "dir_missing"
     }
    ],
    "n": 1
@@ -4942,6 +5023,16 @@
    "n": 1
   },
   {
+   "md": "docs/124-generation_source_naming_2026-11-29.md",
+   "misses": [
+    {
+     "ref": "千恋万花-蕾娜/生成源（混元3d-3.0）/蕾娜-混元v1.obj",
+     "kind": "dir_missing"
+    }
+   ],
+   "n": 1
+  },
+  {
    "md": "docs/125-facing_axis_2026-11-29.md",
    "misses": [
     {
@@ -4969,8 +5060,20 @@
      "kind": "dir_missing"
     },
     {
+     "ref": "闪耀星骑士-百可花/生成源（混元3d-3.0）/原始/百可花-混元v1.obj",
+     "kind": "dir_missing"
+    },
+    {
+     "ref": "闪耀星骑士-百可花/生成源（混元3d-3.0）/原始/百可花-混元v2-多视图.obj",
+     "kind": "dir_missing"
+    },
+    {
+     "ref": "闪耀星骑士-百可花/生成源（混元3d-3.0）/原始/百可花-混元v2-多视图.glb",
+     "kind": "dir_missing"
+    },
+    {
      "ref": "千恋万花-鞍马小春/生成源（tripo3d-p2）/智能网格/鞍马小春-带贴图.glb",
-     "kind": "file_missing"
+     "kind": "dir_missing"
     },
     {
      "ref": "生成源（混元3d-3.1）/原始/鞍马小春-和服.obj",
@@ -4978,10 +5081,10 @@
     },
     {
      "ref": "生成源（tripo3d-p2）/智能网格/鞍马小春-带贴图.glb",
-     "kind": "file_missing"
+     "kind": "dir_missing"
     }
    ],
-   "n": 4
+   "n": 7
   },
   {
    "md": "docs/168-weight_source_ab_2026-11-30.md",
@@ -5310,6 +5413,20 @@
    "n": 2
   },
   {
+   "md": "千恋万花-蕾娜/说明.md",
+   "misses": [
+    {
+     "ref": "生成源（混元3d-3.0）/蕾娜-混元v1.obj",
+     "kind": "dir_missing"
+    },
+    {
+     "ref": "生成源（混元3d-3.0）/蕾娜-混元v1.obj",
+     "kind": "dir_missing"
+    }
+   ],
+   "n": 2
+  },
+  {
    "md": "千恋万花-鞍马小春/说明.md",
    "misses": [
     {
@@ -5342,6 +5459,20 @@
    "n": 2
   },
   {
+   "md": "樱花云-所长/说明.md",
+   "misses": [
+    {
+     "ref": "生成源（混元3d-3.0）/所长-混元v1.obj",
+     "kind": "dir_missing"
+    },
+    {
+     "ref": "生成源（混元3d-3.0）/所长-混元v1.obj",
+     "kind": "dir_missing"
+    }
+   ],
+   "n": 2
+  },
+  {
    "md": "永不枯萎的世界与终焉之花-莲/说明.md",
    "misses": [
     {
@@ -5354,10 +5485,42 @@
     }
    ],
    "n": 2
+  },
+  {
+   "md": "闪耀星骑士-百可花/说明.md",
+   "misses": [
+    {
+     "ref": "生成源（混元3d-3.0）/原始/百可花-混元v2-多视图.obj",
+     "kind": "dir_missing"
+    },
+    {
+     "ref": "生成源（混元3d-3.0）/原始/百可花-混元v2-多视图.obj",
+     "kind": "dir_missing"
+    },
+    {
+     "ref": "生成源（混元3d-3.0）/原始/百可花-混元v1.obj",
+     "kind": "dir_missing"
+    }
+   ],
+   "n": 3
+  },
+  {
+   "md": "闪耀星骑士-静羽-心愿/说明.md",
+   "misses": [
+    {
+     "ref": "生成源（混元3d-3.0）/静羽-混元v1.obj",
+     "kind": "dir_missing"
+    },
+    {
+     "ref": "生成源（混元3d-3.0）/静羽-混元v1.obj",
+     "kind": "dir_missing"
+    }
+   ],
+   "n": 2
   }
  ],
  "red": 0,
- "yellow": 116,
+ "yellow": 126,
  "pending_adrs": [
   {
    "adr": "ADR-003",
