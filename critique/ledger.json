@@ -6567,6 +6567,1324 @@
           ]
         }
       ]
+    },
+    {
+      "id": "R38-2026-12-03-script-defect-audit",
+      "date": "2026-12-03",
+      "scope": "脚本代码级缺陷审计（_rigcheck 全量 167 py + viewer 前端 JS，按功能域分 7 组）",
+      "agents": "主代理 + 7 组并行审计子代理",
+      "declared_categories": [
+        "工具",
+        "流程"
+      ],
+      "findings": [
+        {
+          "id": "R38-F1",
+          "category": "工具",
+          "tier": "已复核",
+          "claim": "write_json 原子写的 tmp 后缀是固定 '.tmp'（rigcheck_util.py:408，无 pid），而 viewer_serve 是 ThreadingHTTPServer（viewer_serve.py:39/1445）→ 并发写同一路径时一个线程 os.replace 撞上另一个正在写的同一 tmp → WinError 32 / PermissionError → 端点回 500。两处受害：① /api/obj-three 落 reports/part/<资产>/<stem>_three.json（viewer_serve.py:1018 write_json(out, r)）；② POST /api/ref-art 写 asset.json（viewer_serve.py:1155-1158，同样固定 tmp='ap + .tmp'）。**实测强化（2026-12-03 复核）**：4 线程 × 150 次写同一路径 → **397 次 PermissionError**（'Permission denied: ...same.json.tmp'）；同仓正确写法在 run.py:307 / genintake.py:188,388（tmp 带 pid）。另：obj-three 的写入点由 mtime 门控（viewer_serve.py:1002）先行判断 need，同一 obj 的并发请求会同时判定 need=True → 并发写同一 out 路径，正是本条的触发形态。",
+          "status": "挂起",
+          "evidence": [
+            "_rigcheck/viewer_serve.py:1018"
+          ],
+          "status_at": "2026-12-03",
+          "status_history": [
+            {
+              "status": "挂起",
+              "at": "2026-12-03",
+              "by": "cli"
+            }
+          ]
+        },
+        {
+          "id": "R38-F2",
+          "category": "工具",
+          "tier": "已复核",
+          "claim": "G10 组的 uv_hot_check.py / vtabs_config_check.py / render_registry_check.py / variant_redesign_check.py / variant_selection_check.py 把读数写进 reports/ 根级，但这些文件名不在 reports_root_baseline.FROZEN 名单里 → 跑一次就让 toollint 规则 14 转红、退出码 1（实测：造 reports/uv_hot.png 后 toollint 报「根级新增散件 1 个」rc=1）。已在盘的同类文件（dimension_*/vtabs_config_*/render_registry_*/variant_redesign_*）都进了名单，唯独这几件漏了。",
+          "status": "挂起",
+          "evidence": [
+            "_rigcheck/uv_hot_check.py:85"
+          ],
+          "status_at": "2026-12-03",
+          "status_history": [
+            {
+              "status": "挂起",
+              "at": "2026-12-03",
+              "by": "cli"
+            }
+          ]
+        },
+        {
+          "id": "R38-F3",
+          "category": "工具",
+          "tier": "已复核",
+          "claim": "frame_worst.py:64 用硬编码 9mm 判超线边（WORST_EDGES over9mm），而项目铁律是 gate = 身高 × 0.9%（rigcheck_util.gate_mm 单源）。同族 worst_edges.py 已改用 gate_mm 并在头注明说『旧版硬编码 9mm，1.6m 角色真 gate ≈14.4mm』——frame_worst 是漏改的残留。后果：1.6m 角色上 9~14.4mm 的边全被判不超线，超线边数低估 1.6×（18mm 角色低估 1.8×）。frame_worst 是『按帧』维度的最坏边定位工具，漏判即漏掉真正在撕的帧。",
+          "status": "挂起",
+          "evidence": [
+            "_rigcheck/frame_worst.py:64"
+          ],
+          "status_at": "2026-12-03",
+          "status_history": [
+            {
+              "status": "挂起",
+              "at": "2026-12-03",
+              "by": "cli"
+            }
+          ]
+        },
+        {
+          "id": "R38-F4",
+          "category": "工具",
+          "tier": "已复核",
+          "claim": "viewer_serve 的 POST /api/ref-art 端点：req['rel'] 声称是「仓库内相对路径」（推测图晋升），但直接 os.path.join(ROOT, rel_in) 后只判 os.path.isfile + endswith(IMG_EXT)，**没有仓库内路径约束**（没有 startswith(ROOT+os.sep) 检查，rel_in 也没过 _path_component_ok）→ rel 传 '..\\_audit_outside_tmp\\outside.png' 能解析到仓库外的 PNG 并被登记成该资产的参考图（实测构造仓外 PNG 验证：isfile=True、endswith png=True、逃出 ROOT）。同端点的 adir/outfit 都过了 _path_component_ok 白名单，只有 rel_in 漏了；且同文件 _asset_aux_json 就有 startswith(ROOT) 检查——口径不齐。注：同端点的 path 参数（外部绝对路径）是设计允许的，不算缺陷。",
+          "status": "挂起",
+          "evidence": [
+            "_rigcheck/viewer_serve.py:1101"
+          ],
+          "status_at": "2026-12-03",
+          "status_history": [
+            {
+              "status": "挂起",
+              "at": "2026-12-03",
+              "by": "cli"
+            }
+          ]
+        },
+        {
+          "id": "R38-F5",
+          "category": "工具",
+          "tier": "已复核",
+          "claim": "e1_gate.py 的闸门②「相对基线不恶化」用 uv_islands（**原始**索引口径）比，而项目铁律是排序/比较只认 uv_islands_welded（0.1mm 虚拟焊后口径，docs/723）——原始口径被同坐标重复顶点切碎虚高。盘上实证 38 份同时带双口径的读数里差距 4~85 倍（丛雨-和服3-v1 原始 50,956 / 焊后 600；uv_peek_B 原始 24,373 / 焊后 283；丛雨-居家服-v4 原始 1,572 / 焊后 371）。后果：5% 容差判据（cap=int(base*1.05)+1）拿虚高数比虚高数，同件不同重复顶点分布即判「岛数恶化 +1695」假红；基线与本轮口径不一致时更离谱。同一 bug 也在 docgen.py:578-586（表格出的是原始口径列）。",
+          "status": "挂起",
+          "evidence": [
+            "_rigcheck/uv_peek.py:312"
+          ],
+          "status_at": "2026-12-03",
+          "status_history": [
+            {
+              "status": "挂起",
+              "at": "2026-12-03",
+              "by": "cli"
+            }
+          ]
+        },
+        {
+          "id": "R38-F6",
+          "category": "工具",
+          "tier": "已复核",
+          "claim": "deliver 链的形变步固化的是 .blend 侧 probe_deform 读数，而 AGENTS 硬规矩是「交付数字只认 blender -b --python glb_probe.py（GLB）」。run.py:550 跑 probe_deform(blend)，只有 detected skipped/blocked 时（run.py:563）才用 glb_probe 补跑覆盖；**非骨架修改器（CORRECTIVE_SMOOTH/SUBSURF…，glTF 不导出→引擎里没有→.blend 读数偏乐观）不在触发条件里**，于是 .blend 侧读数直接成为交付数字。更狠的是 probe_deform 明明采集了 non_exported_modifiers 并在 stdout 明写「引擎里没有，读数偏乐观，交付看 glb_probe」（probe_deform.py:252/366），但 manifest.py:728 的 checks_new[\"deform_probe\"] 整段丢弃该字段——全链路 grep 零消费者，asset.json 固化后看不出它是 .blend 侧读数。AGENTS 硬规矩里已点名「莲 corrective 不导出、丛雨双重形变，方向相反两例」两个实证，但代码无任何一处消费该判据。后果：带修正形变的资产可交付出一份乐观的 over_total/peak_mm，而交付读数通道里没有任何痕迹能揭穿它。",
+          "status": "挂起",
+          "evidence": [
+            "_rigcheck/probe_deform.py:366"
+          ],
+          "status_at": "2026-12-03",
+          "status_history": [
+            {
+              "status": "挂起",
+              "at": "2026-12-03",
+              "by": "cli"
+            }
+          ]
+        },
+        {
+          "id": "R38-F7",
+          "category": "工具",
+          "tier": "已复核",
+          "claim": "rig_families.family_of() 的骨名→族映射只认本项目自己的命名（upperarm/thigh/calf/forearm 等片段），对最主流的外部骨架规范会漏掉 CORE 四肢族。实测 Mixamo 命名：LeftArm（上臂）、LeftUpLeg（大腿）、LeftLeg（小腿）三根全部归不上族 → 整族 0 权重 → 走 rig_families.py:129 的 EMPTY_CHAIN 分支被判 **FAIL**（upperarm/thigh/calf 属 CORE 硬判族）；3ds Max Biped 的 'Bip01 L Arm' 同样漏。后果：一份完全正常的 Mixamo 骨架被判 SUSPECT/FAIL，且被漏掉的 3 根骨共 950 权重（占全件 47.5%）既不进任何族、又被计入 total 分母——**权重背得最多的那根腿骨（LeftUpLeg 400）反倒报「整族 0 权重，这条链在引擎里不会动」**。这不是普通假红而是反向的假红：真实存在、承载最多的肢体被断言为不存在。glb_gate.py:29 把该 verdict 直接转成 FAIL 级 finding 写进结构闸门。同族第二处（不同根因）：classify_all 的脊柱链回退用 _suffix() 排序，而 _suffix 只认带分隔符的数字后缀，Mixamo 的 'mixamorig:Spine1/Spine2' 无分隔符 → _suffix 恒 0 → 回退规则把 Spine2 判成 head、Spine1 判成 neck（实为胸/腰椎），造成 spine/neck/head 三族归属偏移（该项不单独产生假红，作补充证据）。",
+          "status": "挂起",
+          "evidence": [
+            "_rigcheck/rig_families.py:74"
+          ],
+          "status_at": "2026-12-03",
+          "status_history": [
+            {
+              "status": "挂起",
+              "at": "2026-12-03",
+              "by": "cli"
+            }
+          ]
+        },
+        {
+          "id": "R38-F8",
+          "category": "工具",
+          "tier": "已复核",
+          "claim": "toollint 规则 16（reports/ 读数最小指纹契约）的判据版本键用通用名 'rev' 兜底（toollint.py:954: has_rev = 'tool_rev' in d or 'defect_rev' in d or 's3gate_rev' in d or 'rev' in d），于是『键在』被当成『判据版本与当前一致』——而规则 16 自己要防的病正是『判据升级前落盘的旧读数永不重算、判读翻转无法察觉』。真实数据已坐实：千恋万花-常陆茉子/.work/uv_conncomp_20261202/eye_px.py 的判据版本已从 rev=1 升到 rev=2，而落盘的 reports/uv/千恋万花-常陆茉子/eye_px_4k.json 仍是 rev=1，规则 16 判绿（'rev' in d）。盘上共 43 份 scope 内读数靠通用 'rev' 键过闸，来自 7 个不同脚本，rev 值语义至少两种（日期串 '2026-12-01b' = glb_uv_peek.REV；整数 = 各脚本自己的 TOOL_REV）——判据版本多源，无一处能判『这份读数是哪版判据算的』。双向都验过：同一判定对只写通用 'rev' 键的读数假绿（任意值放行），对 samecheck.py 这类顶层无指纹键的真读数则误红（它的 'rev' 是反向向量、只嵌在 axis_hits 内，顶层无 rev）。",
+          "status": "挂起",
+          "evidence": [
+            "_rigcheck/toollint.py:916"
+          ],
+          "status_at": "2026-12-03",
+          "status_history": [
+            {
+              "status": "挂起",
+              "at": "2026-12-03",
+              "by": "cli"
+            }
+          ]
+        },
+        {
+          "id": "R38-F9",
+          "category": "工具",
+          "tier": "已复核",
+          "claim": "manifest.py 顶层重建 asset.json 的 files 块时，保全名单只含 gen_*（manifest.py:677）、primary_outfit、outfits 三类，**不含顶层 stage / vrm / vrm_mb / vrm_sha / sha_stamped**。顶层 files 是 main() 里手写的 dict（manifest.py:667-681），**不走 _file_block()**——而 _file_block（:125-149）本来就有保全名单（gen_* + blend_sha/glb_sha/sha_src/sha_stamped/stage），两层口径不一致。实测（拿 莲 的 asset.json 副本跑 manifest --blend --glb 整份重建）：files.stage S4→null、files.vrm→null、files.vrm_mb 6.7→null、files.vrm_sha→null、files.sha_stamped→null、files.sha_src stamped→freeze（6 个键同时消失/改写）。后果：①阶段指针真源被洗掉，只剩 status_scan 的 STAGE_LEDGER_MISSING 黄旗『去补写』；②VRM 交付指针与指纹（ADR-001 样板件 莲）被洗掉 → VRM 件的 sha 通道退化为 backup_manifest 口径；③sha_stamped 是『冻结基线建于此刻』的时刻戳，丢了就查不出冻结之前的漂移（manifest.py:480 自陈）。服装层不受影响：files.outfits.<服装> 整块被保全（走 _file_block），所以缺陷精确落在顶层主服装指针。盘上 8 件资产 files.stage 全在，任何一次重跑 deliver 都会清掉。",
+          "status": "挂起",
+          "evidence": [
+            "_rigcheck/manifest.py:125"
+          ],
+          "status_at": "2026-12-03",
+          "status_history": [
+            {
+              "status": "挂起",
+              "at": "2026-12-03",
+              "by": "cli"
+            }
+          ]
+        },
+        {
+          "id": "R38-F10",
+          "category": "工具",
+          "tier": "已复核",
+          "claim": "toollint 规则 13（读数里不许出现仓内绝对路径）的仓根前缀是**硬编码字面量**：toollint.py:863 REPO_PREFIXES = ('d:/gamedev/assets-3d-model/',)——全文件零处引用 rigcheck_util.REPO_ROOT（那是运行时按 __file__ 算的、换机自适应）。于是这条『为可移植性而设』的闸门本身绑死了一台机器：仓若 clone 到 e:/work/assets-3d-model（或 D: 换盘符、或 Linux 上 /home/x/assets-3d-model），新写进读数与 asset.json 的仓内绝对路径**全部漏检**。实测：造两份读数分别含 'e:/work/assets-3d-model/…' 与 'd:/gamedev/assets-3d-model/…'，规则 13 只判红后者。方向与 AGENTS『路径只写仓库相对路径（绝对路径换机即废）』完全相反——写侧单源 repo_rel() 是自适应的，闸门却按一台机器的字面量判。顺带：'d:/gamedev/assets-3d-model' 仓根整值的那条特判（toollint.py:894）同样写死。",
+          "status": "挂起",
+          "evidence": [
+            "_rigcheck/toollint.py:894"
+          ],
+          "status_at": "2026-12-03",
+          "status_history": [
+            {
+              "status": "挂起",
+              "at": "2026-12-03",
+              "by": "cli"
+            }
+          ]
+        },
+        {
+          "id": "R38-F11",
+          "category": "工具",
+          "tier": "已复核",
+          "claim": "docs_lint 死证据闸门的「点名豁免」判据恒真：同一行有两个死指针、只自陈了其中一个时，另一个被静默豁免（假绿）。根因链：_strip_other_pointer_paths 第 268 行 res.replace(keep, keep_base) 把本指针的路径还原成**裸文件名**，于是 _named_in 第 292 行 base in residue 恒成立——「本行点了谁」永远命中自己，自陈措辞点没点名都放行。**代码注释明写要防的正是这件事**（docs_lint.py:172-175「判定『点名』时必须剔除指针自己的路径——否则 reports/p2.json 这个路径里天然含 p2.json，同行的 p1.json 一自陈就会把 p2 也放过（2026-12-02 实测踩到）」），但实现恰好制造了它：注释与实现相反。而同文件 _collective_self_declared（第 327 行）的「逐个点名」分支用 all(_named_in(...)) 要求全部被点到才放行——这个严谨分支被前面的宽松早退分支绕过。实测矩阵（两个不存在的读数名）：「两个指针都不自陈」→ 正确报 2 条；「只有一个指针不自陈」→ 正确报 1 条；「两个指针只自陈第一个」→ 报 0 条（应报另一个）；「只自陈第二个」→ 报 0 条（应报另一个）。AGENTS 明写『别靠机器侧豁免——读者看到的和机器判的必须是同一句话』，本条让读者看到『只有 a.json 已出库』而机器判『b.json 也出库了』。",
+          "status": "挂起",
+          "evidence": [
+            "_rigcheck/docs_lint.py:292"
+          ],
+          "status_at": "2026-12-03",
+          "status_history": [
+            {
+              "status": "挂起",
+              "at": "2026-12-03",
+              "by": "cli"
+            }
+          ]
+        },
+        {
+          "id": "R38-F12",
+          "category": "工具",
+          "tier": "已复核",
+          "claim": "glb_gate 按【文件级 OR】判 has_j/has_w：任一 primitive 有 JOINTS_0、另一 primitive 有 WEIGHTS_0 → 两个结构 FAIL（RIG_NO_WEIGHTS / RIG_NO_JOINTS）都不触发，该 GLB 判 PASS。合成件实测对照：单 primitive『只有 WEIGHTS_0 无 JOINTS_0』→ verdict=FAIL 且 RIG_NO_JOINTS=True；双 primitive（prim A 齐全 + prim B 只有 WEIGHTS_0）→ RIG_NO_JOINTS=False（该 FAIL 消失，只剩 EMPTY_CHAIN/TOO_DOMINANT 等权重质量项）。引擎里『有权重无关节』的块 = 权重全是无效引用，属结构闸门条目（docs/222 RIG_NO_SKIN 同族），被整文件其它健康 primitive 洗成绿灯。",
+          "status": "挂起",
+          "evidence": [
+            "_rigcheck/glb_gate.py:262"
+          ],
+          "status_at": "2026-12-03",
+          "status_history": [
+            {
+              "status": "挂起",
+              "at": "2026-12-03",
+              "by": "cli"
+            }
+          ]
+        },
+        {
+          "id": "R38-F13",
+          "category": "工具",
+          "tier": "已复核",
+          "claim": "glb_anim_peek 遇 CUBICSPLINE 采样器读数错 + 崩溃：glTF 规范里 CUBICSPLINE 的 output accessor 每关键帧存 3 个 vec4（入切/值/出切），但代码按每键 1 个 vec4 读（glb_anim_peek.py:59-66）→ quats 长 3× 键数，把切线当旋转值读。实测两件：①值 90° 的 2 键件，报 frames=6（应为 2）、first=0.0°（切线当值）；②把 90° 放在第 2 键 → IndexError: list index out of range（ts 长度=键数=2，angs 最大索引=5）→ 脚本 exit=1 整段崩。CUBICSPLINE 是 glTF 标准写法、第三方导出器常见（Blender 自带导出器常压成 LINEAR，故本仓存量件多未触发）。",
+          "status": "挂起",
+          "evidence": [
+            "_rigcheck/glb_anim_peek.py:66"
+          ],
+          "status_at": "2026-12-03",
+          "status_history": [
+            {
+              "status": "挂起",
+              "at": "2026-12-03",
+              "by": "cli"
+            }
+          ]
+        },
+        {
+          "id": "R38-F14",
+          "category": "工具",
+          "tier": "已复核",
+          "claim": "pose_edge_by_obj.py 全程把 Blender 的【米】当【毫米】读数与判超线：edge_lengths 返回米（riglib.py:130-131 顶点坐标直接求范数），代码行 88 d=np.abs(l1-l0) 未乘 1000 就与 gate（mm，来自 gate_mm）比大小，行 94-95 用它判超线，行 102 按 mm 打印。后果：真实 50mm 拉伸显示成 max=0.05mm、gt=0（正确口径 max=50.00mm/gt=1）→ 主指标（边长绝对增量 mm）在此完全失守，会把 50mm 级撕裂报成『0.05mm 干净通过』；jump（接缝错位）同样少 1000 倍（20mm 错位显示 0.02mm）。该脚本是『按物体定位最坏边』的指定读数工具。",
+          "status": "挂起",
+          "evidence": [
+            "_rigcheck/pose_edge_by_obj.py:102"
+          ],
+          "status_at": "2026-12-03",
+          "status_history": [
+            {
+              "status": "挂起",
+              "at": "2026-12-03",
+              "by": "cli"
+            }
+          ]
+        },
+        {
+          "id": "R38-F15",
+          "category": "工具",
+          "tier": "已复核",
+          "claim": "anim_probe / worst_edges / anim_defect_export / frame_worst 四支动作/逐边探针用【带符号】增量 (ln - rest)*1000，压缩型撕裂（边被压短）delta<0 恒不 > gate → 整类漏报；只有 probe_deform 用 np.abs（AGENTS 铁律『主指标是边长绝对增量(mm)』）。实测：rest=0.100m、posed=0.085m（压短 15mm，gate 8.91mm）→ probe_deform 报 over=1/max=15.00mm，四支报 over=0/max=-15.00mm。docs/001:94 明写『每条边取它在整段动作里经历过的最坏拉伸/压缩』、docs/506:45『边长增量 拉伸为正』——后者是 anim_defect_export 的本地口径文档，不能覆盖 AGENTS 主指标口径。动作验收（deliver 链 anim 步走 glb_probe --probe anim → anim_probe）在此口径下系统性低报压缩侧，而裙摆夹腿、发丝压缩、手指握拳恰是压缩为主。",
+          "status": "挂起",
+          "evidence": [
+            "_rigcheck/frame_worst.py:50"
+          ],
+          "status_at": "2026-12-03",
+          "status_history": [
+            {
+              "status": "挂起",
+              "at": "2026-12-03",
+              "by": "cli"
+            }
+          ]
+        },
+        {
+          "id": "R38-F16",
+          "category": "工具",
+          "tier": "已复核",
+          "claim": "component_audit.py 对无权重顶点（dom=-1）直接喂 np.bincount 抛 ValueError，整个资产体检中断：dom 初始化 -1（行 68-72，权重为 0 时保持 -1），行 103 hist=np.bincount(dom[idx],...) 与行 104 hb=np.bincount(dom[bi],...) 都把 -1 当索引 → ValueError: 'list' argument must have no negative elements。触发条件：网格存在无权重顶点且该顶点落入某个被展示的连通块（bad_per[ci]>=1）。『无权重顶点』是常态（RIG_NO_SKIN/UNWEIGHTED_VERTS 就是结构闸门条目），本脚本恰好在这类资产上崩。同族 misbind_audit（-1 只用于 ==gi 比较）与 binding_sanity（-1==near 恒 False）安全——只有 component_audit 把 -1 喂 bincount。",
+          "status": "挂起",
+          "evidence": [
+            "_rigcheck/component_audit.py:103"
+          ],
+          "status_at": "2026-12-03",
+          "status_history": [
+            {
+              "status": "挂起",
+              "at": "2026-12-03",
+              "by": "cli"
+            }
+          ]
+        },
+        {
+          "id": "R38-F17",
+          "category": "工具",
+          "tier": "已复核",
+          "claim": "uv_conncomp_probe.py 的 summary 字典有【重复键 components】：行 182 'components': len(comps)（int，总组件数）与行 190 'components': results（list，组件明细）同名 → Python 后者覆盖前者，JSON 里 components 是明细列表，总组件数被静默吞掉。机读方（run.py/前端按 components 读总数）会拿到 list，int() 直接崩或把 list 当计数用；总组件数（含无面孤点）无字段可读 → 孤点/碎壳统计丢失。同文件 components_with_faces（行 183）单独保留了有面组件数，但总组件数丢失。",
+          "status": "挂起",
+          "evidence": [
+            "_rigcheck/uv_conncomp_probe.py:190"
+          ],
+          "status_at": "2026-12-03",
+          "status_history": [
+            {
+              "status": "挂起",
+              "at": "2026-12-03",
+              "by": "cli"
+            }
+          ]
+        },
+        {
+          "id": "R38-F18",
+          "category": "工具",
+          "tier": "已复核",
+          "claim": "frame_worst.py:24 与 pose_check.py:20 用无守卫 next(generator) 找骨架，打开无骨架/无大网格的 .blend（白模未绑、道具、纯网格）时 StopIteration 未捕获 → 后台 traceback、退出码非 0。同族其余探针（probe_deform:238 / anim_probe:35 / glb_probe:65 / worst_edges:45 / seam_slip:175 / asset_rig_frame:26）全部先判 'if arm is None: return 2'，这两支是漏网的。",
+          "status": "挂起",
+          "evidence": [
+            "_rigcheck/pose_check.py:20"
+          ],
+          "status_at": "2026-12-03",
+          "status_history": [
+            {
+              "status": "挂起",
+              "at": "2026-12-03",
+              "by": "cli"
+            }
+          ]
+        },
+        {
+          "id": "R38-F19",
+          "category": "工具",
+          "tier": "已复核",
+          "claim": "viewer_serve 的 GET /api/refimgs?dir= 无仓库内路径约束，可越出仓库根扫描图片：handler（viewer_serve.py:964-966）直接把 qs['dir'] 交给 _refimgs，后者 line 336 os.path.join(ROOT, adir) 无 startswith(ROOT+os.sep) containment；同文件 /api/partmap(:715)、/api/uv(:796)、/api/obj-three(:984)、/api/render-variant(:1240)、/api/compare-shots(:1291) 全部先 _asset_dir_ok(adir)，refimgs 是唯一漏网。实测：dir='../_audit_outside_tmp'（仓外造 参考图/views/front.png）→ 返回内容，guess.front 的 url = '/../_audit_outside_tmp/%E5%8F%82%E8%80%83%E5%9B%BE/views/front.png'（越界读 + 目录存在性泄露）；os.path.join(ROOT,'C:\\Windows') 遇绝对路径直接返回其本身。与 R38-F4（POST /api/ref-art 的 rel）同族但独立端点与输入。",
+          "status": "挂起",
+          "evidence": [
+            "_rigcheck/viewer_serve.py:336"
+          ],
+          "status_at": "2026-12-03",
+          "status_history": [
+            {
+              "status": "挂起",
+              "at": "2026-12-03",
+              "by": "cli"
+            }
+          ]
+        },
+        {
+          "id": "R38-F20",
+          "category": "工具",
+          "tier": "已复核",
+          "claim": "variant_select.uv_islands_of 只比 tool_rev 不比 src_sha，把 stale 读数判成 fresh：同文件 readout_freshness（variant_select.py:55-75）按 docs/720 五态判 stale（源件 sha 不符→读数是旧件的），而 uv_islands_of（:90-128）在 tool_rev 相同就直接 return 'fresh'。uv_peek.py:305-306 写盘时两个字段都有（src_sha + tool_rev），仅读侧漏判。后果：源件被替换/重导（同路径新内容）后，UV 岛数仍标 fresh 上屏选版页，与 AGENTS『读数带指纹、跨版本比较前先跑 overlay --check』的时效纪律冲突；docs/720 明说 freshness 靠 src_sha+tool_rev 判。",
+          "status": "挂起",
+          "evidence": [
+            "_rigcheck/variant_select.py:118"
+          ],
+          "status_at": "2026-12-03",
+          "status_history": [
+            {
+              "status": "挂起",
+              "at": "2026-12-03",
+              "by": "cli"
+            }
+          ]
+        },
+        {
+          "id": "R38-F21",
+          "category": "工具",
+          "tier": "已复核",
+          "claim": "genintake 自动补号与显式 -vN 撞 tag，同批两个 v1 → .work/variants/v1_part.json 静默覆盖：stage()（genintake.py:215-223）补号计数器 auto 从 1 起，不避让同批 srcs 里已显式带 -vN 的号；下游 run()（:365）wjson(work / f'{tag}_part.json', pp) 按 tag 命名 → 两个 v1 写同一路径，后处理者覆盖前者，前一个变体的逐件体检读数静默丢失（intake.json 的 rows 仍含两行同 tag）。同族第二处：_collect_members（:110）以 basename 为键收集 zip 成员，同 basename 不同目录（a/x.obj 与 b/x.obj）被 _plan_rename 映射到同一目标名 → 同名覆盖。",
+          "status": "挂起",
+          "evidence": [
+            "_rigcheck/genintake.py:365"
+          ],
+          "status_at": "2026-12-03",
+          "status_history": [
+            {
+              "status": "挂起",
+              "at": "2026-12-03",
+              "by": "cli"
+            }
+          ]
+        },
+        {
+          "id": "R38-F22",
+          "category": "工具",
+          "tier": "已复核",
+          "claim": "frame_worst.py 的动作编排漏掉 NLA 静音与清姿态，读到的可能是『别的动作残留』而非指定帧：line 44-46 只做 act=bpy.data.actions[name] → bind_action(arm,act) → scene.frame_set(frame)，既不静音其它 NLA track、也不 clear_pose。同族 anim_probe（:62-66）走 riglib.solo_action（NLA 动作时清 current action + 只留所在 track；非 NLA 动作时静音全部 track）+ clear_pose(keep_mode=True)，riglib.solo_action docstring 自陈『非 NLA 动作：静音全部 track，否则交付动作持续驱动污染读数（2026-11-29 芦花 afraid_retarget 被 walk 顶成 337.70mm 假数，docs/115）』——frame_worst 是漏网的。后果：交付资产把动作挂在 NLA track（glTF 导出器要求）时，frame_set 读到的是叠加姿态而非该动作该帧，最坏边定位指错位置。另 frame_worst 只量『顶点数>1000 的单个网格』且不 neutralize_double_deform，与 worst_edges（riglib.pick_armature + mesh_children + neutralize_double_deform + clear_pose 全套）口径不一。",
+          "status": "挂起",
+          "evidence": [
+            "_rigcheck/riglib.py:193"
+          ],
+          "status_at": "2026-12-03",
+          "status_history": [
+            {
+              "status": "挂起",
+              "at": "2026-12-03",
+              "by": "cli"
+            }
+          ]
+        },
+        {
+          "id": "R38-F23",
+          "category": "工具",
+          "tier": "已复核",
+          "claim": "docgen 行内生成块的闭合记号写成块级形态（`<!--/auto -->` 带空格）→ 整块不受检，table --check 静默判绿。INLINE_RE（docgen.py:63-68）只认无空格的 `<!--/auto-->`（注释明写『**无空格**版，与块级不同形』），而 hits==0 护栏（docgen.py:876-883）只认**行首**记号 `^[ \t]*<!--\\s*(?:auto:|fact:)`——行内块在句中，两条都不匹配 → 该块完全不在受检。实测：临时 README.md 写 `共 <!--auto:tool-count-short-->167<!--/auto --> 个脚本`，docgen.check() 返回 ([], [])（绿）；同文件写成 `<!--/auto-->` 则被识别。该护栏本为 2026-11-29 那次 13 篇 CRLF 文档『doctor 全绿但其实没查』而设，形变后反而留了同族缺口。",
+          "status": "挂起",
+          "evidence": [
+            "_rigcheck/docgen.py:876"
+          ],
+          "status_at": "2026-12-03",
+          "status_history": [
+            {
+              "status": "挂起",
+              "at": "2026-12-03",
+              "by": "cli"
+            }
+          ]
+        },
+        {
+          "id": "R38-F24",
+          "category": "工具",
+          "tier": "已复核",
+          "claim": "docs_lint 死证据闸门有**第二条**假绿路径：集合词（『均已/都已/全部/上述』）绕过小句作用域，把未点名的死指针一并放行。_self_declared_line（docs_lint.py:488-498）按小句切分判自陈（docstring :459-464 明写『按小句作用域判、不按整行』），但小句里没有措辞时会退回 `if _has_collective_wording(plain): return True`（:495-497）——集合词分支只看整行有没有集合词，不核对是否真点名了**所有**并列名。实测矩阵（两个不存在的读数名）：『都不自陈』→ 正确报 2 条；『只自陈第一个』→ 报 0 条（应报另一个，同 R38-F11）；『集合词均已』→ 报 0 条（未点名的 zz_b.json 被一并豁免，本条独有）；『措辞讲无关对象』→ 报 0 条（R38-F11 同根）。与 R38-F11 是**两条独立路径**：R38-F11 是点名判据恒真（本指针永远命中自己），本条是集合词根本不核对点名范围。",
+          "status": "挂起",
+          "evidence": [
+            "_rigcheck/docs_lint.py:413"
+          ],
+          "status_at": "2026-12-03",
+          "status_history": [
+            {
+              "status": "挂起",
+              "at": "2026-12-03",
+              "by": "cli"
+            }
+          ]
+        },
+        {
+          "id": "R38-F25",
+          "category": "工具",
+          "tier": "已复核",
+          "claim": "relocate_paths.py 的 --root 只改扫描目录、不改相对化基准 → 干跑全 0、--write 静默不动仓内绝对路径。main()（relocate_paths.py:83-95）用 root 决定 glob 范围，但 _in_repo（:51-54）与 walk_transform（:57-77）里的 repo_rel 都硬编码用 rigcheck_util.REPO_ROOT（= D:\\GameDev\u0007ssets-3d-model），与 --root 无关。后果：①仓库被拷到别处（换机/假仓/测试夹具）时，指向假仓内的绝对路径不命中 _in_repo → 干跑报 0 处、--write 不改任何值（实测假仓 reports/x.json 含假仓内 a.glb → 干跑 0 处）；②反向（真仓用 --root 指别处）会把仓内路径当仓外保留，并把真仓的绝对路径改写成相对串写进假仓文件。",
+          "status": "挂起",
+          "evidence": [
+            "_rigcheck/relocate_paths.py:83"
+          ],
+          "status_at": "2026-12-03",
+          "status_history": [
+            {
+              "status": "挂起",
+              "at": "2026-12-03",
+              "by": "cli"
+            }
+          ]
+        },
+        {
+          "id": "R38-F26",
+          "category": "工具",
+          "tier": "已复核",
+          "claim": "docs_lint 悬空引用正则不认 4 位编号 → 36 处 docs/1000+ 裸引用从不被检查。RE_REF_BT（docs_lint.py:20）= r\"`(\\d{3}(?:-[\\w\\-]+)?(?:\\.md)?)`\" 只收 3 位；RE_STAGETOK（:24）同样只认 `^\\d{3}`。实测 `` `1001` `` → RE_REF_BT 捕获 []，`` `200` `` → 捕获 ['200'] 正常解析。docs/ 现有 1000–1007 共 8 篇活件（docs/1001 多服饰交付 schema、docs/1003 部件拆分、docs/1005 限制普查、docs/1007 目视判定规范等，均被 AGENTS 与各文档引用），docs/ 内 36 处 4 位裸引用零覆盖 → 若某 100x 文档被删，引用它的文档静默悬空，lint 不红。",
+          "status": "挂起",
+          "evidence": [
+            "_rigcheck/docs_lint.py:24"
+          ],
+          "status_at": "2026-12-03",
+          "status_history": [
+            {
+              "status": "挂起",
+              "at": "2026-12-03",
+              "by": "cli"
+            }
+          ]
+        },
+        {
+          "id": "R38-F27",
+          "category": "工具",
+          "tier": "已复核",
+          "claim": "file_dedup.collect_refs 漏掉『路径限定文件名』引用 → 副本被活引用却判 A 级可删（误删风险）。组合正则（file_dedup.py:104-106）的前后防护类含 `/` 与 `.`，所以路径限定形式（`绑定成品/unicorn_tripo_basecolor.jpg`）因『前面是 /』被防护类挡掉 → 引用 0 命中 → 该副本被判『可清理』。而该正则的 docstring（:95-97）自陈『尤其 textures[].img 是 viewer 同目录读图的硬引用』，文件头（:17-23）更明写『docs 里也会被声明为交付件（如 docs/121 的 unicorn_tripo_basecolor.jpg）……宁可漏删不误删』——这条没真堵住。docs/121:47 正是 `绑定成品/unicorn_tripo_basecolor.jpg` 这一形态，viewer 读数 reports/*.json 的 textures[].img 同形态。",
+          "status": "挂起",
+          "evidence": [
+            "_rigcheck/file_dedup.py:104"
+          ],
+          "status_at": "2026-12-03",
+          "status_history": [
+            {
+              "status": "挂起",
+              "at": "2026-12-03",
+              "by": "cli"
+            }
+          ]
+        },
+        {
+          "id": "R38-F28",
+          "category": "工具",
+          "tier": "已复核",
+          "claim": "critique_log.edit_finding 的『已复核必须挂证据』守卫读到旧档位 → 无证据也能升档，坏状态落库。edit_finding（critique_log.py:700-750）里 `if evidence is not None:` 块先写 f[\"evidence\"]=ev，再判 `if f.get(\"tier\") == \"已复核\" and not ev: raise`（:739），而 tier 真正写入在 :743（块外）——守卫读到的是**旧档位**，把『线索/待复核』升成『已复核』时根本不触发。实测：建一条 tier=线索 的发现，`--edit-finding RTEST-F1 --tier 已复核 --evidence ''` → rc=0 落库，落库状态 tier=已复核 + evidence=[]（非法组合，check 事后才红）。同族：--tier 线索 可把『采纳』条目改成『线索』（线索+采纳 是 check 明令禁止的组合），edit_finding 也不拦。这条正好打在台账自己的写入口上——本轮 22 条发现全部经它落账。",
+          "status": "挂起",
+          "evidence": [
+            "_rigcheck/critique_log.py:743"
+          ],
+          "status_at": "2026-12-03",
+          "status_history": [
+            {
+              "status": "挂起",
+              "at": "2026-12-03",
+              "by": "cli"
+            }
+          ]
+        },
+        {
+          "id": "R38-F29",
+          "category": "工具",
+          "tier": "已复核",
+          "claim": "docs_meta 的 reclass/archive/seed 用 Path.write_text 写回 → Windows 上 LF 文件被整体改写为 CRLF，真改动被全文假 diff 淹没。三处写回（docs_meta.py:191 / :239 / :305）都走 write_text，Windows 下按 os.linesep 翻译换行。同仓 docgen 已为同一问题写了防护 _dominant_eol（docgen.py:763-772，docstring 明写『本仓库的 md 行尾不统一……若一律用 newline=\"\n\"，CRLF 文件会被整体改成 LF，git diff 变成「全文重写」』）并按原行尾写回，docs_meta 三处没跟。注意本仓 .gitattributes 是 `* text=auto eol=lf`，git 归一后哈希层一致，但**工作区文件确实变 CRLF、归一前的 git diff 显示全文重写**。",
+          "status": "挂起",
+          "evidence": [
+            "_rigcheck/docs_meta.py:305"
+          ],
+          "status_at": "2026-12-03",
+          "status_history": [
+            {
+              "status": "挂起",
+              "at": "2026-12-03",
+              "by": "cli"
+            }
+          ]
+        },
+        {
+          "id": "R38-F30",
+          "category": "工具",
+          "tier": "已复核",
+          "claim": "backup_manifest 指纹范围与目的相反：第三方 upstream 大文件被收进清单，账仓内该指纹的件反而缺失，且脚本无『上轮 vs 本轮』差集自检。main()（backup_manifest.py:19-55）只跳 node_modules/.git/快照夹 与 /legacy/，不跳 upstream/，也不把 _rigcheck/reports/ 当账仓单列。实测现行 _rigcheck/reports/backup_manifest.sha256 共 604 行：upstream/ 占 5 行（DeepSeek_Reset_4K_Lite 的 .blend/.glb、voxel-chibi-character 的 rigged.glb 等第三方资产），reports/ 前缀只占 1 行（reports/gen/fangnai_fbx44.glb）。docstring（:5-7）自陈口径是『.blend/.glb/.fbx/.npz，跳过 node_modules/legacy』——按 docs/735 的上游许可要点，upstream 是第三方随仓库带的依赖、多数无再分发授权，哈希它既无价值也不该进交付指纹账。",
+          "status": "挂起",
+          "evidence": [
+            "_rigcheck/backup_manifest.py:26"
+          ],
+          "status_at": "2026-12-03",
+          "status_history": [
+            {
+              "status": "挂起",
+              "at": "2026-12-03",
+              "by": "cli"
+            }
+          ]
+        },
+        {
+          "id": "R38-F31",
+          "category": "工具",
+          "tier": "已复核",
+          "claim": "viewer 对照视图的前端缓存键漏掉 outfit 维度 → 多服装资产显示错套服装的参考图。后端 /api/compare-shots 明确按请求体的 outfit 选参考图（viewer_serve.py:1333-1345：outfit 命中 <资产>/<服装>/参考图/views/*.png 就用它，否则回退资产根），而前端 app.js:413 的缓存键是 `dir + '|' + obj`（app.js:409 注释也自陈『键 = dir|obj』），不含 outfit。后果：先在服装 A 下点『🖼 对照视图』、再切到服装 B（同一 obj），第二次命中缓存**不发请求**，显示服装 A 的立绘；白模渲染不变（obj 相同）所以画面上完全看不出配错——对照闸把『设计意图』对错套。且 `_vCompare.cache` 全文件只 set/get、从不清空（setAsset 清的是 _vActiveObj），错误条目会一直残留到换 obj/换资产。",
+          "status": "挂起",
+          "evidence": [
+            "_rigcheck/viewer_serve.py:1333"
+          ],
+          "status_at": "2026-12-03",
+          "status_history": [
+            {
+              "status": "挂起",
+              "at": "2026-12-03",
+              "by": "cli"
+            }
+          ]
+        },
+        {
+          "id": "R38-F32",
+          "category": "工具",
+          "tier": "已复核",
+          "claim": "动作页同一行里『最坏 mm 的颜色档』与『vs gate 倍数』用两套 gate 真值源，色阶与倍数互相打架。app.js:101 的 sevCss 用**模块级 gate**（app.js:3119 `gate = D.gate_mm || a?.gate_mm || 9`，即当前加载的 defect json 的 gate），而 app.js:1419-1427 的倍数列用 `agate = a?.gate_mm || gate`（本资产**指针件**的 gate）。R13-F4 的修复只把倍数与标题切到指针件，sevCss 没跟着切。后果：资产指针件 gate 与当前 defect json 的 gate 分叉时（丛雨 9.0 vs 9.11 这类），同一行里『2.0×』的倍数按指针件算、颜色档按当前 json 的阈值算 → 用户读倍数和读颜色得到两个口径的结论。这是 R13-F4 修复后的**同行新分叉**，不是 R13-F4 原文的『两套阈值并存』。",
+          "status": "挂起",
+          "evidence": [
+            "_rigcheck/defect_viewer/app.js:1419"
+          ],
+          "status_at": "2026-12-03",
+          "status_history": [
+            {
+              "status": "挂起",
+              "at": "2026-12-03",
+              "by": "cli"
+            }
+          ]
+        },
+        {
+          "id": "R38-F33",
+          "category": "工具",
+          "tier": "已复核",
+          "claim": "cmd_deliver 的 manifest 步只拦 rc>=2 → manifest 的**校验类失败**（rc=1）被当正常，deliver 返回 0（假绿），asset.json 根本没写出。cmd_deliver（run.py:606-610）判 `if p.returncode >= 2` 才报『manifest 崩溃』；而 manifest 的参数/一致性校验一律用 `raise SystemExit(\"中文消息\")`（manifest.py:248/282/297/360/408/414/423/429/459/511/541/548 等 12+ 处）——Python 对字符串参数退出码是 **1**（消息打 stderr），不是 2。实测：manifest --gen BAD_FORMAT_NO_EQUALS → rc=1、stderr『--gen 要写成 key=value』，asset.json 未重建；deliver 侧只拦 rc>=2 → 这个 rc=1 被当【成功】。后果：gate PASS + bind ok 时 deliver 返回 0（假绿），而 asset.json 停在旧版本——『重跑 deliver 洗掉 known_limits』（docs/181）会真的发生，但用户看到的是绿灯。",
+          "status": "挂起",
+          "evidence": [
+            "_rigcheck/manifest.py:248"
+          ],
+          "status_at": "2026-12-03",
+          "status_history": [
+            {
+              "status": "挂起",
+              "at": "2026-12-03",
+              "by": "cli"
+            }
+          ]
+        },
+        {
+          "id": "R38-F34",
+          "category": "工具",
+          "tier": "已复核",
+          "claim": "flowcheck 单文件 GLB 模式**从不调 check_stage** → 对带骨架 GLB 一行都不判，恒「全绿」。flowcheck.py:210-213：`if not obj_path:` 直接落 rows=[('S0-S3','无 OBJ 可查','-',True,...)]，而 check_stage（:73）才是真正做 S2 有骨架/主骨承载、S3 材质带贴图、S4 动作非常量判定的地方。后果：`flowcheck.py x.glb`（单文件模式）对真实带骨架交付件（实测 congyu_sym_animated.glb，joints=73）S2/S3/S4 全部不判、恒绿 rc=0——比「跳过」更坏，因为输出写着 PASS。另 :222-226 的『GLB 路径修正』在 rows 算完之后才执行，是死代码。",
+          "status": "挂起",
+          "evidence": [
+            "_rigcheck/flowcheck.py:220"
+          ],
+          "status_at": "2026-12-03",
+          "status_history": [
+            {
+              "status": "挂起",
+              "at": "2026-12-03",
+              "by": "cli"
+            }
+          ]
+        },
+        {
+          "id": "R38-F35",
+          "category": "工具",
+          "tier": "已复核",
+          "claim": "flowcheck 目录模式优先挑 .work 里的废弃试验 OBJ → S0/S1/S3 的拓扑与 UV 结论下到错件上。flowcheck.py:194 `obj_path = next((p for p in objs if '.work' in p), objs[0] if objs else None)` —— .work 是 AGENTS 明定的『资产实验中间件』区（废弃版、dbg_、试验脚本产物都在这），把 .work 里的 OBJ 排在真实生成件之前挑。实测：丛雨选到 `.work\tripo_redo\\congyu_tripo.obj` 而非真实生成件，于是『连通块数 / UV 占比 / 三角面』这些 S0/S1 结论全是错件的数。",
+          "status": "挂起",
+          "evidence": [
+            "_rigcheck/flowcheck.py:194"
+          ],
+          "status_at": "2026-12-03",
+          "status_history": [
+            {
+              "status": "挂起",
+              "at": "2026-12-03",
+              "by": "cli"
+            }
+          ]
+        },
+        {
+          "id": "R38-F36",
+          "category": "工具",
+          "tier": "已复核",
+          "claim": "flowcheck 的 GLB 闸门读数**不经返回码传导**、且走共享固定名临时文件 → FAIL 事实不生效 + 多资产/并发读上一轮或别资产的读数。sh()（flowcheck.py:28-34）失败返回 None，但 :112 的 `g = sh([... glb_gate.py ...])` **返回值 g 从未被使用**，:113-121 无条件从共享固定名 `reports/_flowcheck_glb.json` 读——①glb_gate rc=1（判 FAIL）时读数照样被读进 S2/S4 判定（FAIL 事实不通过 rc 传导）；②该文件名不带资产/服装维度，连跑两个资产时第二次会读到第一个的读数（文件不会随 run 被清）；③并发跑两个资产会互相覆盖。",
+          "status": "挂起",
+          "evidence": [
+            "_rigcheck/flowcheck.py:28"
+          ],
+          "status_at": "2026-12-03",
+          "status_history": [
+            {
+              "status": "挂起",
+              "at": "2026-12-03",
+              "by": "cli"
+            }
+          ]
+        },
+        {
+          "id": "R38-F37",
+          "category": "工具",
+          "tier": "已复核",
+          "claim": "docdup 的 SKIP_DIRS 用**子串**匹配路径 → 含 'upstream'/'vendor' 字样的正常文档整篇被排除出近重复扫描。_md_files（docdup.py:45-55）判 `if any(seg in rel for seg in SKIP_DIRS): continue`，SKIP_DIRS 含 'upstream' 与 'vendor'（:38-40），本意是跳过目录，但这判断作用在**整条相对路径字符串**上 → 文件名里含这些子串的文档被误杀。实测：`docs/735-upstream_inventory_2026-12-02.md`（上游清单，正文点名引用它）与 `docs/137-dual_vendor_ab_2026-11-29.md` 均 in scan=False。两篇都是被 AGENTS/其它文档引用的事实文档，被排除后近重复检测对它们零覆盖。",
+          "status": "挂起",
+          "evidence": [
+            "_rigcheck/docdup.py:38"
+          ],
+          "status_at": "2026-12-03",
+          "status_history": [
+            {
+              "status": "挂起",
+              "at": "2026-12-03",
+              "by": "cli"
+            }
+          ]
+        },
+        {
+          "id": "R38-F38",
+          "category": "工具",
+          "tier": "已复核",
+          "claim": "run() 的 DIGEST keep 告警只在 returncode==0 时触发 → 探针判 FAIL（rc=1）时『keep 关键词 0 命中』被静默吞掉，而这正是最该让人看的场合。run.py:337 的条件是 `if keep and not verbose and shown == 0 and p.stdout.strip() and p.returncode == 0:`。探针正常判定不合格时 rc=1 → 整个告警被跳过；而 keep 0 命中恰恰说明『探针改了措辞，摘要失效』（R8-F3 的根治是 JSON 通道，keep 只是过渡警报）。",
+          "status": "挂起",
+          "evidence": [
+            "_rigcheck/run.py:337"
+          ],
+          "status_at": "2026-12-03",
+          "status_history": [
+            {
+              "status": "挂起",
+              "at": "2026-12-03",
+              "by": "cli"
+            }
+          ]
+        },
+        {
+          "id": "R38-F39",
+          "category": "工具",
+          "tier": "已复核",
+          "claim": "run.py texture 的【使用错误】与【结构硬伤】同用退出码 1，使用者无法区分。cmd_texture（run.py:446-482）默认 path='.'；对目录走 probe_texture → 抛 SystemExit（rc=1），而 :481 `return 1 if r['verdict'] in ('NO_IMAGE','EXTERNAL_IMG','NON_POT') else 0` 对结构硬伤也是 rc=1。docstring（:447-449）自己区分了『结构硬伤退码 1，纯提示档退码 0』，但没给『用法错误』留码 → CI/脚本里『贴图有硬伤』与『命令写错了』同码，无法自动判别。",
+          "status": "挂起",
+          "evidence": [
+            "_rigcheck/run.py:452"
+          ],
+          "status_at": "2026-12-03",
+          "status_history": [
+            {
+              "status": "挂起",
+              "at": "2026-12-03",
+              "by": "cli"
+            }
+          ]
+        },
+        {
+          "id": "R38-F40",
+          "category": "工具",
+          "tier": "待复核",
+          "claim": "status_scan 的 backup_manifest 清单是**模块级永不变**的缓存 → doctor 重算清单后，同进程内的 status 仍按旧清单判新鲜度。_load_sha_manifest（status_scan.py:38-59）用 `global _SHA_MANIFEST` + `if _SHA_MANIFEST is not None: return` 缓存，永不失效；而 scan_tree（:1400）只清 _LISTING、不清 _SHA_MANIFEST。后果：doctor 串跑 backup_manifest 重算 sha256 清单后，紧接着跑的 status 用的是**重算前的旧清单** → 新鲜度判据（STALE_FREEZE 等五态）按旧 sha 判，与落盘的 asset.json 冻结指纹不一致时结论相反。标注为待复核：需确认 doctor 的执行顺序与 status 的调用是否真在同一进程（doctor 是 subprocess 串跑，可能天然隔离）。",
+          "status": "挂起",
+          "evidence": [
+            "_rigcheck/status_scan.py:1400"
+          ],
+          "status_at": "2026-12-03",
+          "status_history": [
+            {
+              "status": "挂起",
+              "at": "2026-12-03",
+              "by": "cli"
+            }
+          ]
+        },
+        {
+          "id": "R38-F41",
+          "category": "工具",
+          "tier": "已复核",
+          "claim": "uv_area_budget.py 在含『无 vt 面』的 OBJ 上必崩（TypeError）。两段循环按**不同的面集合**推进：face_meta 只在有完整 vt 的面上 append（:163 `if len(ti) < 3 or any(t is None for t in ti): continue`），而三角化循环 `for k, (vi, ti) in enumerate(faces)` 按**全部面**枚举（:200）——k 一旦与 face_meta 下标错位，ti 是含 None 的面 → norm(None, n_vt) 抛 TypeError: '>' not supported between instances of 'NoneType' and 'int'（:131）。`if k >= len(face_meta): continue`（:201）只救尾部面，不救『前面夹着无 vt 面』造成的错位，还会把合法面的 sh/isl 用错。触发件：生成端 AI 网格常见『部分面带 UV、部分不带』。",
+          "status": "挂起",
+          "evidence": [
+            "_rigcheck/uv_area_budget.py:163"
+          ],
+          "status_at": "2026-12-03",
+          "status_history": [
+            {
+              "status": "挂起",
+              "at": "2026-12-03",
+              "by": "cli"
+            }
+          ]
+        },
+        {
+          "id": "R38-F42",
+          "category": "工具",
+          "tier": "已复核",
+          "claim": "uv_area_budget.py 的 FACE_FRAGMENT_SHELL 判据硬编码 Z 轴 → Y-up 件上把『前部小壳』误标为『上部碎壳』，真正在头顶的碎壳反而漏标。判据（uv_area_budget.py:286）写死 `zmin, zmax = float(lo[2]), float(hi[2])` 并比 `r['centroid_z']` 的相对位置 >0.6，注释自陈本意是『模型**上部**（高度 >60%）且面积 <0.5% 的壳（脸/发丝碎壳）』——但第 3 轴在 Y-up 件上是**前后向**不是高度（仓库里 Y-up 与 Z-up 两套约定并存，AGENTS 明写别硬编码朝向）。同文件 _views（:333-347）已按 bbox 最长轴正确判 up（up = argmax(hi-lo)），判据却没用。实测 Y-up 件（身高沿 Y=1.6、深度 Z∈[-0.5,0.5]）中一个质心在 z=0.45、y=0.8（约 50% 身高）的小壳被标 FACE_FRAGMENT_SHELL。该 flag 决定 PNG 高亮与『别以为换 UV 能修』提示，会误导选版。",
+          "status": "挂起",
+          "evidence": [
+            "_rigcheck/uv_area_budget.py:341"
+          ],
+          "status_at": "2026-12-03",
+          "status_history": [
+            {
+              "status": "挂起",
+              "at": "2026-12-03",
+              "by": "cli"
+            }
+          ]
+        },
+        {
+          "id": "R38-F43",
+          "category": "工具",
+          "tier": "已复核",
+          "claim": "uv_island_stats.py 的岛数按 vt **索引**判等，与权威口径 uv_peek（坐标键）分叉，同一缝件报数不同。uv_island_stats.py:64-74 的并查集直接 union(a,b) 用 vt 索引；uv_peek.uv_island_count 用坐标键（R11-F1 已定口径，AGENTS『岛数比较只认焊后口径』也建在它上面）。实测：同坐标/异 vt 索引的缝件（f 1/1 2/2 3/3 + f 1/4 2/5 3/6，vt 1-3 与 4-6 坐标相同）→ uv_island_stats 报 islands_raw=2、uv_peek 报 1。消费端若用本脚本会多算一档岛数；且本脚本无 uv_islands_welded 双口径，与 uv_peek rev3 也不一致。",
+          "status": "挂起",
+          "evidence": [
+            "_rigcheck/uv_island_stats.py:64"
+          ],
+          "status_at": "2026-12-03",
+          "status_history": [
+            {
+              "status": "挂起",
+              "at": "2026-12-03",
+              "by": "cli"
+            }
+          ]
+        },
+        {
+          "id": "R38-F44",
+          "category": "工具",
+          "tier": "已复核",
+          "claim": "selfint_peek.sweep_pairs 每三角形候选对上限 4000 且**静默丢弃**真实候选 → 自交计数低估，且低估的正是最该报的密集穿插区。sweep_pairs（selfint_peek.py:61-81）从扫描窗口 `while k < n and lo[k,0] <= hi[i,0]` 里取满 4001 对就 break（:78），后续候选不进 pairs，无任何『已截断』标记。后果：selfint_pairs/same_part/cross_part/rate_per_1k_tris/depth_max_mm 全被低估。触发件：自交密集网格（本仓实测碎壳脸『99.0% 蝴蝶结是同一片布对自己折』），某个大三角的 AABB 与 >4000 个小三角 AABB 重叠。",
+          "status": "挂起",
+          "evidence": [
+            "_rigcheck/selfint_peek.py:78"
+          ],
+          "status_at": "2026-12-03",
+          "status_history": [
+            {
+              "status": "挂起",
+              "at": "2026-12-03",
+              "by": "cli"
+            }
+          ]
+        },
+        {
+          "id": "R38-F45",
+          "category": "工具",
+          "tier": "已复核",
+          "claim": "obj_peek / part_peek / uv_peek 对 OBJ 的**负顶点索引**处理不一致：obj_peek 与 part_peek 直接 KeyError 崩溃，uv_peek 内部两处口径也不一致。rigcheck_util.load_obj_faces（:433）`int(t.split('/')[0])` 不归一负索引，remap 键是 1-based 正整数 → remap[-3] KeyError；uv_peek.uv_island_count 做了归一（norm），但 uv_peek.weld_shell_count（:124-132 `remap.get(vi, vi)`）没做 → 负索引全当不存在，weld_shell_count 恒 0。实测合成件 `f -4/-1 -3/-2 -2/-3`：obj_peek KeyError -4、part_peek KeyError -4、uv_peek.weld_shell_count → 0 而 uv_island_count 正常。负索引是 OBJ 标准相对索引（-1=末顶点），AI 生成件与手写 OBJ 常见。",
+          "status": "挂起",
+          "evidence": [
+            "_rigcheck/uv_peek.py:124"
+          ],
+          "status_at": "2026-12-03",
+          "status_history": [
+            {
+              "status": "挂起",
+              "at": "2026-12-03",
+              "by": "cli"
+            }
+          ]
+        },
+        {
+          "id": "R38-F46",
+          "category": "工具",
+          "tier": "已复核",
+          "claim": "uv_island_stats.py 无参数运行抛 IndexError，且整脚本是**模块级执行**（无 main()/__main__ 守卫）。:17-18 `argv = sys.argv[1:]; src = Path(argv[0])` → 无参即 IndexError: list index out of range；且任何 `import uv_island_stats` 也会直接崩（无法被测试导入）。同类无参脚本都给了 usage 与返回码（uv_area_budget 返回 2、glb_uv_peek 返回 1），本脚本独缺。另本脚本未加 ensure_utf8_stdio()，GBK 控制台下打印中文文件名会 UnicodeEncodeError。",
+          "status": "挂起",
+          "evidence": [
+            "_rigcheck/uv_island_stats.py:17"
+          ],
+          "status_at": "2026-12-03",
+          "status_history": [
+            {
+              "status": "挂起",
+              "at": "2026-12-03",
+              "by": "cli"
+            }
+          ]
+        },
+        {
+          "id": "R38-F47",
+          "category": "工具",
+          "tier": "已复核",
+          "claim": "uv_area_budget.py 的岛标签被**二次解析** → 面被归错岛。face_meta 在 :190 已把 isl 解析成标签（int），但 :204 又拿标签当**并查集根键**查 isl_lab（`isl = isl_lab.get(isl, isl)`）→ 命中别的岛就把该面归错。后果：shell_islands[sh].add(isl) 计数与 totals.uv_islands（用 find 解析，是对的）不一致、shell_uv_area 摊错岛。合成演示（三岛 root→label={0:0, 5:1, 1:2}，某面标签=1 → get(1,1) 落到 label 2）→ 面被误映射。",
+          "status": "挂起",
+          "evidence": [
+            "_rigcheck/uv_area_budget.py:190"
+          ],
+          "status_at": "2026-12-03",
+          "status_history": [
+            {
+              "status": "挂起",
+              "at": "2026-12-03",
+              "by": "cli"
+            }
+          ]
+        },
+        {
+          "id": "R38-F48",
+          "category": "工具",
+          "tier": "已复核",
+          "claim": "glb_uv_overlap_peek.overlap_area 的 SAT 分离轴把『共顶点/共边三角形』判为重叠（假阳性），与 clip_area 不互洽。overlap_area（glb_uv_overlap_peek.py:122-139）用 -1e-7 余量判『分开』，共顶点对在该余量下算『未分离』→ 返回 True；而同文件 clip_area 精确判定交叠面积为 0.0 → **布尔与面积不同向**。实测随机样本找到真实反例（SAT True 而 clip_area=0.0）。后果：虽然 probe 后续用 clip_area < DUST 拦下尘埃，但这些邻接对会进 pairs_tested/seen_pair 并多算一次 clip_area（性能噪音），更关键的是该函数被 selftest 当契约入口，契约『bool True ⇒ 有交叠』本身不成立。",
+          "status": "挂起",
+          "evidence": [
+            "_rigcheck/glb_uv_overlap_peek.py:137"
+          ],
+          "status_at": "2026-12-03",
+          "status_history": [
+            {
+              "status": "挂起",
+              "at": "2026-12-03",
+              "by": "cli"
+            }
+          ]
+        },
+        {
+          "id": "R38-F49",
+          "category": "工具",
+          "tier": "已复核",
+          "claim": "glb_uv_overlap_peek 的 utilization 不按 bbox 归一，却自称『相对 [0,1]² 的铺满度』→ 该字段对『浪费多少』零判别力。:298 `utilization: round(total_area / 1.0, 4)`：不除以 bbox 面积，也不区分单材质/多材质。UV 只铺 0-0.5 的合法件报 0.25（按 bbox 应为 1.0）；真铺满且多材质各自 0-1 的件因跨材质面积相加报 >1。同文件 :299 有真实的 uv_bbox 字段却不联动，与 uv_peek 的 coverage=(hi_u-lo_u)*(hi_v-lo_v)（真实 bbox 面积）口径分叉。",
+          "status": "挂起",
+          "evidence": [
+            "_rigcheck/glb_uv_overlap_peek.py:298"
+          ],
+          "status_at": "2026-12-03",
+          "status_history": [
+            {
+              "status": "挂起",
+              "at": "2026-12-03",
+              "by": "cli"
+            }
+          ]
+        },
+        {
+          "id": "R38-F50",
+          "category": "工具",
+          "tier": "已复核",
+          "claim": "part_peek 与 obj_peek 对同一网格的**绕向冲突边数与非流形边数不一致**（2~3 倍差），同族脚本判据分叉。obj_peek（:84-89）对**全模型去重边**后统计（`flip_edges = sum(1 for d in edge_dir.values() if len(d)==2 and d[0]==d[1])`，每边只计一次）；part_peek（:236-242）在**逐面**循环里累加 `comp_flip[root] += 1` / `comp_nm[root] += 1`，同一条边被它的两个（或三个）邻接面各计一次。实测：flip.obj（f 1 2 3 + f 1 2 4）→ part_peek 报 flip_edges=2、obj_peek 报 1；nm.obj（三面共边）→ part_peek 报 nonmanifold_edges=3、obj_peek 报 1。两脚本自称同口径，实测同网格指标差 2~3 倍 → 选版与体检对同一个件会给出不同的拓扑结论。",
+          "status": "挂起",
+          "evidence": [
+            "_rigcheck/obj_peek.py:89"
+          ],
+          "status_at": "2026-12-03",
+          "status_history": [
+            {
+              "status": "挂起",
+              "at": "2026-12-03",
+              "by": "cli"
+            }
+          ]
+        },
+        {
+          "id": "R38-F51",
+          "category": "工具",
+          "tier": "已复核",
+          "claim": "shot_turnaround.py 与 ref_overlay_render.py 的正面轴校验接受 ±Z（up 轴）→ 下游 side/right 向量退化成零向量，相机落在模型中心渲出废图。shot_turnaround.py:139 用 obj_facing._AXIS_VEC 收口校验，而该表含 '+Z'/'-Z'（obj_facing.py:441-443），故 --front-axis +Z 通过；随后 :144-145 `side_dir=(-front_dir[1], front_dir[0], 0)`、`back_dir=(-front_dir[0], -front_dir[1], 0)` 对 ±Z 全为 (0,0,0) → 相机位置 = 包围盒中心、视线向量为零，to_track_quat 对零向量求向未定义。ref_overlay_render.py:86-90 同样放行 +Z，:121-122 的 front/right 零向量 → u = V@right 全零、model_w=0、cam_center==cam_loc。两处都**静默**（不报 BAD_FRONT_AXIS），产出废图而非报错。对照组：hilite_render.py:105-108 用白名单 {'+X','-X','+Y','-Y'} 正确拒绝 Z；mesh_render 走 view_rot_for_facing 有 up!='Z' 守卫。",
+          "status": "挂起",
+          "evidence": [
+            "_rigcheck/ref_overlay_render.py:86"
+          ],
+          "status_at": "2026-12-03",
+          "status_history": [
+            {
+              "status": "挂起",
+              "at": "2026-12-03",
+              "by": "cli"
+            }
+          ]
+        },
+        {
+          "id": "R38-F52",
+          "category": "工具",
+          "tier": "已复核",
+          "claim": "anim_defect_export.py 的 --posed-frames 是无效参数：posed_positions 从不写入 → viewer『变形形态』层对动作读数永远置灰。:242-244 `if a.posed_frames > 0: for r in poses_out[a.posed_frames:]: r.pop('posed_positions', None)` 是恒空操作（该文件逐字只有这一处 posed_positions、没有任何赋值；对照 defect_export.py:237 有 `rec['posed_positions'] = pp.round(4).tolist()` 写入、:247 同款 pop）。而两文件号称输出同 schema、:58-59 的参数说明写「导出最坏前 N 帧的变形位置快照（viewer『变形形态』层用）」。后果：前端 app.js:3687 `tPosed.disabled = !D.poses.some(p => p.posed_positions)`、:3244 同款判据 → 动作读数（mode=anim）的变形形态图层**永远禁用**，用户带 --posed-frames 5 也看不到任何变形快照，且无任何告警。",
+          "status": "挂起",
+          "evidence": [
+            "_rigcheck/defect_viewer/app.js:3687"
+          ],
+          "status_at": "2026-12-03",
+          "status_history": [
+            {
+              "status": "挂起",
+              "at": "2026-12-03",
+              "by": "cli"
+            }
+          ]
+        },
+        {
+          "id": "R38-F53",
+          "category": "工具",
+          "tier": "已复核",
+          "claim": "crop_turnaround.py 的 --height-px 裁掉的是**头顶**而不是脚底，与注释意图相反。:41-43 注释自述『Blender 像素原点在左下，裁底部 = 保留上部』，但实现是 `y_end = h - args.height_px` + `crop = px[0:y_end, ...]` —— px 第 0 行是**底**行，保留的恰是底部区段、丢掉的是顶部（头/发）区段。实测区段颠倒：h=1024、hp=100 时代码保留 rows 0..923（底部），注释意图要保留 rows 100..1023（顶部）。对 T-pose 三视图，--height-px 会切掉头部而不是修脚底边。全仓 grep --height-px 无调用方，属潜伏参数。",
+          "status": "挂起",
+          "evidence": [
+            "_rigcheck/crop_turnaround.py:42"
+          ],
+          "status_at": "2026-12-03",
+          "status_history": [
+            {
+              "status": "挂起",
+              "at": "2026-12-03",
+              "by": "cli"
+            }
+          ]
+        },
+        {
+          "id": "R38-F54",
+          "category": "工具",
+          "tier": "已复核",
+          "claim": "bl_bridge.py 的 call() 超时抛 RuntimeError 不被 main() 捕获 → 裸 traceback、退出码错（应 2）。call()（:29-43）在 recv 循环耗尽 deadline 后 `raise RuntimeError(f'没有收到完整响应：{buf[:200]!r}')`，而 main() 的 except 元组只有 (ConnectionRefusedError, socket.timeout)（:77-78）→ RuntimeError 逃逸，Python 打印完整堆栈、退出码 1（不是约定的 2）。与『连不上返回 2 + 提示检查插件』的既有处理不一致。触发形态：--port 配错但端口被别的服务占用（响应非桥协议 JSON）、或插件半包/断包。",
+          "status": "挂起",
+          "evidence": [
+            "_rigcheck/bl_bridge.py:77"
+          ],
+          "status_at": "2026-12-03",
+          "status_history": [
+            {
+              "status": "挂起",
+              "at": "2026-12-03",
+              "by": "cli"
+            }
+          ]
+        },
+        {
+          "id": "R38-F55",
+          "category": "工具",
+          "tier": "已复核",
+          "claim": "smart_render.py 缺必需参数时 argv.index() 抛 ValueError 裸 traceback、无用法提示。:26-27 `IN = argv[argv.index('--in') + 1]`、`OUTDIR = argv[argv.index('--outdir') + 1]` 无存在性检查 → 漏参即 ValueError: '--in' is not in list，Blender 打印裸堆栈、退出码非 2。与同组其它脚本的用法提示行为不一致（mesh_render 有 parse_args 校验、crop_turnaround 用 argparse required）。",
+          "status": "挂起",
+          "evidence": [
+            "_rigcheck/smart_render.py:26"
+          ],
+          "status_at": "2026-12-03",
+          "status_history": [
+            {
+              "status": "挂起",
+              "at": "2026-12-03",
+              "by": "cli"
+            }
+          ]
+        },
+        {
+          "id": "R38-F56",
+          "category": "工具",
+          "tier": "待复核",
+          "claim": "anim_render.py 的正面轴默认**硬编码 +Y**，对 ±X 朝向的资产默认渲出侧视图。:62 `axis = o.get('axis', 'Y').upper()`，:64-67 按 axis 选 `cam_loc = center + (0, sign*dist, 0)`（Y）或 `(sign*dist, 0, 0)`（X），无任何 facing 自动判路径 —— 对照 shot_turnaround / pose_render / hilite_render 都有 detect_facing 自动判。触发：脸朝 ±X 的资产（docs/103 实测小春脸朝 ±X）不带 --axis 直接跑 → 相机在 +Y 侧，等于从侧方拍『正面』。注释自陈『各资产朝向不同（芳乃脸朝 ±Y，小春脸朝 ±X）→ --axis 选轴』，即把朝向判定的责任推给调用方 —— 违反 AGENTS『别在任何渲染/比对脚本里硬编码朝向』，抄别件命令就会静默渲侧视图当正面。标注待复核：需 Blender 实渲确认（禁跑 Blender）。",
+          "status": "挂起",
+          "evidence": [
+            "_rigcheck/anim_render.py:62"
+          ],
+          "status_at": "2026-12-03",
+          "status_history": [
+            {
+              "status": "挂起",
+              "at": "2026-12-03",
+              "by": "cli"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "R39-2026-12-03-bloat-judgment-audit",
+      "date": "2026-12-03",
+      "scope": "臃肿与判据有效性盘点（docs/738）：未收编脚本与 E 层存档层 + 四条判据缺陷（形变闸门零判别力 / 冻结读数不记规则版本 / budget 重复计数 / 存档层永不退役）",
+      "agents": "主代理 + 3 组对抗性复核子代理",
+      "declared_categories": [
+        "工具",
+        "形变",
+        "文档",
+        "流程"
+      ],
+      "findings": [
+        {
+          "id": "R39-F1",
+          "category": "工具",
+          "tier": "已复核",
+          "claim": "冻结读数不记规则版本，判据一改全部旧读数静默作废，status 查不出。实测：glb_gate.py:432-435 已产出 tool_rev + src_sha256，但 manifest.py:715-718 固化时只抄 verdict + findings，把版本信息丢了；8 份 asset.json 的 checks（glb_gate/deform_probe/deform_pose/anim_probe）无一带 rev。实测后果：鞍马小春同一 sha，asset.json 记 PASS 而今日 run.py gate 记 FAIL（成因是 rig_families.py:130-134 的 CORE/EMPTY_CHAIN 家族判据，而 rig_families.py 本身也没有任何 rev，改 CORE 不会留下痕迹）。修法（docs/738 方案 A）：manifest 抄已有键 + probe_deform/anim_probe/rig_families 各加语义 rev 常量 + status 出黄旗 RULE_REV_UNKNOWN/RULE_REV_OLD（不做硬红，撞 docs/181 §四④/§七.2 别再提新闸）+ toollint 规则 16 扩到冻结副本。",
+          "status": "挂起",
+          "evidence": [
+            "_rigcheck/manifest.py:715",
+            "_rigcheck/status_scan.py",
+            "_rigcheck/rig_families.py:130",
+            "_rigcheck/glb_gate.py:432"
+          ],
+          "plan": "落地 docs/738 §四方案 A：manifest 抄 tool_rev/src_sha256；rig_families 加 RIG_FAMILIES_REV 并入 glb_gate 的 tool_rev；probe_deform/anim_probe 加 PROBE_REV；status 出黄旗；toollint 规则 16 扩到 asset.json 的 checks。",
+          "status_at": "2026-12-03",
+          "status_history": [
+            {
+              "status": "挂起",
+              "at": "2026-12-03",
+              "by": "cli"
+            }
+          ]
+        },
+        {
+          "id": "R39-F2",
+          "category": "形变",
+          "tier": "已复核",
+          "claim": "形变闸门判据零判别力：8/8 交付件全红，超线率 32.19%–76.03%（丛雨 61.19/茉子 59.36/芳乃 46.80/小春 35.84/芦花 76.03/战舰 63.01/莲 32.19/碧蓝 46.58），且与 AGENTS 自己 docs/149:33「凡量纲不与 mm 共享的（IoU、失败率、拉伸比）一律只做横向比较，不进验收」和 docs/001:506-509「失败率不能用来判绑得好不好」直接冲突——超线姿态数(over_line_poses/failed_poses)本质是布尔粗旗标不是质量分，docs/017 §四 已定义判别量是最坏 mm + 超线边数。修法（docs/738 方案 B，经对抗复核后改）：不用率做相对判据，改用有 mm 量纲的量级（peak_mm + 按面数归一的 over_total，实测 over_total/千面 121.9–2,119.3、中位 638.4），回归检测走同资产 vs 上一版基线（沿用 e1_gate --baseline 既有 idiom），不新增硬红闸，与 R33-F3 的五态分解合并拍板。",
+          "status": "挂起",
+          "evidence": [
+            "_rigcheck/manifest.py:798",
+            "docs/149-agents_slim_2026-11-30.md:33",
+            "docs/001-RIGCHECK.md:506"
+          ],
+          "plan": "落地 docs/738 §四方案 B：量级横向比（面数归一）+ 同资产 vs 上一版 peak_mm 报告项；known_limits 门槛不动（否则 LIMITS_WASHED 假红）；与 R33-F3 五态分解合并拍板，不另起相对阈值。",
+          "status_at": "2026-12-03",
+          "status_history": [
+            {
+              "status": "挂起",
+              "at": "2026-12-03",
+              "by": "cli"
+            }
+          ]
+        },
+        {
+          "id": "R39-F3",
+          "category": "工具",
+          "tier": "已复核",
+          "claim": "budget 闸门口径自相矛盾：(a) 重复计数——run.py:62 用 root.rglob('asset.json') 扫全树且未排除 _rigcheck/.work/，实测 run.py budget . 出 16 行 / 8 资产（同一资产被算两次）；(b) 退出码与文案矛盾——BONES_LOW 判据（rigcheck_util.BONES_MIN=60）使 8/8 资产全部触发，退出码恒 1，而 run.py 的 budget 文本写「不是出库闸门」，于是「红了」与「不是闸门」同时成立；AGENTS 快速上手表把 budget 列为『入场预算（硬门槛：不过就不许往下走）』，两者直接对撞。与 R38-F3（frame_worst.py 硬编码 9mm）同一根因的不同表现：那条是阈值被抄了一份，这条是阈值抄对了但抄到了另一个判据上。",
+          "status": "挂起",
+          "evidence": [
+            "_rigcheck/run.py:62",
+            "_rigcheck/rigcheck_util.py"
+          ],
+          "plan": "rglob 排除 _rigcheck/.work/（或只认资产根的 asset.json）；对齐退出码与文案：要么 budget 明确不是闸门（退出码 0 + 黄旗），要么升格为闸门并写清口径。",
+          "status_at": "2026-12-03",
+          "status_history": [
+            {
+              "status": "挂起",
+              "at": "2026-12-03",
+              "by": "cli"
+            }
+          ]
+        },
+        {
+          "id": "R39-F4",
+          "category": "工具",
+          "tier": "已复核",
+          "claim": "E 层「存档层」永不退役：docs/016 E 层点名 46 个、盘上在 35 个、已死 11 个（1 个脚本 dbg_cdp_home + 10 个是文档号假条目）；E 层列的是脚本名，读者会以为它们还能跑。叠加上「105 件脚本没有任何入口调得到」（run.py 32 子命令 vs 盘上 168 件，rigcheck_tools.TOOLS 台账只认 15 件），且 toollint 的 tools-registry 只报数不硬红 ⇒ 未收编数只会涨（台账 R31-F6 记的是 88，现 105）。修法：E 层改「已退役清单 + 对应 docs 编号」；105 件分 A/B/C 三档处置；tools-registry 改硬红。判据：盘上根级 py 168 → ≤110，未收编 0。",
+          "status": "挂起",
+          "evidence": [
+            "docs/016-tool_index_2026-11-29.md",
+            "_rigcheck/toollint.py",
+            "_rigcheck/rigcheck_tools.py"
+          ],
+          "plan": "按 docs/738 §四方案 C 分档处置：A 档进 run.py 子命令 / B 档进 TOOLS 台账 / C 档退役进 legacy；016 的 E 层改写成已退役清单 + docs 编号；toollint tools-registry 改硬红防复发。",
+          "status_at": "2026-12-03",
+          "status_history": [
+            {
+              "status": "挂起",
+              "at": "2026-12-03",
+              "by": "cli"
+            }
+          ]
+        },
+        {
+          "id": "R39-F5",
+          "category": "流程",
+          "tier": "已复核",
+          "claim": "产物目录的「维」没分开（前四个病灶都量不到的第五类臃肿）：8/8 交付件的 绑定成品/ 全是平铺，合计 107 个文件，一个目录里同时压着「服装 × 生成线 × 版本」三维，靠文件名约定区分。实测：8 份 asset.json 的 files.glb 全部指进平铺目录（如 千恋万花-丛雨/绑定成品/congyu_sym_animated.glb）；丛雨 18 件里混着 4 服装(sym_animated/school_v4/jindoufu_v4/...) × 2 线(sym/tripo) × N 版本(rigged_v2/rigged_v3/animated/textured) + 2 个 ARP 遗留(ARP绑骨参考坐标.blend / ARP绑骨成品.blend，ARP 已被死路表判死且 docs/100 判『骨架是负担』，却还躺在交付目录里)。⇒ AGENTS 硬规矩『文件名 ≠ 指针(*_sym_animated.glb vs *_tripo_animated.glb 同目录并存，骨架不同)』是本条的症状，不是孤立失误。另 5/8 资产已有服装层(和服/居家服/校服/神刀服…)却把 生成源（tripo3d-p2）/ 生成源（混元3d-3.1）/ 留在资产级 ⇒ AGENTS 的多服饰机制(files.outfits)在 5/8 资产上没有对应目录结构（实测 5/8 资产 asset.json 的 outfits 为空）；另有 4 个资产目录根本没有 asset.json（千恋万花-蕾娜 / 樱花云-所长 / 闪耀星骑士-百可花 / 闪耀星骑士-静羽-心愿），status 只能停在 S1。",
+          "status": "挂起",
+          "evidence": [
+            "千恋万花-丛雨/asset.json",
+            "docs/016-tool_index_2026-11-29.md"
+          ],
+          "plan": "按 docs/738 §四方案 F 分阶段：先立目录规约 + status 出黄旗 LAYOUT_FLAT；deliver 新件默认写 绑定成品/<服装>/<线>/ 且新件不经过平铺；存量只在『该资产要出第二套服装』时按需迁并同步改指针（迁移动机=业务需要，不是大扫除）；ARP 遗留移进该资产 .work/。不做一次性全迁 8 件。",
+          "status_at": "2026-12-03",
+          "status_history": [
+            {
+              "status": "挂起",
+              "at": "2026-12-03",
+              "by": "cli"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "R40-2026-12-03-plan-ab-review",
+      "date": "2026-12-03",
+      "scope": "对 docs/738 精简方案 A/B/C/D 的对抗性复核：3 组子代理逐条挑战（方案 A 判据地基 / 方案 B 相对判据 / 方案 C+D 臃肿处置）+ 主代理逐条实测复算并改写方案",
+      "agents": "主代理 + 3 组对抗性复核子代理",
+      "declared_categories": [
+        "工具",
+        "形变",
+        "文档",
+        "流程"
+      ],
+      "findings": [
+        {
+          "id": "R40-F1",
+          "category": "工具",
+          "tier": "已复核",
+          "claim": "方案 A 初稿的「新增 rule_rev = 判定分支源码 hash + RULE_DRIFT 硬红」不成立，六条致命问题：① 缺 rule_rev 即红 = 再造一个 8/8 全红的闸（重犯本文自己开的病）；② 撞 docs/181 §四④/§七.2「读数失配这条链已有闸，别再提新闸」；③ 判定逻辑跨多文件（glb_gate → rig_families → glbchunk → rigcheck_util），『判定分支源码片段』无定义，只哈希主文件会漏掉 rig_families.CORE —— 那正是小春翻转的真凶；④ 整文件 hash 对注释改动过敏，而现有约定本就是手写整数 GLB_GATE_REV；⑤ blender -b 下 __file__ 路径不稳；⑥ 每次改阈值都要全量重导 Blender 才能消警。替代修法（已采用）：缺口其实小得多——glb_gate 已产出 tool_rev+src_sha256，manifest.py:715-718 固化时把它们丢了；改成『抄已有键 + 给 probe_deform/anim_probe/rig_families 各加语义 rev + status 出黄旗』，不造新概念、不开新硬红闸。",
+          "status": "采纳",
+          "evidence": [
+            "_rigcheck/manifest.py:715",
+            "_rigcheck/glb_gate.py:432",
+            "_rigcheck/rig_families.py",
+            "docs/181-ledger_over_count_truth_2026-11-30.md"
+          ],
+          "landed": "docs/738-bloat_and_judgment_audit_2026-12-03.md §四方案 A 已改写为『抄已有 tool_rev/src_sha256 + 语义 rev 常量 + 黄旗 RULE_REV_UNKNOWN/RULE_REV_OLD』，并撤回 rule_rev/RULE_DRIFT 硬红设计",
+          "status_at": "2026-12-03",
+          "status_history": [
+            {
+              "status": "采纳",
+              "at": "2026-12-03",
+              "by": "cli"
+            }
+          ]
+        },
+        {
+          "id": "R40-F2",
+          "category": "形变",
+          "tier": "已复核",
+          "claim": "方案 B 初稿的『相对档 = 跨 8 件比中位数×1.5，超 1.5× 即 DEFORM_REGRESSION（红）』不成立，三条硬证据（主代理已逐条实测）：① 锚点是错的——初稿引『docs/703 §九 只认同批横向比值先例』，实测 grep『同批|横向|比值|相对』docs/703 = 0 命中，该先例不存在；真身是 docs/223:70『本版 ≥ 其余三版中位 ×1.5』，那里『同批』= 同一资产的多个版本，docs/717:52 更明文写『同批四版互比，不是跨资产排名』⇒ 跨 8 件比中位数是既有文档没有且被明文禁止的新用法；② 量纲禁令——docs/149:33『凡量纲不与 mm 共享的（IoU、失败率、拉伸比）一律只做横向比较，不进验收』，failed_poses/poses_run 就是失败率；docs/001:506-509 同义；③ 零区分力复算——8 件率排序中位 53.08%×1.5=79.62%，最大 76.03% ⇒ 0/8 触发。修正后只保留有 mm 量纲的量级（peak_mm + 按面数归一的 over_total，实测 121.9–2,119.3、中位 638.4），回归检测走同资产 vs 上一版（沿用 e1_gate --baseline 既有 idiom），不新增硬红闸。",
+          "status": "采纳",
+          "evidence": [
+            "docs/223-white_model_backview_contrast_calibration_2026-12-02.md:70",
+            "docs/717-version_selection_statement_spec_2026-12-01.md:52",
+            "docs/149-agents_slim_2026-11-30.md:33",
+            "_rigcheck/e1_gate.py"
+          ],
+          "landed": "docs/738-bloat_and_judgment_audit_2026-12-03.md §四方案 B 已改写为『量级替代率 + 同资产 vs 上一版 peak_mm』，并撤回跨资产中位数×1.5 相对档",
+          "status_at": "2026-12-03",
+          "status_history": [
+            {
+              "status": "采纳",
+              "at": "2026-12-03",
+              "by": "cli"
+            }
+          ]
+        },
+        {
+          "id": "R40-F3",
+          "category": "文档",
+          "tier": "已复核",
+          "claim": "docs/738 初稿自引的先例锚点张冠李戴：正文写『判据锚点：docs/703 §九 的只认同批横向比值先例』，实测该先例在 docs/703 全文 0 命中（grep 同批|横向|比值|相对），docs/703 §九 讲的是 seam_worst_mm 指针线全量真值落位。正确先例在 docs/223:70（同资产版本比）+ docs/717:52（同批四版互比，非跨资产排名）。属自引错引，已在同稿改正。",
+          "status": "采纳",
+          "evidence": [
+            "docs/223-white_model_backview_contrast_calibration_2026-12-02.md:70",
+            "docs/717-version_selection_statement_spec_2026-12-01.md:52"
+          ],
+          "landed": "docs/738-bloat_and_judgment_audit_2026-12-03.md §四方案 B 与 §八结论已改正锚点引用",
+          "status_at": "2026-12-03",
+          "status_history": [
+            {
+              "status": "采纳",
+              "at": "2026-12-03",
+              "by": "cli"
+            }
+          ]
+        },
+        {
+          "id": "R40-F4",
+          "category": "流程",
+          "tier": "已复核",
+          "claim": "方案 B 初稿『known_limits 门槛改成相对档触发才写』会架空一个好闸门：status_scan.py:738-747 的 LIMITS_WASHED（PASS_WITH_LIMITS 但 known_limits 为空 = 疑被 deliver 重跑洗掉）是有效闸门；按初稿改后，任何干净新交付件都会是 PASS_WITH_LIMITS + known_limits=[] ⇒ 每件干净资产都误报 LIMITS_WASHED，闸门从此无法与『合法地没有相对档触发』区分。同族 R33-F5（极限姿态不合格可写进 known_limits 绕过，挂起）警告的正是放宽 known_limits 门槛这条路。已撤回该改动，known_limits 门槛保持不动。",
+          "status": "采纳",
+          "evidence": [
+            "_rigcheck/status_scan.py:738"
+          ],
+          "landed": "docs/738-bloat_and_judgment_audit_2026-12-03.md §四方案 B 已撤回 known_limits 门槛改动并写明 LIMITS_WASHED 理由",
+          "status_at": "2026-12-03",
+          "status_history": [
+            {
+              "status": "采纳",
+              "at": "2026-12-03",
+              "by": "cli"
+            }
+          ]
+        },
+        {
+          "id": "R40-F5",
+          "category": "工具",
+          "tier": "已复核",
+          "claim": "「105 件没有任何入口能调到」是口径虚高：toollint 的 unreferenced 定义是『不在 TOOLS 台账、且不被任何其它脚本 import 或字面量提及』，工具自己的注释就写着『只告警不阻断：大量一次性试验/独立入口本就无需进编排表』。按 toollint.py:194-255 同口径逐件复算，105 的构成 = test_*.py 20 件（全被 run.py:1775 HERE.glob('test_*.py') 逐个 subprocess 跑）+ viewer_contract_check/viewer_a11y_check 2 件（独立 --json CLI 入口）+ 带 if __name__ 的真命令入口 71 件 + 纯库件 34 件 ⇒ 真『无任何入口』只有几十件，且该数会随共享工具仓的瞬态件在 105↔106 漂。真问题是『没进 016 索引 / TOOLS 台账』的可发现性，不是脚本能力。",
+          "status": "采纳",
+          "evidence": [
+            "_rigcheck/toollint.py:194",
+            "_rigcheck/run.py:1775"
+          ],
+          "landed": "docs/738-bloat_and_judgment_audit_2026-12-03.md §二病灶 1 已改写为『105 的口径拆解表』并改 §八结论与 §七复算命令",
+          "status_at": "2026-12-03",
+          "status_history": [
+            {
+              "status": "采纳",
+              "at": "2026-12-03",
+              "by": "cli"
+            }
+          ]
+        },
+        {
+          "id": "R40-F6",
+          "category": "工具",
+          "tier": "已复核",
+          "claim": "E 层整体退役不可行：docs/120（服役：现役）把 redo_weld/tripo_stageb/redo_idlewalk/tripo_finale/rtt_tripo 写成同构链 5 步标准作业并给了具体 blender -b --python _rigcheck/xxx.py 命令；AGENTS.md:129 点名 rtt_tripo.py 是交付链现役步骤、AGENTS.md:353 点名 smart_render→smart_joints→smart_metarig 是推荐摆位流程、AGENTS.md:319 点名 bl_bridge.py 是 GUI 入口 ⇒ 至少 10 件是活步骤。docs/215 记着一次同类误判：上一轮把 tripo_move_to_sym.py 判成『6 条路径全死→退役候选』，实测 8 条前置件全在盘，教训原文『如果照上一轮的结论退役，会删掉一个仍在用的公共脚本』。另：.py 引用不在任何死指针闸的扫描范围（docs_lint 规则⑤ 只追 reports/*.json）⇒ 退役制造的死指针不会被机器闸拦下，只能靠人。",
+          "status": "采纳",
+          "evidence": [
+            "docs/120-isomorphic_redo_sop_2026-11-29.md:23",
+            "docs/215-stale_pointer_switch_2026-12-02.md",
+            "_rigcheck/docs_lint.py:36"
+          ],
+          "landed": "docs/738-bloat_and_judgment_audit_2026-12-03.md §四方案 C 已改为 E-活/E-死/E-疑 三分并写明 docs/120 现役 SOP 与 docs/215 误判先例",
+          "status_at": "2026-12-03",
+          "status_history": [
+            {
+              "status": "采纳",
+              "at": "2026-12-03",
+              "by": "cli"
+            }
+          ]
+        },
+        {
+          "id": "R40-F7",
+          "category": "工具",
+          "tier": "已复核",
+          "claim": "把『未收编 > 0』直接改成硬红会当场红一片（当前 105 件立刻全红，doctor 立即 ❌）⇒ 硬红变噪音。正确机制在 docs/218 §二已有成熟先例（只减不增）：reports_root_baseline.py 生成 328 个根级文件名的冻结名单，toollint 规则 14 = 根级出现名单外文件即硬红，且明写『存量 328 个不迁移（每条都可能是活引用，216 已实证零引用≠可删两轮），冻结即止损』。⇒ 脚本侧照搬：做一份 _rigcheck 根级 py 的冻结基线，规则改成『基线外新增且未收编的 .py → 硬红』，存量 105 件不红也不强制搬。与 R31-F6 的 plan（先收编 run.py 实际驱动的常用件再谈包化、包化收益不抵成本）同向。",
+          "status": "采纳",
+          "evidence": [
+            "docs/218-reports_root_freeze_and_dedup_speedup_2026-12-02.md:33",
+            "_rigcheck/toollint.py:1049"
+          ],
+          "landed": "docs/738-bloat_and_judgment_audit_2026-12-03.md §四方案 C 已改为只拦增量 + 冻结基线，并把验收口径从『根级 py 168→≤110』改成『新增未收编件数 = 0』",
+          "status_at": "2026-12-03",
+          "status_history": [
+            {
+              "status": "采纳",
+              "at": "2026-12-03",
+              "by": "cli"
+            }
+          ]
+        },
+        {
+          "id": "R40-F8",
+          "category": "形变",
+          "tier": "已复核",
+          "claim": "方案 D 收口有三处初稿漏掉的口径差异，收口时若照抄会静默改判据：① mode 过滤不同——part_peek.py:89 显式检查 pr.get('mode',4)!=4 并跳过，obj_facing.py:108 只查 POSITION 存在与否、不查 mode；若用 glbchunk.mesh_primitives_world（不产 mode）作唯一路径，part_peek 侧会静默丢掉『显式非三角 mode』检查＝一次判据收窄，不能当等价收掉；② mesh_cloud 绝不内置焊接——obj_facing.load_glb_cloud 有 weld=True 默认走 rigcheck_util.weld_remap，part_peek.load_glb_mesh 出的是裸点云，若把焊接收进去会让 part_peek 凭空多一层焊接且扰乱 docs/712 的『块数按索引数』口径；③ 1-based 契约的真正消费方是 obj_three.py:65（_nv,(xs,ys,zs),faces = load_glb_mesh(path)），对拍验收必须把 obj_three 的读数（分件数）纳入。",
+          "status": "采纳",
+          "evidence": [
+            "_rigcheck/part_peek.py:89",
+            "_rigcheck/obj_facing.py:108",
+            "_rigcheck/obj_three.py:65",
+            "_rigcheck/rigcheck_util.py:524"
+          ],
+          "landed": "docs/738-bloat_and_judgment_audit_2026-12-03.md §四方案 D 已补 mode 口径差异、绝不内置焊接、obj_three 进对拍验收三条",
+          "status_at": "2026-12-03",
+          "status_history": [
+            {
+              "status": "采纳",
+              "at": "2026-12-03",
+              "by": "cli"
+            }
+          ]
+        }
+      ]
     }
   ]
 }
