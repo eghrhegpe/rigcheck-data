@@ -767,7 +767,7 @@
           "claim": "千恋万花-鞍马小春/说明.md:15 手写「known_limits 7 条」、:68「已写 asset.json known_limits #8」，与机读事实块（3 条）及 asset.json（len=3）矛盾",
           "evidence": [
             "rigcheck-assets/千恋万花-鞍马小春/说明.md",
-            "rigcheck-assets/千恋万花-鞍马小春/asset.json"
+            "rigcheck-dist/千恋万花-鞍马小春/asset.json"
           ],
           "status": "采纳",
           "landed": "千恋万花-鞍马小春/说明.md:15/:68 改为机读口径",
@@ -1879,11 +1879,11 @@
           "evidence": [
             "_rigcheck/run.py",
             "_rigcheck/manifest.py",
-            "rigcheck-assets/千恋万花-常陆茉子/asset.json",
-            "rigcheck-assets/千恋万花-朝武芳乃/asset.json",
-            "rigcheck-assets/战舰少女-独角兽/asset.json",
-            "rigcheck-assets/永不枯萎的世界与终焉之花-莲/asset.json",
-            "rigcheck-assets/碧蓝航线-独角兽/asset.json"
+            "rigcheck-dist/千恋万花-常陆茉子/asset.json",
+            "rigcheck-dist/千恋万花-朝武芳乃/asset.json",
+            "rigcheck-dist/战舰少女-独角兽/asset.json",
+            "rigcheck-dist/永不枯萎的世界与终焉之花-莲/asset.json",
+            "rigcheck-dist/碧蓝航线-独角兽/asset.json"
           ],
           "plan": "二选一拍板：① 动作超线也进 BLOCKED（manifest 判定 + deliver 退出码计入）；② 明确动作超线归 known_limits 可接受，并把 AGENTS 动作闸门行的『不是风格问题』改成『记为 known_limits』。改前确认 6 件存量是否重判。",
           "status_history": [
@@ -1903,14 +1903,14 @@
           "claim": "manifest._norm 用 os.path.relpath 写 files.glb/blend，Windows 上产出反斜杠相对路径；实测 8/8 个 asset.json 的 files.glb 都是 `作品\\绑定成品\\x.glb`。注释说存相对路径为『换机器/挪目录不失效』，但反斜杠路径在 POSIX 上被 Path 当普通字符，跨平台消费者（Linux 渲染机、网页 viewer）解不开——相对路径的可移植性只做到一半。",
           "evidence": [
             "_rigcheck/manifest.py",
-            "rigcheck-assets/千恋万花-丛雨/asset.json",
-            "rigcheck-assets/千恋万花-常陆茉子/asset.json",
-            "rigcheck-assets/千恋万花-朝武芳乃/asset.json",
-            "rigcheck-assets/千恋万花-鞍马小春/asset.json",
-            "rigcheck-assets/千恋万花-马庭芦花/asset.json",
-            "rigcheck-assets/战舰少女-独角兽/asset.json",
-            "rigcheck-assets/永不枯萎的世界与终焉之花-莲/asset.json",
-            "rigcheck-assets/碧蓝航线-独角兽/asset.json"
+            "rigcheck-dist/千恋万花-丛雨/asset.json",
+            "rigcheck-dist/千恋万花-常陆茉子/asset.json",
+            "rigcheck-dist/千恋万花-朝武芳乃/asset.json",
+            "rigcheck-dist/千恋万花-鞍马小春/asset.json",
+            "rigcheck-dist/千恋万花-马庭芦花/asset.json",
+            "rigcheck-dist/战舰少女-独角兽/asset.json",
+            "rigcheck-dist/永不枯萎的世界与终焉之花-莲/asset.json",
+            "rigcheck-dist/碧蓝航线-独角兽/asset.json"
           ],
           "landed": "manifest._norm 输出末尾 .replace(os.sep,\"/\")（manifest.py）；B 代理实测仓库内路径输出正斜杠、仓库外原样保留。",
           "plan": "存量 8 个 asset.json 仍反斜杠（跨平台消费仍会断），需随下次 deliver/manifest 重跑归一；normalize_asset_paths.py 也仍是反斜杠口径，待与 _norm 对齐（锐评/优化不手改 asset.json）。",
@@ -2106,7 +2106,7 @@
           "tier": "已复核",
           "claim": "R10-F4 的跨平台修复只做了一半：_norm 只影响新交付，存量 8 件 asset.json 的 files.glb/blend 仍是反斜杠，Linux 渲染机/网页 viewer 解不开；normalize_asset_paths.py 也仍是反斜杠口径。",
           "evidence": [
-            "rigcheck-assets/千恋万花-丛雨/asset.json",
+            "rigcheck-dist/千恋万花-丛雨/asset.json",
             "_rigcheck/manifest.py"
           ],
           "status": "采纳",
@@ -8443,7 +8443,7 @@
           "claim": "产物目录的「维」没分开（前四个病灶都量不到的第五类臃肿）：8/8 交付件的 绑定成品/ 全是平铺，合计 107 个文件，一个目录里同时压着「服装 × 生成线 × 版本」三维，靠文件名约定区分。实测：8 份 asset.json 的 files.glb 全部指进平铺目录（如 千恋万花-丛雨/绑定成品/congyu_sym_animated.glb）；丛雨 18 件里混着 4 服装(sym_animated/school_v4/jindoufu_v4/...) × 2 线(sym/tripo) × N 版本(rigged_v2/rigged_v3/animated/textured) + 2 个 ARP 遗留(ARP绑骨参考坐标.blend / ARP绑骨成品.blend，ARP 已被死路表判死且 docs/100 判『骨架是负担』，却还躺在交付目录里)。⇒ AGENTS 硬规矩『文件名 ≠ 指针(*_sym_animated.glb vs *_tripo_animated.glb 同目录并存，骨架不同)』是本条的症状，不是孤立失误。另 5/8 资产已有服装层(和服/居家服/校服/神刀服…)却把 生成源（tripo3d-p2）/ 生成源（混元3d-3.1）/ 留在资产级 ⇒ AGENTS 的多服饰机制(files.outfits)在 5/8 资产上没有对应目录结构（实测 5/8 资产 asset.json 的 outfits 为空）；另有 4 个资产目录根本没有 asset.json（千恋万花-蕾娜 / 樱花云-所长 / 闪耀星骑士-百可花 / 闪耀星骑士-静羽-心愿），status 只能停在 S1。",
           "status": "挂起",
           "evidence": [
-            "rigcheck-assets/千恋万花-丛雨/asset.json",
+            "rigcheck-dist/千恋万花-丛雨/asset.json",
             "docs/016-tool_index_2026-11-29.md"
           ],
           "plan": "按 docs/738 §四方案 F 分阶段：先立目录规约 + status 出黄旗 LAYOUT_FLAT；deliver 新件默认写 绑定成品/<服装>/<线>/ 且新件不经过平铺；存量只在『该资产要出第二套服装』时按需迁并同步改指针（迁移动机=业务需要，不是大扫除）；ARP 遗留移进该资产 .work/。不做一次性全迁 8 件。",
