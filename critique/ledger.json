@@ -7682,7 +7682,7 @@
           "category": "工具",
           "tier": "已复核",
           "claim": "shot_turnaround.py 与 ref_overlay_render.py 的正面轴校验接受 ±Z（up 轴）→ 下游 side/right 向量退化成零向量，相机落在模型中心渲出废图。shot_turnaround.py:139 用 obj_facing._AXIS_VEC 收口校验，而该表含 '+Z'/'-Z'（obj_facing.py:441-443），故 --front-axis +Z 通过；随后 :144-145 `side_dir=(-front_dir[1], front_dir[0], 0)`、`back_dir=(-front_dir[0], -front_dir[1], 0)` 对 ±Z 全为 (0,0,0) → 相机位置 = 包围盒中心、视线向量为零，to_track_quat 对零向量求向未定义。ref_overlay_render.py:86-90 同样放行 +Z，:121-122 的 front/right 零向量 → u = V@right 全零、model_w=0、cam_center==cam_loc。两处都**静默**（不报 BAD_FRONT_AXIS），产出废图而非报错。对照组：hilite_render.py:105-108 用白名单 {'+X','-X','+Y','-Y'} 正确拒绝 Z；mesh_render 走 view_rot_for_facing 有 up!='Z' 守卫。\n【复核方法】复核：读 shot_turnaround.py:139 用 obj_facing._AXIS_VEC 收口（该表含 ±Z）与 :144-145 的 side_dir/back_dir 零向量；对照 hilite_render.py:105-108 的白名单 {'+X','-X','+Y','-Y'}",
-          "status": "挂起",
+          "status": "采纳",
           "evidence": [
             "_rigcheck/ref_overlay_render.py:86"
           ],
@@ -7692,8 +7692,14 @@
               "status": "挂起",
               "at": "2026-12-03",
               "by": "cli"
+            },
+            {
+              "status": "采纳",
+              "at": "2026-12-03",
+              "by": "cli"
             }
-          ]
+          ],
+          "landed": "shot_turnaround.py --front-axis 手动段与 ref_overlay_render.py facing_front 手动段加水平轴白名单 {+X/-X/+Y/-Y} 拒 ±Z（原用含±Z的 _AXIS_VEC 收口表放行了Z，side/right退化成零向量→相机落中心/静默渲废图），R38-F51；回归 test_regression.py::test_front_axis_manual_entrypoints_reject_z"
         },
         {
           "id": "R38-F52",
@@ -7766,7 +7772,7 @@
           "category": "工具",
           "tier": "已复核",
           "claim": "smart_render.py 缺必需参数时 argv.index() 抛 ValueError 裸 traceback、无用法提示。:26-27 `IN = argv[argv.index('--in') + 1]`、`OUTDIR = argv[argv.index('--outdir') + 1]` 无存在性检查 → 漏参即 ValueError: '--in' is not in list，Blender 打印裸堆栈、退出码非 2。与同组其它脚本的用法提示行为不一致（mesh_render 有 parse_args 校验、crop_turnaround 用 argparse required）。\n【复核方法】复核：`python _rigcheck/smart_render.py`（缺参）→ ValueError: '--in' is not in list；读 :26-27 的 argv.index 无存在性检查",
-          "status": "挂起",
+          "status": "采纳",
           "evidence": [
             "_rigcheck/smart_render.py:26"
           ],
@@ -7776,8 +7782,14 @@
               "status": "挂起",
               "at": "2026-12-03",
               "by": "cli"
+            },
+            {
+              "status": "采纳",
+              "at": "2026-12-03",
+              "by": "cli"
             }
-          ]
+          ],
+          "landed": "smart_render.py 缺必需参数改 _req() 收口 + 用法提示 + sys.exit(2)（原 argv.index() 漏参抛 ValueError 裸 traceback、退出码错，R38-F55）；回归 test_regression.py::test_smart_render_missing_arg_exits_cleanly"
         },
         {
           "id": "R38-F56",
