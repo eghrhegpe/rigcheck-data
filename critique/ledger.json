@@ -6847,7 +6847,7 @@
           "category": "工具",
           "tier": "已复核",
           "claim": "glb_anim_peek 遇 CUBICSPLINE 采样器读数错 + 崩溃：glTF 规范里 CUBICSPLINE 的 output accessor 每关键帧存 3 个 vec4（入切/值/出切），但代码按每键 1 个 vec4 读（glb_anim_peek.py:59-66）→ quats 长 3× 键数，把切线当旋转值读。实测两件：①值 90° 的 2 键件，报 frames=6（应为 2）、first=0.0°（切线当值）；②把 90° 放在第 2 键 → IndexError: list index out of range（ts 长度=键数=2，angs 最大索引=5）→ 脚本 exit=1 整段崩。CUBICSPLINE 是 glTF 标准写法、第三方导出器常见（Blender 自带导出器常压成 LINEAR，故本仓存量件多未触发）。",
-          "status": "挂起",
+          "status": "采纳",
           "evidence": [
             "_rigcheck/glb_anim_peek.py:66"
           ],
@@ -6857,8 +6857,14 @@
               "status": "挂起",
               "at": "2026-12-03",
               "by": "cli"
+            },
+            {
+              "status": "采纳",
+              "at": "2026-12-03",
+              "by": "cli"
             }
-          ]
+          ],
+          "landed": "glb_anim_peek 认 sampler.interpolation：CUBICSPLINE 先取 quats[1::3]（每帧中位值），不再把入/出切线当四元数、不再 IndexError；test_regression 合成 2 键 90° GLB 回归（frames=2 / max=90.0 / first=0.0）"
         },
         {
           "id": "R38-F14",
@@ -6931,7 +6937,7 @@
           "category": "工具",
           "tier": "已复核",
           "claim": "uv_conncomp_probe.py 的 summary 字典有【重复键 components】：行 182 'components': len(comps)（int，总组件数）与行 190 'components': results（list，组件明细）同名 → Python 后者覆盖前者，JSON 里 components 是明细列表，总组件数被静默吞掉。机读方（run.py/前端按 components 读总数）会拿到 list，int() 直接崩或把 list 当计数用；总组件数（含无面孤点）无字段可读 → 孤点/碎壳统计丢失。同文件 components_with_faces（行 183）单独保留了有面组件数，但总组件数丢失。\n【复核方法】复核：`python -c \"d={'components': 5}; d['components']=[1,2]; print(d)\"` → {'components': [1, 2]}（后写的覆盖先写的，总数被吞）；读 uv_conncomp_probe.py:182 与 :190 确认同名键",
-          "status": "挂起",
+          "status": "采纳",
           "evidence": [
             "_rigcheck/uv_conncomp_probe.py:190"
           ],
@@ -6941,8 +6947,14 @@
               "status": "挂起",
               "at": "2026-12-03",
               "by": "cli"
+            },
+            {
+              "status": "采纳",
+              "at": "2026-12-03",
+              "by": "cli"
             }
-          ]
+          ],
+          "landed": "summary 明细键改 component_details，components 保留为总组件数（不再被明细 list 覆盖）；test_regression 新增全仓 AST 扫「dict 字面量重复键」防复发"
         },
         {
           "id": "R38-F18",
@@ -7418,7 +7430,7 @@
           "category": "工具",
           "tier": "已复核",
           "claim": "uv_area_budget.py 在含『无 vt 面』的 OBJ 上必崩（TypeError）。两段循环按**不同的面集合**推进：face_meta 只在有完整 vt 的面上 append（:163 `if len(ti) < 3 or any(t is None for t in ti): continue`），而三角化循环 `for k, (vi, ti) in enumerate(faces)` 按**全部面**枚举（:200）——k 一旦与 face_meta 下标错位，ti 是含 None 的面 → norm(None, n_vt) 抛 TypeError: '>' not supported between instances of 'NoneType' and 'int'（:131）。`if k >= len(face_meta): continue`（:201）只救尾部面，不救『前面夹着无 vt 面』造成的错位，还会把合法面的 sh/isl 用错。触发件：生成端 AI 网格常见『部分面带 UV、部分不带』。\n【复核方法】复核：读 uv_area_budget.py:163（face_meta 只在有完整 vt 的面上 append）与 :204（三角化循环枚举全部面）—— 两个循环的面集合不同；造含无 vt 面的 OBJ 跑 `python _rigcheck/uv_area_budget.py x.obj` 看是否 TypeError",
-          "status": "挂起",
+          "status": "采纳",
           "evidence": [
             "_rigcheck/uv_area_budget.py:163"
           ],
@@ -7428,8 +7440,14 @@
               "status": "挂起",
               "at": "2026-12-03",
               "by": "cli"
+            },
+            {
+              "status": "采纳",
+              "at": "2026-12-03",
+              "by": "cli"
             }
-          ]
+          ],
+          "landed": "face_meta 改以面索引为键的 dict，三角化按 k 取 meta；无 vt 面整面跳过，不再下标错位/TypeError；合成「无 vt 面夹在中间」回归"
         },
         {
           "id": "R38-F42",
@@ -7454,7 +7472,7 @@
           "category": "工具",
           "tier": "已复核",
           "claim": "uv_island_stats.py 的岛数按 vt **索引**判等，与权威口径 uv_peek（坐标键）分叉，同一缝件报数不同。uv_island_stats.py:64-74 的并查集直接 union(a,b) 用 vt 索引；uv_peek.uv_island_count 用坐标键（R11-F1 已定口径，AGENTS『岛数比较只认焊后口径』也建在它上面）。实测：同坐标/异 vt 索引的缝件（f 1/1 2/2 3/3 + f 1/4 2/5 3/6，vt 1-3 与 4-6 坐标相同）→ uv_island_stats 报 islands_raw=2、uv_peek 报 1。消费端若用本脚本会多算一档岛数；且本脚本无 uv_islands_welded 双口径，与 uv_peek rev3 也不一致。",
-          "status": "挂起",
+          "status": "采纳",
           "evidence": [
             "_rigcheck/uv_island_stats.py:64"
           ],
@@ -7464,8 +7482,14 @@
               "status": "挂起",
               "at": "2026-12-03",
               "by": "cli"
+            },
+            {
+              "status": "采纳",
+              "at": "2026-12-03",
+              "by": "cli"
             }
-          ]
+          ],
+          "landed": "uv_island_stats 岛口径收编 uv_peek.uv_island_labels（坐标键 + welded 双口径），输出 islands/islands_welded/islands_raw；合成缝件 1 岛回归；UV_TOOL_REV 3→4"
         },
         {
           "id": "R38-F44",
@@ -7490,7 +7514,7 @@
           "category": "工具",
           "tier": "已复核",
           "claim": "obj_peek / part_peek / uv_peek 对 OBJ 的**负顶点索引**处理不一致：obj_peek 与 part_peek 直接 KeyError 崩溃，uv_peek 内部两处口径也不一致。rigcheck_util.load_obj_faces（:433）`int(t.split('/')[0])` 不归一负索引，remap 键是 1-based 正整数 → remap[-3] KeyError；uv_peek.uv_island_count 做了归一（norm），但 uv_peek.weld_shell_count（:124-132 `remap.get(vi, vi)`）没做 → 负索引全当不存在，weld_shell_count 恒 0。实测合成件 `f -4/-1 -3/-2 -2/-3`：obj_peek KeyError -4、part_peek KeyError -4、uv_peek.weld_shell_count → 0 而 uv_island_count 正常。负索引是 OBJ 标准相对索引（-1=末顶点），AI 生成件与手写 OBJ 常见。",
-          "status": "挂起",
+          "status": "采纳",
           "evidence": [
             "_rigcheck/uv_peek.py:124"
           ],
@@ -7500,15 +7524,21 @@
               "status": "挂起",
               "at": "2026-12-03",
               "by": "cli"
+            },
+            {
+              "status": "采纳",
+              "at": "2026-12-03",
+              "by": "cli"
             }
-          ]
+          ],
+          "landed": "load_obj_faces 读取时把负索引归一成 1-based（相对当时的 nv）；uv_peek.weld_shell_count 同步归一（原先壳数恒 0）、uv_area_budget.parse_obj / uv_peek 面积路径同步；负索引合成件回归"
         },
         {
           "id": "R38-F46",
           "category": "工具",
           "tier": "已复核",
           "claim": "uv_island_stats.py 无参数运行抛 IndexError，且整脚本是**模块级执行**（无 main()/__main__ 守卫）。:17-18 `argv = sys.argv[1:]; src = Path(argv[0])` → 无参即 IndexError: list index out of range；且任何 `import uv_island_stats` 也会直接崩（无法被测试导入）。同类无参脚本都给了 usage 与返回码（uv_area_budget 返回 2、glb_uv_peek 返回 1），本脚本独缺。另本脚本未加 ensure_utf8_stdio()，GBK 控制台下打印中文文件名会 UnicodeEncodeError。\n【复核方法】复核：`python _rigcheck/uv_island_stats.py`（无参数）→ IndexError；读 :17-18 确认 argv[0] 在模块级取、整脚本无 main() 守卫",
-          "status": "挂起",
+          "status": "采纳",
           "evidence": [
             "_rigcheck/uv_island_stats.py:17"
           ],
@@ -7518,15 +7548,21 @@
               "status": "挂起",
               "at": "2026-12-03",
               "by": "cli"
+            },
+            {
+              "status": "采纳",
+              "at": "2026-12-03",
+              "by": "cli"
             }
-          ]
+          ],
+          "landed": "uv_island_stats 收进 main()（导入不执行断言）+ 无参 usage rc=2 + ensure_utf8_stdio；回归钉住 rc=2 与可导入"
         },
         {
           "id": "R38-F47",
           "category": "工具",
           "tier": "已复核",
           "claim": "uv_area_budget.py 的岛标签被**二次解析** → 面被归错岛。face_meta 在 :190 已把 isl 解析成标签（int），但 :204 又拿标签当**并查集根键**查 isl_lab（`isl = isl_lab.get(isl, isl)`）→ 命中别的岛就把该面归错。后果：shell_islands[sh].add(isl) 计数与 totals.uv_islands（用 find 解析，是对的）不一致、shell_uv_area 摊错岛。合成演示（三岛 root→label={0:0, 5:1, 1:2}，某面标签=1 → get(1,1) 落到 label 2）→ 面被误映射。\n【复核方法】复核：读 uv_area_budget.py:190（face_meta 已把 isl 解析成标签 int）与 :204（又拿标签当并查集根键查 isl_lab）—— 二次解析",
-          "status": "挂起",
+          "status": "采纳",
           "evidence": [
             "_rigcheck/uv_area_budget.py:190"
           ],
@@ -7536,8 +7572,14 @@
               "status": "挂起",
               "at": "2026-12-03",
               "by": "cli"
+            },
+            {
+              "status": "采纳",
+              "at": "2026-12-03",
+              "by": "cli"
             }
-          ]
+          ],
+          "landed": "岛标签在所有 union 后一次性解析并存回 face_meta，删除三角化循环里的 isl_lab.get(isl, isl) 二次解析；回归钉住逐壳岛数之和 == 总岛数"
         },
         {
           "id": "R38-F48",
@@ -7580,7 +7622,7 @@
           "category": "工具",
           "tier": "已复核",
           "claim": "part_peek 与 obj_peek 对同一网格的**绕向冲突边数与非流形边数不一致**（2~3 倍差），同族脚本判据分叉。obj_peek（:84-89）对**全模型去重边**后统计（`flip_edges = sum(1 for d in edge_dir.values() if len(d)==2 and d[0]==d[1])`，每边只计一次）；part_peek（:236-242）在**逐面**循环里累加 `comp_flip[root] += 1` / `comp_nm[root] += 1`，同一条边被它的两个（或三个）邻接面各计一次。实测：flip.obj（f 1 2 3 + f 1 2 4）→ part_peek 报 flip_edges=2、obj_peek 报 1；nm.obj（三面共边）→ part_peek 报 nonmanifold_edges=3、obj_peek 报 1。两脚本自称同口径，实测同网格指标差 2~3 倍 → 选版与体检对同一个件会给出不同的拓扑结论。",
-          "status": "挂起",
+          "status": "采纳",
           "evidence": [
             "_rigcheck/obj_peek.py:89"
           ],
@@ -7590,8 +7632,14 @@
               "status": "挂起",
               "at": "2026-12-03",
               "by": "cli"
+            },
+            {
+              "status": "采纳",
+              "at": "2026-12-03",
+              "by": "cli"
             }
-          ]
+          ],
+          "landed": "part_peek 非流形/绕向冲突边改为按件内唯一边集合逐边统计（不再逐面累加），与 obj_peek 全局去重同口径；flip/nm 合成件回归两脚本同数"
         },
         {
           "id": "R38-F51",
