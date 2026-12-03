@@ -7944,6 +7944,42 @@
               "by": "cli"
             }
           ]
+        },
+        {
+          "id": "R38-F76",
+          "category": "工具",
+          "tier": "已复核",
+          "claim": "head_split_scan.py 的面面积公式对**所有顶点对**求和 ⇒ 含 n>3 顶点的面面积系统性虚高（quad=1.5×、五边形=2.17×），并把所有面积占比字段（head_area_share / head_frag_area_share / spanning_area_share / largest_shell_area_share / shell_area_shares_top10）一起扭曲 ⇒ 碎壳判据（frag_share=0.005）误判。head_split_scan.py:68-71：`for i in range(len(pts)): for j in range(i+1, len(pts)): ar = 0.5*|cross(pts[i]-pts[0], pts[j]-pts[0])|` —— 累加的是**全部 C(n-1,2) 个顶点对**，而面积应只取以 pts[0] 为扇心的**相邻对** (i,i+1)。各壳面顶点数不同 ⇒ 虚高倍数不同 ⇒ 不是整体等比缩放，**占比的分母与分子同时被污染**。实测（自己复刻算式，非采信）：triangle 算 0.500000 = 真值 0.500000（对）；quad 算 1.500000 vs 真值 1.000000（1.5×）；正五边形算 5.161432 vs 真值 2.377641（2.17×）—— 越接近筒状越虚高。端到端实测（合成 OBJ：1 个 quad 面 + 1 个 tri 面，真占比 0.66667/0.33333）：`head_split_scan.scan()` 返回 largest_shell_area_share=**0.75**、shell_area_shares_top10=[0.75, 0.25]。后果：碎壳面积占比判据（frag_share 阈值 0.005）在本工具里**不可用**；头/身/跨段分带用的是位置不是面积，所以分带结论仍成立 —— 即『哪些是头壳』可信、『哪个壳多大』不可信。【复核方法】跑 `%TEMP%\\audit38\\work\\main\\verify_g8.py`（纯 Python、不开 Blender、不写仓库）——复刻两种算法并端到端跑 scan()，打印三者倍数与读数差。",
+          "status": "挂起",
+          "evidence": [
+            "_rigcheck/head_split_scan.py:68"
+          ],
+          "status_at": "2026-12-03",
+          "status_history": [
+            {
+              "status": "挂起",
+              "at": "2026-12-03",
+              "by": "cli"
+            }
+          ]
+        },
+        {
+          "id": "R38-F77",
+          "category": "工具",
+          "tier": "已复核",
+          "claim": "gen3d_fetch.py 在**只含 GLB 的结果**（无 OBJ）时崩溃于 os.path.join(out_dir, None) → TypeError，命令以 traceback 退出、退出码非 0，而资产件其实已落盘 —— 调用方按退出码会误判整次落件失败。gen3d_fetch.py:33 `obj_name, mtl_name, preview_done = None, None, False`；obj_name 只在 `typ == \"OBJ\"` 分支赋值（:44）。而 gen3d_drive 一次出 GLB 或 OBJ 之一是**明确支持的形态**（脚本头注释『下载 OBJ zip / GLB / 预览图』、docs/124）。GLB-only 时 :81 `os.path.join(out_dir, obj_name)` → TypeError: join() argument must be str, bytes, or os.PathLike object, not 'NoneType'。实测（自己写的复现：requests 换成假模块喂 GLB-only JSON）：先打印『落件完成 → …\\n   角色X.glb  7 B』，再打印『下一步体检（三条都要跑）：』，随后 TypeError 崩栈；**落盘目录实测内容 = ['角色X.glb']**（件在盘）。后果：① 文件已下载却在报告里说失败；②『下一步体检三条命令』只打到一半 —— obj_peek / rigfit 两行崩掉、glb_uv_peek 那行永远不打印 ⇒ **体检指引在最需要它的时候缺失**（正是 GLB-only 场合该跑 glb_uv_peek）；③ 重跑会把文件重新下载一遍。【复核方法】跑 `%TEMP%\\audit38\\work\\main\\verify_g8.py` 的 F2 段（不联网、不写仓库）。",
+          "status": "挂起",
+          "evidence": [
+            "_rigcheck/gen3d_fetch.py:33"
+          ],
+          "status_at": "2026-12-03",
+          "status_history": [
+            {
+              "status": "挂起",
+              "at": "2026-12-03",
+              "by": "cli"
+            }
+          ]
         }
       ]
     },
