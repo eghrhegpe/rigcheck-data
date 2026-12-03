@@ -6588,7 +6588,7 @@
           "category": "工具",
           "tier": "已复核",
           "claim": "write_json 原子写的 tmp 后缀是固定 '.tmp'（rigcheck_util.py:408，无 pid），而 viewer_serve 是 ThreadingHTTPServer（viewer_serve.py:39/1445）→ 并发写同一路径时一个线程 os.replace 撞上另一个正在写的同一 tmp → WinError 32 / PermissionError → 端点回 500。两处受害：① /api/obj-three 落 reports/part/<资产>/<stem>_three.json（viewer_serve.py:1018 write_json(out, r)）；② POST /api/ref-art 写 asset.json（viewer_serve.py:1155-1158，同样固定 tmp='ap + .tmp'）。**实测强化（2026-12-03 复核）**：4 线程 × 150 次写同一路径 → **397 次 PermissionError**（'Permission denied: ...same.json.tmp'）；同仓正确写法在 run.py:307 / genintake.py:188,388（tmp 带 pid）。另：obj-three 的写入点由 mtime 门控（viewer_serve.py:1002）先行判断 need，同一 obj 的并发请求会同时判定 need=True → 并发写同一 out 路径，正是本条的触发形态。",
-          "status": "挂起",
+          "status": "采纳",
           "evidence": [
             "_rigcheck/viewer_serve.py:1018"
           ],
@@ -6598,8 +6598,14 @@
               "status": "挂起",
               "at": "2026-12-03",
               "by": "cli"
+            },
+            {
+              "status": "采纳",
+              "at": "2026-12-03",
+              "by": "cli"
             }
-          ]
+          ],
+          "landed": "rigcheck_util.write_json 临时名改 .tmp.<pid>.<uuid8> + finally 清理；viewer_serve/relocate_paths 同步；toollint 规则 22 atomic-tmp 防复发（负例实测能抓固定 .tmp）"
         },
         {
           "id": "R38-F2",
@@ -7178,7 +7184,7 @@
           "category": "工具",
           "tier": "已复核",
           "claim": "cmd_deliver 的 manifest 步只拦 rc>=2 → manifest 的**校验类失败**（rc=1）被当正常，deliver 返回 0（假绿），asset.json 根本没写出。run.py:623 的判据是 `if p.returncode >= 2:`，而 manifest.py 有 20+ 处 `raise SystemExit(\"msg\")` —— Python 对 raise SystemExit(字符串) 退出码是 **1** 不是 2。实测：`manifest.py --asset X --gen BAD_FORMAT_NO_EQUALS --out <tmp>` → stderr '--gen 要写成 key=value：\\'BAD_FORMAT_NO_EQUALS\\''、**rc=1**（argparse 的用法错才是 rc=2）。⇒ deliver 链里 manifest 的任何『校验类失败』都被静默吞掉，deliver 报成功、asset.json 未重建。\n【A级独立复核裁定】证实（复核人独立复现，非采信本条原判）。复核补强：manifest.py 的**全部**校验类失败（--gate 读不了 / gate 记录匹配不到 --glb / --ref-view 与重建参数同用 / --stage 格式错等，manifest.py:570-641 一带大量 `raise SystemExit(\"...\")`）都以退出码 **1** 退出；run.py:623 只拦 `>=2` ⇒ 1 被当「正常」放行。cmd_deliver 末尾 `return 1 if (bind != \"ok\" or bad) else 0` 不检查 manifest 的 rc ⇒ manifest 失败时 asset.json **根本没写**，deliver 却返回 0。按符号名 grep `if p.returncode >= 2` 定位在 run.py:623（本文原写 608 = 写作时快照，已改）。",
-          "status": "挂起",
+          "status": "采纳",
           "evidence": [
             "_rigcheck/manifest.py:248"
           ],
@@ -7188,8 +7194,14 @@
               "status": "挂起",
               "at": "2026-12-03",
               "by": "cli"
+            },
+            {
+              "status": "采纳",
+              "at": "2026-12-03",
+              "by": "cli"
             }
-          ]
+          ],
+          "landed": "manifest.py 29 处字符串 raise SystemExit → _die() 统一 rc=2；实测 --gen 坏格式 rc=2（原 rc=1）、--stage S4 成功仍 rc=0；toollint 规则 18 exit-code 防复发"
         },
         {
           "id": "R38-F34",
@@ -7880,7 +7892,7 @@
           "category": "工具",
           "tier": "已复核",
           "claim": "viewer_a11y_check.py 的读数挑选 `seamy[0] or cand[0]` 是**死兜底** → 无同壳读数时 IndexError 越界，本意是『退回任一读数』实际直接崩溃。viewer_a11y_check.py:87-94：`seamy = [m for m in cand if m.get('name','').startswith('defect_') and not ...startswith('animdefect_')]` 后 `data = (seamy[0] or cand[0])[\"file\"]` —— **seamy[0] 先求值**，seamy 为空时抛 IndexError，后面的 `or cand[0]` 永远不被求值（兜底形同虚设）。触发：/api/datasources 里只有 animdefect_* 读数（无 defect_ 前缀）时 seamy=[]。后果：崩溃、退出码 1、无 JSON；a11y 检查这条 CLI 直接不可用。实测：`python -c \"seamy=[]; cand=[{'file':'/x.json'}]; print((seamy[0] or cand[0])['file'])\"` → IndexError: list index out of range。",
-          "status": "挂起",
+          "status": "采纳",
           "evidence": [
             "_rigcheck/viewer_a11y_check.py:93"
           ],
@@ -7890,15 +7902,21 @@
               "status": "挂起",
               "at": "2026-12-03",
               "by": "cli"
+            },
+            {
+              "status": "采纳",
+              "at": "2026-12-03",
+              "by": "cli"
             }
-          ]
+          ],
+          "landed": "viewer_a11y_check.py 改 data = (seamy or cand)[0][\"file\"]（or 提到整个表达式上）；toollint 规则 20 dead-fallback 防复发"
         },
         {
           "id": "R38-F72",
           "category": "工具",
           "tier": "已复核",
           "claim": "variant_redesign_check.py / parts_tab_check.py 的失败路径把 None 一路 .get → AttributeError 崩溃，且**不出 JSON**（好判定与 print 都不可达）。variant_redesign_check.py:33-39 的 diag 取 `await ev(...)`（cdp.ev 默认 on_error=\"value\"，JS 抛错/页面未就绪返回 None）、:105-111 的 good 判定 `result.get(\"B_matrix\", {}).get(\"matrixExists\")` —— **`.get(k, {})` 只保护『键缺失』，不保护『键值为 None』** ⇒ B_matrix 为 None 时 `.get` 抛 AttributeError。parts_tab_check.py:104-115 同型（result.get(k, {}) 同样不保护 None 值）。实测：`python -c \"r={'B_matrix': None}; print(r.get('B_matrix',{}).get('matrixExists'))\"` → AttributeError: 'NoneType' object has no attribute 'get'。后果：判 FAIL 的路径变成裸异常 —— `print(json.dumps(result))` 与 good 判定都不可达，使用者只看到 traceback，既没有 VERDICT 也没有『页面未就绪』与『真 FAIL』的区分。",
-          "status": "挂起",
+          "status": "采纳",
           "evidence": [
             "_rigcheck/parts_tab_check.py:104"
           ],
@@ -7908,8 +7926,14 @@
               "status": "挂起",
               "at": "2026-12-03",
               "by": "cli"
+            },
+            {
+              "status": "采纳",
+              "at": "2026-12-03",
+              "by": "cli"
             }
-          ]
+          ],
+          "landed": "variant_redesign_check / parts_tab_check 把 None 链提前 hoist 成空 dict；失败路径可出 JSON；规则 20 dead-fallback 覆盖 .get(k,{}).get 链（本类冻结 26 条存量）"
         },
         {
           "id": "R38-F73",
@@ -7970,7 +7994,7 @@
           "category": "工具",
           "tier": "已复核",
           "claim": "head_split_scan.py 的面面积公式对**所有顶点对**求和 ⇒ 含 n>3 顶点的面面积系统性虚高（quad=1.5×、五边形=2.17×），并把所有面积占比字段（head_area_share / head_frag_area_share / spanning_area_share / largest_shell_area_share / shell_area_shares_top10）一起扭曲 ⇒ 碎壳判据（frag_share=0.005）误判。head_split_scan.py:68-71：`for i in range(len(pts)): for j in range(i+1, len(pts)): ar = 0.5*|cross(pts[i]-pts[0], pts[j]-pts[0])|` —— 累加的是**全部 C(n-1,2) 个顶点对**，而面积应只取以 pts[0] 为扇心的**相邻对** (i,i+1)。各壳面顶点数不同 ⇒ 虚高倍数不同 ⇒ 不是整体等比缩放，**占比的分母与分子同时被污染**。实测（自己复刻算式，非采信）：triangle 算 0.500000 = 真值 0.500000（对）；quad 算 1.500000 vs 真值 1.000000（1.5×）；正五边形算 5.161432 vs 真值 2.377641（2.17×）—— 越接近筒状越虚高。端到端实测（合成 OBJ：1 个 quad 面 + 1 个 tri 面，真占比 0.66667/0.33333）：`head_split_scan.scan()` 返回 largest_shell_area_share=**0.75**、shell_area_shares_top10=[0.75, 0.25]。后果：碎壳面积占比判据（frag_share 阈值 0.005）在本工具里**不可用**；头/身/跨段分带用的是位置不是面积，所以分带结论仍成立 —— 即『哪些是头壳』可信、『哪个壳多大』不可信。【复核方法】跑 `%TEMP%\\audit38\\work\\main\\verify_g8.py`（纯 Python、不开 Blender、不写仓库）——复刻两种算法并端到端跑 scan()，打印三者倍数与读数差。",
-          "status": "挂起",
+          "status": "采纳",
           "evidence": [
             "_rigcheck/head_split_scan.py:68"
           ],
@@ -7980,8 +8004,14 @@
               "status": "挂起",
               "at": "2026-12-03",
               "by": "cli"
+            },
+            {
+              "status": "采纳",
+              "at": "2026-12-03",
+              "by": "cli"
             }
-          ]
+          ],
+          "landed": "head_split_scan.py 面面积改三角扇 Σ0.5|cross(p_i-p_0,p_{i+1}-p_0)|（i=1..n-2）；与 head_split_scan 旧全对求和对比 quad 1.5×/五边形 2.17× 已消；toollint 规则 21 polygon-fan 防复发"
         },
         {
           "id": "R38-F77",
