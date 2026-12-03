@@ -6630,7 +6630,7 @@
           "category": "工具",
           "tier": "已复核",
           "claim": "frame_worst.py:64 用硬编码 9mm 判超线边（WORST_EDGES over9mm），而项目铁律是 gate = 身高 × 0.9%（rigcheck_util.gate_mm 单源）。同族 worst_edges.py 已改用 gate_mm 并在头注明说『旧版硬编码 9mm，1.6m 角色真 gate ≈14.4mm』——frame_worst 是漏改的残留。后果：1.6m 角色上 9~14.4mm 的边全被判不超线，超线边数低估 1.6×（18mm 角色低估 1.8×）。frame_worst 是『按帧』维度的最坏边定位工具，漏判即漏掉真正在撕的帧。\n【复核方法】复核：读 frame_worst.py:64 的字面量 9 与 worst_edges.py 的 gate_mm 调用对比；`grep -n \"9\\|gate_mm\" _rigcheck/frame_worst.py _rigcheck/worst_edges.py`",
-          "status": "挂起",
+          "status": "采纳",
           "evidence": [
             "_rigcheck/frame_worst.py:64"
           ],
@@ -6640,8 +6640,14 @@
               "status": "挂起",
               "at": "2026-12-03",
               "by": "cli"
+            },
+            {
+              "status": "采纳",
+              "at": "2026-12-03",
+              "by": "cli"
             }
-          ]
+          ],
+          "landed": "frame_worst 超线判据改 rigcheck_util.gate_mm(身高×0.9%)：打印 over_gate=N gate=Xmm height=Ym，不再硬编码 9mm（1.6m 角色漏判 9~14.4mm 区间）。与 worst_edges 同口径。"
         },
         {
           "id": "R38-F4",
@@ -6901,7 +6907,7 @@
           "category": "工具",
           "tier": "已复核",
           "claim": "component_audit.py 对无权重顶点（dom=-1）直接喂 np.bincount 抛 ValueError，整个资产体检中断：dom 初始化 -1（行 68-72，权重为 0 时保持 -1），行 103 hist=np.bincount(dom[idx],...) 与行 104 hb=np.bincount(dom[bi],...) 都把 -1 当索引 → ValueError: 'list' argument must have no negative elements。触发条件：网格存在无权重顶点且该顶点落入某个被展示的连通块（bad_per[ci]>=1）。『无权重顶点』是常态（RIG_NO_SKIN/UNWEIGHTED_VERTS 就是结构闸门条目），本脚本恰好在这类资产上崩。同族 misbind_audit（-1 只用于 ==gi 比较）与 binding_sanity（-1==near 恒 False）安全——只有 component_audit 把 -1 喂 bincount。\n【复核方法】复核：`python -c \"import numpy as np; np.bincount([-1])\"` → ValueError: 'list' argument must have no negative elements（component_audit:103 把 dom=-1 直接喂 bincount）",
-          "status": "挂起",
+          "status": "采纳",
           "evidence": [
             "_rigcheck/component_audit.py:103"
           ],
@@ -6911,8 +6917,14 @@
               "status": "挂起",
               "at": "2026-12-03",
               "by": "cli"
+            },
+            {
+              "status": "采纳",
+              "at": "2026-12-03",
+              "by": "cli"
             }
-          ]
+          ],
+          "landed": "component_audit 两处 bincount 先掩 dom>=0（无权重顶点不再当 -1 索引抛 ValueError），块内骨输出附『无权重顶点 N』；无权重件不再中断体检。"
         },
         {
           "id": "R38-F17",
@@ -7280,7 +7292,7 @@
           "category": "工具",
           "tier": "已复核",
           "claim": "flowcheck 目录模式优先挑 .work 里的废弃试验 OBJ → S0/S1/S3 的拓扑与 UV 结论下到错件上。flowcheck.py:194 `obj_path = next((p for p in objs if '.work' in p), objs[0] if objs else None)` —— .work 是 AGENTS 明定的『资产实验中间件』区（废弃版、dbg_、试验脚本产物都在这），把 .work 里的 OBJ 排在真实生成件之前挑。实测：丛雨选到 `.work\tripo_redo\\congyu_tripo.obj` 而非真实生成件，于是『连通块数 / UV 占比 / 三角面』这些 S0/S1 结论全是错件的数。",
-          "status": "挂起",
+          "status": "采纳",
           "evidence": [
             "_rigcheck/flowcheck.py:194"
           ],
@@ -7290,15 +7302,21 @@
               "status": "挂起",
               "at": "2026-12-03",
               "by": "cli"
+            },
+            {
+              "status": "采纳",
+              "at": "2026-12-03",
+              "by": "cli"
             }
-          ]
+          ],
+          "landed": "flowcheck 目录模式 obj_path 改为优先**非 .work** 的 OBJ（原逻辑优先 .work）：实测丛雨现在选 和服/生成源（tripo-p2）/智能网格/丛雨-和服1.obj，不再选 .work 废弃件。"
         },
         {
           "id": "R38-F36",
           "category": "工具",
           "tier": "已复核",
           "claim": "flowcheck 的 GLB 闸门读数**不经返回码传导**、且走共享固定名临时文件 → FAIL 事实不生效 + 多资产/并发读上一轮或别资产的读数。sh()（flowcheck.py:28-34）失败返回 None，但 :112 的 `g = sh([... glb_gate.py ...])` **返回值 g 从未被使用**，:113-121 无条件从共享固定名 `reports/_flowcheck_glb.json` 读——①glb_gate rc=1（判 FAIL）时读数照样被读进 S2/S4 判定（FAIL 事实不通过 rc 传导）；②该文件名不带资产/服装维度，连跑两个资产时第二次会读到第一个的读数（文件不会随 run 被清）；③并发跑两个资产会互相覆盖。\n【复核方法】复核：读 flowcheck.py:112 的 `g = sh([...])` 返回值未被使用，与 flowcheck.py:28-34 的 sh() 失败返回 None；看 :220 的固定名 reports/_flowcheck_glb.json",
-          "status": "挂起",
+          "status": "采纳",
           "evidence": [
             "_rigcheck/flowcheck.py:28"
           ],
@@ -7308,8 +7326,14 @@
               "status": "挂起",
               "at": "2026-12-03",
               "by": "cli"
+            },
+            {
+              "status": "采纳",
+              "at": "2026-12-03",
+              "by": "cli"
             }
-          ]
+          ],
+          "landed": "flowcheck 的 glb_gate 调用改直接 subprocess.run 取真实 rc：rc>=2（崩溃/启动失败）单独出『GLB 闸门运行失败』FAIL 行，rc=1（判定 FAIL 但报告有效）照读；中间件临时文件改 mkstemp 唯一名、读完即删——连跑/并发不再读上一轮或别资产读数。删掉把非零吞成 None 的 sh()。"
         },
         {
           "id": "R38-F37",
@@ -7682,7 +7706,7 @@
           "category": "工具",
           "tier": "已复核",
           "claim": "rigfit.py 的 UV 岛数闸门用**原始（未焊）口径**，与 uv_peek / AGENTS 的『闸门认焊后』口径相反 —— 同一件在 rigfit 判超闸门、在 uv_peek 判可用。rigfit.py:82 `isl = uv_peek.uv_island_count(fv, fvt, vt, n_v)` 未传 weld_remap（uv_peek.py:38 的 weld_remap 参数就是为焊后口径准备的，:220 是带 remap 的焊后调用、:283 判闸门用 islands_welded、:267 打印明写『判闸门用这个』）。后果：未焊生成件的同坐标重复顶点把岛数切碎虚高，rigfit 给出 >200 岛的『禁采样型取色/反投』WARN，而 uv_peek 同时报焊后口径未超闸门 —— 两个工具对同一件给出相反结论。实测（合成条带件，250 个 quad、边不焊）：raw=250 > gate=200 判超闸门；welded=1 ≤ 200 判不超，闸门结论相反。",
-          "status": "挂起",
+          "status": "采纳",
           "evidence": [
             "_rigcheck/uv_peek.py:267"
           ],
@@ -7692,15 +7716,21 @@
               "status": "挂起",
               "at": "2026-12-03",
               "by": "cli"
+            },
+            {
+              "status": "采纳",
+              "at": "2026-12-03",
+              "by": "cli"
             }
-          ]
+          ],
+          "landed": "rigfit UV 岛数传 0.1mm weld_remap（uv_island_count 的焊后参数），闸门按焊后口径判并在读数里带原始值：合成未焊条带实测『焊后 1（原始 250）』，不再与 uv_peek 结论相反。docs/723 口径。"
         },
         {
           "id": "R38-F58",
           "category": "工具",
           "tier": "已复核",
           "claim": "rig_families.py 的 is_helper 判据把 Tripo 的 NeckTwist 真颈骨判成代偿骨 → 颈族假 TWIST_FED FAIL。rig_families.py:64 `is_helper = ('twist' in n) or ('tweak' in n) or ('roll' in n) or ('ik' in n)`，:34 的 neck 族词表是 ('neck',) → `NeckTwist01` 落进 neck 族且 is_helper=True → verdict:135-140 命中『own<1.0 and hlp>0』→ 判 TWIST_FED FAIL（『主骨转动不直接驱动形变』）。实测对照：同一副骨架，颈骨叫 NeckTwist01 → verdict=SUSPECT 且出 TWIST_FED:neck（FAIL）；改叫 Neck → 无 TWIST_FED。真件证据：Tripo 源件 莲-水手服三角面_带动作.glb 的 42 根 joint 里 neck 族**只有** NeckTwist01/02 两根（无任何非 twist 的颈骨），glb_gate 实跑输出『TWIST_FED: neck 主骨自身仅 0.0%，同族 twist 子骨吃 2.16%』FAIL。同一项目 animlib_apply.py:50-51 的注释已自述这条病（『否则 NeckTwist01 会被下面的 helper 规则当 twist 骨扔掉（Tripo 的颈骨就叫 NeckTwist，它不是扭转代偿骨，是唯一的颈骨）』），但该修正只落在 animlib_apply 的 classify 里，rig_families 侧未修 → 两份族表分叉（docs/130/132/137 记录的 5 个 Tripo 件判词 TWIST_FED:neck 即此因）。",
-          "status": "挂起",
+          "status": "采纳",
           "evidence": [
             "_rigcheck/animlib_apply.py:50"
           ],
@@ -7710,8 +7740,14 @@
               "status": "挂起",
               "at": "2026-12-03",
               "by": "cli"
+            },
+            {
+              "status": "采纳",
+              "at": "2026-12-03",
+              "by": "cli"
             }
-          ]
+          ],
+          "landed": "classify_all 增加提升规则：颈/头族**整族只有 twist/tweak 形态**时把它们判回非辅助承重骨（Tripo 的 NeckTwist01/02 是唯一颈骨）；有真 neck 时 twist 骨仍按辅助算，head_ik 仍归辅助（不破 F67）。test_regression 加回归钉。"
         },
         {
           "id": "R38-F59",
@@ -8108,7 +8144,7 @@
           "category": "工具",
           "tier": "已复核",
           "claim": "gen3d_fetch.py 在**只含 GLB 的结果**（无 OBJ）时崩溃于 os.path.join(out_dir, None) → TypeError，命令以 traceback 退出、退出码非 0，而资产件其实已落盘 —— 调用方按退出码会误判整次落件失败。gen3d_fetch.py:33 `obj_name, mtl_name, preview_done = None, None, False`；obj_name 只在 `typ == \"OBJ\"` 分支赋值（:44）。而 gen3d_drive 一次出 GLB 或 OBJ 之一是**明确支持的形态**（脚本头注释『下载 OBJ zip / GLB / 预览图』、docs/124）。GLB-only 时 :81 `os.path.join(out_dir, obj_name)` → TypeError: join() argument must be str, bytes, or os.PathLike object, not 'NoneType'。实测（自己写的复现：requests 换成假模块喂 GLB-only JSON）：先打印『落件完成 → …\\n   角色X.glb  7 B』，再打印『下一步体检（三条都要跑）：』，随后 TypeError 崩栈；**落盘目录实测内容 = ['角色X.glb']**（件在盘）。后果：① 文件已下载却在报告里说失败；②『下一步体检三条命令』只打到一半 —— obj_peek / rigfit 两行崩掉、glb_uv_peek 那行永远不打印 ⇒ **体检指引在最需要它的时候缺失**（正是 GLB-only 场合该跑 glb_uv_peek）；③ 重跑会把文件重新下载一遍。【复核方法】跑 `%TEMP%\\audit38\\work\\main\\verify_g8.py` 的 F2 段（不联网、不写仓库）。",
-          "status": "挂起",
+          "status": "采纳",
           "evidence": [
             "_rigcheck/gen3d_fetch.py:33"
           ],
@@ -8118,8 +8154,14 @@
               "status": "挂起",
               "at": "2026-12-03",
               "by": "cli"
+            },
+            {
+              "status": "采纳",
+              "at": "2026-12-03",
+              "by": "cli"
             }
-          ]
+          ],
+          "landed": "gen3d_fetch 记录 glb_name 并按实际落下的件打印体检命令：GLB-only 包不再 os.path.join(out_dir, None) 崩栈；实测假 requests 喂 GLB-only JSON，落件后打印『包内无 OBJ，跳过 obj_peek/rigfit』+ glb_uv_peek 命令，退出 0。"
         },
         {
           "id": "R38-F78",
