@@ -7586,18 +7586,24 @@
           "category": "工具",
           "tier": "已复核",
           "claim": "selfint_peek.sweep_pairs 每三角形候选对上限 4000 且**静默丢弃**真实候选 → 自交计数低估，且低估的正是最该报的密集穿插区。sweep_pairs（selfint_peek.py:61-81）从扫描窗口 `while k < n and lo[k,0] <= hi[i,0]` 里取满 4001 对就 break（:78），后续候选不进 pairs，无任何『已截断』标记。后果：selfint_pairs/same_part/cross_part/rate_per_1k_tris/depth_max_mm 全被低估。触发件：自交密集网格（本仓实测碎壳脸『99.0% 蝴蝶结是同一片布对自己折』），某个大三角的 AABB 与 >4000 个小三角 AABB 重叠。",
-          "status": "挂起",
+          "status": "采纳",
           "evidence": [
             "_rigcheck/selfint_peek.py:78"
           ],
-          "status_at": "2026-12-03",
+          "status_at": "2026-12-04",
           "status_history": [
             {
               "status": "挂起",
               "at": "2026-12-03",
               "by": "cli"
+            },
+            {
+              "status": "采纳",
+              "at": "2026-12-04",
+              "by": "cli"
             }
-          ]
+          ],
+          "landed": "第十八批：sweep_pairs 返回 (pairs, truncated_tris)，撞每三角 4000 上限不再静默——报告带 candidate_pairs_cap / truncated_tris / readout_truncated，控制台打「⚠ 候选对截断…计数是低估」，新增 --max-pairs 可放大重测。合成夹具（1 大三角 + 20 个互不重叠小三角、cap=5）复现 truncated=1 且大三角只留 5 对；8 件交付 GLB 全扫（候选对 43.7 万–88.4 万）truncated 全 0，selfint 真跑莲 48,273 三角 / 172,674 候选对同样未撞——机制修好、盘面暂无活体（同 R38-F6 性质）。test_geo_readout +6"
         },
         {
           "id": "R38-F45",
@@ -7676,36 +7682,48 @@
           "category": "工具",
           "tier": "已复核",
           "claim": "glb_uv_overlap_peek.overlap_area 的 SAT 分离轴把『共顶点/共边三角形』判为重叠（假阳性），与 clip_area 不互洽。overlap_area（glb_uv_overlap_peek.py:122-139）用 -1e-7 余量判『分开』，共顶点对在该余量下算『未分离』→ 返回 True；而同文件 clip_area 精确判定交叠面积为 0.0 → **布尔与面积不同向**。实测随机样本找到真实反例（SAT True 而 clip_area=0.0）。后果：虽然 probe 后续用 clip_area < DUST 拦下尘埃，但这些邻接对会进 pairs_tested/seen_pair 并多算一次 clip_area（性能噪音），更关键的是该函数被 selftest 当契约入口，契约『bool True ⇒ 有交叠』本身不成立。",
-          "status": "挂起",
+          "status": "采纳",
           "evidence": [
             "_rigcheck/glb_uv_overlap_peek.py:137"
           ],
-          "status_at": "2026-12-03",
+          "status_at": "2026-12-04",
           "status_history": [
             {
               "status": "挂起",
               "at": "2026-12-03",
               "by": "cli"
+            },
+            {
+              "status": "采纳",
+              "at": "2026-12-04",
+              "by": "cli"
             }
-          ]
+          ],
+          "landed": "第十八批：真病根不是 claim 说的「1e-7 余量太大」，而是 s1 用循环变量 A/B 投影——遍历 t1 的边时 A/B=t1（3 轴有效），遍历 t2 的边时 A/B 已变成 t2，s1 与 s2 投影同一批点、区间逐字相同 → 后 3 条分离轴恒重叠、零区分力，SAT 退化为「只用 t1 的 3 轴」对凸形不完备。改：s1 恒投影 t1、s2 恒投影 t2。随机 20 万对实测：修前 11,603 个假阳（5.8%，全部 clip_area=0）→ 修后 0；真实件 overlap_pairs（莲 53 / 丛雨 26）前后一致，未引入假阴。旧 selftest 9 例为何全绿：vertex_touch / edge_opp 恰好都能被 t1 三轴分开，edge_same / mirror 是真重叠——没有一个用例需要 t2 的那 3 条轴。test_geo_readout +4"
         },
         {
           "id": "R38-F49",
           "category": "工具",
           "tier": "已复核",
           "claim": "glb_uv_overlap_peek 的 utilization 不按 bbox 归一，却自称『相对 [0,1]² 的铺满度』→ 该字段对『浪费多少』零判别力。:298 `utilization: round(total_area / 1.0, 4)`：不除以 bbox 面积，也不区分单材质/多材质。UV 只铺 0-0.5 的合法件报 0.25（按 bbox 应为 1.0）；真铺满且多材质各自 0-1 的件因跨材质面积相加报 >1。同文件 :299 有真实的 uv_bbox 字段却不联动，与 uv_peek 的 coverage=(hi_u-lo_u)*(hi_v-lo_v)（真实 bbox 面积）口径分叉。\n【复核方法】复核：读 glb_uv_overlap_peek.py:298 `utilization: round(total_area / 1.0, 4)` 与该文件其它处算 bbox 的写法对比 —— 分母恒为 1.0",
-          "status": "挂起",
+          "status": "采纳",
           "evidence": [
             "_rigcheck/glb_uv_overlap_peek.py:298"
           ],
-          "status_at": "2026-12-03",
+          "status_at": "2026-12-04",
           "status_history": [
             {
               "status": "挂起",
               "at": "2026-12-03",
               "by": "cli"
+            },
+            {
+              "status": "采纳",
+              "at": "2026-12-04",
+              "by": "cli"
             }
-          ]
+          ],
+          "landed": "第十八批：utilization 分母恒 1.0 → 改按 uv_bbox 归一。拆 area_in_unit_square（分母 1.0，绝对量，多材质可 >1）/ utilization（分母 uv_bbox 面积，真铺满度）/ uv_bbox_area / utilization_basis；多材质时 utilization=None（面积可跨 UV 空间叠加而 bbox 是并集，单个数无意义），逐材质另给 fill_ratio。真件实测：莲 0.3108→0.3929（v 只用到 0.208 以上，旧口径把下半张空白算进分母）、丛雨 0.7331→0.7375。test_geo_readout +4"
         },
         {
           "id": "R38-F50",
