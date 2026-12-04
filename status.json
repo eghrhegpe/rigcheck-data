@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T23:03:51+08:00",
+ "generated": "2026-12-05T00:39:31+08:00",
  "root": ".",
  "invar": false,
  "binding_root": "rigcheck-dist",
@@ -2545,7 +2545,7 @@
     }
    ],
    "upstream_glb": 1,
-   "has_work": false,
+   "has_work": true,
    "views": [],
    "pointer": 4,
    "pointer_src": "当前 S4 完",
@@ -5423,10 +5423,20 @@
     }
    ],
    "n": 3
+  },
+  {
+   "md": "docs/755-koharu_tripo_split_bind_capability_2026-12-05.md",
+   "misses": [
+    {
+     "ref": "生成源（tripo3d-p2）/智能网格/鞍马小春-带贴图.glb",
+     "kind": "dir_missing"
+    }
+   ],
+   "n": 1
   }
  ],
  "red": 4,
- "yellow": 115,
+ "yellow": 116,
  "pending_adrs": [
   {
    "adr": "ADR-003",
