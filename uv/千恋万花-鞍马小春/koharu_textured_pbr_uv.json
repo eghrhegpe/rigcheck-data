@@ -1,100 +1,102 @@
 {
- "rev": "2026-12-01b",
- "glb_sha256": "3c735b8dfb70d535",
- "file": "koharu_textured_pbr.glb",
- "vt": 179690,
- "uv_tri": 59906,
- "uv_islands": 1265,
- "texel_density_px_per_m": {
-  "median": 16630.3,
-  "p10": 4731.7,
-  "p90": 42071.8,
-  "spread_x": 8.9
- },
- "island_density": {
-  "n": 1265,
-  "median": 22675.4,
-  "worst": 1104.1,
-  "blurred_lt500": 0,
-  "blur_area_pct": 0.0,
-  "worst_major": 4901.0,
-  "blur_px_per_m": 500,
-  "major_island_area_pct": 0.5,
-  "ample_px_per_m": 2000,
-  "over_px_per_m": 10000
- },
- "worst_islands_world": [
-  {
-   "px_per_m": 1104.1,
-   "center_xyz_m": [
-    -0.096,
-    0.608,
-    0.094
-   ],
-   "area_pct": 0.008
+  "rev": "2026-12-01b",
+  "glb_sha256": "3c735b8dfb70d535",
+  "file": "koharu_textured_pbr.glb",
+  "vt": 179690,
+  "uv_tri": 59906,
+  "uv_islands": 1265,
+  "texel_density_px_per_m": {
+    "median": 16630.3,
+    "p10": 4731.7,
+    "p90": 42071.8,
+    "spread_x": 8.9
   },
-  {
-   "px_per_m": 1726.1,
-   "center_xyz_m": [
-    -0.051,
-    0.228,
-    -0.013
-   ],
-   "area_pct": 0.008
+  "island_density": {
+    "n": 1265,
+    "median": 22675.4,
+    "worst": 1104.1,
+    "blurred_lt500": 0,
+    "blur_area_pct": 0.0,
+    "worst_major": 4901.0,
+    "blur_px_per_m": 500,
+    "major_island_area_pct": 0.5,
+    "ample_px_per_m": 2000,
+    "over_px_per_m": 10000
   },
-  {
-   "px_per_m": 2244.3,
-   "center_xyz_m": [
-    -0.023,
-    0.803,
-    0.094
-   ],
-   "area_pct": 0.005
+  "worst_islands_world": [
+    {
+      "px_per_m": 1104.1,
+      "center_xyz_m": [
+        -0.096,
+        0.608,
+        0.094
+      ],
+      "area_pct": 0.008
+    },
+    {
+      "px_per_m": 1726.1,
+      "center_xyz_m": [
+        -0.051,
+        0.228,
+        -0.013
+      ],
+      "area_pct": 0.008
+    },
+    {
+      "px_per_m": 2244.3,
+      "center_xyz_m": [
+        -0.023,
+        0.803,
+        0.094
+      ],
+      "area_pct": 0.005
+    },
+    {
+      "px_per_m": 2392.7,
+      "center_xyz_m": [
+        0.053,
+        0.992,
+        0.065
+      ],
+      "area_pct": 0.0
+    },
+    {
+      "px_per_m": 2404.4,
+      "center_xyz_m": [
+        -0.101,
+        0.702,
+        -0.1
+      ],
+      "area_pct": 0.001
+    }
+  ],
+  "uv_area_sum": 36.0735,
+  "degenerate_tri": 0,
+  "materials": 1,
+  "textures": 3,
+  "tex_desc": "4096x4096",
+  "total_texels": 50331648,
+  "images": 3,
+  "pot_ok": true,
+  "vram_mb": 201.3,
+  "uvmap": "_rigcheck/reports/uv/千恋万花-鞍马小春/koharu_textured_pbr_uvmap.png",
+  "uvmap_bytes": 83656,
+  "uvmap_note": null,
+  "mat_note": "50.3M texel ≈ 201 MB 显存(RGBA8) · 1 材质（单图集 ✓）",
+  "verdict": "PASS（观感与成本无红线；取色方法见「①方法」）",
+  "verdict_code": "PASS",
+  "check_method": {
+    "text": "岛数 1265 > 200：本地采样型取色（立绘投影/岛均值/反投烘）禁做（602 四条全灭）；结构型逐岛平涂与直接用生成端贴图不受限",
+    "code": "SAMPLE_FORBIDDEN"
   },
-  {
-   "px_per_m": 2392.7,
-   "center_xyz_m": [
-    0.053,
-    0.992,
-    0.065
-   ],
-   "area_pct": 0.0
+  "check_quality": {
+    "text": "无 <500px/m 岛（岛级 median 22675.4、最糊 1104.1）→ 观感过；极差 8.9× >3.0 → 局部糊/过密并存，反投不可",
+    "code": "OK"
   },
-  {
-   "px_per_m": 2404.4,
-   "center_xyz_m": [
-    -0.101,
-    0.702,
-    -0.1
-   ],
-   "area_pct": 0.001
-  }
- ],
- "uv_area_sum": 36.0735,
- "degenerate_tri": 0,
- "materials": 1,
- "textures": 3,
- "tex_desc": "4096x4096",
- "total_texels": 50331648,
- "images": 3,
- "pot_ok": true,
- "vram_mb": 201.3,
- "uvmap": "_rigcheck/reports/uv/千恋万花-鞍马小春/koharu_textured_pbr_uvmap.png",
- "uvmap_bytes": 83656,
- "uvmap_note": null,
- "mat_note": "50.3M texel ≈ 201 MB 显存(RGBA8) · 1 材质（单图集 ✓）",
- "verdict": "PASS（观感与成本无红线；取色方法见「①方法」）",
- "verdict_code": "PASS",
- "check_method": {
-  "text": "岛数 1265 > 200：本地采样型取色（立绘投影/岛均值/反投烘）禁做（602 四条全灭）；结构型逐岛平涂与直接用生成端贴图不受限",
-  "code": "SAMPLE_FORBIDDEN"
- },
- "check_quality": {
-  "text": "无 <500px/m 岛（岛级 median 22675.4、最糊 1104.1）→ 观感过；极差 8.9× >3.0 → 局部糊/过密并存，反投不可",
-  "code": "OK"
- },
- "check_cost": {
-  "text": "50.3M texel ≈ 201 MB 显存(RGBA8) · 1 材质（单图集 ✓）",
-  "code": "OK"
- }
+  "check_cost": {
+    "text": "50.3M texel ≈ 201 MB 显存(RGBA8) · 1 材质（单图集 ✓）",
+    "code": "OK"
+  },
+  "outfit": "和服",
+  "outfit_inferred": true
 }

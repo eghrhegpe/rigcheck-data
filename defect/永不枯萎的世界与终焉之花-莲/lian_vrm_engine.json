@@ -1,102 +1,104 @@
 {
- "tool_rev": 1,
- "file": "lian_tri_atlas_vrm.glb",
- "size_bytes": 7050120,
- "E1_parse": "OK",
- "E2_required_bones": {
-  "total": 18,
-  "resolved": 18,
-  "missing": []
- },
- "E3_update": "OK",
- "E4_retarget_via_normalized_pose": {
-  "note": "逐骨 setNormalizedPose(Z28.6°)+update 后 raw 骨自身跟随角(°)；≈28.6=通道活，≈0=映射空壳",
-  "follow_deg": {
-   "hips": 28.6,
-   "spine": 28.6,
-   "chest": 28.6,
-   "neck": 28.6,
-   "head": 28.6,
-   "leftUpperArm": 28.6,
-   "leftLowerArm": 28.6,
-   "leftHand": 28.6,
-   "rightUpperArm": 28.6,
-   "rightLowerArm": 28.6,
-   "rightHand": 28.6,
-   "leftUpperLeg": 28.6,
-   "leftLowerLeg": 28.6,
-   "leftFoot": 28.6,
-   "rightUpperLeg": 28.6,
-   "rightLowerLeg": 28.6,
-   "rightFoot": 28.6
+  "tool_rev": 1,
+  "file": "lian_tri_atlas_vrm.glb",
+  "size_bytes": 7050120,
+  "E1_parse": "OK",
+  "E2_required_bones": {
+    "total": 18,
+    "resolved": 18,
+    "missing": []
   },
-  "followed": "17/17"
- },
- "E5_meta": {
-  "name": "莲",
-  "authors": [
-   "assets-3d-model"
-  ]
- },
- "E5_expressions": {
-  "manager_present": false,
-  "registered": [],
-  "preset_names_in_spec": [
-   "happy",
-   "angry",
-   "sad",
-   "relaxed",
-   "surprised",
-   "aa",
-   "ih",
-   "ou",
-   "ee",
-   "oh",
-   "blink",
-   "lookUp",
-   "lookDown",
-   "lookLeft",
-   "lookRight",
-   "neutral"
-  ]
- },
- "E5_geometry": {
-  "meshes": 1,
-  "blendshape_targets": 0
- },
- "E6_animations": {
-  "clips": [
-   {
-    "name": "afraid_retarget",
-    "tracks": 219,
-    "duration_s": 2.07
-   },
-   {
-    "name": "agree_retarget",
-    "tracks": 219,
-    "duration_s": 3.2
-   },
-   {
-    "name": "angry_01_retarget",
-    "tracks": 219,
-    "duration_s": 2.8
-   },
-   {
-    "name": "idle",
-    "tracks": 219,
-    "duration_s": 4
-   },
-   {
-    "name": "walk_cycle",
-    "tracks": 219,
-    "duration_s": 2
-   }
-  ]
- },
- "E7_removeUnnecessaryJoints": "OK",
- "tool": "three-vrm 3.6.1 + three 0.187.0 (Node headless)",
- "script": "永不枯萎的世界与终焉之花-莲/.work/vrm_engine_test/engine_check.mjs",
- "glb_sha256": "0d5bba9b300d5453174c7afa32fe87a4b010e0665ff16c70fcf6e2559383baf7",
- "date": "2026-12-02",
- "note": "licenseUrl 修复后重生成件。E4=逐骨 setNormalizedPose(Z28.6°)+humanoid.update 后 raw 骨自身跟随角。Node 无 DOM 图片解码器，texture 警告无害（不影响骨/动画读数）。"
+  "E3_update": "OK",
+  "E4_retarget_via_normalized_pose": {
+    "note": "逐骨 setNormalizedPose(Z28.6°)+update 后 raw 骨自身跟随角(°)；≈28.6=通道活，≈0=映射空壳",
+    "follow_deg": {
+      "hips": 28.6,
+      "spine": 28.6,
+      "chest": 28.6,
+      "neck": 28.6,
+      "head": 28.6,
+      "leftUpperArm": 28.6,
+      "leftLowerArm": 28.6,
+      "leftHand": 28.6,
+      "rightUpperArm": 28.6,
+      "rightLowerArm": 28.6,
+      "rightHand": 28.6,
+      "leftUpperLeg": 28.6,
+      "leftLowerLeg": 28.6,
+      "leftFoot": 28.6,
+      "rightUpperLeg": 28.6,
+      "rightLowerLeg": 28.6,
+      "rightFoot": 28.6
+    },
+    "followed": "17/17"
+  },
+  "E5_meta": {
+    "name": "莲",
+    "authors": [
+      "assets-3d-model"
+    ]
+  },
+  "E5_expressions": {
+    "manager_present": false,
+    "registered": [],
+    "preset_names_in_spec": [
+      "happy",
+      "angry",
+      "sad",
+      "relaxed",
+      "surprised",
+      "aa",
+      "ih",
+      "ou",
+      "ee",
+      "oh",
+      "blink",
+      "lookUp",
+      "lookDown",
+      "lookLeft",
+      "lookRight",
+      "neutral"
+    ]
+  },
+  "E5_geometry": {
+    "meshes": 1,
+    "blendshape_targets": 0
+  },
+  "E6_animations": {
+    "clips": [
+      {
+        "name": "afraid_retarget",
+        "tracks": 219,
+        "duration_s": 2.07
+      },
+      {
+        "name": "agree_retarget",
+        "tracks": 219,
+        "duration_s": 3.2
+      },
+      {
+        "name": "angry_01_retarget",
+        "tracks": 219,
+        "duration_s": 2.8
+      },
+      {
+        "name": "idle",
+        "tracks": 219,
+        "duration_s": 4
+      },
+      {
+        "name": "walk_cycle",
+        "tracks": 219,
+        "duration_s": 2
+      }
+    ]
+  },
+  "E7_removeUnnecessaryJoints": "OK",
+  "tool": "three-vrm 3.6.1 + three 0.187.0 (Node headless)",
+  "script": "永不枯萎的世界与终焉之花-莲/.work/vrm_engine_test/engine_check.mjs",
+  "glb_sha256": "0d5bba9b300d5453174c7afa32fe87a4b010e0665ff16c70fcf6e2559383baf7",
+  "date": "2026-12-02",
+  "note": "licenseUrl 修复后重生成件。E4=逐骨 setNormalizedPose(Z28.6°)+humanoid.update 后 raw 骨自身跟随角。Node 无 DOM 图片解码器，texture 警告无害（不影响骨/动画读数）。",
+  "outfit": "常服",
+  "outfit_inferred": true
 }

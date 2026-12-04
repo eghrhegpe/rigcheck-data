@@ -1,0 +1,103 @@
+{
+  "rev": "2026-12-01b",
+  "glb_sha256": "526c73aeaed2ba69",
+  "tool_rev": "2026-12-01b",
+  "file": "朝武芳乃-居家服-v4_4K.glb",
+  "vt": 33263,
+  "uv_tri": 54465,
+  "uv_islands": 390,
+  "texel_density_px_per_m": {
+    "median": 24693.8,
+    "p10": 6090.7,
+    "p90": 63546.4,
+    "spread_x": 10.4
+  },
+  "island_density": {
+    "n": 381,
+    "median": 33346.5,
+    "worst": 2281.8,
+    "blurred_lt500": 0,
+    "blur_area_pct": 0.0,
+    "worst_major": 7196.8,
+    "blur_px_per_m": 500,
+    "major_island_area_pct": 0.5,
+    "ample_px_per_m": 2000,
+    "over_px_per_m": 10000
+  },
+  "worst_islands_world": [
+    {
+      "px_per_m": 2281.8,
+      "center_xyz_m": [
+        0.078,
+        0.887,
+        -0.045
+      ],
+      "area_pct": 0.001
+    },
+    {
+      "px_per_m": 3423.1,
+      "center_xyz_m": [
+        0.091,
+        0.842,
+        -0.002
+      ],
+      "area_pct": 0.0
+    },
+    {
+      "px_per_m": 3423.1,
+      "center_xyz_m": [
+        0.108,
+        0.022,
+        -0.029
+      ],
+      "area_pct": 0.0
+    },
+    {
+      "px_per_m": 3423.1,
+      "center_xyz_m": [
+        0.077,
+        0.881,
+        0.045
+      ],
+      "area_pct": 0.001
+    },
+    {
+      "px_per_m": 3423.1,
+      "center_xyz_m": [
+        0.106,
+        0.025,
+        0.027
+      ],
+      "area_pct": 0.0
+    }
+  ],
+  "uv_area_sum": 36.6465,
+  "degenerate_tri": 11,
+  "materials": 1,
+  "textures": 3,
+  "tex_desc": "4096x4096",
+  "total_texels": 50331648,
+  "images": 3,
+  "pot_ok": true,
+  "vram_mb": 201.3,
+  "uvmap": null,
+  "uvmap_bytes": null,
+  "uvmap_note": null,
+  "mat_note": "50.3M texel ≈ 201 MB 显存(RGBA8) · 1 材质（单图集 ✓）",
+  "verdict": "PASS（观感与成本无红线；取色方法见「①方法」）",
+  "verdict_code": "PASS",
+  "check_method": {
+    "text": "岛数 390 > 200：本地采样型取色（立绘投影/岛均值/反投烘）禁做（602 四条全灭）；结构型逐岛平涂与直接用生成端贴图不受限",
+    "code": "SAMPLE_FORBIDDEN"
+  },
+  "check_quality": {
+    "text": "无 <500px/m 岛（岛级 median 33346.5、最糊 2281.8）→ 观感过；极差 10.4× >3.0 → 局部糊/过密并存，反投不可",
+    "code": "OK"
+  },
+  "check_cost": {
+    "text": "50.3M texel ≈ 201 MB 显存(RGBA8) · 1 材质（单图集 ✓）",
+    "code": "OK"
+  },
+  "outfit": "居家服",
+  "outfit_inferred": false
+}
