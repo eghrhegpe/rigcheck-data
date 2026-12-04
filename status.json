@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-05T01:05:17+08:00",
+ "generated": "2026-12-05T01:13:02+08:00",
  "root": ".",
  "invar": false,
  "binding_root": "rigcheck-dist",
@@ -2419,11 +2419,11 @@
    "out_of_layer": 0,
    "asset_id": "千恋万花-鞍马小春",
    "status": "PASS_WITH_LIMITS",
-   "generated": "2026-12-05T01:03:52+08:00",
+   "generated": "2026-12-05T01:12:28+08:00",
    "known_limits_n": 1,
-   "tri": 59968,
-   "joints": 35,
-   "morph": 0,
+   "tri": null,
+   "joints": null,
+   "morph": null,
    "refs": {
     "character_art": "和服/参考图/权威源立绘/鞍马小春-原立绘.png",
     "outfits": {
@@ -2441,26 +2441,20 @@
    "primary_outfit": "和服",
    "files": {
     "blend": {
-     "raw": "千恋万花-鞍马小春/和服/绑定工作区（tripo-p2.0）/koharu_tripo_refit_final.blend",
-     "exists": true,
-     "mb": 3.0,
-     "mtime": "2026-12-05T01:03:09+08:00",
-     "path": "rigcheck-dist/千恋万花-鞍马小春/和服/绑定工作区（tripo-p2.0）/koharu_tripo_refit_final.blend",
-     "stale": null,
-     "freeze_sha": "315f0ac8da8c120cba3f1150ff3bb1654211add9ef4e44a19214e81959226450",
-     "sha_src": "freeze",
-     "stale_baseline": "freeze"
+     "raw": null,
+     "exists": null,
+     "mb": null,
+     "mtime": null,
+     "path": null,
+     "stale": null
     },
     "glb": {
-     "raw": "千恋万花-鞍马小春/和服/绑定工作区（tripo-p2.0）/koharu_tripo_refit_final.glb",
-     "exists": true,
-     "mb": 37.9,
-     "mtime": "2026-12-05T01:03:09+08:00",
-     "path": "rigcheck-dist/千恋万花-鞍马小春/和服/绑定工作区（tripo-p2.0）/koharu_tripo_refit_final.glb",
-     "stale": null,
-     "freeze_sha": "03760ba8af3a2fdc59a8981cb88cf5f64277bc3784038e105b7c2da23b81ed56",
-     "sha_src": "freeze",
-     "stale_baseline": "freeze"
+     "raw": null,
+     "exists": null,
+     "mb": null,
+     "mtime": null,
+     "path": null,
+     "stale": null
     },
     "vrm": {
      "raw": null,
@@ -2523,11 +2517,10 @@
    "gate_mm": 10.51,
    "height_m": 1.1673,
    "evidence": [
-    2,
-    5
+    2
    ],
    "known_limits": [
-    "C路线重绑(docs/755 §六):sym metarig模板+refit网格,LR镜像修正,35 DEF骨heat全covered,手指1088顶点刚性绑hand(docs/1003刚性附件);峰值124.7mm=DEF-spine几何必然(docs/300同族,sym线169mm);无动画(tripo_anim_apply待接)"
+    "C路线重绑(docs/755 §七):sym metarig模板+refit网格,LR镜像修正,35 DEF骨heat全covered,手指1088顶点刚性绑hand(docs/1003刚性附件);峰值124.7mm=DEF-spine几何必然(docs/300同族,sym线169mm);无动画(tripo_anim_apply待接)"
    ],
    "deform_summary": {
     "poses_run": 210,
@@ -2675,7 +2668,7 @@
      "art": null,
      "url": null,
      "has_art": false,
-     "delivered": true,
+     "delivered": false,
      "source": "asset.json"
     }
    ],
