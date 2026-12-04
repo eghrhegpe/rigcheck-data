@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-05T00:39:31+08:00",
+ "generated": "2026-12-05T01:05:17+08:00",
  "root": ".",
  "invar": false,
  "binding_root": "rigcheck-dist",
@@ -2401,36 +2401,6 @@
    "flags": [
     {
      "level": "yellow",
-     "code": "STAMPED_BASELINE",
-     "msg": "files.blend 内容 = 补写指纹（8ed1a103，建于 2026-12-01T07:59:15+08:00），但固化在 2026-11-29T17:42:24+08:00、文件 mtime 2026-11-29T18:58:59+08:00：冻结→mtime 之间是否重导过，事后指纹查不出来。要真自证就重跑 deliver/manifest 一起冻结。"
-    },
-    {
-     "level": "yellow",
-     "code": "STAMPED_BASELINE",
-     "msg": "files.glb 内容 = 补写指纹（0e2720c2，建于 2026-12-01T07:59:15+08:00），但固化在 2026-11-29T17:42:24+08:00、文件 mtime 2026-11-29T18:58:59+08:00：冻结→mtime 之间是否重导过，事后指纹查不出来。要真自证就重跑 deliver/manifest 一起冻结。"
-    },
-    {
-     "level": "yellow",
-     "code": "RULE_REV_UNKNOWN",
-     "msg": "checks.glb_gate 没记判据版本（tool_rev）——判据一改这份读数的判词就悄悄过期，而现在查不出；当前判据版本 glb_gate=1。重跑一次该读数并固化即可（存量件普遍缺，属已知历史，不是坏件）"
-    },
-    {
-     "level": "yellow",
-     "code": "RULE_REV_UNKNOWN",
-     "msg": "checks.deform_probe 没记判据版本（tool_rev）——判据一改这份读数的判词就悄悄过期，而现在查不出；当前判据版本 probe_deform=2026-12-03。重跑一次该读数并固化即可（存量件普遍缺，属已知历史，不是坏件）"
-    },
-    {
-     "level": "yellow",
-     "code": "RULE_REV_UNKNOWN",
-     "msg": "checks.deform_pose 没记判据版本（tool_rev）——判据一改这份读数的判词就悄悄过期，而现在查不出；当前判据版本 probe_deform=2026-12-03。重跑一次该读数并固化即可（存量件普遍缺，属已知历史，不是坏件）"
-    },
-    {
-     "level": "yellow",
-     "code": "RULE_REV_UNKNOWN",
-     "msg": "checks.anim_probe 没记判据版本（tool_rev）——判据一改这份读数的判词就悄悄过期，而现在查不出；当前判据版本 anim_probe=2026-12-04/glb_probe=2。重跑一次该读数并固化即可（存量件普遍缺，属已知历史，不是坏件）"
-    },
-    {
-     "level": "yellow",
      "code": "S3GATE_NOT_FROZEN",
      "msg": "已到 S4+ 但 checks.s3gate 缺失——「S3 白模判定已过」没有机器证据，S4 入口只能靠人记得先跑。补法：python _rigcheck\\run.py s3gate <S3基准件> --json reports\\s3gate\\<件名>.json，再 manifest.py --s3gate 该报告（存量件普遍缺，属已知历史，不是坏件）"
     },
@@ -2443,21 +2413,16 @@
      "level": "yellow",
      "code": "ADR_PENDING",
      "msg": "ADR-004 状态待拍板且点名本资产（ADR-004 · 小春：PBR 版是否转正为主指针）：见 docs/decisions/ADR-004-小春PBR转正.md"
-    },
-    {
-     "level": "yellow",
-     "code": "DEFORM_SOURCE_UNRECORDED",
-     "msg": "形变段没记读数出处（measured_from）：分不清 over_total/peak_mm 量的是 .blend 工程还是交付 GLB——修改器栈不导出、每顶点>4 骨被裁剪归一，两边实测可差 2 倍（AGENTS 硬规矩「交付数字只认 GLB」）。补法：重跑 deliver，固化后带 measured_from=glb"
     }
    ],
    "actions": [],
    "out_of_layer": 0,
    "asset_id": "千恋万花-鞍马小春",
    "status": "PASS_WITH_LIMITS",
-   "generated": "2026-11-29T17:42:24+08:00",
-   "known_limits_n": 3,
+   "generated": "2026-12-05T01:03:52+08:00",
+   "known_limits_n": 1,
    "tri": 59968,
-   "joints": 73,
+   "joints": 35,
    "morph": 0,
    "refs": {
     "character_art": "和服/参考图/权威源立绘/鞍马小春-原立绘.png",
@@ -2476,25 +2441,25 @@
    "primary_outfit": "和服",
    "files": {
     "blend": {
-     "raw": "千恋万花-鞍马小春/和服/绑定工作区（tripo-p2.0）/koharu_sym_animated.blend",
+     "raw": "千恋万花-鞍马小春/和服/绑定工作区（tripo-p2.0）/koharu_tripo_refit_final.blend",
      "exists": true,
-     "mb": 3.1,
-     "mtime": "2026-11-29T18:58:59+08:00",
-     "path": "rigcheck-dist/千恋万花-鞍马小春/和服/绑定工作区（tripo-p2.0）/koharu_sym_animated.blend",
-     "stale": "copy_only",
-     "freeze_sha": "8ed1a103d30f9654d32eecb6259ec3bf16fc59bbc11955f96e5d43d20707842d",
-     "sha_src": "stamped",
+     "mb": 3.0,
+     "mtime": "2026-12-05T01:03:09+08:00",
+     "path": "rigcheck-dist/千恋万花-鞍马小春/和服/绑定工作区（tripo-p2.0）/koharu_tripo_refit_final.blend",
+     "stale": null,
+     "freeze_sha": "315f0ac8da8c120cba3f1150ff3bb1654211add9ef4e44a19214e81959226450",
+     "sha_src": "freeze",
      "stale_baseline": "freeze"
     },
     "glb": {
-     "raw": "千恋万花-鞍马小春/和服/绑定工作区（tripo-p2.0）/koharu_sym_animated.glb",
+     "raw": "千恋万花-鞍马小春/和服/绑定工作区（tripo-p2.0）/koharu_tripo_refit_final.glb",
      "exists": true,
-     "mb": 9.9,
-     "mtime": "2026-11-29T18:58:59+08:00",
-     "path": "rigcheck-dist/千恋万花-鞍马小春/和服/绑定工作区（tripo-p2.0）/koharu_sym_animated.glb",
-     "stale": "copy_only",
-     "freeze_sha": "0e2720c270127c17d089a79da0448ffce142382b7672ad6c0f6557dd2fd63f16",
-     "sha_src": "stamped",
+     "mb": 37.9,
+     "mtime": "2026-12-05T01:03:09+08:00",
+     "path": "rigcheck-dist/千恋万花-鞍马小春/和服/绑定工作区（tripo-p2.0）/koharu_tripo_refit_final.glb",
+     "stale": null,
+     "freeze_sha": "03760ba8af3a2fdc59a8981cb88cf5f64277bc3784038e105b7c2da23b81ed56",
+     "sha_src": "freeze",
      "stale_baseline": "freeze"
     },
     "vrm": {
@@ -2553,102 +2518,85 @@
    "dir_path": "rigcheck-assets/千恋万花-鞍马小春",
    "diary": "rigcheck-dist/千恋万花-鞍马小春/说明.md",
    "ledger": "rigcheck-dist/千恋万花-鞍马小春/asset.json",
-   "stage_gen": "G4",
+   "stage_gen": null,
    "stage_ledger": "S4",
    "gate_mm": 10.51,
    "height_m": 1.1673,
    "evidence": [
     2,
-    4
+    5
    ],
    "known_limits": [
-    "ARP深度修复对称重绑线(koharu_sym_animated):ARP对小春整体检测失败(肩贴地z0.0186/骨盆挤头顶z0.9476,左右全错非单侧),镜像法无效;改用顶点云几何量测重建joints_geom(绕开ARP),全对称PASS;idle 0.96mm/walk 3.85mm/afraid 0.0mm 全0超线",
-    "2026-11-29 帧错位已修复(docs/503):原指针件网格相对骨架差一个反射(网格面朝+X/骨架脚趾+Y),已对平面x=y反射网格顶点并翻法线后重导;复位后手/指骨离网格347→112mm,idle 0.96mm/walk 3.85mm 全0超线,idle逐帧曲线由锯齿变呼吸正弦",
-    "复位后仍存(另活):指骨未落在手心(112mm);DEF-breast.*/DEF-pelvis.* 偏身后107-154mm;DEF-thigh.* 权重覆盖6.2万顶点;DEF-f_* 无>=0.9权重点"
+    "C路线重绑(docs/755 §六):sym metarig模板+refit网格,LR镜像修正,35 DEF骨heat全covered,手指1088顶点刚性绑hand(docs/1003刚性附件);峰值124.7mm=DEF-spine几何必然(docs/300同族,sym线169mm);无动画(tripo_anim_apply待接)"
    ],
    "deform_summary": {
-    "poses_run": 438,
-    "failed_poses": 157,
-    "over_line_poses": 157,
-    "over": 86552,
-    "over_worst5": 20293,
+    "poses_run": 210,
+    "failed_poses": 152,
+    "over_line_poses": 152,
+    "over": 59716,
+    "over_worst5": 24283,
     "over_src": "over_total",
     "worst_bone": "DEF-spine",
-    "worst_mm": 118.91,
-    "peak_mm": 169.43,
-    "peak_bone": "DEF-thigh.R",
+    "worst_mm": 114.98,
+    "peak_mm": 124.68,
+    "peak_bone": "DEF-spine",
     "peak_axis": "Z",
     "peak_deg": 45.0,
     "peak_src": "peak",
-    "measured_from": null,
+    "measured_from": "glb",
     "readout_caveat": null,
     "non_exported_modifiers": []
    },
-   "anim_summary": {
-    "afraid_retarget": {
-     "max_mm": 0.0,
-     "frames": 32,
-     "frames_sampled": 32,
-     "edges_over_gate": null,
-     "worst_frame": null
-    },
-    "idle": {
-     "max_mm": 0.96,
-     "frames": 61,
-     "frames_sampled": 61,
-     "edges_over_gate": null,
-     "worst_frame": 88
-    },
-    "walk_cycle": {
-     "max_mm": 3.85,
-     "frames": 31,
-     "frames_sampled": 31,
-     "edges_over_gate": null,
-     "worst_frame": 22
-    }
-   },
-   "reasons": [],
+   "reasons": [
+    "形变超线：152 个单骨姿态超 gate，明细见 checks.deform_probe"
+   ],
    "bone_axis": [
-    {
-     "bone": "DEF-breast.L",
-     "outside": 5,
-     "stations": 5,
-     "max_dist_mm": 389.52
-    },
     {
      "bone": "DEF-breast.R",
      "outside": 5,
      "stations": 5,
-     "max_dist_mm": 387.42
+     "max_dist_mm": 388.64
     },
     {
-     "bone": "DEF-f_middle.03.R",
+     "bone": "DEF-breast.L",
      "outside": 5,
      "stations": 5,
-     "max_dist_mm": 115.59
+     "max_dist_mm": 386.46
     },
     {
-     "bone": "DEF-f_middle.03.L",
+     "bone": "DEF-toe.R",
      "outside": 5,
      "stations": 5,
-     "max_dist_mm": 115.11
+     "max_dist_mm": 84.89
     },
     {
-     "bone": "DEF-f_ring.03.R",
+     "bone": "DEF-toe.L",
      "outside": 5,
      "stations": 5,
-     "max_dist_mm": 114.19
+     "max_dist_mm": 83.69
     },
     {
-     "bone": "DEF-f_ring.03.L",
+     "bone": "DEF-hand.L",
      "outside": 5,
      "stations": 5,
-     "max_dist_mm": 113.84
+     "max_dist_mm": 14.75
+    },
+    {
+     "bone": "DEF-upper_arm.R",
+     "outside": 5,
+     "stations": 5,
+     "max_dist_mm": 3.32
     }
    ],
    "glb_gate_brief": {
-    "verdict": "PASS",
-    "findings": []
+    "verdict": "WARN",
+    "findings": [
+     {
+      "level": "WARN",
+      "code": "EMPTY_CHAIN",
+      "msg": "toe 整族 0 权重：这条链在引擎里不会动"
+     }
+    ]
    },
    "seam_slip": null,
    "seam_slip_all": null,
@@ -2709,8 +2657,7 @@
      "path": null,
      "url": null,
      "available": false,
-     "note": "无落点：逐帧读数在 anim_summary，最坏帧仅供 3D 复核；序列帧见 reports/anim_video（非专图）",
-     "worst_frame": 88
+     "note": "无落点：逐帧读数在 anim_summary，最坏帧仅供 3D 复核；序列帧见 reports/anim_video（非专图）"
     },
     {
      "stage": "S6",
@@ -5436,7 +5383,7 @@
   }
  ],
  "red": 4,
- "yellow": 116,
+ "yellow": 109,
  "pending_adrs": [
   {
    "adr": "ADR-003",
