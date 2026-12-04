@@ -6710,18 +6710,24 @@
           "category": "工具",
           "tier": "已复核",
           "claim": "deliver 链的形变步固化的是 .blend 侧 probe_deform 读数，而 AGENTS 硬规矩是「交付数字只认 blender -b --python glb_probe.py（GLB）」。run.py:550 跑 probe_deform(blend)，只有 detected skipped/blocked 时（run.py:563）才用 glb_probe 补跑覆盖；**非骨架修改器（CORRECTIVE_SMOOTH/SUBSURF…，glTF 不导出→引擎里没有→.blend 读数偏乐观）不在触发条件里**，于是 .blend 侧读数直接成为交付数字。更狠的是 probe_deform 明明采集了 non_exported_modifiers 并在 stdout 明写「引擎里没有，读数偏乐观，交付看 glb_probe」（probe_deform.py:252/366），但 manifest.py:728 的 checks_new[\"deform_probe\"] 整段丢弃该字段——全链路 grep 零消费者，asset.json 固化后看不出它是 .blend 侧读数。AGENTS 硬规矩里已点名「莲 corrective 不导出、丛雨双重形变，方向相反两例」两个实证，但代码无任何一处消费该判据。后果：带修正形变的资产可交付出一份乐观的 over_total/peak_mm，而交付读数通道里没有任何痕迹能揭穿它。",
-          "status": "挂起",
+          "status": "采纳",
           "evidence": [
             "_rigcheck/probe_deform.py:366"
           ],
-          "status_at": "2026-12-03",
+          "status_at": "2026-12-04",
           "status_history": [
             {
               "status": "挂起",
               "at": "2026-12-03",
               "by": "cli"
+            },
+            {
+              "status": "采纳",
+              "at": "2026-12-04",
+              "by": "cli"
             }
-          ]
+          ],
+          "landed": "第十六批：交付形变读数的出处随数走。①触发条件从「只认空跑」扩到「空跑 或 有非骨架修改器」（run.deform_needs_glb 纯函数，且不再包在 if a.poses 里）；②probe_deform 自报 measured_from=blend、glb_probe 包装后改写 glb；③manifest 固化 measured_from + non_exported_modifiers + readout_caveat=blend_side_optimistic（原先该字段整段丢弃）；④status 新增 DEFORM_BLEND_SIDE_OPTIMISTIC(红)/DEFORM_SOURCE_UNRECORDED(黄)。存量 8 件出处未记 → 8 黄 0 红（盘上 8 份 deform 报告的 non_exported_modifiers 均为 0）。+7 项回归。工具改动随并行会话提交 f6f1b1c 落库"
         },
         {
           "id": "R38-F7",
@@ -8896,6 +8902,12 @@
               "status": "挂起",
               "at": "2026-12-04",
               "by": "cli"
+            },
+            {
+              "status": "挂起",
+              "at": "2026-12-04",
+              "by": "cli",
+              "note": "2026-12-04 复核：前提两条根因已修（焊后口径+选件策略+UV token+v//vn），test_flowcheck_target 18 项钉；8 资产实测 5 件全绿、3 红均为真信号。但接进 doctor 会与 status 的 DELIVERABLE_MISSING 对两独角兽同因双报——接线与否待拍板，故保持挂起"
             }
           ]
         }

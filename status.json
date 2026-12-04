@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T09:21:46+08:00",
+ "generated": "2026-12-04T09:33:04+08:00",
  "root": ".",
  "invar": false,
  "binding_root": "rigcheck-dist",
@@ -41,6 +41,11 @@
      "level": "yellow",
      "code": "S35_CHECK_ABSENT",
      "msg": "已到 S4+ 但资产根无 S3.5检查.json——贴图观感五项（接缝/颜色/串色/糊/四视图）没有登记处（零 UV/生成端直出贴图特例可忽略；规范 docs/1007、s3.5-texture）"
+    },
+    {
+     "level": "yellow",
+     "code": "DEFORM_SOURCE_UNRECORDED",
+     "msg": "形变段没记读数出处（measured_from）：分不清 over_total/peak_mm 量的是 .blend 工程还是交付 GLB——修改器栈不导出、每顶点>4 骨被裁剪归一，两边实测可差 2 倍（AGENTS 硬规矩「交付数字只认 GLB」）。补法：重跑 deliver，固化后带 measured_from=glb"
     }
    ],
    "actions": [],
@@ -357,7 +362,10 @@
     "peak_bone": "DEF-upper_arm.L",
     "peak_axis": "X",
     "peak_deg": -45.0,
-    "peak_src": "peak"
+    "peak_src": "peak",
+    "measured_from": null,
+    "readout_caveat": null,
+    "non_exported_modifiers": []
    },
    "reasons": [],
    "bone_axis": [
@@ -588,6 +596,11 @@
      "level": "yellow",
      "code": "S35_CHECK_ABSENT",
      "msg": "已到 S4+ 但资产根无 S3.5检查.json——贴图观感五项（接缝/颜色/串色/糊/四视图）没有登记处（零 UV/生成端直出贴图特例可忽略；规范 docs/1007、s3.5-texture）"
+    },
+    {
+     "level": "yellow",
+     "code": "DEFORM_SOURCE_UNRECORDED",
+     "msg": "形变段没记读数出处（measured_from）：分不清 over_total/peak_mm 量的是 .blend 工程还是交付 GLB——修改器栈不导出、每顶点>4 骨被裁剪归一，两边实测可差 2 倍（AGENTS 硬规矩「交付数字只认 GLB」）。补法：重跑 deliver，固化后带 measured_from=glb"
     }
    ],
    "actions": [],
@@ -905,7 +918,10 @@
     "peak_bone": "DEF-upper_arm.R",
     "peak_axis": "X",
     "peak_deg": -45.0,
-    "peak_src": "peak"
+    "peak_src": "peak",
+    "measured_from": null,
+    "readout_caveat": null,
+    "non_exported_modifiers": []
    },
    "anim_summary": {
     "afraid_retarget": {
@@ -1149,6 +1165,11 @@
      "level": "yellow",
      "code": "ADR_PENDING",
      "msg": "ADR-003 状态待拍板且点名本资产（ADR-003 · 芳乃：眼部细节走 A（局部重绘重生成）还是 B（保留贴图区））：见 docs/decisions/ADR-003-芳乃眼部AB.md"
+    },
+    {
+     "level": "yellow",
+     "code": "DEFORM_SOURCE_UNRECORDED",
+     "msg": "形变段没记读数出处（measured_from）：分不清 over_total/peak_mm 量的是 .blend 工程还是交付 GLB——修改器栈不导出、每顶点>4 骨被裁剪归一，两边实测可差 2 倍（AGENTS 硬规矩「交付数字只认 GLB」）。补法：重跑 deliver，固化后带 measured_from=glb"
     }
    ],
    "actions": [],
@@ -1486,7 +1507,10 @@
     "peak_bone": "DEF-upper_arm.L",
     "peak_axis": "X",
     "peak_deg": -45.0,
-    "peak_src": "peak"
+    "peak_src": "peak",
+    "measured_from": null,
+    "readout_caveat": null,
+    "non_exported_modifiers": []
    },
    "anim_summary": {
     "afraid_retarget": {
@@ -1918,6 +1942,11 @@
      "level": "yellow",
      "code": "ADR_PENDING",
      "msg": "ADR-004 状态待拍板且点名本资产（ADR-004 · 小春：PBR 版是否转正为主指针）：见 docs/decisions/ADR-004-小春PBR转正.md"
+    },
+    {
+     "level": "yellow",
+     "code": "DEFORM_SOURCE_UNRECORDED",
+     "msg": "形变段没记读数出处（measured_from）：分不清 over_total/peak_mm 量的是 .blend 工程还是交付 GLB——修改器栈不导出、每顶点>4 骨被裁剪归一，两边实测可差 2 倍（AGENTS 硬规矩「交付数字只认 GLB」）。补法：重跑 deliver，固化后带 measured_from=glb"
     }
    ],
    "actions": [],
@@ -2043,7 +2072,10 @@
     "peak_bone": "DEF-thigh.R",
     "peak_axis": "Z",
     "peak_deg": 45.0,
-    "peak_src": "peak"
+    "peak_src": "peak",
+    "measured_from": null,
+    "readout_caveat": null,
+    "non_exported_modifiers": []
    },
    "anim_summary": {
     "afraid_retarget": {
@@ -2233,6 +2265,11 @@
      "level": "yellow",
      "code": "S35_CHECK_ABSENT",
      "msg": "已到 S4+ 但资产根无 S3.5检查.json——贴图观感五项（接缝/颜色/串色/糊/四视图）没有登记处（零 UV/生成端直出贴图特例可忽略；规范 docs/1007、s3.5-texture）"
+    },
+    {
+     "level": "yellow",
+     "code": "DEFORM_SOURCE_UNRECORDED",
+     "msg": "形变段没记读数出处（measured_from）：分不清 over_total/peak_mm 量的是 .blend 工程还是交付 GLB——修改器栈不导出、每顶点>4 骨被裁剪归一，两边实测可差 2 倍（AGENTS 硬规矩「交付数字只认 GLB」）。补法：重跑 deliver，固化后带 measured_from=glb"
     }
    ],
    "actions": [],
@@ -2356,7 +2393,10 @@
     "peak_bone": "DEF-upper_arm.L",
     "peak_axis": "X",
     "peak_deg": -45.0,
-    "peak_src": "peak"
+    "peak_src": "peak",
+    "measured_from": null,
+    "readout_caveat": null,
+    "non_exported_modifiers": []
    },
    "reasons": [],
    "bone_axis": [
@@ -2532,6 +2572,11 @@
      "level": "yellow",
      "code": "S35_CHECK_ABSENT",
      "msg": "已到 S4+ 但资产根无 S3.5检查.json——贴图观感五项（接缝/颜色/串色/糊/四视图）没有登记处（零 UV/生成端直出贴图特例可忽略；规范 docs/1007、s3.5-texture）"
+    },
+    {
+     "level": "yellow",
+     "code": "DEFORM_SOURCE_UNRECORDED",
+     "msg": "形变段没记读数出处（measured_from）：分不清 over_total/peak_mm 量的是 .blend 工程还是交付 GLB——修改器栈不导出、每顶点>4 骨被裁剪归一，两边实测可差 2 倍（AGENTS 硬规矩「交付数字只认 GLB」）。补法：重跑 deliver，固化后带 measured_from=glb"
     }
    ],
    "actions": [
@@ -2657,7 +2702,10 @@
     "peak_bone": "DEF-spine",
     "peak_axis": "Z",
     "peak_deg": -45.0,
-    "peak_src": "peak"
+    "peak_src": "peak",
+    "measured_from": null,
+    "readout_caveat": null,
+    "non_exported_modifiers": []
    },
    "anim_summary": {
     "Armature|angry_01.001": {
@@ -3032,6 +3080,11 @@
      "level": "yellow",
      "code": "S35_CHECK_ABSENT",
      "msg": "已到 S4+ 但资产根无 S3.5检查.json——贴图观感五项（接缝/颜色/串色/糊/四视图）没有登记处（零 UV/生成端直出贴图特例可忽略；规范 docs/1007、s3.5-texture）"
+    },
+    {
+     "level": "yellow",
+     "code": "DEFORM_SOURCE_UNRECORDED",
+     "msg": "形变段没记读数出处（measured_from）：分不清 over_total/peak_mm 量的是 .blend 工程还是交付 GLB——修改器栈不导出、每顶点>4 骨被裁剪归一，两边实测可差 2 倍（AGENTS 硬规矩「交付数字只认 GLB」）。补法：重跑 deliver，固化后带 measured_from=glb"
     }
    ],
    "actions": [],
@@ -3156,7 +3209,10 @@
     "peak_bone": "DEF-spine",
     "peak_axis": "Z",
     "peak_deg": -45.0,
-    "peak_src": "peak"
+    "peak_src": "peak",
+    "measured_from": null,
+    "readout_caveat": null,
+    "non_exported_modifiers": []
    },
    "anim_summary": {
     "afraid_retarget": {
@@ -3366,6 +3422,11 @@
      "level": "yellow",
      "code": "S35_CHECK_ABSENT",
      "msg": "已到 S4+ 但资产根无 S3.5检查.json——贴图观感五项（接缝/颜色/串色/糊/四视图）没有登记处（零 UV/生成端直出贴图特例可忽略；规范 docs/1007、s3.5-texture）"
+    },
+    {
+     "level": "yellow",
+     "code": "DEFORM_SOURCE_UNRECORDED",
+     "msg": "形变段没记读数出处（measured_from）：分不清 over_total/peak_mm 量的是 .blend 工程还是交付 GLB——修改器栈不导出、每顶点>4 骨被裁剪归一，两边实测可差 2 倍（AGENTS 硬规矩「交付数字只认 GLB」）。补法：重跑 deliver，固化后带 measured_from=glb"
     }
    ],
    "actions": [
@@ -3485,7 +3546,10 @@
     "peak_bone": "DEF-upper_arm.L",
     "peak_axis": "Z",
     "peak_deg": 45.0,
-    "peak_src": "peak"
+    "peak_src": "peak",
+    "measured_from": null,
+    "readout_caveat": null,
+    "non_exported_modifiers": []
    },
    "anim_summary": {
     "Armature|angry_01.001": {
@@ -4411,7 +4475,7 @@
   }
  ],
  "red": 4,
- "yellow": 105,
+ "yellow": 113,
  "pending_adrs": [
   {
    "adr": "ADR-003",
