@@ -7887,18 +7887,24 @@
           "category": "工具",
           "tier": "待复核",
           "claim": "anim_render.py 的正面轴默认**硬编码 +Y**，对 ±X 朝向的资产默认渲出侧视图。:62 `axis = o.get('axis', 'Y').upper()`，:64-67 按 axis 选 `cam_loc = center + (0, sign*dist, 0)`（Y）或 `(sign*dist, 0, 0)`（X），无任何 facing 自动判路径 —— 对照 shot_turnaround / pose_render / hilite_render 都有 detect_facing 自动判。触发：脸朝 ±X 的资产（docs/103 实测小春脸朝 ±X）不带 --axis 直接跑 → 相机在 +Y 侧，等于从侧方拍『正面』。注释自陈『各资产朝向不同（芳乃脸朝 ±Y，小春脸朝 ±X）→ --axis 选轴』，即把朝向判定的责任推给调用方 —— 违反 AGENTS『别在任何渲染/比对脚本里硬编码朝向』，抄别件命令就会静默渲侧视图当正面。标注待复核：需 Blender 实渲确认（禁跑 Blender）。",
-          "status": "挂起",
+          "status": "采纳",
           "evidence": [
             "_rigcheck/anim_render.py:62"
           ],
-          "status_at": "2026-12-03",
+          "status_at": "2026-12-04",
           "status_history": [
             {
               "status": "挂起",
               "at": "2026-12-03",
               "by": "cli"
+            },
+            {
+              "status": "采纳",
+              "at": "2026-12-04",
+              "by": "cli"
             }
-          ]
+          ],
+          "landed": "第二十批：默认轴不再硬编码 +Y。抽 facing.resolve_front（--axis 覆盖 → detect_facing 脚趾骨 → 交付基准 +Y 回退并打印原因）+ front_cam_offset / front_ortho_width 两个纯函数；布光 key/fill 改为跟 front 走（原先写死 ±Y，±X 件等于侧光）；打印 CAM front/source/loc/ortho。Blender 5.2 合成夹具（脚踝→脚趾指 +X、肩宽 Y=2.0）：旧默认相机 (0,6) ortho 1.8（侧视图当正面 + 裁掉 2.0 肩宽）→ 新默认 (6,0) ortho 2.4；--axis Y 覆盖仍回 (0,6)；--face back → (-6,0)；端到端真渲一次通过。test_anim_readout +10"
         },
         {
           "id": "R38-F57",
@@ -8025,18 +8031,24 @@
           "category": "工具",
           "tier": "待复核",
           "claim": "animlib_extract.py 盲取 action 的 slots[0] 并吞掉异常 → 多 slot 源件上静默产出空动画 clip（bones={}，不报错）。animlib_extract.py:71-76：`if hasattr(arm.animation_data,'action_slot') and act.slots: try: arm.animation_data.action_slot = act.slots[0] except Exception: pass` —— 既不校验 slots[0] 是否属于本骨架（对照 riglib.bind_action:155-176 的正确实现：按 'OB'+骨架名 精确匹配 slot，匹配不到返回 None 让调用方如实记跳过；单 slot 时还要查 target_id 不抢别人的），也把设 slot 失败整段吞掉。后果：源 GLB/FBX 的 action 含多个 slot（如同时含骨架 + 相机曲线）时 slots[0] 可能指向相机/非骨架 slot → rotation_quaternion 读成 rest → 抽出的 clip JSON 全恒等四元数 → 『丢掉全程恒等』过滤器把骨全部丢弃 → bones={} 空 clip 且无任何报错或告警（静默跳过类）。需 Blender + 多 slot 真源才能确认实际命中，标注待复核（禁跑 Blender）：该跑 `blender -b --factory-startup --python _rigcheck/animlib_extract.py -- <多slot源> --out <dir>` 并对照 riglib.bind_action 返回。",
-          "status": "挂起",
+          "status": "采纳",
           "evidence": [
             "_rigcheck/riglib.py:169"
           ],
-          "status_at": "2026-12-03",
+          "status_at": "2026-12-04",
           "status_history": [
             {
               "status": "挂起",
               "at": "2026-12-03",
               "by": "cli"
+            },
+            {
+              "status": "采纳",
+              "at": "2026-12-04",
+              "by": "cli"
             }
-          ]
+          ],
+          "landed": "第二十批：盲取 slots[0] 改走 riglib.bind_action（OB+骨架名精确匹配；单 slot 且未绑到别人时兜底）；匹配不到 SKIP_SLOT 跳过、全骨恒等 CLIP_EMPTY 不写盘；clip 记 slot 出处；退出码 0/2。端到端（相机动画+骨架动画导出 GLB 再抽）：旧版写 CamSwing.json bones={} bones_moved=0 且 rc=0 无报错 → 新版 CLIP_EMPTY 未写盘 + WARN。顺带撞出第三病根：5.2 里 slot 绑错时 frame_set 不重算骨架，骨停在上一条动作末帧的姿势（实测读到 (0.924,0,0,0.383) 而非 rest）→ 每换动作先 clear_pose(keep_mode=True)，绑错必读成恒等。非回归：3 个真实源重抽与库里 clip 逐值比最大分量差 0.0；7 个源实测全 1 slot（FBX OBSlot / GLB OBArmature）。test_anim_readout +8"
         },
         {
           "id": "R38-F63",
