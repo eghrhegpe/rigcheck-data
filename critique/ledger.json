@@ -8754,7 +8754,7 @@
           "category": "流程",
           "tier": "待复核",
           "claim": "人机'读共享判不共享'：人机同源共享落盘读数JSON（呈现层互通：三态判定/警告条/口径警示均落地），但裁定层割裂——人的目视三态结论只经CLI手写落账（S3.5检查.json fv_*/known_limits），viewer无POST verdict端点、snapshot无人工裁定字段；跨资产归属判定dWarn是DOM-only，snapshot不暴露foreign字段（docs/193 F8误读窗口人侧已封AI侧未封）。改进：加POST /api/verdict+snapshot暴露verdicts与data_owner、口径告警提升为snapshot().caliber枚举",
-          "status": "挂起",
+          "status": "采纳",
           "evidence": [
             "_rigcheck/defect_viewer/contract.json",
             "_rigcheck/defect_viewer/app.js",
@@ -8771,8 +8771,15 @@
               "status": "挂起",
               "at": "2026-12-04",
               "by": "cli"
+            },
+            {
+              "status": "采纳",
+              "at": "2026-12-04",
+              "by": "cli",
+              "note": "R41-F3 全落：POST 写回 S3.5检查.json fv_* 三态 + 快照 s35 机读镜像；跨根 _asset_aux_json 修复；芳乃 S3.5检查.json 找回并按五项拆分"
             }
-          ]
+          ],
+          "landed": "viewer_serve.py POST /api/verdict + _s35_apply_verdict（原子写/锁/fv_*白名单）；js/uv.js S3.5 三项按钮与 window.__S35；app.js snapshot().s35 归属守卫；contract.json vw-s35-verdict/s35；test_s35_verdict.py 16 项；docs/204 §七、docs/1007 §四补记"
         },
         {
           "id": "R41-F4",
