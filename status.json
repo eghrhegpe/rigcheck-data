@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T22:23:28+08:00",
+ "generated": "2026-12-04T23:03:08+08:00",
  "root": ".",
  "invar": false,
  "binding_root": "rigcheck-dist",
@@ -2221,21 +2221,13 @@
   },
   {
    "dir": "千恋万花-蕾娜",
-   "flags": [
-    {
-     "level": "yellow",
-     "code": "NOT_DELIVERED",
-     "msg": "有外来 GLB（生成源（混元3d-3.0）/ 等 1 个）但无 asset.json：未过闸门"
-    }
-   ],
-   "actions": [
-    "外来件未过闸门：S1 起验收（obj_peek / glb_gate），或标为素材：python _rigcheck\\run.py material --asset 千恋万花-蕾娜"
-   ],
+   "flags": [],
+   "actions": [],
    "out_of_layer": 0,
-   "asset_id": "-",
-   "status": null,
-   "generated": null,
-   "known_limits_n": null,
+   "asset_id": "千恋万花-蕾娜",
+   "status": "PASS",
+   "generated": "2026-12-04T23:10:00+08:00",
+   "known_limits_n": 1,
    "tri": null,
    "joints": null,
    "morph": null,
@@ -2252,12 +2244,15 @@
      "stale": null
     },
     "glb": {
-     "raw": null,
-     "exists": null,
-     "mb": null,
-     "mtime": null,
-     "path": null,
-     "stale": null
+     "raw": "千恋万花-蕾娜/生成源（混元3d-3.0）/蕾娜-混元v1.glb",
+     "exists": true,
+     "mb": 30.0,
+     "mtime": "2026-11-29T16:32:03+08:00",
+     "path": "rigcheck-assets/千恋万花-蕾娜/生成源（混元3d-3.0）/蕾娜-混元v1.glb",
+     "stale": null,
+     "freeze_sha": "374a16609b9f82608ff7c48b9df1149b2250e66a7ffb1035538d6f8a1d879660",
+     "sha_src": "freeze",
+     "stale_baseline": "freeze"
     },
     "vrm": {
      "raw": null,
@@ -2302,10 +2297,12 @@
    "dir_path": "rigcheck-assets/千恋万花-蕾娜",
    "diary": "rigcheck-assets/千恋万花-蕾娜/说明.md",
    "ledger": "rigcheck-assets/千恋万花-蕾娜/asset.json",
-   "stage_gen": "G3",
-   "stage_ledger": null,
+   "stage_gen": "G4",
+   "stage_ledger": "S1",
    "evidence": [],
-   "known_limits": [],
+   "known_limits": [
+    "G4 台账化：混元v1 单件（59,854 tri / 连通块1 / 边界边0 / 非流形0），s3gate PASS_WITH_LIMITS（UV岛1,437>200禁采样取色；面朝+Z待facing复核；关节quad流0%绑前需remesh或补二级骨链）；贴图生成端直给4张4096²PBR，不走投影链；绑骨后由 deliver 链整份重建"
+   ],
    "reasons": [],
    "bone_axis": [],
    "glb_gate_brief": null,
@@ -2385,7 +2382,7 @@
      "art": null,
      "url": null,
      "has_art": false,
-     "delivered": false,
+     "delivered": true,
      "source": "derived:default"
     }
    ],
@@ -2397,7 +2394,7 @@
      "obj_count": 1
     }
    ],
-   "status_class": "NOT_EVALUATED"
+   "status_class": "PASS"
   },
   {
    "dir": "千恋万花-鞍马小春",
@@ -3414,21 +3411,13 @@
   },
   {
    "dir": "樱花云-所长",
-   "flags": [
-    {
-     "level": "yellow",
-     "code": "NOT_DELIVERED",
-     "msg": "有外来 GLB（生成源（混元3d-3.0）/ 等 1 个）但无 asset.json：未过闸门"
-    }
-   ],
-   "actions": [
-    "外来件未过闸门：S1 起验收（obj_peek / glb_gate），或标为素材：python _rigcheck\\run.py material --asset 樱花云-所长"
-   ],
+   "flags": [],
+   "actions": [],
    "out_of_layer": 0,
-   "asset_id": "-",
-   "status": null,
-   "generated": null,
-   "known_limits_n": null,
+   "asset_id": "樱花云-所长",
+   "status": "PASS",
+   "generated": "2026-12-04T23:12:00+08:00",
+   "known_limits_n": 1,
    "tri": null,
    "joints": null,
    "morph": null,
@@ -3445,12 +3434,15 @@
      "stale": null
     },
     "glb": {
-     "raw": null,
-     "exists": null,
-     "mb": null,
-     "mtime": null,
-     "path": null,
-     "stale": null
+     "raw": "樱花云-所长/生成源（混元3d-3.0）/所长-混元v1.glb",
+     "exists": true,
+     "mb": 25.2,
+     "mtime": "2026-11-29T16:39:07+08:00",
+     "path": "rigcheck-assets/樱花云-所长/生成源（混元3d-3.0）/所长-混元v1.glb",
+     "stale": null,
+     "freeze_sha": "64178faa1039f0fde9d52e90366e2163ab794aaec5268a260028033bc7c028d7",
+     "sha_src": "freeze",
+     "stale_baseline": "freeze"
     },
     "vrm": {
      "raw": null,
@@ -3495,10 +3487,12 @@
    "dir_path": "rigcheck-assets/樱花云-所长",
    "diary": "rigcheck-assets/樱花云-所长/说明.md",
    "ledger": "rigcheck-assets/樱花云-所长/asset.json",
-   "stage_gen": "G3",
-   "stage_ledger": null,
+   "stage_gen": "G4",
+   "stage_ledger": "S1",
    "evidence": [],
-   "known_limits": [],
+   "known_limits": [
+    "G4 台账化：混元v1 单件（59,938 tri / 连通块1 / 边界边0 / 重合顶点1 / 绕向冲突边1→非流形3），s3gate PASS_WITH_LIMITS（UV岛1,742>200禁采样取色；绕向冲突1条翻面薄片；面朝+Z待facing复核；关节quad流0%绑前需remesh或补二级骨链）；长发遮肩袖交界绑后重点看seam_slip/穿模；贴图生成端直给4张4096²PBR；绑骨后由 deliver 链整份重建"
+   ],
    "reasons": [],
    "bone_axis": [],
    "glb_gate_brief": null,
@@ -3578,7 +3572,7 @@
      "art": null,
      "url": null,
      "has_art": false,
-     "delivered": false,
+     "delivered": true,
      "source": "derived:default"
     }
    ],
@@ -3590,7 +3584,7 @@
      "obj_count": 1
     }
    ],
-   "status_class": "NOT_EVALUATED"
+   "status_class": "PASS"
   },
   {
    "dir": "永不枯萎的世界与终焉之花-莲",
@@ -5432,7 +5426,7 @@
   }
  ],
  "red": 4,
- "yellow": 117,
+ "yellow": 115,
  "pending_adrs": [
   {
    "adr": "ADR-003",
