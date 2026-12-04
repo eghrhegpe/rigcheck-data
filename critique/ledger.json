@@ -6739,18 +6739,25 @@
           "category": "工具",
           "tier": "已复核",
           "claim": "toollint 规则 16（reports/ 读数最小指纹契约）的判据版本键用通用名 'rev' 兜底（toollint.py:954: has_rev = 'tool_rev' in d or 'defect_rev' in d or 's3gate_rev' in d or 'rev' in d），于是『键在』被当成『判据版本与当前一致』——而规则 16 自己要防的病正是『判据升级前落盘的旧读数永不重算、判读翻转无法察觉』。真实数据已坐实：千恋万花-常陆茉子/.work/uv_conncomp_20261202/eye_px.py 的判据版本已从 rev=1 升到 rev=2，而落盘的 reports/uv/千恋万花-常陆茉子/eye_px_4k.json 仍是 rev=1，规则 16 判绿（'rev' in d）。盘上共 43 份 scope 内读数靠通用 'rev' 键过闸，来自 7 个不同脚本，rev 值语义至少两种（日期串 '2026-12-01b' = glb_uv_peek.REV；整数 = 各脚本自己的 TOOL_REV）——判据版本多源，无一处能判『这份读数是哪版判据算的』。双向都验过：同一判定对只写通用 'rev' 键的读数假绿（任意值放行），对 samecheck.py 这类顶层无指纹键的真读数则误红（它的 'rev' 是反向向量、只嵌在 axis_hits 内，顶层无 rev）。\n【复核方法】复核：`grep -n \"has_rev\" _rigcheck/toollint.py` 看兜底键；再对落盘读数 `python -c \"import json; d=json.load(open('_rigcheck/reports/uv/千恋万花-常陆茉子/eye_px_4k.json',encoding='utf-8')); print(d.get('rev'), d.get('tool_rev'))\"` 与源脚本的 rev 常量比对",
-          "status": "挂起",
+          "status": "采纳",
           "evidence": [
             "_rigcheck/toollint.py:916"
           ],
-          "status_at": "2026-12-03",
+          "status_at": "2026-12-04",
           "status_history": [
             {
               "status": "挂起",
               "at": "2026-12-03",
               "by": "cli"
+            },
+            {
+              "status": "采纳",
+              "at": "2026-12-04",
+              "by": "cli",
+              "note": "第 12 批：接第 11 批的 rev 收口（四类读数各有具名键）"
             }
-          ]
+          ],
+          "landed": "规则 16 的 rev 兜底 `\"rev\" in d` 把「键在」当成「判据版本有效」：任意值放行（假绿），而裸 rev 值本身多源（\"2026-12-01b\"=glb_uv_peek.REV、整数 1/2=各一次性脚本自己的 rev），无一处能答「这份读数是哪版判据算的」。修法：判据抽到 rigcheck_util.py 的 judge_readout_fingerprint（单源，返回 ok/no_sha/no_rev/rev_unattributed），toollint.py 规则 16 改调它——裸 rev 必须与 `tool`（自报生产者）或 `glb_sha256`（glb_uv_peek 键对）成对才归属，只剩 src_sha+裸 rev 的判 rev_unattributed 并单独一桶报（给改名指引，不混进「缺指纹」）；写侧 glb_uv_peek.py 补写具名 `tool_rev`（`rev` 保留给 viewer 读）。盘上实测：46 份靠裸 rev 过闸的读数里 44 份可归属（31 份 glb_sha256 键对、13 份带 tool），2 份 island_stats_* 无 tool 无 note→按存量进 readout_fp_baseline.py 冻结（生产者已归档，值不代填）；改后规则 16 归零（新增缺指纹 0 / 裸 rev 无归属 0 / 名单缺项 0）。claim 里「samecheck 误红」半条不成立：其读数顶层确实无任何指纹键（obj/glb 只记 path 不记 sha），红是对的，且它们落在 legacy/ 不在 scope。值比对（rev=1 vs 生产者已 rev=2）仍不在规则 16 能力内——那需要读生产者内联字面量，不在本闸范围，已在 docs/739 §4.9 写明；R38-F8"
         },
         {
           "id": "R38-F9",
@@ -8727,7 +8734,7 @@
           "category": "工具",
           "tier": "待复核",
           "claim": "S3及之前判定只共享产物不固化：s3gate/rigfit/budget的verdict走stdout/可选--json，manifest与status_scan零消费（grep import s3gate除run.py/测试外零命中），S4绑骨入口无机器证据'S3已过'；唯一跨阶段顺序体检flowcheck在doctor默认串里被SKIP（run.py _run_flowcheck无--asset时return 0）。改进：manifest加--s3gate固化进checks.s3gate、budget/rigfit补--json、doctor默认逐资产跑flowcheck",
-          "status": "挂起",
+          "status": "采纳",
           "evidence": [
             "_rigcheck/run.py",
             "_rigcheck/s3gate.py",
@@ -8746,8 +8753,15 @@
               "at": "2026-12-04",
               "by": "cli",
               "note": "s3gate 固化已落地（manifest --s3gate → checks.s3gate、status S3GATE_NOT_FROZEN、deliver 透传）；flowcheck 默认接线试跑 0/10 假红，转 R41-F6 挂起"
+            },
+            {
+              "status": "采纳",
+              "at": "2026-12-04",
+              "by": "cli",
+              "note": "S3 入口证据链闭合：s3gate 固化 + budget/rigfit 机读；doctor 默认 flowcheck 保留 SKIP 是实测负结果，不是遗漏"
             }
-          ]
+          ],
+          "landed": "manifest --s3gate→checks.s3gate + status S3GATE_NOT_FROZEN（commit 5d79e05，test_s3gate_freeze 18 项）；run.py budget/rigfit 新增 --json 机读出口（test_cli_json 12 项）；flowcheck 默认接线实测 0/10 假红，已拆 R41-F6 挂起并固化在 _run_flowcheck docstring"
         },
         {
           "id": "R41-F3",
@@ -8786,7 +8800,7 @@
           "category": "绑定",
           "tier": "待复核",
           "claim": "S4形变判据版本未随读数固化：docs/738方案A只覆盖glb_gate，deform_probe/deform_pose/anim_probe三维仍RULE_REV_UNKNOWN，改probe_deform判据常量旧读数静默作废status查不出；'已绑权重禁焊'在rigfit只是OK信息行非BLOCK。改进：补三探针RULE_REV冻结、S5减面/焊接入口检测skin顶点组并BLOCK",
-          "status": "挂起",
+          "status": "采纳",
           "evidence": [
             "docs/738-bloat_and_judgment_audit_2026-12-03.md",
             "_rigcheck/rigcheck_util.py",
@@ -8800,8 +8814,15 @@
               "status": "挂起",
               "at": "2026-12-04",
               "by": "cli"
+            },
+            {
+              "status": "采纳",
+              "at": "2026-12-04",
+              "by": "cli",
+              "note": "已绑权重禁焊从 rigfit 信息行升级为焊接脚本硬拦；Blender 5.2 后台 material slot poll 顺带修复"
             }
-          ]
+          ],
+          "landed": "redo_weld.py 焊接入口 WELD|BLOCKED|SKINNED_INPUT exit 2（R41-F4，commit f700aac）；三探针 RULE_SOURCES/tool_rev 已在 R39 落库（probe_deform/anim_probe/glb_probe 均有 REV+manifest 固化），存量 asset.json 缺版本属未重跑数据非代码缺口"
         },
         {
           "id": "R41-F5",
