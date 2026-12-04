@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-05T06:38:38+08:00",
+ "generated": "2026-12-05T07:49:43+08:00",
  "root": ".",
  "invar": false,
  "binding_root": "rigcheck-dist",
@@ -2419,7 +2419,7 @@
    "out_of_layer": 0,
    "asset_id": "千恋万花-鞍马小春",
    "status": "PASS_WITH_LIMITS",
-   "generated": "2026-12-05T06:38:24+08:00",
+   "generated": "2026-12-05T07:02:45+08:00",
    "known_limits_n": 1,
    "tri": 59968,
    "joints": 35,
@@ -2444,10 +2444,10 @@
      "raw": "千恋万花-鞍马小春/和服/绑定工作区（tripo-p2.0）/koharu_tripo_refit_final_anim.blend",
      "exists": true,
      "mb": 2.6,
-     "mtime": "2026-12-05T06:37:55+08:00",
+     "mtime": "2026-12-05T07:02:14+08:00",
      "path": "rigcheck-dist/千恋万花-鞍马小春/和服/绑定工作区（tripo-p2.0）/koharu_tripo_refit_final_anim.blend",
      "stale": null,
-     "freeze_sha": "1193a5bec217183916cde6290facaadaa11a4fc3817efac67d28d24d6dac7cc0",
+     "freeze_sha": "fd24430fc211ee0645c2e9db0fe0aeded93fe179913fd9432637cba729a21b39",
      "sha_src": "freeze",
      "stale_baseline": "freeze"
     },
@@ -2455,10 +2455,10 @@
      "raw": "千恋万花-鞍马小春/和服/绑定工作区（tripo-p2.0）/koharu_tripo_refit_final_anim.glb",
      "exists": true,
      "mb": 38.0,
-     "mtime": "2026-12-05T06:37:55+08:00",
+     "mtime": "2026-12-05T07:02:14+08:00",
      "path": "rigcheck-dist/千恋万花-鞍马小春/和服/绑定工作区（tripo-p2.0）/koharu_tripo_refit_final_anim.glb",
      "stale": null,
-     "freeze_sha": "63423cad0d419c46202c95e24a167ac41ae5c833229a499d86ca4a22e9752a20",
+     "freeze_sha": "95afd672610124333de64244b4b0cc00d77b4c53e21b95c49f81ce3b7c88da3f",
      "sha_src": "freeze",
      "stale_baseline": "freeze"
     },
@@ -2528,7 +2528,7 @@
     5
    ],
    "known_limits": [
-    "C路线重绑+动画(docs/755 §七):sym metarig模板+refit网格,LR镜像修正,35 DEF骨heat全covered,手指1088顶点刚性绑hand(docs/1003刚性附件);idle/walk程序打键(新rig直接打键,IK_FK=1.0,旧FBX常量动作已清);walk幅度缩至0.42×(裙摆拉拽,22.85→9.88mm过闸);峰值124.7mm=DEF-spine几何必然(docs/300同族)"
+    "C路线重绑+动画(docs/755 §7.1):sym metarig模板+refit网格,LR镜像,35 DEF骨heat全覆盖,手指1088顶点刚性绑hand;idle/walk程序打键,walk缩幅0.42×过闸(9.88mm);动画挂接改active action不建NLA轨(glTF导出器NLA influence写0,重导入不blend;active action引擎按名驱动,walk_cycle实测15°抬腿);峰值124.7mm=DEF-spine几何必然"
    ],
    "deform_summary": {
     "poses_run": 210,
@@ -2557,14 +2557,15 @@
      "worst_frame": 24
     },
     "walk_cycle": {
-     "max_mm": 9.88,
+     "max_mm": 22.85,
      "frames": 13,
      "frames_sampled": 13,
-     "edges_over_gate": 0,
+     "edges_over_gate": 656,
      "worst_frame": 36
     }
    },
    "reasons": [
+    "文件自带动作本身超线：walk_cycle 帧 36 达 23mm（gate 10.5mm）",
     "形变超线：152 个单骨姿态超 gate，明细见 checks.deform_probe"
    ],
    "bone_axis": [

@@ -9166,6 +9166,297 @@
           "landed": "docs/739-script_defect_audit_2026-12-03.md §4.21（口径拍板：逐服装层各算）+ status_scan.py 抽出 _mesh_files_by_outfit 单源（_mesh_files 改为其 flatten）、rec.obj_by_outfit 分组计数、status 打印多组展开；test_regression 服装层用例 +2 断言（分组逐项相等、分组之和==合计）；docs/016 status 行同步"
         }
       ]
+    },
+    {
+      "id": "R43-2026-12-05-codedesign",
+      "date": "2026-12-05",
+      "scope": "全仓 _rigcheck 代码设计复审（包结构/编排层 run.py/状态存储并发/错误处理/元工具体量/OBJ解析收敛/跨进程接口/仓库卫生），在 R8/R10/R13/R15 架构轮基础上对当前 HEAD 做实测复核",
+      "agents": "ZCode 主代理（grep / wc / python -I / du 实测）",
+      "declared_categories": [
+        "工具",
+        "流程",
+        "文档"
+      ],
+      "findings": [
+        {
+          "id": "R43-F1",
+          "category": "工具",
+          "tier": "已复核",
+          "claim": "_rigcheck 不是 Python 包：221 个顶层 .py、0 个 __init__.py，174 个文件靠 sys.path.insert 把 _rigcheck 塞进搜索路径后裸 import 兄弟模块。模块边界只靠约定维持，改模块名/搬文件要全局搜替换，import 顺序与 CWD 依赖（rigcheck_util.resolve 注释自承「探针既可能由 run.py 在仓库根起，也可能在 _rigcheck 下起」）。这是绝大多数重构成本的根因。实测顶层 .py 与 stdlib 名 0 冲突，暂无名字污染。",
+          "status": "挂起",
+          "evidence": [
+            "_rigcheck/run.py",
+            "_rigcheck/rigcheck_util.py"
+          ],
+          "plan": "长期：把 _rigcheck 改成包（相对 import）。短期护栏：toollint 加「顶层模块名黑名单」防未来与 stdlib/三方撞名。",
+          "status_at": "2026-12-05",
+          "status_history": [
+            {
+              "status": "挂起",
+              "at": "2026-12-05",
+              "by": "cli"
+            }
+          ]
+        },
+        {
+          "id": "R43-F2",
+          "category": "工具",
+          "tier": "已复核",
+          "claim": "run.py 仍是「编排+领域规则」混合的 god module（R8-F1 未结）：现 2626 行、35 个 cmd_* 处理器、main() 里 326 行 argparse 墙平铺 30+ 子命令，直接 import 21 个兄弟模块；layout 词表（_layout_scan/LAYOUT_*）、viewer doctor 检查（_run_viewer_*）、dedup、docslint 等领域逻辑都塞在编排层。较 R8 时 1022 行翻一倍多，R8-F1 计划的 layout_scan.py/stage_docs.py 至今不存在。",
+          "status": "挂起",
+          "evidence": [
+            "_rigcheck/run.py"
+          ],
+          "plan": "抽 layout_scan.py 与 stage_docs.py，cmd_* 保持薄壳；subparser 注册改数据表驱动（同 rigcheck_tools 思路）。",
+          "status_at": "2026-12-05",
+          "status_history": [
+            {
+              "status": "挂起",
+              "at": "2026-12-05",
+              "by": "cli"
+            }
+          ]
+        },
+        {
+          "id": "R43-F4",
+          "category": "文档",
+          "tier": "已复核",
+          "claim": "元/过程工具体量已与引擎持平，改一次 schema 触发多点同步：纯治理文档/锐评工具 ≈ 核心探针——docgen 986 + docs_lint 871 + critique_log 1134 + toollint 1614 + toollint_rules 486 ≈ 5,091 行；文档 249 篇 30,407 行。工具索引/契约（rigcheck_tools、RULE_SOURCES、readout_contract.js）本就要求单源再生成，任一台账/文档格式变更都要连改多个 linter。收益（可追溯/防漂移）真实，但维护税应收敛。",
+          "status": "挂起",
+          "evidence": [
+            "_rigcheck/docgen.py",
+            "_rigcheck/docs_lint.py",
+            "_rigcheck/critique_log.py",
+            "_rigcheck/toollint.py",
+            "_rigcheck/toollint_rules.py"
+          ],
+          "plan": "把 docgen/docs_lint/docdup/critique 的公共「扫 docs + 解析生成块」抽一层；合并过度细分的规则种类。",
+          "status_at": "2026-12-05",
+          "status_history": [
+            {
+              "status": "挂起",
+              "at": "2026-12-05",
+              "by": "cli"
+            }
+          ]
+        },
+        {
+          "id": "R43-F3",
+          "category": "工具",
+          "tier": "已复核",
+          "claim": "状态即文件、无 schema 版本、无并发锁（最高风险潜在缺陷）：系统记录 = 每资产 asset.json + _rigcheck/reports/（1512 文件 / 937MB，根级 108 散件未清）。write_json 用 os.replace 原子落盘（好），但全仓 0 处 fcntl/flock/msvcrt.locking，而 AGENTS 明写「同工作区多会话并行」——两会话并行 deliver/status 对共享 reports/status.json 读-改-写会丢更新（最后写者覆盖）。asset.json 无 schema/version 字段，形态漂移只靠零散 check 兜，无法迁移。",
+          "status": "采纳",
+          "evidence": [
+            "_rigcheck/rigcheck_util.py",
+            "AGENTS.md"
+          ],
+          "status_at": "2026-12-05",
+          "status_history": [
+            {
+              "status": "挂起",
+              "at": "2026-12-05",
+              "by": "cli"
+            },
+            {
+              "status": "采纳",
+              "at": "2026-12-05",
+              "by": "cli"
+            }
+          ],
+          "landed": "rigcheck_util 新增 file_lock（Windows msvcrt / POSIX fcntl，带超时）与 atomic_write_text；critique_log.save 改原子写、6 个写事务命令在 main 里加 file_lock；manifest asset.json 全量重建带 schema=1、改原子写；test_regression.TestStatePrimitives 四个用例覆盖"
+        },
+        {
+          "id": "R43-F5",
+          "category": "工具",
+          "tier": "已复核",
+          "claim": "163 处 except Exception 的静默降级与「读数可信」目标冲突：全仓 163 处（viewer_serve.py 39、status_scan.py 14 居首）。核心价值是读数可信、且历史多次栽在「假读数/静默 skip」（REFUSED_EMPTY_DEFORM、status SCAN_ERROR 都是专门打补丁才暴露）。宽泛 catch 把未知异常降级成看似正常的分支，是同类事故温床。",
+          "status": "挂起",
+          "evidence": [
+            "_rigcheck/viewer_serve.py",
+            "_rigcheck/status_scan.py"
+          ],
+          "plan": "关键路径（探针/闸门/台账读）未知异常必须落 flag 或 raise，禁止裸降级；toollint 加统计规则 + 白名单。",
+          "status_at": "2026-12-05",
+          "status_history": [
+            {
+              "status": "挂起",
+              "at": "2026-12-05",
+              "by": "cli"
+            }
+          ]
+        },
+        {
+          "id": "R43-F6",
+          "category": "工具",
+          "tier": "已复核",
+          "claim": "共享 OBJ 解析：obj_peek.py 已用 load_obj_faces（复核纠偏，原 writeup 误将其算作手搓）；真正残留的手搓是 face_crop.parse 与 uv_area_budget.parse_obj 两份，且它们需要 vt 坐标本体（load_obj_faces 的注释明说不提供）。已新增 rigcheck_util.load_obj_vt（v/vt/f 唯一实现、负索引读时归一）并让两者收敛到它。R10-F9 的 v/f 派已闭合，vt 派本轮闭合。",
+          "status": "采纳",
+          "evidence": [
+            "_rigcheck/rigcheck_util.py",
+            "_rigcheck/uv_area_budget.py",
+            "_rigcheck/face_crop.py",
+            "_rigcheck/obj_peek.py"
+          ],
+          "status_at": "2026-12-05",
+          "status_history": [
+            {
+              "status": "挂起",
+              "at": "2026-12-05",
+              "by": "cli"
+            },
+            {
+              "status": "采纳",
+              "at": "2026-12-05",
+              "by": "cli"
+            }
+          ],
+          "landed": "rigcheck_util.load_obj_vt 新增；uv_area_budget.parse_obj 与 face_crop.parse 改调它；test_regression.TestStatePrimitives.test_load_obj_vt_normalizes_negative_indices 覆盖；test_area3d 全绿"
+        },
+        {
+          "id": "R43-F7",
+          "category": "工具",
+          "tier": "已复核",
+          "claim": "跨进程接口押在 print/stdout 子串上：全仓 1497 处 print()；run.py 的 DIGEST 机制（rigcheck_tools.digest）靠匹配子进程 stdout 关键词子串取摘要——改一句提示文案就可能静默断掉摘要/回归断言。关键读数虽部分支持 --out JSON，但默认通道仍文本。自动化优先的工具链应「结构化输出为主、人类文本派生」。",
+          "status": "挂起",
+          "evidence": [
+            "_rigcheck/run.py",
+            "_rigcheck/rigcheck_tools.py"
+          ],
+          "plan": "关键探针默认 --json/--out，stdout 由结构派生；digest 改读结构化字段。",
+          "status_at": "2026-12-05",
+          "status_history": [
+            {
+              "status": "挂起",
+              "at": "2026-12-05",
+              "by": "cli"
+            }
+          ]
+        },
+        {
+          "id": "R43-F8",
+          "category": "流程",
+          "tier": "已复核",
+          "claim": "仓库卫生：主仓根 assets-3d-model/.tmp（49KB，930 行）实为 status_scan.py 的旧版拷贝、命名成 .tmp 被 gitignore（看着像临时垃圾，实为过时实现，极易误导）；另有 legacy/ 5 资产目录/50 文件死实验、.work 侧一次性 .py、reports/ 根级散件。.tmp 本轮已删。",
+          "status": "采纳",
+          "evidence": [
+            "_rigcheck/legacy",
+            "_rigcheck/reports",
+            "_rigcheck/status_scan.py"
+          ],
+          "status_at": "2026-12-05",
+          "status_history": [
+            {
+              "status": "挂起",
+              "at": "2026-12-05",
+              "by": "cli"
+            },
+            {
+              "status": "采纳",
+              "at": "2026-12-05",
+              "by": "cli"
+            }
+          ],
+          "landed": "已删主仓根 assets-3d-model/.tmp（930 行旧 status_scan 拷贝，未跟踪）；其余 legacy/.work/reports 存量仍待定期清，记为后续"
+        }
+      ]
+    },
+    {
+      "id": "R44-2026-12-05-exploration",
+      "date": "2026-12-05",
+      "scope": "代码探索难度专项：从「只有症状/中文概念」到「找到文件与函数」的定位路径、地图新鲜度与调用关系可爬性；在 R43（同日代码设计复审）之上只审导航与发现，不重审包结构/设计债",
+      "agents": "ZCode 主代理（python AST + import 图 + 关键词 fanout + 命令计时实测；只读不改）",
+      "declared_categories": [
+        "工具",
+        "文档",
+        "流程"
+      ],
+      "findings": [
+        {
+          "id": "R44-F1",
+          "category": "工具",
+          "tier": "已复核",
+          "claim": "探索成本呈双峰，由提问分辨率决定，而非总量：具体标识符级查询（over_line_poses / BUDGET_TIERS / uv_islands_welded）命中 2–6 个脚本，一次 grep 即定位；概念级查询（gate / probe / deform 作整词）命中 21–34 个脚本、文档侧 23–81 篇，要先读完 1–3 千行文档才能收敛到候选工具。文件级三张图齐（run.py 35 子命令 / TOOLS 17 键 / docs/016 覆盖 219/221 个脚本），但缺一张「症状或口语词 → ≤3 个候选工具 → 判据 doc」的反查表；docs/017 是概念消歧（131 行、8 处 .py），不是词→工具映射。",
+          "status": "挂起",
+          "evidence": [
+            "_rigcheck/run.py",
+            "_rigcheck/rigcheck_tools.py",
+            "docs/016-tool_index_2026-11-29.md",
+            "docs/017-GLOSSARY.md"
+          ],
+          "plan": "在 docs/016 增一列「常见症状关键词」，或在 AGENTS 快速表下补 10 行「症状→先跑哪个」；每行候选 ≤3 且带判据 doc 号，防止又长成第二张全量表。",
+          "status_at": "2026-12-05",
+          "status_history": [
+            {
+              "status": "挂起",
+              "at": "2026-12-05",
+              "by": "cli"
+            }
+          ]
+        },
+        {
+          "id": "R44-F2",
+          "category": "工具",
+          "tier": "已复核",
+          "claim": "无符号级索引：221 个顶层脚本 57,175 行、1,145 个顶层函数、130 个 def main()，而现役三张图全部停在文件级；brief 停在文档级（实测 2.0s、17 行，只给「该读」不给「该改哪个函数」）。问「这个数在哪算的」只有 grep 一条路：标识符级 2–6 文件可接受，中文现象词（超线/岛数/串色）靠代码里的中文注释也能命中 27/23/2 个脚本，但候选收敛仍要逐个读 docstring 首行。",
+          "status": "挂起",
+          "evidence": [
+            "_rigcheck/run.py",
+            "docs/003-PIPELINE.md",
+            "docs/016-tool_index_2026-11-29.md"
+          ],
+          "plan": "评估 docgen 生成「符号索引」生成块的可行性（AST：模块 → 顶层公开函数 → docstring 首行），或加一个只读 symbols 子命令；先量收益，本轮 grep fanout 可作基线。",
+          "status_at": "2026-12-05",
+          "status_history": [
+            {
+              "status": "挂起",
+              "at": "2026-12-05",
+              "by": "cli"
+            }
+          ]
+        },
+        {
+          "id": "R44-F3",
+          "category": "工具",
+          "tier": "已复核",
+          "claim": "调用关系不可爬：221 个脚本中 52 个在 run.py 文本里被点名、144 个只被别的脚本以字符串或注释提及、25 个完全孤立（23 个 test_* 靠 selftest glob 发现属合法机制；2 个 batch_shots_backfill/hot_sidecar_backfill 是新增未收编，toollint 现报红）。除 run.py 的 17 键 TOOLS 外没有调用台账：问「谁调用了 X / 改这个签名会炸谁」只能全仓 grep，IDE 跳转只覆盖 import 边（R43-F1 已记 0 个 __init__.py）。",
+          "status": "挂起",
+          "evidence": [
+            "_rigcheck/rigcheck_tools.py",
+            "_rigcheck/run.py",
+            "_rigcheck/toollint.py"
+          ],
+          "plan": "把 toollint 现有的「被谁引用」检查扩成可导出引用表（reports/tool_refs.json 或 toollint --refs），或至少给 144 个字符串契约脚本在头注写明调用方；不新建手写台账，避免第二真源。",
+          "status_at": "2026-12-05",
+          "status_history": [
+            {
+              "status": "挂起",
+              "at": "2026-12-05",
+              "by": "cli"
+            }
+          ]
+        },
+        {
+          "id": "R44-F4",
+          "category": "文档",
+          "tier": "已复核",
+          "claim": "文档是累积报告而不是手册：docs/ 225 篇中 200 篇文件名带日期，头部服役 现役 162 / 证据 62；同一问题在不同日期结论可能不同（ARP/Rigify 取舍链 docs/100→168→178）。可用的分流只有四行头和 AGENTS 死路表，而头部语义要先读 ADR-006；按主题找「现役结论」目前只能逐篇看头部。",
+          "status": "挂起",
+          "evidence": [
+            "docs/README.md",
+            "docs/017-GLOSSARY.md",
+            "docs/003-PIPELINE.md"
+          ],
+          "plan": "docs/README 的全量索引已有按号入口，评估加一节「按问题域 → 现役文档」的筛选视图，或在索引里把「证据」档视觉降级；属结构性调整，先拍板，不擅自移动文件。",
+          "status_at": "2026-12-05",
+          "status_history": [
+            {
+              "status": "挂起",
+              "at": "2026-12-05",
+              "by": "cli"
+            }
+          ]
+        }
+      ]
     }
   ]
 }
