@@ -6902,18 +6902,25 @@
           "category": "工具",
           "tier": "已复核",
           "claim": "anim_probe / worst_edges / anim_defect_export / frame_worst 四支动作/逐边探针用【带符号】增量 (ln - rest)*1000，压缩型撕裂（边被压短）delta<0 恒不 > gate → 整类漏报；只有 probe_deform 用 np.abs（AGENTS 铁律『主指标是边长绝对增量(mm)』）。实测：rest=0.100m、posed=0.085m（压短 15mm，gate 8.91mm）→ probe_deform 报 over=1/max=15.00mm，四支报 over=0/max=-15.00mm。docs/001:94 明写『每条边取它在整段动作里经历过的最坏拉伸/压缩』、docs/506:45『边长增量 拉伸为正』——后者是 anim_defect_export 的本地口径文档，不能覆盖 AGENTS 主指标口径。动作验收（deliver 链 anim 步走 glb_probe --probe anim → anim_probe）在此口径下系统性低报压缩侧，而裙摆夹腿、发丝压缩、手指握拳恰是压缩为主。",
-          "status": "挂起",
+          "status": "采纳",
           "evidence": [
             "_rigcheck/frame_worst.py:50"
           ],
-          "status_at": "2026-12-03",
+          "status_at": "2026-12-04",
           "status_history": [
             {
               "status": "挂起",
               "at": "2026-12-03",
               "by": "cli"
+            },
+            {
+              "status": "采纳",
+              "at": "2026-12-04",
+              "by": "cli",
+              "note": "第 11 批：与 F52 同批（一次 bump 对应 REV）"
             }
-          ]
+          ],
+          "landed": "四支动作/逐边探针（anim_probe / frame_worst / worst_edges / anim_defect_export）原用带符号增量 (ln-rest)*1000：压缩型撕裂 delta<0 恒不 > gate ⇒ 整类漏报（实测 rest 100mm→posed 85mm、gate 8.91mm：probe_deform 报 over=1/max=15.00，四支报 over=0/max=-15.00）。口径收成 rigcheck_util.edge_delta_mm（np.abs，numpy 延迟 import 以保住 run.py 等纯 python 侧可 import），四支全改调用（frame_worst / worst_edges 保留符号仅用于显示方向，排序与 over 走 |Δ|）；判据版本：ANIM_PROBE_REV 2026-12-03→2026-12-04、anim_defect_export.DEFECT_TOOL_REV 1→2、GLB_PROBE_REV 1→2；顺手堵包装器覆盖内层 rev（glb_probe 改 d.setdefault(\"tool_rev\")，否则改 anim 判据会把没变的 deform 读数一起标旧）；docs/506 的口径行同步订正。回归 test_regression.py::test_edge_delta_mm_counts_compression / test_probes_share_absolute_delta_helper / test_glb_probe_keeps_inner_tool_rev；R38-F15"
         },
         {
           "id": "R38-F16",
@@ -7719,18 +7726,25 @@
           "category": "工具",
           "tier": "已复核",
           "claim": "anim_defect_export.py 的 --posed-frames 是无效参数：posed_positions 从不写入 → viewer『变形形态』层对动作读数永远置灰。:242-244 `if a.posed_frames > 0: for r in poses_out[a.posed_frames:]: r.pop('posed_positions', None)` 是恒空操作（该文件逐字只有这一处 posed_positions、没有任何赋值；对照 defect_export.py:237 有 `rec['posed_positions'] = pp.round(4).tolist()` 写入、:247 同款 pop）。而两文件号称输出同 schema、:58-59 的参数说明写「导出最坏前 N 帧的变形位置快照（viewer『变形形态』层用）」。后果：前端 app.js:3687 `tPosed.disabled = !D.poses.some(p => p.posed_positions)`、:3244 同款判据 → 动作读数（mode=anim）的变形形态图层**永远禁用**，用户带 --posed-frames 5 也看不到任何变形快照，且无任何告警。",
-          "status": "挂起",
+          "status": "采纳",
           "evidence": [
             "_rigcheck/defect_viewer/app.js:3687"
           ],
-          "status_at": "2026-12-03",
+          "status_at": "2026-12-04",
           "status_history": [
             {
               "status": "挂起",
               "at": "2026-12-03",
               "by": "cli"
+            },
+            {
+              "status": "采纳",
+              "at": "2026-12-04",
+              "by": "cli",
+              "note": "第 11 批：与 F15 同批（同文件同 REV）"
             }
-          ]
+          ],
+          "landed": "anim_defect_export 的 --posed-frames 原是死参数：全文件只有 `for r in poses_out[a.posed_frames:]: r.pop(\"posed_positions\", None)`、从无赋值（对照 defect_export:237 有写入）⇒ viewer app.js 判 D.poses.some(p => p.posed_positions) 恒假，动作读数（mode=anim）的「变形形态」层永久置灰且无告警。修法：抽 rigcheck_util.keep_posed_positions（最坏前 N 条挂快照、其余剥掉，build 返回 None 就不挂空壳——半张快照会让 viewer 顶点序错位）+ 主流程按最终排序**二次摆帧采样**（to_gltf 同 glTF Y-up，只采 N 帧，不把每帧坐标留内存）；NLA 静音/绑定抽 bind_for_action 供主循环与二次采样共用；DEFECT_TOOL_REV 1→2。回归 test_regression.py::test_posed_positions_attached_and_pruned / test_anim_defect_export_wires_posed_positions；R38-F52"
         },
         {
           "id": "R38-F53",
@@ -8660,6 +8674,166 @@
             {
               "status": "采纳",
               "at": "2026-12-03",
+              "by": "cli"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "R41-2026-12-04-phase-linkage",
+      "date": "2026-12-04",
+      "scope": "绑定侧阶段衔接（S3.5→S4→S5→S6）：云端/多agent协作是否共享思维而非仅中间产物；三路并行（reference卡/docs、_rigcheck代码、viewer人机交互）",
+      "agents": "3x general-purpose 子代理（文档侧/代码侧/人机侧）+主agent交叉",
+      "declared_categories": [
+        "流程",
+        "工具",
+        "贴图",
+        "绑定",
+        "文档"
+      ],
+      "findings": [
+        {
+          "id": "R41-F1",
+          "category": "流程",
+          "tier": "待复核",
+          "claim": "why层判据是约定不是结构：产物层(A)与机器判据层(B)真正共享，why层(C)靠人肉重发现。实锤断点：四视图观感五项fv_*三处各活一次机器零挂钩（s3.5-texture定义、s5-texturing重写、status_scan/deliver零消费）；S4入口'白模直接开绑属跳级'纯prose，rigfit/budget不查前置。改进：fv_*接status_scan信息项+s5卡改引用、asset.json加why_ref字段指回tutorial卡",
+          "status": "挂起",
+          "evidence": [
+            ".agents/skills/3d-asset-pipeline/references/s3.5-texture.md",
+            ".agents/skills/3d-asset-pipeline/references/s5-texturing.md",
+            "docs/204-s35_bridge_check_2026-12-01.md",
+            "docs/210-texture_review_gap_and_plan_2026-12-01.md",
+            "_rigcheck/status_scan.py",
+            "_rigcheck/manifest.py"
+          ],
+          "status_at": "2026-12-04",
+          "status_history": [
+            {
+              "status": "挂起",
+              "at": "2026-12-04",
+              "by": "cli"
+            },
+            {
+              "status": "挂起",
+              "at": "2026-12-04",
+              "by": "cli",
+              "note": "已落地：status_scan 读 S3.5检查.json 报 S35_FV_OPEN/S35_CHECK_ABSENT；s3.5-texture 声明唯一清单、s5 改引用不复制"
+            }
+          ]
+        },
+        {
+          "id": "R41-F2",
+          "category": "工具",
+          "tier": "待复核",
+          "claim": "S3及之前判定只共享产物不固化：s3gate/rigfit/budget的verdict走stdout/可选--json，manifest与status_scan零消费（grep import s3gate除run.py/测试外零命中），S4绑骨入口无机器证据'S3已过'；唯一跨阶段顺序体检flowcheck在doctor默认串里被SKIP（run.py _run_flowcheck无--asset时return 0）。改进：manifest加--s3gate固化进checks.s3gate、budget/rigfit补--json、doctor默认逐资产跑flowcheck",
+          "status": "挂起",
+          "evidence": [
+            "_rigcheck/run.py",
+            "_rigcheck/s3gate.py",
+            "_rigcheck/rigcheck_tools.py",
+            "_rigcheck/status_scan.py"
+          ],
+          "status_at": "2026-12-04",
+          "status_history": [
+            {
+              "status": "挂起",
+              "at": "2026-12-04",
+              "by": "cli"
+            },
+            {
+              "status": "挂起",
+              "at": "2026-12-04",
+              "by": "cli",
+              "note": "s3gate 固化已落地（manifest --s3gate → checks.s3gate、status S3GATE_NOT_FROZEN、deliver 透传）；flowcheck 默认接线试跑 0/10 假红，转 R41-F6 挂起"
+            }
+          ]
+        },
+        {
+          "id": "R41-F3",
+          "category": "流程",
+          "tier": "待复核",
+          "claim": "人机'读共享判不共享'：人机同源共享落盘读数JSON（呈现层互通：三态判定/警告条/口径警示均落地），但裁定层割裂——人的目视三态结论只经CLI手写落账（S3.5检查.json fv_*/known_limits），viewer无POST verdict端点、snapshot无人工裁定字段；跨资产归属判定dWarn是DOM-only，snapshot不暴露foreign字段（docs/193 F8误读窗口人侧已封AI侧未封）。改进：加POST /api/verdict+snapshot暴露verdicts与data_owner、口径告警提升为snapshot().caliber枚举",
+          "status": "挂起",
+          "evidence": [
+            "_rigcheck/defect_viewer/contract.json",
+            "_rigcheck/defect_viewer/app.js",
+            "_rigcheck/defect_viewer/js/uv.js",
+            "_rigcheck/viewer_serve.py",
+            "_rigcheck/view_compare.py",
+            "docs/1007-目视判定执行规范.md",
+            "docs/193-viewer_deform_ui_review_2026-12-01.md",
+            "docs/152-viewer_ai_contract_2026-11-30.md"
+          ],
+          "status_at": "2026-12-04",
+          "status_history": [
+            {
+              "status": "挂起",
+              "at": "2026-12-04",
+              "by": "cli"
+            }
+          ]
+        },
+        {
+          "id": "R41-F4",
+          "category": "绑定",
+          "tier": "待复核",
+          "claim": "S4形变判据版本未随读数固化：docs/738方案A只覆盖glb_gate，deform_probe/deform_pose/anim_probe三维仍RULE_REV_UNKNOWN，改probe_deform判据常量旧读数静默作废status查不出；'已绑权重禁焊'在rigfit只是OK信息行非BLOCK。改进：补三探针RULE_REV冻结、S5减面/焊接入口检测skin顶点组并BLOCK",
+          "status": "挂起",
+          "evidence": [
+            "docs/738-bloat_and_judgment_audit_2026-12-03.md",
+            "_rigcheck/rigcheck_util.py",
+            "_rigcheck/manifest.py",
+            "_rigcheck/rigfit.py",
+            "docs/1003-part_split_bind_guide_2026-12-02.md"
+          ],
+          "status_at": "2026-12-04",
+          "status_history": [
+            {
+              "status": "挂起",
+              "at": "2026-12-04",
+              "by": "cli"
+            }
+          ]
+        },
+        {
+          "id": "R41-F5",
+          "category": "工具",
+          "tier": "待复核",
+          "claim": "正面清单（真的共享了思维的机制）：known_limits抗洗（manifest merge_limits默认保留+LIMITS_WASHED黄旗）、指针真值files.glb.raw、阶段状态机files.stage+STAGE_LEDGER_CONFLICT、判据版本固化glb_gate的RULE_REV_OLD/UNKNOWN、deliver链单表DELIVER_CHAIN三向映射、parse_bind_records删正则回退只留JSON单通道。这些是'机制化共享'的模范，扩展方向应沿此模式",
+          "status": "挂起",
+          "evidence": [
+            "_rigcheck/manifest.py",
+            "_rigcheck/status_scan.py",
+            "_rigcheck/rigcheck_util.py",
+            "_rigcheck/rigcheck_tools.py",
+            "_rigcheck/run.py"
+          ],
+          "status_at": "2026-12-04",
+          "status_history": [
+            {
+              "status": "挂起",
+              "at": "2026-12-04",
+              "by": "cli"
+            }
+          ]
+        },
+        {
+          "id": "R41-F6",
+          "category": "工具",
+          "tier": "已复核",
+          "claim": "flowcheck 不能直接默认接 doctor：实测枚举 8 个有交付指针的资产 → 0/10 全绿，全是假红。根因两条：①取件抓生成源里的拆分态 OBJ（UV 缝逐面拆点，丛雨 152,868 顶点/50,956 面=每面独立顶点）；②S0/S1 连通块与 S3 岛数按原始索引数（丛雨 50,956 块、茉子 1,568 块），未走焊后口径（docs/712/723）。接线前须先修 flowcheck 的焊后口径与选件策略；当前保留 SKIP，理由固化在 _run_flowcheck docstring，别再重复试",
+          "status": "挂起",
+          "evidence": [
+            "_rigcheck/run.py",
+            "_rigcheck/flowcheck.py",
+            ".agents/skills/3d-asset-pipeline/references/s0-intake.md"
+          ],
+          "status_at": "2026-12-04",
+          "status_history": [
+            {
+              "status": "挂起",
+              "at": "2026-12-04",
               "by": "cli"
             }
           ]

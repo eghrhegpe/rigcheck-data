@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T07:49:52+08:00",
+ "generated": "2026-12-04T08:18:06+08:00",
  "root": ".",
  "invar": false,
  "binding_root": "rigcheck-dist",
@@ -31,6 +31,16 @@
      "level": "yellow",
      "code": "RULE_REV_UNKNOWN",
      "msg": "checks.deform_pose 没记判据版本（tool_rev）——判据一改这份读数的判词就悄悄过期，而现在查不出；当前判据版本 probe_deform=2026-12-03。重跑一次该读数并固化即可（存量件普遍缺，属已知历史，不是坏件）"
+    },
+    {
+     "level": "yellow",
+     "code": "S3GATE_NOT_FROZEN",
+     "msg": "已到 S4+ 但 checks.s3gate 缺失——「S3 白模判定已过」没有机器证据，S4 入口只能靠人记得先跑。补法：python _rigcheck\\run.py s3gate <S3基准件> --json reports\\s3gate\\<件名>.json，再 manifest.py --s3gate 该报告（存量件普遍缺，属已知历史，不是坏件）"
+    },
+    {
+     "level": "yellow",
+     "code": "S35_CHECK_ABSENT",
+     "msg": "已到 S4+ 但资产根无 S3.5检查.json——贴图观感五项（接缝/颜色/串色/糊/四视图）没有登记处（零 UV/生成端直出贴图特例可忽略；规范 docs/1007、s3.5-texture）"
     }
    ],
    "actions": [],
@@ -567,7 +577,17 @@
     {
      "level": "yellow",
      "code": "RULE_REV_UNKNOWN",
-     "msg": "checks.anim_probe 没记判据版本（tool_rev）——判据一改这份读数的判词就悄悄过期，而现在查不出；当前判据版本 anim_probe=2026-12-03/glb_probe=1。重跑一次该读数并固化即可（存量件普遍缺，属已知历史，不是坏件）"
+     "msg": "checks.anim_probe 没记判据版本（tool_rev）——判据一改这份读数的判词就悄悄过期，而现在查不出；当前判据版本 anim_probe=2026-12-04/glb_probe=2。重跑一次该读数并固化即可（存量件普遍缺，属已知历史，不是坏件）"
+    },
+    {
+     "level": "yellow",
+     "code": "S3GATE_NOT_FROZEN",
+     "msg": "已到 S4+ 但 checks.s3gate 缺失——「S3 白模判定已过」没有机器证据，S4 入口只能靠人记得先跑。补法：python _rigcheck\\run.py s3gate <S3基准件> --json reports\\s3gate\\<件名>.json，再 manifest.py --s3gate 该报告（存量件普遍缺，属已知历史，不是坏件）"
+    },
+    {
+     "level": "yellow",
+     "code": "S35_CHECK_ABSENT",
+     "msg": "已到 S4+ 但资产根无 S3.5检查.json——贴图观感五项（接缝/颜色/串色/糊/四视图）没有登记处（零 UV/生成端直出贴图特例可忽略；规范 docs/1007、s3.5-texture）"
     }
    ],
    "actions": [],
@@ -1113,7 +1133,17 @@
     {
      "level": "yellow",
      "code": "RULE_REV_UNKNOWN",
-     "msg": "checks.anim_probe 没记判据版本（tool_rev）——判据一改这份读数的判词就悄悄过期，而现在查不出；当前判据版本 anim_probe=2026-12-03/glb_probe=1。重跑一次该读数并固化即可（存量件普遍缺，属已知历史，不是坏件）"
+     "msg": "checks.anim_probe 没记判据版本（tool_rev）——判据一改这份读数的判词就悄悄过期，而现在查不出；当前判据版本 anim_probe=2026-12-04/glb_probe=2。重跑一次该读数并固化即可（存量件普遍缺，属已知历史，不是坏件）"
+    },
+    {
+     "level": "yellow",
+     "code": "S3GATE_NOT_FROZEN",
+     "msg": "已到 S4+ 但 checks.s3gate 缺失——「S3 白模判定已过」没有机器证据，S4 入口只能靠人记得先跑。补法：python _rigcheck\\run.py s3gate <S3基准件> --json reports\\s3gate\\<件名>.json，再 manifest.py --s3gate 该报告（存量件普遍缺，属已知历史，不是坏件）"
+    },
+    {
+     "level": "yellow",
+     "code": "S35_CHECK_ABSENT",
+     "msg": "已到 S4+ 但资产根无 S3.5检查.json——贴图观感五项（接缝/颜色/串色/糊/四视图）没有登记处（零 UV/生成端直出贴图特例可忽略；规范 docs/1007、s3.5-texture）"
     },
     {
      "level": "yellow",
@@ -1872,7 +1902,17 @@
     {
      "level": "yellow",
      "code": "RULE_REV_UNKNOWN",
-     "msg": "checks.anim_probe 没记判据版本（tool_rev）——判据一改这份读数的判词就悄悄过期，而现在查不出；当前判据版本 anim_probe=2026-12-03/glb_probe=1。重跑一次该读数并固化即可（存量件普遍缺，属已知历史，不是坏件）"
+     "msg": "checks.anim_probe 没记判据版本（tool_rev）——判据一改这份读数的判词就悄悄过期，而现在查不出；当前判据版本 anim_probe=2026-12-04/glb_probe=2。重跑一次该读数并固化即可（存量件普遍缺，属已知历史，不是坏件）"
+    },
+    {
+     "level": "yellow",
+     "code": "S3GATE_NOT_FROZEN",
+     "msg": "已到 S4+ 但 checks.s3gate 缺失——「S3 白模判定已过」没有机器证据，S4 入口只能靠人记得先跑。补法：python _rigcheck\\run.py s3gate <S3基准件> --json reports\\s3gate\\<件名>.json，再 manifest.py --s3gate 该报告（存量件普遍缺，属已知历史，不是坏件）"
+    },
+    {
+     "level": "yellow",
+     "code": "S35_CHECK_ABSENT",
+     "msg": "已到 S4+ 但资产根无 S3.5检查.json——贴图观感五项（接缝/颜色/串色/糊/四视图）没有登记处（零 UV/生成端直出贴图特例可忽略；规范 docs/1007、s3.5-texture）"
     },
     {
      "level": "yellow",
@@ -2183,6 +2223,16 @@
      "level": "yellow",
      "code": "RULE_REV_UNKNOWN",
      "msg": "checks.deform_pose 没记判据版本（tool_rev）——判据一改这份读数的判词就悄悄过期，而现在查不出；当前判据版本 probe_deform=2026-12-03。重跑一次该读数并固化即可（存量件普遍缺，属已知历史，不是坏件）"
+    },
+    {
+     "level": "yellow",
+     "code": "S3GATE_NOT_FROZEN",
+     "msg": "已到 S4+ 但 checks.s3gate 缺失——「S3 白模判定已过」没有机器证据，S4 入口只能靠人记得先跑。补法：python _rigcheck\\run.py s3gate <S3基准件> --json reports\\s3gate\\<件名>.json，再 manifest.py --s3gate 该报告（存量件普遍缺，属已知历史，不是坏件）"
+    },
+    {
+     "level": "yellow",
+     "code": "S35_CHECK_ABSENT",
+     "msg": "已到 S4+ 但资产根无 S3.5检查.json——贴图观感五项（接缝/颜色/串色/糊/四视图）没有登记处（零 UV/生成端直出贴图特例可忽略；规范 docs/1007、s3.5-texture）"
     }
    ],
    "actions": [],
@@ -2471,7 +2521,17 @@
     {
      "level": "yellow",
      "code": "RULE_REV_UNKNOWN",
-     "msg": "checks.anim_probe 没记判据版本（tool_rev）——判据一改这份读数的判词就悄悄过期，而现在查不出；当前判据版本 anim_probe=2026-12-03/glb_probe=1。重跑一次该读数并固化即可（存量件普遍缺，属已知历史，不是坏件）"
+     "msg": "checks.anim_probe 没记判据版本（tool_rev）——判据一改这份读数的判词就悄悄过期，而现在查不出；当前判据版本 anim_probe=2026-12-04/glb_probe=2。重跑一次该读数并固化即可（存量件普遍缺，属已知历史，不是坏件）"
+    },
+    {
+     "level": "yellow",
+     "code": "S3GATE_NOT_FROZEN",
+     "msg": "已到 S4+ 但 checks.s3gate 缺失——「S3 白模判定已过」没有机器证据，S4 入口只能靠人记得先跑。补法：python _rigcheck\\run.py s3gate <S3基准件> --json reports\\s3gate\\<件名>.json，再 manifest.py --s3gate 该报告（存量件普遍缺，属已知历史，不是坏件）"
+    },
+    {
+     "level": "yellow",
+     "code": "S35_CHECK_ABSENT",
+     "msg": "已到 S4+ 但资产根无 S3.5检查.json——贴图观感五项（接缝/颜色/串色/糊/四视图）没有登记处（零 UV/生成端直出贴图特例可忽略；规范 docs/1007、s3.5-texture）"
     }
    ],
    "actions": [
@@ -2961,7 +3021,17 @@
     {
      "level": "yellow",
      "code": "RULE_REV_UNKNOWN",
-     "msg": "checks.anim_probe 没记判据版本（tool_rev）——判据一改这份读数的判词就悄悄过期，而现在查不出；当前判据版本 anim_probe=2026-12-03/glb_probe=1。重跑一次该读数并固化即可（存量件普遍缺，属已知历史，不是坏件）"
+     "msg": "checks.anim_probe 没记判据版本（tool_rev）——判据一改这份读数的判词就悄悄过期，而现在查不出；当前判据版本 anim_probe=2026-12-04/glb_probe=2。重跑一次该读数并固化即可（存量件普遍缺，属已知历史，不是坏件）"
+    },
+    {
+     "level": "yellow",
+     "code": "S3GATE_NOT_FROZEN",
+     "msg": "已到 S4+ 但 checks.s3gate 缺失——「S3 白模判定已过」没有机器证据，S4 入口只能靠人记得先跑。补法：python _rigcheck\\run.py s3gate <S3基准件> --json reports\\s3gate\\<件名>.json，再 manifest.py --s3gate 该报告（存量件普遍缺，属已知历史，不是坏件）"
+    },
+    {
+     "level": "yellow",
+     "code": "S35_CHECK_ABSENT",
+     "msg": "已到 S4+ 但资产根无 S3.5检查.json——贴图观感五项（接缝/颜色/串色/糊/四视图）没有登记处（零 UV/生成端直出贴图特例可忽略；规范 docs/1007、s3.5-texture）"
     }
    ],
    "actions": [],
@@ -3285,7 +3355,17 @@
     {
      "level": "yellow",
      "code": "RULE_REV_UNKNOWN",
-     "msg": "checks.anim_probe 没记判据版本（tool_rev）——判据一改这份读数的判词就悄悄过期，而现在查不出；当前判据版本 anim_probe=2026-12-03/glb_probe=1。重跑一次该读数并固化即可（存量件普遍缺，属已知历史，不是坏件）"
+     "msg": "checks.anim_probe 没记判据版本（tool_rev）——判据一改这份读数的判词就悄悄过期，而现在查不出；当前判据版本 anim_probe=2026-12-04/glb_probe=2。重跑一次该读数并固化即可（存量件普遍缺，属已知历史，不是坏件）"
+    },
+    {
+     "level": "yellow",
+     "code": "S3GATE_NOT_FROZEN",
+     "msg": "已到 S4+ 但 checks.s3gate 缺失——「S3 白模判定已过」没有机器证据，S4 入口只能靠人记得先跑。补法：python _rigcheck\\run.py s3gate <S3基准件> --json reports\\s3gate\\<件名>.json，再 manifest.py --s3gate 该报告（存量件普遍缺，属已知历史，不是坏件）"
+    },
+    {
+     "level": "yellow",
+     "code": "S35_CHECK_ABSENT",
+     "msg": "已到 S4+ 但资产根无 S3.5检查.json——贴图观感五项（接缝/颜色/串色/糊/四视图）没有登记处（零 UV/生成端直出贴图特例可忽略；规范 docs/1007、s3.5-texture）"
     }
    ],
    "actions": [
@@ -4341,7 +4421,7 @@
   }
  ],
  "red": 4,
- "yellow": 90,
+ "yellow": 106,
  "pending_adrs": [
   {
    "adr": "ADR-003",
