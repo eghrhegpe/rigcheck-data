@@ -8780,9 +8780,15 @@
               "at": "2026-12-04",
               "by": "cli",
               "note": "S3 入口证据链闭合：s3gate 固化 + budget/rigfit 机读；doctor 默认 flowcheck 保留 SKIP 是实测负结果，不是遗漏"
+            },
+            {
+              "status": "采纳",
+              "at": "2026-12-04",
+              "by": "cli",
+              "note": "2026-12-04 复核补记：budget/rigfit JSON 增 tool_rev（RULE_SOURCES 八项），test_cli_json 扩到 14 项"
             }
           ],
-          "landed": "manifest --s3gate→checks.s3gate + status S3GATE_NOT_FROZEN（commit 5d79e05，test_s3gate_freeze 18 项）；run.py budget/rigfit 新增 --json 机读出口（test_cli_json 12 项）；flowcheck 默认接线实测 0/10 假红，已拆 R41-F6 挂起并固化在 _run_flowcheck docstring"
+          "landed": "manifest --s3gate→checks.s3gate + status S3GATE_NOT_FROZEN（commit 5d79e05，test_s3gate_freeze 18 项）；run.py budget/rigfit 新增 --json 机读出口（test_cli_json 14 项，含 tool_rev 判据版本）；flowcheck 默认接线实测 0/10 假红，已拆 R41-F6 挂起并固化在 _run_flowcheck docstring"
         },
         {
           "id": "R41-F3",
@@ -8812,9 +8818,15 @@
               "at": "2026-12-04",
               "by": "cli",
               "note": "R41-F3 全落：POST 写回 S3.5检查.json fv_* 三态 + 快照 s35 机读镜像；跨根 _asset_aux_json 修复；芳乃 S3.5检查.json 找回并按五项拆分"
+            },
+            {
+              "status": "采纳",
+              "at": "2026-12-04",
+              "by": "cli",
+              "note": "2026-12-04 复核补记：快照外露 verdict_note/by/label；跨根读取回归测试"
             }
           ],
-          "landed": "viewer_serve.py POST /api/verdict + _s35_apply_verdict（原子写/锁/fv_*白名单）；js/uv.js S3.5 三项按钮与 window.__S35；app.js snapshot().s35 归属守卫；contract.json vw-s35-verdict/s35；test_s35_verdict.py 16 项；docs/204 §七、docs/1007 §四补记"
+          "landed": "viewer_serve.py POST /api/verdict + _s35_apply_verdict（原子写/锁/fv_*白名单）；js/uv.js S3.5 三项按钮与 window.__S35；app.js snapshot().s35 归属守卫（checks 增 verdict_label/at/by/note，人给的判定理由可机读）；contract.json vw-s35-verdict/s35；test_s35_verdict.py 19 项（含 rigcheck-assets 跨根读取回归）；docs/204 §七、docs/1007 §四补记"
         },
         {
           "id": "R41-F4",
@@ -8902,11 +8914,36 @@
         {
           "id": "R42-F1",
           "category": "工具",
-          "tier": "待复核",
+          "tier": "已复核",
           "claim": "参考图链路在 2026-12-03/04 两次结构变更后对全部 12 个资产整体失效。①viewer_serve.py 的 _refimgs 仍按「ROOT/<资产>/」单根解析（base = os.path.join(ROOT, adir)），而资产已搬进 rigcheck-assets/ ⇒ os.path.isdir 为假直接 return None；实机复核：起 serve 后 curl /api/refimgs?dir=千恋万花-丛雨 返回 {}，status.json 里 12 个资产的 dir 全是裸名，即参考图页对每个资产都是空的（无报错、无黄旗，UI 只是「这资产没参考图」）。②同一函数认的槽位目录名是 参考图/{原始立绘,手办图,views}，盘上实际已改成 参考图/{权威源立绘,三视图输入源,整件三视图}（commit e34d2aa「views→三视图输入源」对齐实测）⇒ 即使把根改对，_dir_role 的槽位判定仍全部落空、图掉进 other。③POST /api/ref-art 的目标目录 dest_dir = os.path.join(ROOT, adir, sub) 同病：资产在 rigcheck-assets/ 时会**在主仓根新建同名目录**并把图拷进去，refs 记的是资产相对路径 ⇒ 图与指针分家（旧目录还会污染 repo_hygiene 的根级判据）。三段同根因：路径规范改了、消费方没跟。修法需先定「资产相对 URL 是否带 rigcheck-assets/ 前缀」（静态路由实测 /千恋万花-丛雨/… = 404、/rigcheck-assets/千恋万花-丛雨/… = 200）——这是跨 refimgs / ref-art / 前端 refs 渲染 / asset.json rels 语义的架构级决定，故挂起待拍板。",
-          "status": "挂起",
+          "status": "采纳",
           "evidence": [
             "_rigcheck/viewer_serve.py"
+          ],
+          "status_at": "2026-12-04",
+          "status_history": [
+            {
+              "status": "挂起",
+              "at": "2026-12-04",
+              "by": "cli"
+            },
+            {
+              "status": "采纳",
+              "at": "2026-12-04",
+              "by": "cli",
+              "note": "第 15 批：五处同根因一次收口，URL 口径定为资产相对"
+            }
+          ],
+          "landed": "实测确认 12 个资产参考图页全空后，查出根因不是一处：URL 规范改成「资产相对」+ 槽位目录改名，五个消费方都没跟。①viewer_serve._refimgs 按 ROOT/<资产>/ 单根解析且只认旧槽位名（原始立绘/手办图/views）→ isdir 假直接 return None；②_art_for（卡片立绘）同样拼 ROOT，启发式还只 glob 资产根下 *三视图*（新布局在 <服装>/参考图/整件三视图）；③POST /api/ref-art 的资产存在性判据拼 ROOT（必假）且 dest_dir 拼 ROOT+资产+槽位（会在主仓根造同名目录，图与 refs 指针分家），写侧槽位名还是旧名；④compare-shots 的 views 槽位写死 参考图/views；⑤compare-grid 的 base 拼 ROOT（walk 空树，总拼图永远列不出）。另加 Handler.translate_path：directory=ROOT 只服务主仓根，资产搬进 rigcheck-assets/ 后 /<资产>/… 一律 404 而页面本身正常打开（用户只看到「图全没了」）。修法收成单源：_asset_root（三物理根解析，与 _asset_file/_asset_bases 同序）+ _asset_rel_url（资产相对 URL 只在这一处拼前缀）+ ref_art_dest（写侧落点纯函数：物理根内 + 新槽位名 权威源立绘/三视图输入源）+ _is_inside + translate_path 跨根回退（.. 段丢弃，越界不命中）。_dir_role 认新名并保留旧名别名（存量未迁完的资产）；_ref_art_src 的 rel 两种历史写法（带/不带资产名前缀）都认且必须落在该资产物理根内；_ledger_file 改走 _asset_root，百可花/静羽这类账本住资产根的资产不再判「无账本」。回归 test_regression.py::test_refimgs_resolves_assets_under_rigcheck_assets / test_art_for_finds_slot_art_under_assets_root / test_ref_art_dest_uses_asset_root_and_new_slots / test_handler_serves_asset_relative_url / test_viewer_paths_single_source。实机复核（起 serve 逐个打）：12 个资产参考图 url 共 132 条，129 条 200（余 3 条是该资产 refs 本身指向不存在文件，已由 stale 守卫显式报出，见 R42-F2）；/api/status 的 12 张卡片立绘全部 200（修前为 0）；/rigcheck-assets/… 物理路径 URL 不回归；/资产/../../etc/passwd 仍 404；R42-F1"
+        },
+        {
+          "id": "R42-F2",
+          "category": "工具",
+          "tier": "已复核",
+          "claim": "碧蓝航线-独角兽 的 asset.json.refs 有 3 处指向不存在文件（链路修通后 stale 守卫才显式报出；修前 refimgs 整个返回 None，这条守卫根本没机会跑）：outfits.幸福乐章.character_art=幸福乐章/参考图/权威源立绘/独角兽_换装8.jpg、views.front=三视图输入源/front.jpg、views.back=三视图输入源/back.jpg。盘上实况：权威源立绘/ 只有 独角兽_正视图.jpg、独角兽_后视图.jpg；三视图输入源/ 只有 left.jpg。看起来是迁移时把「换装8」拆成正/后两视图、front/back 没跟着落盘。这 3 条 URL 现在 404（12 资产 132 条里就这 3 条），页面顶部会显示「权威登记路径失效 3 处」。不代填值：要确认「换装8 是否等于 正视图」、front/back 该用哪张，再改 refs 或用 ref-art 重新登记；R42-F2",
+          "status": "挂起",
+          "evidence": [
+            "rigcheck-assets/碧蓝航线-独角兽/幸福乐章/参考图"
           ],
           "status_at": "2026-12-04",
           "status_history": [
