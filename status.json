@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T15:55:39+08:00",
+ "generated": "2026-12-04T16:06:39+08:00",
  "root": ".",
  "invar": false,
  "binding_root": "rigcheck-dist",
@@ -3071,6 +3071,11 @@
     },
     {
      "level": "yellow",
+     "code": "RULE_REV_OLD",
+     "msg": "checks.glb_gate.rule_deps.rig_families 记 2026-12-03b，当前判据是 2026-12-04——判据侧改过（rig_families），这份读数的判词可能已过期；重跑该读数即可"
+    },
+    {
+     "level": "yellow",
      "code": "RULE_REV_UNKNOWN",
      "msg": "checks.deform_probe 没记判据版本（tool_rev）——判据一改这份读数的判词就悄悄过期，而现在查不出；当前判据版本 probe_deform=2026-12-03。重跑一次该读数并固化即可（存量件普遍缺，属已知历史，不是坏件）"
     },
@@ -4301,6 +4306,11 @@
     },
     {
      "level": "yellow",
+     "code": "RULE_REV_OLD",
+     "msg": "checks.glb_gate.rule_deps.rig_families 记 2026-12-03b，当前判据是 2026-12-04——判据侧改过（rig_families），这份读数的判词可能已过期；重跑该读数即可"
+    },
+    {
+     "level": "yellow",
      "code": "RULE_REV_UNKNOWN",
      "msg": "checks.deform_probe 没记判据版本（tool_rev）——判据一改这份读数的判词就悄悄过期，而现在查不出；当前判据版本 probe_deform=2026-12-03。重跑一次该读数并固化即可（存量件普遍缺，属已知历史，不是坏件）"
     },
@@ -5421,7 +5431,7 @@
   }
  ],
  "red": 4,
- "yellow": 115,
+ "yellow": 117,
  "pending_adrs": [
   {
    "adr": "ADR-003",

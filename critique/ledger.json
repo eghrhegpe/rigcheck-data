@@ -6734,18 +6734,25 @@
           "category": "工具",
           "tier": "已复核",
           "claim": "rig_families.family_of() 的骨名→族映射只认本项目自己的命名（upperarm/thigh/calf/forearm 等片段），对最主流的外部骨架规范会漏掉 CORE 四肢族。实测 Mixamo 命名：LeftArm（上臂）、LeftUpLeg（大腿）、LeftLeg（小腿）三根全部归不上族 → 整族 0 权重 → 走 rig_families.py:129 的 EMPTY_CHAIN 分支被判 **FAIL**（upperarm/thigh/calf 属 CORE 硬判族）；3ds Max Biped 的 'Bip01 L Arm' 同样漏。后果：一份完全正常的 Mixamo 骨架被判 SUSPECT/FAIL，且被漏掉的 3 根骨共 950 权重（占全件 47.5%）既不进任何族、又被计入 total 分母——**权重背得最多的那根腿骨（LeftUpLeg 400）反倒报「整族 0 权重，这条链在引擎里不会动」**。这不是普通假红而是反向的假红：真实存在、承载最多的肢体被断言为不存在。glb_gate.py:29 把该 verdict 直接转成 FAIL 级 finding 写进结构闸门。同族第二处（不同根因）：classify_all 的脊柱链回退用 _suffix() 排序，而 _suffix 只认带分隔符的数字后缀，Mixamo 的 'mixamorig:Spine1/Spine2' 无分隔符 → _suffix 恒 0 → 回退规则把 Spine2 判成 head、Spine1 判成 neck（实为胸/腰椎），造成 spine/neck/head 三族归属偏移（该项不单独产生假红，作补充证据）。",
-          "status": "挂起",
+          "status": "采纳",
           "evidence": [
             "_rigcheck/rig_families.py:74"
           ],
-          "status_at": "2026-12-03",
+          "status_at": "2026-12-04",
           "status_history": [
             {
               "status": "挂起",
               "at": "2026-12-03",
               "by": "cli"
+            },
+            {
+              "status": "采纳",
+              "at": "2026-12-04",
+              "by": "cli",
+              "note": "实测：Mixamo 6 根 + Biped 1 根归 None → upperarm/thigh/calf 三族全空 → CORE 3 条 EMPTY_CHAIN 判 SUSPECT；修后 0 条判 OK。18 个 GLB 新旧判据逐条 records 完全相同，只有 rule_deps 版本号变（存量零行为差）。claim 第二处（_suffix 只认分隔符）已由 R38-F59 提前修掉，实测 Spine1/2 归属正常。"
             }
-          ]
+          ],
+          "landed": "rig_families.py 补外部骨架别名（Mixamo Arm/UpLeg/Leg、Biped Bip01 L Arm，按结尾认并排除 fore/lower/upper，upleg 先于 leg）+ RIG_FAMILIES_REV 2026-12-03b→2026-12-04；test_regression.TestRigFamilies 3 用例（mixamo_and_biped_core_families_resolve / mixamo_skeleton_verdict_is_ok / bare_arm_alias_does_not_swallow_forearm）；docs/739 §4.22"
         },
         {
           "id": "R38-F8",
@@ -7068,18 +7075,25 @@
           "category": "工具",
           "tier": "已复核",
           "claim": "genintake 自动补号与显式 -vN 撞 tag，同批两个 v1 → .work/variants/v1_part.json 静默覆盖：stage()（genintake.py:215-223）补号计数器 auto 从 1 起，不避让同批 srcs 里已显式带 -vN 的号；下游 run()（:365）wjson(work / f'{tag}_part.json', pp) 按 tag 命名 → 两个 v1 写同一路径，后处理者覆盖前者，前一个变体的逐件体检读数静默丢失（intake.json 的 rows 仍含两行同 tag）。同族第二处：_collect_members（:110）以 basename 为键收集 zip 成员，同 basename 不同目录（a/x.obj 与 b/x.obj）被 _plan_rename 映射到同一目标名 → 同名覆盖。\n【复核方法】复核：读 genintake.py:219 的自动补号计数器与 :365 的显式 -vN 处理，看两者是否互斥；`python _rigcheck/genintake.py --help` 看 -v 参数语义",
-          "status": "挂起",
+          "status": "采纳",
           "evidence": [
             "_rigcheck/genintake.py:365"
           ],
-          "status_at": "2026-12-03",
+          "status_at": "2026-12-04",
           "status_history": [
             {
               "status": "挂起",
               "at": "2026-12-03",
               "by": "cli"
+            },
+            {
+              "status": "采纳",
+              "at": "2026-12-04",
+              "by": "cli",
+              "note": "负向：HEAD 版跑这 4 条测试 3 红，日志同时打出「甲-v1.obj + 乙-v1.obj」（两个 v1）与只有一个「重名-v1_2.obj」（另一件静默丢失）。修后 tag 分别 v2/v1；同名主网格报错并列两个成员路径；同名贴图 m-v1_t.png 与 m-v1_t_2.png 内容各自保住。"
             }
-          ]
+          ],
+          "landed": "genintake.py stage() 补号改「最小未占用正整数」（先收集同批显式 -vN）+ _collect_members zip 同名成员分档处置（网格/mtl 报错、贴图加 _2 保留两份）；test_regression.TestBatch25GenintakeTags 4 用例；docs/739 §4.22"
         },
         {
           "id": "R38-F22",
@@ -7280,18 +7294,25 @@
           "category": "工具",
           "tier": "已复核",
           "claim": "backup_manifest 指纹范围与目的相反：第三方 upstream 大文件被收进清单，账仓内该指纹的件反而缺失，且脚本无『上轮 vs 本轮』差集自检。main()（backup_manifest.py:19-55）只跳 node_modules/.git/快照夹 与 /legacy/，不跳 upstream/，也不把 _rigcheck/reports/ 当账仓单列。实测现行 _rigcheck/reports/backup_manifest.sha256 共 604 行：upstream/ 占 5 行（DeepSeek_Reset_4K_Lite 的 .blend/.glb、voxel-chibi-character 的 rigged.glb 等第三方资产），reports/ 前缀只占 1 行（reports/gen/fangnai_fbx44.glb）。docstring（:5-7）自陈口径是『.blend/.glb/.fbx/.npz，跳过 node_modules/legacy』——按 docs/735 的上游许可要点，upstream 是第三方随仓库带的依赖、多数无再分发授权，哈希它既无价值也不该进交付指纹账。",
-          "status": "挂起",
+          "status": "采纳",
           "evidence": [
             "_rigcheck/backup_manifest.py:26"
           ],
-          "status_at": "2026-12-03",
+          "status_at": "2026-12-04",
           "status_history": [
             {
               "status": "挂起",
               "at": "2026-12-03",
               "by": "cli"
+            },
+            {
+              "status": "采纳",
+              "at": "2026-12-04",
+              "by": "cli",
+              "note": "实测清单 310→304 行：upstream 5 行（DeepSeek_Reset_4K_Lite 的 .blend/.glb、voxel-chibi-character 3 个 glb）+ reports/gen/fangnai_fbx44.glb 1 行。首跑 delta=+0 -6（规则排除 -6）rc=0，再跑 -0 幂等。负向：HEAD 版 3 项测试全 error（无 _collect）。"
             }
-          ]
+          ],
+          "landed": "backup_manifest.py 排除 upstream/ 与两处 reports/（_rigcheck/reports 现行账仓 + 主仓 reports 历史残留）+ 新增差集自检（_collect/_diff 抽出，规则排除不算丢件、真丢件 rc=1，--dry-run 只报不写）；test_regression.TestBatch25BackupManifest 3 用例；docs/739 §4.22"
         },
         {
           "id": "R38-F31",
@@ -8213,18 +8234,25 @@
           "category": "流程",
           "tier": "已复核",
           "claim": "【本轮元结论 · 闸门覆盖度（2026-12-03 定稿，78 条口径）】R38 的 78 条代码级缺陷里，**52 条（首批 62 条口径的 76%）逃出所有现有机器闸门** —— doctor / toollint / selftest / docslint / table / critique-check **六个闸门同时全绿**时，这些缺陷照样存在。按缺陷性质逐条判定『有没有闸门能拦住它』：仅 16 条落在现有闸门射程内（toollint 3 / docslint 3 / docgen 1 / critique-check 1 / docdup 1 / doctor 1 / 其余为邻近闸门）。⇒ **闸门体系对『同族脚本口径漂移 / 单位量纲错 / 退出码语义错 / 静默吞异常 / 路径处理错』这五类几乎零覆盖**，而这五类恰是本轮的大头（口径分叉 15 条、退出码语义 16 条、静默吞异常 14 条）。\n【A 级 9 条专项独立复核 · 2026-12-03 二轮】把危害最高的 9 条（A 级假绿档）交给独立复核者，**9 条全部裁定『证实』，无一条证伪**，其中 3 条需改写、2 条需补强。主代理对 9 条 × 6 闸门做覆盖度矩阵实测：**9/9 逃出全部闸门**（含 doctor/toollint/selftest/docslint/table/critique）。九条清单：F33（deliver 把 manifest 的 rc=1 当正常，asset.json 根本没写却返回 0）/ F34（flowcheck 单 GLB 模式恒全绿，骨架与权重一行不判）/ F63（selftest 的 ✓ 只看 rc，4 个测试内部大量亮红仍标 ✓）/ F64（test_anim_side 要的报告按三仓分治永远不在盘，0 覆盖判 PASS）/ F23（docgen 行内块记号与块级不一致 ⇒ 整块脱检；当前全仓 0 处带空格形，**潜伏未活跃**）/ F11（docs_lint 点名判定恒真：任何自陈豁免同行全部指针）/ F24（集合词整行兜底，不看它挂在哪个名字的括号里）/ F9（manifest 重建 files 块丢 6 键 + sha_src stamped→freeze）/ F12（glb_gate 文件级 OR 判 has_j/has_w，双 primitive 其一缺 JOINTS_0 判 PASS）。\n【两条数字订正】① F63 的「20/20」是写作时快照，当前 HEAD 报 **24/24** —— 结论不依赖具体数字，只依赖「失败读数与 ✓ 同屏」；② F9 的键数按**真实调用形态**数 = **6 键**（保全名单依赖 `manifest.py:595-599` 从 `--out` 读旧文件 ⇒ --out 指向新文件时那是『新建』不是『重导』；独立复验：真件拷贝到临时目录、--out 指向已存在的 asset.json ⇒ 丢 archived/sha_stamped/stage/vrm/vrm_mb/vrm_sha，primary_outfit 走三段回退保住了）。\n【可执行的结论】想防复发不能靠『再审一遍』，只能加机器闸门。10 条候选规则可覆盖 46/62 条：R1 单位量纲守卫 / R2 量纲×阈值一致性 / R3 闸门值来源守卫（字面量阈值 vs rigcheck_util 单源表）/ R4 退出码契约守卫（SystemExit(\"msg\") 必须映射 2 或 3，run.py 的 rc 判定与子进程约定对齐）/ R5 裸异常守卫（AST：except 后紧跟 pass、裸 next()/argv.index()/lst[i]）/ R6 口径单源对拍（岛数/边数/翻转边/权重分族 跨脚本对拍）/ R7 路径守卫 / R8 读数新鲜度（指纹须同时比 src_sha 与 tool_rev/rule_rev）/ R9 并发原子写（禁固定 .tmp）/ R10 排序稳定性（后缀正则允许无分隔符 + tie-break）。危害分级（人工判定）：**A 假绿灯 20 条**（机器说绿、实际坏）> B 读数错 20 条 > C 崩溃/数据损坏 22 条 —— A 级最危险，因为没人会去看；B 级会误导决策；C 级会当场断。",
-          "status": "挂起",
+          "status": "采纳",
           "evidence": [
             "_rigcheck/toollint.py:954"
           ],
-          "status_at": "2026-12-03",
+          "status_at": "2026-12-04",
           "status_history": [
             {
               "status": "挂起",
               "at": "2026-12-03",
               "by": "cli"
+            },
+            {
+              "status": "采纳",
+              "at": "2026-12-04",
+              "by": "cli",
+              "note": "元结论无可修代码，收口方式是把它的可执行部分（10 条候选规则）逐条对账并给出做/不做的理由，避免无限挂起。「52/78」是 2026-12-03 快照，此后新增 8 条检查，实际覆盖已高于当时；不重算的理由与替代保证（每条规则配合成负例）写在 §4.23。"
             }
-          ]
+          ],
+          "landed": "docs/739-script_defect_audit_2026-12-03.md §4.23：10 条候选规则逐条对账——R3/R4/R5/R6/R7/R8/R9 七条已落地为 toollint 规则 10/11/13/15/16/18/19/20/22/23，R10 改由 test_regression 三条排序测试钉（行为属性比 lint 强），R1/R2 判定不做（米→mm 换算点仅 2 处且已有 golden，lint 只能查「有没有 ×1000」而错的是「该不该 ×1000」）；toollint.py 现有 24 条检查"
         },
         {
           "id": "R38-F69",
