@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-05T01:13:02+08:00",
+ "generated": "2026-12-05T06:38:38+08:00",
  "root": ".",
  "invar": false,
  "binding_root": "rigcheck-dist",
@@ -2419,11 +2419,11 @@
    "out_of_layer": 0,
    "asset_id": "千恋万花-鞍马小春",
    "status": "PASS_WITH_LIMITS",
-   "generated": "2026-12-05T01:12:28+08:00",
+   "generated": "2026-12-05T06:38:24+08:00",
    "known_limits_n": 1,
-   "tri": null,
-   "joints": null,
-   "morph": null,
+   "tri": 59968,
+   "joints": 35,
+   "morph": 0,
    "refs": {
     "character_art": "和服/参考图/权威源立绘/鞍马小春-原立绘.png",
     "outfits": {
@@ -2441,20 +2441,26 @@
    "primary_outfit": "和服",
    "files": {
     "blend": {
-     "raw": null,
-     "exists": null,
-     "mb": null,
-     "mtime": null,
-     "path": null,
-     "stale": null
+     "raw": "千恋万花-鞍马小春/和服/绑定工作区（tripo-p2.0）/koharu_tripo_refit_final_anim.blend",
+     "exists": true,
+     "mb": 2.6,
+     "mtime": "2026-12-05T06:37:55+08:00",
+     "path": "rigcheck-dist/千恋万花-鞍马小春/和服/绑定工作区（tripo-p2.0）/koharu_tripo_refit_final_anim.blend",
+     "stale": null,
+     "freeze_sha": "1193a5bec217183916cde6290facaadaa11a4fc3817efac67d28d24d6dac7cc0",
+     "sha_src": "freeze",
+     "stale_baseline": "freeze"
     },
     "glb": {
-     "raw": null,
-     "exists": null,
-     "mb": null,
-     "mtime": null,
-     "path": null,
-     "stale": null
+     "raw": "千恋万花-鞍马小春/和服/绑定工作区（tripo-p2.0）/koharu_tripo_refit_final_anim.glb",
+     "exists": true,
+     "mb": 38.0,
+     "mtime": "2026-12-05T06:37:55+08:00",
+     "path": "rigcheck-dist/千恋万花-鞍马小春/和服/绑定工作区（tripo-p2.0）/koharu_tripo_refit_final_anim.glb",
+     "stale": null,
+     "freeze_sha": "63423cad0d419c46202c95e24a167ac41ae5c833229a499d86ca4a22e9752a20",
+     "sha_src": "freeze",
+     "stale_baseline": "freeze"
     },
     "vrm": {
      "raw": null,
@@ -2517,10 +2523,12 @@
    "gate_mm": 10.51,
    "height_m": 1.1673,
    "evidence": [
-    2
+    2,
+    4,
+    5
    ],
    "known_limits": [
-    "C路线重绑(docs/755 §七):sym metarig模板+refit网格,LR镜像修正,35 DEF骨heat全covered,手指1088顶点刚性绑hand(docs/1003刚性附件);峰值124.7mm=DEF-spine几何必然(docs/300同族,sym线169mm);无动画(tripo_anim_apply待接)"
+    "C路线重绑+动画(docs/755 §七):sym metarig模板+refit网格,LR镜像修正,35 DEF骨heat全covered,手指1088顶点刚性绑hand(docs/1003刚性附件);idle/walk程序打键(新rig直接打键,IK_FK=1.0,旧FBX常量动作已清);walk幅度缩至0.42×(裙摆拉拽,22.85→9.88mm过闸);峰值124.7mm=DEF-spine几何必然(docs/300同族)"
    ],
    "deform_summary": {
     "poses_run": 210,
@@ -2539,6 +2547,22 @@
     "measured_from": "glb",
     "readout_caveat": null,
     "non_exported_modifiers": []
+   },
+   "anim_summary": {
+    "idle": {
+     "max_mm": 0.95,
+     "frames": 25,
+     "frames_sampled": 25,
+     "edges_over_gate": 0,
+     "worst_frame": 24
+    },
+    "walk_cycle": {
+     "max_mm": 9.88,
+     "frames": 13,
+     "frames_sampled": 13,
+     "edges_over_gate": 0,
+     "worst_frame": 36
+    }
    },
    "reasons": [
     "形变超线：152 个单骨姿态超 gate，明细见 checks.deform_probe"
@@ -2650,7 +2674,8 @@
      "path": null,
      "url": null,
      "available": false,
-     "note": "无落点：逐帧读数在 anim_summary，最坏帧仅供 3D 复核；序列帧见 reports/anim_video（非专图）"
+     "note": "无落点：逐帧读数在 anim_summary，最坏帧仅供 3D 复核；序列帧见 reports/anim_video（非专图）",
+     "worst_frame": 24
     },
     {
      "stage": "S6",
@@ -2668,7 +2693,7 @@
      "art": null,
      "url": null,
      "has_art": false,
-     "delivered": false,
+     "delivered": true,
      "source": "asset.json"
     }
    ],

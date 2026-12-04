@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-05T01:11:02+08:00",
- "root": "rigcheck-dist/千恋万花-鞍马小春/和服/绑定工作区（tripo-p2.0）/koharu_tripo_refit_final.glb",
+ "generated": "2026-12-05T06:37:56+08:00",
+ "root": "rigcheck-dist/千恋万花-鞍马小春/和服/绑定工作区（tripo-p2.0）/koharu_tripo_refit_final_anim.glb",
  "tool_rev": 1,
  "rule_deps": {
   "rig_families": "2026-12-04"
  },
- "src_sha256": "03760ba8af3a2fdc",
+ "src_sha256": "63423cad0d419c46",
  "counts": {
   "PASS": 0,
   "WARN": 1,
@@ -18,28 +18,26 @@
  },
  "records": [
   {
-   "file": "rigcheck-dist/千恋万花-鞍马小春/和服/绑定工作区（tripo-p2.0）/koharu_tripo_refit_final.glb",
-   "src_sha256": "03760ba8af3a2fdc",
+   "file": "rigcheck-dist/千恋万花-鞍马小春/和服/绑定工作区（tripo-p2.0）/koharu_tripo_refit_final_anim.glb",
+   "src_sha256": "63423cad0d419c46",
    "findings": [
-    {
-     "level": "INFO",
-     "code": "NO_ANIM",
-     "msg": "有骨架但无动画（静态绑定交付，正常）"
-    },
     {
      "level": "WARN",
      "code": "EMPTY_CHAIN",
      "msg": "toe 整族 0 权重：这条链在引擎里不会动"
     }
    ],
-   "bytes": 39769092,
+   "bytes": 39885964,
    "meshes": 1,
    "primitives": 1,
    "materials": 1,
    "images": 3,
    "skins": 1,
    "joints": 35,
-   "animations": [],
+   "animations": [
+    "idle",
+    "walk_cycle"
+   ],
    "extensionsUsed": [
     "KHR_materials_specular"
    ],
@@ -76,6 +74,18 @@
     0.9241,
     1.1673,
     0.2658
+   ],
+   "anim_keys": [
+    {
+     "name": "idle",
+     "channels": 105,
+     "max_keys": 121
+    },
+    {
+     "name": "walk_cycle",
+     "channels": 105,
+     "max_keys": 61
+    }
    ],
    "anatomy": {
     "verdict": "OK",
