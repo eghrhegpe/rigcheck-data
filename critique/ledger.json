@@ -7298,36 +7298,50 @@
           "category": "工具",
           "tier": "已复核",
           "claim": "viewer 对照视图的前端缓存键漏掉 outfit 维度 → 多服装资产显示错套服装的参考图。后端 /api/compare-shots 明确按请求体的 outfit 选参考图（viewer_serve.py:1333-1345：outfit 命中 <资产>/<服装>/参考图/views/*.png 就用它，否则回退资产根），而前端 app.js:413 的缓存键是 `dir + '|' + obj`（app.js:409 注释也自陈『键 = dir|obj』），不含 outfit。后果：先在服装 A 下点『🖼 对照视图』、再切到服装 B（同一 obj），第二次命中缓存**不发请求**，显示服装 A 的立绘；白模渲染不变（obj 相同）所以画面上完全看不出配错——对照闸把『设计意图』对错套。且 `_vCompare.cache` 全文件只 set/get、从不清空（setAsset 清的是 _vActiveObj），错误条目会一直残留到换 obj/换资产。\n【复核方法】复核：读 defect_viewer/app.js:413 的缓存键 `dir + '|' + obj` 与 viewer_serve.py:1333-1345 按 outfit 选参考图的逻辑对比",
-          "status": "挂起",
+          "status": "采纳",
           "evidence": [
             "_rigcheck/viewer_serve.py:1333"
           ],
-          "status_at": "2026-12-03",
+          "status_at": "2026-12-04",
           "status_history": [
             {
               "status": "挂起",
               "at": "2026-12-03",
               "by": "cli"
+            },
+            {
+              "status": "采纳",
+              "at": "2026-12-04",
+              "by": "cli",
+              "note": "修复实测：假目录单测五条回退路径全过；前端键含 outfit 由 test_regression 结构钉守住（HEAD 版为假）。"
             }
-          ]
+          ],
+          "landed": "app.js openCompareShots 缓存键改 dir|obj|outfit；后端把 views 解析抽成 _compare_views（三档回退：显式 outfit → 路径首段 → 资产根，命中即停），test_regression TestBatch21CompareViewsOutfit 五条路径钉住。docs/739 §4.18"
         },
         {
           "id": "R38-F32",
           "category": "工具",
           "tier": "已复核",
           "claim": "动作页同一行里『最坏 mm 的颜色档』与『vs gate 倍数』用两套 gate 真值源，色阶与倍数互相打架。app.js:101 的 sevCss 用**模块级 gate**（app.js:3119 `gate = D.gate_mm || a?.gate_mm || 9`，即当前加载的 defect json 的 gate），而 app.js:1419-1427 的倍数列用 `agate = a?.gate_mm || gate`（本资产**指针件**的 gate）。R13-F4 的修复只把倍数与标题切到指针件，sevCss 没跟着切。后果：资产指针件 gate 与当前 defect json 的 gate 分叉时（丛雨 9.0 vs 9.11 这类），同一行里『2.0×』的倍数按指针件算、颜色档按当前 json 的阈值算 → 用户读倍数和读颜色得到两个口径的结论。这是 R13-F4 修复后的**同行新分叉**，不是 R13-F4 原文的『两套阈值并存』。\n【复核方法】复核：读 app.js:101 的 sevCss 用模块级 gate（app.js:3119 `gate = D.gate_mm || a?.gate_mm || 9`）与同文件 :1419 的 `agate = a?.gate_mm || gate` —— 两套真值源",
-          "status": "挂起",
+          "status": "采纳",
           "evidence": [
             "_rigcheck/defect_viewer/app.js:1419"
           ],
-          "status_at": "2026-12-03",
+          "status_at": "2026-12-04",
           "status_history": [
             {
               "status": "挂起",
               "at": "2026-12-03",
               "by": "cli"
+            },
+            {
+              "status": "采纳",
+              "at": "2026-12-04",
+              "by": "cli",
+              "note": "实测：27 份读数跨资产上色 2 例档位翻转（小春 gate 10.51 看芳乃 20.74mm：自身 9.01=1 档 / 当前=0 档）；CDP 实测数据源卡 rgb(255,140,66)=1 档、动作页 2.3× 配 1 档色。"
             }
-          ]
+          ],
+          "landed": "色阶本体外提 util.sevHex(mm,g)（gate 显式入参，js/sev.test.mjs 21 项钉档位/降级/换 gate 必换档）；app.js sevCss 只留默认 gate 包装；动作页传 agate、动作页读数卡与数据源卡传 m.gate_mm；viewer_serve.defect_meta 补 gate_mm。docs/739 §4.18"
         },
         {
           "id": "R38-F33",
