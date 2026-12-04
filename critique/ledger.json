@@ -9117,19 +9117,25 @@
           "category": "工具",
           "tier": "待复核",
           "claim": "obj_count 该不该有对外语义，尚无裁定（R42-F3 退役真值表时浮出）。事实：全仓 0 处业务消费方——前端不读、交付流程不读，仅 status.json 自陈 + test_regression 两条断言；而它的语义在服装层化后已变成「整资产所有服装的生成件总和」（丛雨 19），与「这件资产做了几个整模变体」不是一回事。三种候选口径互斥：①逐服装层各算（UI 若要展示该显示 私服:4 而非合计 19）②逐资产求和（现状，数字无业务含义）③只认 智能网格/高精度/原始 三类选项目录（贴近「整模变体」，但排除不了芳乃私服扁在服装层根 私服/智能网格/vN 的形态）。本条裁定的是「要不要给这个数一个对外语义」，不是「哪个数才对」。",
-          "status": "挂起",
+          "status": "采纳",
           "evidence": [
             "_rigcheck/status_scan.py:1237"
           ],
-          "plan": "裁定前不动代码。若保留：先写明口径（建议 ①逐服装层计、status 按 outfit 分组呈现），再让 status_scan 输出 outfit 分组的 obj_count，最后把 test_regression 两条断言改成按分组断言。若判定为诊断量：status.json 该字段旁加 _diag 标注、docs/016 注明「仅供排查、勿引用」。",
           "status_at": "2026-12-04",
           "status_history": [
             {
               "status": "挂起",
               "at": "2026-12-04",
               "by": "cli"
+            },
+            {
+              "status": "采纳",
+              "at": "2026-12-04",
+              "by": "cli",
+              "note": "拍板口径=逐服装层各算。实测 12 资产分组之和==obj_count 全自洽；多组仅 3 件（丛雨6/4/5/4=19、茉子7/5/6/4=22、芳乃7/6/11=24），与 docs/739 §4.2 的 F78 构成分析逐格吻合；9 件单组落顶层（芦花7/静羽7/莲2 等未服装层化，口径如实暴露而非 bug）。obj_count 保留为合计诊断量。"
             }
-          ]
+          ],
+          "landed": "docs/739-script_defect_audit_2026-12-03.md §4.21（口径拍板：逐服装层各算）+ status_scan.py 抽出 _mesh_files_by_outfit 单源（_mesh_files 改为其 flatten）、rec.obj_by_outfit 分组计数、status 打印多组展开；test_regression 服装层用例 +2 断言（分组逐项相等、分组之和==合计）；docs/016 status 行同步"
         }
       ]
     }
