@@ -9455,6 +9455,47 @@
               "by": "cli"
             }
           ]
+        },
+        {
+          "id": "R44-F5",
+          "category": "流程",
+          "tier": "已复核",
+          "claim": "初判「文档里 197 个引用的 .py 已不存在 → 死链是探索主要障碍」不成立。按反引号代码围栏重扫并把文档按是否带日期分层：96 个落在带日期历史报告（试验脚本已删是历史事实，不是死指针），现役文档只剩 16 个，其中 README 占 11 个（教程段的一次性试验脚本）。docs_lint 与 dead-evidence 已对 reports/ 类死链机器兜底。修死链优先级应低于符号索引与调用地图。",
+          "status": "证伪",
+          "evidence": [
+            "docs/README.md",
+            "_rigcheck/docs_lint.py"
+          ],
+          "falsified_by": "同一批 docs 改用反引号围栏正则 + 文件名日期分层重扫：197 → 现役 16（README 11），96/197 是历史报告合法引用；docs_lint.py 已含死指针第⑤条，dead_evidence_report.py 管 reports/ 死链。",
+          "status_at": "2026-12-05",
+          "status_history": [
+            {
+              "status": "证伪",
+              "at": "2026-12-05",
+              "by": "cli"
+            }
+          ]
+        },
+        {
+          "id": "R44-F6",
+          "category": "流程",
+          "tier": "已复核",
+          "claim": "入口机制已到位，探索难度不在「找不到入口」：AGENTS 快速表覆盖 12 类任务；实测 status 2.1s、brief 2.0s 出 17 行（阶段指针 + known_limits + 黄旗 + 该读文档清单）、run.py --help 0.2s 列 35 个子命令。成本发生在入口之后：选哪张图（run.py --help / docs/016 / docs/README / docs/017）与把中文现象翻成英文标识符。",
+          "status": "采纳",
+          "evidence": [
+            "AGENTS.md",
+            "_rigcheck/run.py",
+            "docs/003-PIPELINE.md"
+          ],
+          "landed": "现状即结论：_rigcheck/run.py 的 cmd_brief/cmd_status 与 AGENTS.md 快速上手表已在服役；本条作为后续「加反查表/符号索引」轮次的基线。",
+          "status_at": "2026-12-05",
+          "status_history": [
+            {
+              "status": "采纳",
+              "at": "2026-12-05",
+              "by": "cli"
+            }
+          ]
         }
       ]
     }
