@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T15:07:59+08:00",
+ "generated": "2026-12-04T15:18:52+08:00",
  "root": ".",
  "invar": false,
  "binding_root": "rigcheck-dist",
@@ -3095,14 +3095,14 @@
    "obj_count": 6,
    "model_dirs": [
     {
-     "dir": "战舰少女-独角兽/生成源（tripo3d-h3.1）",
+     "dir": "战舰少女-独角兽/常服/生成源（tripo3d-h3.1）",
      "objs": [],
      "glbs": [
       "高精度/unicorn_girl.glb"
      ]
     },
     {
-     "dir": "战舰少女-独角兽/生成源（tripo3d-p2）",
+     "dir": "战舰少女-独角兽/常服/生成源（tripo3d-p2）",
      "objs": [
       "智能网格/独角兽1.obj",
       "智能网格/独角兽2.obj",
@@ -3113,7 +3113,7 @@
      "glbs": []
     },
     {
-     "dir": "战舰少女-独角兽/生成源（混元3d-3.1）",
+     "dir": "战舰少女-独角兽/常服/生成源（混元3d-3.1）",
      "objs": [
       "原始/独角兽-常服-混元v1.obj"
      ],
@@ -3306,27 +3306,27 @@
    ],
    "generations": [
     {
-     "name": "tripo3d-h3.1",
-     "dir": "战舰少女-独角兽/生成源（tripo3d-h3.1）",
-     "outfit": null,
+     "name": "常服·tripo3d-h3.1",
+     "dir": "战舰少女-独角兽/常服/生成源（tripo3d-h3.1）",
+     "outfit": "常服",
      "obj_count": 0
     },
     {
-     "name": "tripo3d-p2",
-     "dir": "战舰少女-独角兽/生成源（tripo3d-p2）",
-     "outfit": null,
+     "name": "常服·tripo3d-p2",
+     "dir": "战舰少女-独角兽/常服/生成源（tripo3d-p2）",
+     "outfit": "常服",
      "obj_count": 5
     },
     {
-     "name": "混元3d-3.1",
-     "dir": "战舰少女-独角兽/生成源（混元3d-3.1）",
-     "outfit": null,
+     "name": "常服·混元3d-3.1",
+     "dir": "战舰少女-独角兽/常服/生成源（混元3d-3.1）",
+     "outfit": "常服",
      "obj_count": 1
     },
     {
-     "name": "混元3d-图生低模 - V3.0",
-     "dir": "战舰少女-独角兽/生成源（混元3d-图生低模 - V3.0）",
-     "outfit": null,
+     "name": "常服·混元3d-图生低模 - V3.0",
+     "dir": "战舰少女-独角兽/常服/生成源（混元3d-图生低模 - V3.0）",
+     "outfit": "常服",
      "obj_count": 0
     }
    ],
@@ -4308,14 +4308,14 @@
    "obj_count": 5,
    "model_dirs": [
     {
-     "dir": "碧蓝航线-独角兽/生成源（tripo3d-h3.1）",
+     "dir": "碧蓝航线-独角兽/幸福乐章/生成源（tripo3d-h3.1）",
      "objs": [],
      "glbs": [
       "高精度/独角兽_幸福乐章.glb"
      ]
     },
     {
-     "dir": "碧蓝航线-独角兽/生成源（tripo3d-p2）",
+     "dir": "碧蓝航线-独角兽/幸福乐章/生成源（tripo3d-p2）",
      "objs": [
       "智能网格/独角兽-幸福乐章1.obj",
       "智能网格/独角兽-幸福乐章2.obj",
@@ -4435,10 +4435,10 @@
      "stage": "S0",
      "role": "design_basis",
      "label": "基准立绘（设计意图）",
-     "path": null,
-     "url": null,
-     "available": false,
-     "note": "无登记立绘，也无三视图目录候选"
+     "path": "碧蓝航线-独角兽/幸福乐章/参考图/权威源立绘/独角兽_换装8.jpg",
+     "url": "/碧蓝航线-独角兽/幸福乐章/参考图/权威源立绘/独角兽_换装8.jpg",
+     "available": true,
+     "note": null
     },
     {
      "stage": "S1",
@@ -4503,24 +4503,24 @@
    "outfits": [
     {
      "name": "幸福乐章",
-     "art": null,
-     "url": null,
-     "has_art": false,
+     "art": "幸福乐章/参考图/权威源立绘/独角兽_换装8.jpg",
+     "url": "/碧蓝航线-独角兽/幸福乐章/参考图/权威源立绘/独角兽_换装8.jpg",
+     "has_art": true,
      "delivered": false,
      "source": "asset.json"
     }
    ],
    "generations": [
     {
-     "name": "tripo3d-h3.1",
-     "dir": "碧蓝航线-独角兽/生成源（tripo3d-h3.1）",
-     "outfit": null,
+     "name": "幸福乐章·tripo3d-h3.1",
+     "dir": "碧蓝航线-独角兽/幸福乐章/生成源（tripo3d-h3.1）",
+     "outfit": "幸福乐章",
      "obj_count": 0
     },
     {
-     "name": "tripo3d-p2",
-     "dir": "碧蓝航线-独角兽/生成源（tripo3d-p2）",
-     "outfit": null,
+     "name": "幸福乐章·tripo3d-p2",
+     "dir": "碧蓝航线-独角兽/幸福乐章/生成源（tripo3d-p2）",
+     "outfit": "幸福乐章",
      "obj_count": 5
     }
    ],
@@ -5134,6 +5134,26 @@
    "n": 1
   },
   {
+   "md": "docs/180-hy31_quad_remesh_split_probe_2026-11-30.md",
+   "misses": [
+    {
+     "ref": "战舰少女-独角兽/生成源（混元3d-3.1）/原始/独角兽-常服-混元v1.obj",
+     "kind": "dir_missing"
+    }
+   ],
+   "n": 1
+  },
+  {
+   "md": "docs/182-hy31_unicorn_component_bind_2026-12-01.md",
+   "misses": [
+    {
+     "ref": "战舰少女-独角兽/生成源（混元3d-3.1）/原始/独角兽-常服-混元v1.obj",
+     "kind": "dir_missing"
+    }
+   ],
+   "n": 1
+  },
+  {
    "md": "docs/191-perf_round3_viewer_probe_2026-12-01.md",
    "misses": [
     {
@@ -5297,7 +5317,7 @@
   }
  ],
  "red": 4,
- "yellow": 113,
+ "yellow": 115,
  "pending_adrs": [
   {
    "adr": "ADR-003",
