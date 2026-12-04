@@ -7080,18 +7080,25 @@
           "category": "工具",
           "tier": "已复核",
           "claim": "frame_worst.py 的动作编排漏掉 NLA 静音与清姿态，读到的可能是『别的动作残留』而非指定帧：line 44-46 只做 act=bpy.data.actions[name] → bind_action(arm,act) → scene.frame_set(frame)，既不静音其它 NLA track、也不 clear_pose。同族 anim_probe（:62-66）走 riglib.solo_action（NLA 动作时清 current action + 只留所在 track；非 NLA 动作时静音全部 track）+ clear_pose(keep_mode=True)，riglib.solo_action docstring 自陈『非 NLA 动作：静音全部 track，否则交付动作持续驱动污染读数（2026-11-29 芦花 afraid_retarget 被 walk 顶成 337.70mm 假数，docs/115）』——frame_worst 是漏网的。后果：交付资产把动作挂在 NLA track（glTF 导出器要求）时，frame_set 读到的是叠加姿态而非该动作该帧，最坏边定位指错位置。另 frame_worst 只量『顶点数>1000 的单个网格』且不 neutralize_double_deform，与 worst_edges（riglib.pick_armature + mesh_children + neutralize_double_deform + clear_pose 全套）口径不一。\n【复核方法】复核：读 frame_worst.py:44-46（只 bind_action + frame_set，无 solo_action / NLA 静音 / clear_pose）；对照 riglib.solo_action 的 docstring 与 riglib.clear_pose",
-          "status": "挂起",
+          "status": "采纳",
           "evidence": [
             "_rigcheck/riglib.py:193"
           ],
-          "status_at": "2026-12-03",
+          "status_at": "2026-12-04",
           "status_history": [
             {
               "status": "挂起",
               "at": "2026-12-03",
               "by": "cli"
+            },
+            {
+              "status": "采纳",
+              "at": "2026-12-04",
+              "by": "cli",
+              "note": "第 13 批续：Blender 5.2 实跑合成件复核（旧 vs 新同 fixture 对照）"
             }
-          ]
+          ],
+          "landed": "frame_worst.py 的动作编排只有 bind_action + frame_set：既不静音其它 NLA track、也不 clear_pose ⇒ 交付资产把动作挂在 NLA 轨（glTF 导出器常规形态）时，读到的不是「该动作该帧」。合成件实测（2 骨 + 1490 顶点球 + Walk 推进未静音 NLA 轨、两条动作改不同的骨）：读 Idle frame=10 时旧版连 root 都被 Walk 顶到 60°，最坏边 1153.55mm 且落在错误的高度（z≈0.975）；修后只有 upper 转 25°，最坏边 393.17mm 落在正确的 Upper/root 交界（z≈1.971）。一并按同族口径补齐：riglib.pick_armature + mesh_children（旧版 next() 自挑，多网格资产随机量一件）、neutralize_double_deform（旧版不中和，同一 fixture 上读数 801.74 vs 393.17 = 2.04×，与 docs 1.85× 同源）、clear_pose(keep_mode=True) 后再取 rest 边长（旧版取打开文件时的姿态：.blend 停在中途姿势时 rest_len 根本不是 rest）、坐标一律世界系（旧版拿 mesh 局部 co 当世界，带缩放/旋转件上边长与身高全偏）。顺带在 Blender 5.2 上实测到 frame_worst **完全不可用**：Action 对象已无 .fcurves 属性（不是返回空），旧版打印通道第一行就 AttributeError ⇒ 新增 riglib.iter_fcurves（4.x act.fcurves / 5.x layers→strips→channelbags 单源，同族散在 fbx_rig_dump._iter_fcurves、fix_anim_modes.all_fcurves、action_probe 内联三处，此处先收一个公共口）。回归 test_frame_worst_reuses_family_pose_orchestration / test_frame_worst_handles_missing_action / test_iter_fcurves_handles_both_blender_apis；R38-F22"
         },
         {
           "id": "R38-F23",
