@@ -1,100 +1,102 @@
 {
- "rev": "2026-12-01b",
- "glb_sha256": "ed005377a8b0ede7",
- "file": "congyu_sym_animated.glb",
- "vt": 31878,
- "uv_tri": 49777,
- "uv_islands": 517,
- "texel_density_px_per_m": {
-  "median": 8642.3,
-  "p10": 2520.6,
-  "p90": 21429.5,
-  "spread_x": 8.5
- },
- "island_density": {
-  "n": 479,
-  "median": 9518.0,
-  "worst": 1145.5,
-  "blurred_lt500": 0,
-  "blur_area_pct": 0.0,
-  "worst_major": 1234.3,
-  "blur_px_per_m": 500,
-  "major_island_area_pct": 0.5,
-  "ample_px_per_m": 2000,
-  "over_px_per_m": 10000
- },
- "worst_islands_world": [
-  {
-   "px_per_m": 1145.5,
-   "center_xyz_m": [
-    0.099,
-    0.36,
-    -0.044
-   ],
-   "area_pct": 0.001
+  "rev": "2026-12-01b",
+  "glb_sha256": "ed005377a8b0ede7",
+  "file": "congyu_sym_animated.glb",
+  "vt": 31878,
+  "uv_tri": 49777,
+  "uv_islands": 517,
+  "texel_density_px_per_m": {
+    "median": 8642.3,
+    "p10": 2520.6,
+    "p90": 21429.5,
+    "spread_x": 8.5
   },
-  {
-   "px_per_m": 1161.2,
-   "center_xyz_m": [
-    0.078,
-    0.354,
-    -0.027
-   ],
-   "area_pct": 0.001
+  "island_density": {
+    "n": 479,
+    "median": 9518.0,
+    "worst": 1145.5,
+    "blurred_lt500": 0,
+    "blur_area_pct": 0.0,
+    "worst_major": 1234.3,
+    "blur_px_per_m": 500,
+    "major_island_area_pct": 0.5,
+    "ample_px_per_m": 2000,
+    "over_px_per_m": 10000
   },
-  {
-   "px_per_m": 1234.3,
-   "center_xyz_m": [
-    -0.019,
-    0.598,
-    -0.064
-   ],
-   "area_pct": 0.52
+  "worst_islands_world": [
+    {
+      "px_per_m": 1145.5,
+      "center_xyz_m": [
+        0.099,
+        0.36,
+        -0.044
+      ],
+      "area_pct": 0.001
+    },
+    {
+      "px_per_m": 1161.2,
+      "center_xyz_m": [
+        0.078,
+        0.354,
+        -0.027
+      ],
+      "area_pct": 0.001
+    },
+    {
+      "px_per_m": 1234.3,
+      "center_xyz_m": [
+        -0.019,
+        0.598,
+        -0.064
+      ],
+      "area_pct": 0.52
+    },
+    {
+      "px_per_m": 1297.4,
+      "center_xyz_m": [
+        -0.037,
+        0.364,
+        -0.15
+      ],
+      "area_pct": 0.0
+    },
+    {
+      "px_per_m": 1297.6,
+      "center_xyz_m": [
+        0.049,
+        0.343,
+        -0.072
+      ],
+      "area_pct": 0.001
+    }
+  ],
+  "uv_area_sum": 28.484,
+  "degenerate_tri": 254,
+  "materials": 1,
+  "textures": 1,
+  "tex_desc": "2048x2048",
+  "total_texels": 4194304,
+  "images": 1,
+  "pot_ok": true,
+  "vram_mb": 16.8,
+  "uvmap": null,
+  "uvmap_bytes": null,
+  "uvmap_note": null,
+  "mat_note": "4.2M texel ≈ 17 MB 显存(RGBA8) · 1 材质（单图集 ✓）",
+  "verdict": "PASS（观感与成本无红线；取色方法见「①方法」）",
+  "verdict_code": "PASS",
+  "check_method": {
+    "text": "岛数 517 > 200：本地采样型取色（立绘投影/岛均值/反投烘）禁做（602 四条全灭）；结构型逐岛平涂与直接用生成端贴图不受限",
+    "code": "SAMPLE_FORBIDDEN"
   },
-  {
-   "px_per_m": 1297.4,
-   "center_xyz_m": [
-    -0.037,
-    0.364,
-    -0.15
-   ],
-   "area_pct": 0.0
+  "check_quality": {
+    "text": "无 <500px/m 岛（岛级 median 9518.0、最糊 1145.5）→ 观感过；极差 8.5× >3.0 → 局部糊/过密并存，反投不可",
+    "code": "OK"
   },
-  {
-   "px_per_m": 1297.6,
-   "center_xyz_m": [
-    0.049,
-    0.343,
-    -0.072
-   ],
-   "area_pct": 0.001
-  }
- ],
- "uv_area_sum": 28.484,
- "degenerate_tri": 254,
- "materials": 1,
- "textures": 1,
- "tex_desc": "2048x2048",
- "total_texels": 4194304,
- "images": 1,
- "pot_ok": true,
- "vram_mb": 16.8,
- "uvmap": null,
- "uvmap_bytes": null,
- "uvmap_note": null,
- "mat_note": "4.2M texel ≈ 17 MB 显存(RGBA8) · 1 材质（单图集 ✓）",
- "verdict": "PASS（观感与成本无红线；取色方法见「①方法」）",
- "verdict_code": "PASS",
- "check_method": {
-  "text": "岛数 517 > 200：本地采样型取色（立绘投影/岛均值/反投烘）禁做（602 四条全灭）；结构型逐岛平涂与直接用生成端贴图不受限",
-  "code": "SAMPLE_FORBIDDEN"
- },
- "check_quality": {
-  "text": "无 <500px/m 岛（岛级 median 9518.0、最糊 1145.5）→ 观感过；极差 8.5× >3.0 → 局部糊/过密并存，反投不可",
-  "code": "OK"
- },
- "check_cost": {
-  "text": "4.2M texel ≈ 17 MB 显存(RGBA8) · 1 材质（单图集 ✓）",
-  "code": "OK"
- }
+  "check_cost": {
+    "text": "4.2M texel ≈ 17 MB 显存(RGBA8) · 1 材质（单图集 ✓）",
+    "code": "OK"
+  },
+  "outfit": "和服",
+  "outfit_inferred": false
 }

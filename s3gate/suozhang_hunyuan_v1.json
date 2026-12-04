@@ -1,0 +1,75 @@
+{
+ "file": "rigcheck-assets/樱花云-所长/生成源（混元3d-3.0）/所长-混元v1.obj",
+ "src_sha": "f45985279316ee43",
+ "s3gate_rev": 1,
+ "ext": ".obj",
+ "readouts": {
+  "verts": 29725,
+  "faces": 59938,
+  "tri_equiv": 59938,
+  "components": 1,
+  "weld_components": 1,
+  "dup_verts": 1,
+  "boundary_edges": 0,
+  "nonmanifold_edges": 0,
+  "flip_edges": 1,
+  "uv_vt": 46009,
+  "uv_islands": 1742,
+  "parts_total": 1,
+  "shells": 1,
+  "shell_merges": 0,
+  "suspect": 0
+ },
+ "verdict": "PASS_WITH_LIMITS",
+ "rc": 0,
+ "checks": [
+  {
+   "code": "WELD_OK",
+   "level": "PASS",
+   "detail": "连通块 1（焊后 1）、重合顶点 1、边界边 0",
+   "action": ""
+  },
+  {
+   "code": "PARTS_OK",
+   "level": "PASS",
+   "detail": "焊后 1 件全部健康（无可疑件）",
+   "action": ""
+  },
+  {
+   "code": "UV_GATE",
+   "level": "PASS_WITH_LIMITS",
+   "detail": "46,009 条 vt；UV 岛 1,742（>200 禁采样型取色/反投）",
+   "action": ""
+  },
+  {
+   "code": "TRI_BUDGET",
+   "level": "PASS",
+   "detail": "三角≈59,938（面 59,938 = 三角 59,938 + 四边 0）｜pc 80,000 过 / mobile 35,000 超",
+   "action": ""
+  },
+  {
+   "code": "FACE_BONE_RATIO",
+   "level": "PASS",
+   "detail": "预测 @150骨=400（顺）｜@60骨=999（可做）",
+   "action": ""
+  },
+  {
+   "code": "FLIP_SHEET",
+   "level": "PASS_WITH_LIMITS",
+   "detail": "绕向冲突边 1、负体积块 0、零体积薄片块 0",
+   "action": "焊后仍非流形/翻面的话用 mesh_render --weld 目检"
+  },
+  {
+   "code": "FACING",
+   "level": "PASS_WITH_LIMITS",
+   "detail": "面朝 +Z（轴 HIGH·符号 LOW，矢状面 θ=0.0° IoU 0.692 对比度 4.88，up=Y 身高 1.144m）",
+   "action": "候选 ['+Z', '-Z'] → run.py objface \"rigcheck-assets\\樱花云-所长\\生成源（混元3d-3.0）\\所长-混元v1.obj\" --render 出两图，或绑骨后 facing.py 复核"
+  },
+  {
+   "code": "JOINT_LOOPS",
+   "level": "PASS_WITH_LIMITS",
+   "detail": "全局四边面 0.0%，最差档 OK*｜膝 L quad 0%/密度 29.6｜肘 L quad 0%/密度 51.3｜肩 L quad 0%/密度 438.1",
+   "action": "带内 quad 流断裂/过稀：绑骨前先 remesh 或给该关节补二级骨链（173/174）"
+  }
+ ]
+}

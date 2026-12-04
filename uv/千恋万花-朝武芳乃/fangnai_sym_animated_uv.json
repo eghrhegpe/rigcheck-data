@@ -1,100 +1,102 @@
 {
- "rev": "2026-12-01b",
- "glb_sha256": "b9d896a9a681d734",
- "file": "fangnai_sym_animated.glb",
- "vt": 50040,
- "uv_tri": 48512,
- "uv_islands": 4295,
- "texel_density_px_per_m": {
-  "median": 10029.9,
-  "p10": 2441.6,
-  "p90": 28567.1,
-  "spread_x": 11.7
- },
- "island_density": {
-  "n": 4288,
-  "median": 15050.8,
-  "worst": 355.1,
-  "blurred_lt500": 1,
-  "blur_area_pct": 0.001,
-  "worst_major": 1661.9,
-  "blur_px_per_m": 500,
-  "major_island_area_pct": 0.5,
-  "ample_px_per_m": 2000,
-  "over_px_per_m": 10000
- },
- "worst_islands_world": [
-  {
-   "px_per_m": 355.1,
-   "center_xyz_m": [
-    -0.08,
-    0.584,
-    -0.033
-   ],
-   "area_pct": 0.001
+  "rev": "2026-12-01b",
+  "glb_sha256": "b9d896a9a681d734",
+  "file": "fangnai_sym_animated.glb",
+  "vt": 50040,
+  "uv_tri": 48512,
+  "uv_islands": 4295,
+  "texel_density_px_per_m": {
+    "median": 10029.9,
+    "p10": 2441.6,
+    "p90": 28567.1,
+    "spread_x": 11.7
   },
-  {
-   "px_per_m": 508.3,
-   "center_xyz_m": [
-    0.011,
-    0.782,
-    -0.05
-   ],
-   "area_pct": 0.0
+  "island_density": {
+    "n": 4288,
+    "median": 15050.8,
+    "worst": 355.1,
+    "blurred_lt500": 1,
+    "blur_area_pct": 0.001,
+    "worst_major": 1661.9,
+    "blur_px_per_m": 500,
+    "major_island_area_pct": 0.5,
+    "ample_px_per_m": 2000,
+    "over_px_per_m": 10000
   },
-  {
-   "px_per_m": 572.1,
-   "center_xyz_m": [
-    0.05,
-    0.412,
-    0.094
-   ],
-   "area_pct": 0.0
+  "worst_islands_world": [
+    {
+      "px_per_m": 355.1,
+      "center_xyz_m": [
+        -0.08,
+        0.584,
+        -0.033
+      ],
+      "area_pct": 0.001
+    },
+    {
+      "px_per_m": 508.3,
+      "center_xyz_m": [
+        0.011,
+        0.782,
+        -0.05
+      ],
+      "area_pct": 0.0
+    },
+    {
+      "px_per_m": 572.1,
+      "center_xyz_m": [
+        0.05,
+        0.412,
+        0.094
+      ],
+      "area_pct": 0.0
+    },
+    {
+      "px_per_m": 690.5,
+      "center_xyz_m": [
+        0.027,
+        0.724,
+        0.087
+      ],
+      "area_pct": 0.018
+    },
+    {
+      "px_per_m": 722.2,
+      "center_xyz_m": [
+        0.106,
+        0.053,
+        -0.0
+      ],
+      "area_pct": 0.0
+    }
+  ],
+  "uv_area_sum": 22.4075,
+  "degenerate_tri": 8,
+  "materials": 1,
+  "textures": 1,
+  "tex_desc": "2048x2048",
+  "total_texels": 4194304,
+  "images": 1,
+  "pot_ok": true,
+  "vram_mb": 16.8,
+  "uvmap": null,
+  "uvmap_bytes": null,
+  "uvmap_note": null,
+  "mat_note": "4.2M texel ≈ 17 MB 显存(RGBA8) · 1 材质（单图集 ✓）",
+  "verdict": "PASS（仅碎贴片低密度，占表面 <0.5%，观感可不修）",
+  "verdict_code": "BLUR_MINOR",
+  "check_method": {
+    "text": "岛数 4295 > 200：本地采样型取色（立绘投影/岛均值/反投烘）禁做（602 四条全灭）；结构型逐岛平涂与直接用生成端贴图不受限",
+    "code": "SAMPLE_FORBIDDEN"
   },
-  {
-   "px_per_m": 690.5,
-   "center_xyz_m": [
-    0.027,
-    0.724,
-    0.087
-   ],
-   "area_pct": 0.018
+  "check_quality": {
+    "text": "1 个小岛 <500px/m，但合计仅占表面 0.00%（大岛最糊 1661.9px/m）→ 碎贴片代价，观感可不修、留档；极差 11.7× >3.0 → 局部糊/过密并存，反投不可",
+    "code": "BLUR_MINOR"
   },
-  {
-   "px_per_m": 722.2,
-   "center_xyz_m": [
-    0.106,
-    0.053,
-    -0.0
-   ],
-   "area_pct": 0.0
-  }
- ],
- "uv_area_sum": 22.4075,
- "degenerate_tri": 8,
- "materials": 1,
- "textures": 1,
- "tex_desc": "2048x2048",
- "total_texels": 4194304,
- "images": 1,
- "pot_ok": true,
- "vram_mb": 16.8,
- "uvmap": null,
- "uvmap_bytes": null,
- "uvmap_note": null,
- "mat_note": "4.2M texel ≈ 17 MB 显存(RGBA8) · 1 材质（单图集 ✓）",
- "verdict": "PASS（仅碎贴片低密度，占表面 <0.5%，观感可不修）",
- "verdict_code": "BLUR_MINOR",
- "check_method": {
-  "text": "岛数 4295 > 200：本地采样型取色（立绘投影/岛均值/反投烘）禁做（602 四条全灭）；结构型逐岛平涂与直接用生成端贴图不受限",
-  "code": "SAMPLE_FORBIDDEN"
- },
- "check_quality": {
-  "text": "1 个小岛 <500px/m，但合计仅占表面 0.00%（大岛最糊 1661.9px/m）→ 碎贴片代价，观感可不修、留档；极差 11.7× >3.0 → 局部糊/过密并存，反投不可",
-  "code": "BLUR_MINOR"
- },
- "check_cost": {
-  "text": "4.2M texel ≈ 17 MB 显存(RGBA8) · 1 材质（单图集 ✓）",
-  "code": "OK"
- }
+  "check_cost": {
+    "text": "4.2M texel ≈ 17 MB 显存(RGBA8) · 1 材质（单图集 ✓）",
+    "code": "OK"
+  },
+  "outfit": "校服",
+  "outfit_inferred": false
 }

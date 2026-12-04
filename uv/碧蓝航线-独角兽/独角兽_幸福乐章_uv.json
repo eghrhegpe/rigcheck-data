@@ -1,100 +1,102 @@
 {
- "rev": "2026-12-01b",
- "glb_sha256": "d6b75a670d952146",
- "file": "独角兽_幸福乐章.glb",
- "vt": 785094,
- "uv_tri": 1494542,
- "uv_islands": 486,
- "texel_density_px_per_m": {
-  "median": 42411.8,
-  "p10": 13633.8,
-  "p90": 83289.2,
-  "spread_x": 6.1
- },
- "island_density": {
-  "n": 486,
-  "median": 56435.1,
-  "worst": 3380.7,
-  "blurred_lt500": 0,
-  "blur_area_pct": 0.0,
-  "worst_major": 10665.5,
-  "blur_px_per_m": 500,
-  "major_island_area_pct": 0.5,
-  "ample_px_per_m": 2000,
-  "over_px_per_m": 10000
- },
- "worst_islands_world": [
-  {
-   "px_per_m": 3380.7,
-   "center_xyz_m": [
-    0.123,
-    0.344,
-    0.009
-   ],
-   "area_pct": 0.0
+  "rev": "2026-12-01b",
+  "glb_sha256": "d6b75a670d952146",
+  "file": "独角兽_幸福乐章.glb",
+  "vt": 785094,
+  "uv_tri": 1494542,
+  "uv_islands": 486,
+  "texel_density_px_per_m": {
+    "median": 42411.8,
+    "p10": 13633.8,
+    "p90": 83289.2,
+    "spread_x": 6.1
   },
-  {
-   "px_per_m": 3428.4,
-   "center_xyz_m": [
-    0.15,
-    0.127,
-    0.076
-   ],
-   "area_pct": 0.0
+  "island_density": {
+    "n": 486,
+    "median": 56435.1,
+    "worst": 3380.7,
+    "blurred_lt500": 0,
+    "blur_area_pct": 0.0,
+    "worst_major": 10665.5,
+    "blur_px_per_m": 500,
+    "major_island_area_pct": 0.5,
+    "ample_px_per_m": 2000,
+    "over_px_per_m": 10000
   },
-  {
-   "px_per_m": 6512.3,
-   "center_xyz_m": [
-    -0.058,
-    -0.035,
-    -0.017
-   ],
-   "area_pct": 0.066
+  "worst_islands_world": [
+    {
+      "px_per_m": 3380.7,
+      "center_xyz_m": [
+        0.123,
+        0.344,
+        0.009
+      ],
+      "area_pct": 0.0
+    },
+    {
+      "px_per_m": 3428.4,
+      "center_xyz_m": [
+        0.15,
+        0.127,
+        0.076
+      ],
+      "area_pct": 0.0
+    },
+    {
+      "px_per_m": 6512.3,
+      "center_xyz_m": [
+        -0.058,
+        -0.035,
+        -0.017
+      ],
+      "area_pct": 0.066
+    },
+    {
+      "px_per_m": 7151.8,
+      "center_xyz_m": [
+        -0.017,
+        0.034,
+        -0.02
+      ],
+      "area_pct": 0.077
+    },
+    {
+      "px_per_m": 8077.9,
+      "center_xyz_m": [
+        -0.074,
+        -0.054,
+        -0.053
+      ],
+      "area_pct": 0.15
+    }
+  ],
+  "uv_area_sum": 161.5803,
+  "degenerate_tri": 0,
+  "materials": 1,
+  "textures": 3,
+  "tex_desc": "4096x4096",
+  "total_texels": 50331648,
+  "images": 3,
+  "pot_ok": true,
+  "vram_mb": 201.3,
+  "uvmap": null,
+  "uvmap_bytes": null,
+  "uvmap_note": null,
+  "mat_note": "50.3M texel ≈ 201 MB 显存(RGBA8) · 1 材质（单图集 ✓）",
+  "verdict": "PASS（观感与成本无红线；取色方法见「①方法」）",
+  "verdict_code": "PASS",
+  "check_method": {
+    "text": "岛数 486 > 200：本地采样型取色（立绘投影/岛均值/反投烘）禁做（602 四条全灭）；结构型逐岛平涂与直接用生成端贴图不受限",
+    "code": "SAMPLE_FORBIDDEN"
   },
-  {
-   "px_per_m": 7151.8,
-   "center_xyz_m": [
-    -0.017,
-    0.034,
-    -0.02
-   ],
-   "area_pct": 0.077
+  "check_quality": {
+    "text": "无 <500px/m 岛（岛级 median 56435.1、最糊 3380.7）→ 观感过；极差 6.1× >3.0 → 局部糊/过密并存，反投不可",
+    "code": "OK"
   },
-  {
-   "px_per_m": 8077.9,
-   "center_xyz_m": [
-    -0.074,
-    -0.054,
-    -0.053
-   ],
-   "area_pct": 0.15
-  }
- ],
- "uv_area_sum": 161.5803,
- "degenerate_tri": 0,
- "materials": 1,
- "textures": 3,
- "tex_desc": "4096x4096",
- "total_texels": 50331648,
- "images": 3,
- "pot_ok": true,
- "vram_mb": 201.3,
- "uvmap": null,
- "uvmap_bytes": null,
- "uvmap_note": null,
- "mat_note": "50.3M texel ≈ 201 MB 显存(RGBA8) · 1 材质（单图集 ✓）",
- "verdict": "PASS（观感与成本无红线；取色方法见「①方法」）",
- "verdict_code": "PASS",
- "check_method": {
-  "text": "岛数 486 > 200：本地采样型取色（立绘投影/岛均值/反投烘）禁做（602 四条全灭）；结构型逐岛平涂与直接用生成端贴图不受限",
-  "code": "SAMPLE_FORBIDDEN"
- },
- "check_quality": {
-  "text": "无 <500px/m 岛（岛级 median 56435.1、最糊 3380.7）→ 观感过；极差 6.1× >3.0 → 局部糊/过密并存，反投不可",
-  "code": "OK"
- },
- "check_cost": {
-  "text": "50.3M texel ≈ 201 MB 显存(RGBA8) · 1 材质（单图集 ✓）",
-  "code": "OK"
- }
+  "check_cost": {
+    "text": "50.3M texel ≈ 201 MB 显存(RGBA8) · 1 材质（单图集 ✓）",
+    "code": "OK"
+  },
+  "outfit": "幸福乐章",
+  "outfit_inferred": false
 }

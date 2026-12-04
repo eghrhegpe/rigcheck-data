@@ -1,43 +1,45 @@
 {
- "rev": "2026-12-01b",
- "glb_sha256": "78e9b3c6e71fc4a4",
- "file": "百可花-v4.glb",
- "vt": 0,
- "uv_tri": 0,
- "uv_islands": 0,
- "texel_density_px_per_m": {
-  "median": null,
-  "p10": null,
-  "p90": null,
-  "spread_x": null
- },
- "island_density": null,
- "worst_islands_world": [],
- "uv_area_sum": 0.0,
- "degenerate_tri": 0,
- "materials": 0,
- "textures": 0,
- "tex_desc": "无",
- "total_texels": 0,
- "images": 0,
- "pot_ok": null,
- "vram_mb": 0.0,
- "uvmap": null,
- "uvmap_bytes": null,
- "uvmap_note": null,
- "mat_note": "无贴图 · 0 材质（单图集 ✓）",
- "verdict": "BLOCKED（零 UV，禁进贴图阶段）",
- "verdict_code": "NO_UV",
- "check_method": {
-  "text": "零 UV → 禁止进贴图阶段（本地展不出可用 UV，回生成端：602/119）",
-  "code": "NO_UV"
- },
- "check_quality": {
-  "text": "无贴图 → 密度不可算（贴图等生成端，602）",
-  "code": "NO_TEX"
- },
- "check_cost": {
-  "text": "无贴图 · 0 材质（单图集 ✓）",
-  "code": "OK"
- }
+  "rev": "2026-12-01b",
+  "glb_sha256": "78e9b3c6e71fc4a4",
+  "file": "百可花-v4.glb",
+  "vt": 0,
+  "uv_tri": 0,
+  "uv_islands": 0,
+  "texel_density_px_per_m": {
+    "median": null,
+    "p10": null,
+    "p90": null,
+    "spread_x": null
+  },
+  "island_density": null,
+  "worst_islands_world": [],
+  "uv_area_sum": 0.0,
+  "degenerate_tri": 0,
+  "materials": 0,
+  "textures": 0,
+  "tex_desc": "无",
+  "total_texels": 0,
+  "images": 0,
+  "pot_ok": null,
+  "vram_mb": 0.0,
+  "uvmap": null,
+  "uvmap_bytes": null,
+  "uvmap_note": null,
+  "mat_note": "无贴图 · 0 材质（单图集 ✓）",
+  "verdict": "BLOCKED（零 UV，禁进贴图阶段）",
+  "verdict_code": "NO_UV",
+  "check_method": {
+    "text": "零 UV → 禁止进贴图阶段（本地展不出可用 UV，回生成端：602/119）",
+    "code": "NO_UV"
+  },
+  "check_quality": {
+    "text": "无贴图 → 密度不可算（贴图等生成端，602）",
+    "code": "NO_TEX"
+  },
+  "check_cost": {
+    "text": "无贴图 · 0 材质（单图集 ✓）",
+    "code": "OK"
+  },
+  "outfit": "默认",
+  "outfit_inferred": true
 }

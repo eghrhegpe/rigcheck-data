@@ -1,0 +1,69 @@
+{
+ "file": "rigcheck-assets/千恋万花-蕾娜/生成源（混元3d-3.0）/蕾娜-混元v1.obj",
+ "src_sha": "195b4cc9bc840c10",
+ "s3gate_rev": 1,
+ "ext": ".obj",
+ "readouts": {
+  "verts": 29813,
+  "faces": 59854,
+  "tri_equiv": 59854,
+  "components": 1,
+  "weld_components": 1,
+  "dup_verts": 0,
+  "boundary_edges": 0,
+  "nonmanifold_edges": 0,
+  "flip_edges": 0,
+  "uv_vt": 43397,
+  "uv_islands": 1437,
+  "parts_total": 1,
+  "shells": 1,
+  "shell_merges": 0,
+  "suspect": 0
+ },
+ "verdict": "PASS_WITH_LIMITS",
+ "rc": 0,
+ "checks": [
+  {
+   "code": "WELD_OK",
+   "level": "PASS",
+   "detail": "连通块 1（焊后 1）、重合顶点 0、边界边 0",
+   "action": ""
+  },
+  {
+   "code": "PARTS_OK",
+   "level": "PASS",
+   "detail": "焊后 1 件全部健康（无可疑件）",
+   "action": ""
+  },
+  {
+   "code": "UV_GATE",
+   "level": "PASS_WITH_LIMITS",
+   "detail": "43,397 条 vt；UV 岛 1,437（>200 禁采样型取色/反投）",
+   "action": ""
+  },
+  {
+   "code": "TRI_BUDGET",
+   "level": "PASS",
+   "detail": "三角≈59,854（面 59,854 = 三角 59,854 + 四边 0）｜pc 80,000 过 / mobile 35,000 超",
+   "action": ""
+  },
+  {
+   "code": "FACE_BONE_RATIO",
+   "level": "PASS",
+   "detail": "预测 @150骨=399（顺）｜@60骨=998（可做）",
+   "action": ""
+  },
+  {
+   "code": "FACING",
+   "level": "PASS_WITH_LIMITS",
+   "detail": "面朝 +Z（轴 HIGH·符号 MEDIUM，矢状面 θ=0.0° IoU 0.692 对比度 4.36，up=Y 身高 1.17m）",
+   "action": "候选 ['+Z'] → run.py objface \"rigcheck-assets\\千恋万花-蕾娜\\生成源（混元3d-3.0）\\蕾娜-混元v1.obj\" --render 出两图，或绑骨后 facing.py 复核"
+  },
+  {
+   "code": "JOINT_LOOPS",
+   "level": "PASS_WITH_LIMITS",
+   "detail": "全局四边面 0.0%，最差档 OK*｜膝 L quad 0%/密度 37.3｜肘 L quad 0%/密度 113.9｜肩 L quad 0%/密度 303.2",
+   "action": "带内 quad 流断裂/过稀：绑骨前先 remesh 或给该关节补二级骨链（173/174）"
+  }
+ ]
+}

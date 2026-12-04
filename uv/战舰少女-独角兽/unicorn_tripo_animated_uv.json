@@ -1,100 +1,102 @@
 {
- "rev": "2026-12-01b",
- "glb_sha256": "ad315657206aace4",
- "file": "unicorn_tripo_animated.glb",
- "vt": 33218,
- "uv_tri": 45824,
- "uv_islands": 771,
- "texel_density_px_per_m": {
-  "median": 22813.5,
-  "p10": 5950.8,
-  "p90": 54997.3,
-  "spread_x": 9.2
- },
- "island_density": {
-  "n": 758,
-  "median": 25493.4,
-  "worst": 1541.1,
-  "blurred_lt500": 0,
-  "blur_area_pct": 0.0,
-  "worst_major": 4734.6,
-  "blur_px_per_m": 500,
-  "major_island_area_pct": 0.5,
-  "ample_px_per_m": 2000,
-  "over_px_per_m": 10000
- },
- "worst_islands_world": [
-  {
-   "px_per_m": 1541.1,
-   "center_xyz_m": [
-    -0.058,
-    0.67,
-    0.125
-   ],
-   "area_pct": 0.012
+  "rev": "2026-12-01b",
+  "glb_sha256": "ad315657206aace4",
+  "file": "unicorn_tripo_animated.glb",
+  "vt": 33218,
+  "uv_tri": 45824,
+  "uv_islands": 771,
+  "texel_density_px_per_m": {
+    "median": 22813.5,
+    "p10": 5950.8,
+    "p90": 54997.3,
+    "spread_x": 9.2
   },
-  {
-   "px_per_m": 3261.8,
-   "center_xyz_m": [
-    -0.065,
-    0.162,
-    -0.019
-   ],
-   "area_pct": 0.018
+  "island_density": {
+    "n": 758,
+    "median": 25493.4,
+    "worst": 1541.1,
+    "blurred_lt500": 0,
+    "blur_area_pct": 0.0,
+    "worst_major": 4734.6,
+    "blur_px_per_m": 500,
+    "major_island_area_pct": 0.5,
+    "ample_px_per_m": 2000,
+    "over_px_per_m": 10000
   },
-  {
-   "px_per_m": 3559.5,
-   "center_xyz_m": [
-    -0.004,
-    0.93,
-    0.06
-   ],
-   "area_pct": 0.0
+  "worst_islands_world": [
+    {
+      "px_per_m": 1541.1,
+      "center_xyz_m": [
+        -0.058,
+        0.67,
+        0.125
+      ],
+      "area_pct": 0.012
+    },
+    {
+      "px_per_m": 3261.8,
+      "center_xyz_m": [
+        -0.065,
+        0.162,
+        -0.019
+      ],
+      "area_pct": 0.018
+    },
+    {
+      "px_per_m": 3559.5,
+      "center_xyz_m": [
+        -0.004,
+        0.93,
+        0.06
+      ],
+      "area_pct": 0.0
+    },
+    {
+      "px_per_m": 3597.6,
+      "center_xyz_m": [
+        0.067,
+        0.666,
+        -0.054
+      ],
+      "area_pct": 0.008
+    },
+    {
+      "px_per_m": 3715.6,
+      "center_xyz_m": [
+        -0.067,
+        0.202,
+        -0.031
+      ],
+      "area_pct": 0.004
+    }
+  ],
+  "uv_area_sum": 26.1852,
+  "degenerate_tri": 74,
+  "materials": 1,
+  "textures": 1,
+  "tex_desc": "4096x4096",
+  "total_texels": 16777216,
+  "images": 1,
+  "pot_ok": true,
+  "vram_mb": 67.1,
+  "uvmap": null,
+  "uvmap_bytes": null,
+  "uvmap_note": null,
+  "mat_note": "16.8M texel ≈ 67 MB 显存(RGBA8) · 1 材质（单图集 ✓）",
+  "verdict": "PASS（观感与成本无红线；取色方法见「①方法」）",
+  "verdict_code": "PASS",
+  "check_method": {
+    "text": "岛数 771 > 200：本地采样型取色（立绘投影/岛均值/反投烘）禁做（602 四条全灭）；结构型逐岛平涂与直接用生成端贴图不受限",
+    "code": "SAMPLE_FORBIDDEN"
   },
-  {
-   "px_per_m": 3597.6,
-   "center_xyz_m": [
-    0.067,
-    0.666,
-    -0.054
-   ],
-   "area_pct": 0.008
+  "check_quality": {
+    "text": "无 <500px/m 岛（岛级 median 25493.4、最糊 1541.1）→ 观感过；极差 9.2× >3.0 → 局部糊/过密并存，反投不可",
+    "code": "OK"
   },
-  {
-   "px_per_m": 3715.6,
-   "center_xyz_m": [
-    -0.067,
-    0.202,
-    -0.031
-   ],
-   "area_pct": 0.004
-  }
- ],
- "uv_area_sum": 26.1852,
- "degenerate_tri": 74,
- "materials": 1,
- "textures": 1,
- "tex_desc": "4096x4096",
- "total_texels": 16777216,
- "images": 1,
- "pot_ok": true,
- "vram_mb": 67.1,
- "uvmap": null,
- "uvmap_bytes": null,
- "uvmap_note": null,
- "mat_note": "16.8M texel ≈ 67 MB 显存(RGBA8) · 1 材质（单图集 ✓）",
- "verdict": "PASS（观感与成本无红线；取色方法见「①方法」）",
- "verdict_code": "PASS",
- "check_method": {
-  "text": "岛数 771 > 200：本地采样型取色（立绘投影/岛均值/反投烘）禁做（602 四条全灭）；结构型逐岛平涂与直接用生成端贴图不受限",
-  "code": "SAMPLE_FORBIDDEN"
- },
- "check_quality": {
-  "text": "无 <500px/m 岛（岛级 median 25493.4、最糊 1541.1）→ 观感过；极差 9.2× >3.0 → 局部糊/过密并存，反投不可",
-  "code": "OK"
- },
- "check_cost": {
-  "text": "16.8M texel ≈ 67 MB 显存(RGBA8) · 1 材质（单图集 ✓）",
-  "code": "OK"
- }
+  "check_cost": {
+    "text": "16.8M texel ≈ 67 MB 显存(RGBA8) · 1 材质（单图集 ✓）",
+    "code": "OK"
+  },
+  "outfit": "常服",
+  "outfit_inferred": false
 }
