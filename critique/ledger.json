@@ -7478,36 +7478,48 @@
           "category": "工具",
           "tier": "已复核",
           "claim": "run.py texture 的【使用错误】与【结构硬伤】同用退出码 1，使用者无法区分。cmd_texture（run.py:446-482）默认 path='.'；对目录走 probe_texture → 抛 SystemExit（rc=1），而 :481 `return 1 if r['verdict'] in ('NO_IMAGE','EXTERNAL_IMG','NON_POT') else 0` 对结构硬伤也是 rc=1。docstring（:447-449）自己区分了『结构硬伤退码 1，纯提示档退码 0』，但没给『用法错误』留码 → CI/脚本里『贴图有硬伤』与『命令写错了』同码，无法自动判别。",
-          "status": "挂起",
+          "status": "采纳",
           "evidence": [
             "_rigcheck/run.py:452"
           ],
-          "status_at": "2026-12-03",
+          "status_at": "2026-12-04",
           "status_history": [
             {
               "status": "挂起",
               "at": "2026-12-03",
               "by": "cli"
+            },
+            {
+              "status": "采纳",
+              "at": "2026-12-04",
+              "by": "cli"
             }
-          ]
+          ],
+          "landed": "第十九批：run.py texture 退出码三档 0/1/2。原先「用法错误」与「结构硬伤」同为 1——实测 texture 默认路径 '.'（目录）rc=1、texture nope.glb rc=1、texture README.md（探针 SystemExit）rc=1，与 NON_POT 的 rc=1 在 CI 里不可区分。现：目录/不存在/非 .glb/探针拒绝解析一律 rc=2，stderr 打「用法错误：」并给正确用法样例；结构硬伤（NO_IMAGE/EXTERNAL_IMG/NON_POT）仍 1；纯提示档仍 0。test_cli_json 14→28 项（新增 11 项 texture 三档，含「三种结局取值必须等于 {0,1,2}」的互斥断言）"
         },
         {
           "id": "R38-F40",
           "category": "工具",
           "tier": "已复核",
           "claim": "status_scan 的 backup_manifest 清单是**模块级永不变**的缓存 → 同进程内后续的 status 用旧清单判新鲜度。_load_sha_manifest（status_scan.py:35-62）用 `global _SHA_MANIFEST` + `if _SHA_MANIFEST is not None: return` 缓存，永不失效；而 scan_tree 只清 _LISTING（:1474），不清 _SHA_MANIFEST。实测：同进程内先 _load_sha_manifest(root)（604 条）→ 跑 `backup_manifest.py` 重算磁盘清单 → 再 _load_sha_manifest(root) 仍是 604 条且 `a is b` 为 True（缓存未失效，返回同一对象）。**影响面比初判窄**（据复核修正）：① 新鲜度判据 _check_file_staleness:508-560 **优先比 asset.json 的冻结指纹 files.{key}_sha**（`if frozen: … return` 先返回），sha_man 只在**无冻结指纹**的槽上参与判据 ⇒ 冻结件不受影响；② doctor 的执行顺序是 status 在前、backup_manifest 在后（run.py:1615 vs :1627），且 backup 跑在 **subprocess** 里（:1683）⇒ 不污染父进程缓存，doctor 单趟不触发。真正触发路径 = **同进程内多次 status/brief**（run.py:297 cmd_status 与 :719 cmd_brief 都调 scan_tree）：第一次读旧清单 → 期间 backup_manifest 被重算 → 第二次仍用旧清单判『stale_baseline=manifest』分支的 copy_only/content_changed。属状态泄漏类（进程内残留），修法：_load_sha_manifest 按清单文件 mtime 失效，或 scan_tree 开头一并清 _SHA_MANIFEST。",
-          "status": "挂起",
+          "status": "采纳",
           "evidence": [
             "_rigcheck/status_scan.py:1474"
           ],
-          "status_at": "2026-12-03",
+          "status_at": "2026-12-04",
           "status_history": [
             {
               "status": "挂起",
               "at": "2026-12-03",
               "by": "cli"
+            },
+            {
+              "status": "采纳",
+              "at": "2026-12-04",
+              "by": "cli"
             }
-          ]
+          ],
+          "landed": "第十九批：_load_sha_manifest 缓存从「if _SHA_MANIFEST is not None」改成按清单文件 (绝对路径, mtime_ns, size) 作键失效，清单读不到时不写缓存（旧实现把空结果也永久缓存）；scan_tree 开头一并把 _SHA_MANIFEST 置 None（一趟扫描一套缓存）。旧代码反证三条全红：清单改写后仍返回旧 sha、清单后创建读不到、scan_tree 后哨兵缓存还在。真实树同进程两趟 scan_tree：12 资产结果一致、缓存按需重建 310 条。test_regression.TestBatch19StatusCache +4（清单改写 / 等长改写只改 mtime / 清单后出现 / scan_tree 清缓存）"
         },
         {
           "id": "R38-F41",
@@ -9030,6 +9042,30 @@
               "by": "cli"
             }
           ]
+        },
+        {
+          "id": "R42-F4",
+          "category": "工具",
+          "tier": "已复核",
+          "claim": "glb_texture_peek.PBR_SLOTS 的 normal 槽路径写的是 normalMap（自家早期写法），glTF 2.0 规范的键是 normalTexture → 带法线贴图的件被报「假缺失」。实测：百可花-混元v1.glb 与 静羽-混元v1.glb 各 3 张图（baseColor+metalRough+normal），材质顶层确有 normalTexture，probe 仍报 slot_missing.normal=1；8 件交付里 2 件带此键。主判词不受影响（PBR_INCOMPLETE 只看 baseColor/metalRough），但 slot_missing 会让人以为「没做法线」，与 R38-F49 同族（读数字段与盘上不符）。",
+          "status": "采纳",
+          "evidence": [
+            "_rigcheck/glb_texture_peek.py:36"
+          ],
+          "status_at": "2026-12-04",
+          "status_history": [
+            {
+              "status": "挂起",
+              "at": "2026-12-04",
+              "by": "cli"
+            },
+            {
+              "status": "采纳",
+              "at": "2026-12-04",
+              "by": "cli"
+            }
+          ],
+          "landed": "第十九批（顺带发现、同批修）：PBR_SLOTS 的 slot_path 现支持候选路径列表，normal 用 [[normalTexture],[normalMap]]（规范名优先、旧别名兼容）；_slot_at 两种形式都吃。实测百可花/静羽 slot_missing.normal 1→0，emissive/occlusion 仍如实报缺（这两件确实没有）。test_cli_json +3：规范名认、别名认、真缺仍报 1"
         }
       ]
     }
