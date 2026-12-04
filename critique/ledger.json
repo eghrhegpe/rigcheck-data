@@ -6661,18 +6661,25 @@
           "category": "工具",
           "tier": "已复核",
           "claim": "viewer_serve 的 POST /api/ref-art 端点：req['rel'] 声称是「仓库内相对路径」（推测图晋升），但直接 os.path.join(ROOT, rel_in) 后只判 os.path.isfile + endswith(IMG_EXT)，**没有仓库内路径约束**（没有 startswith(ROOT+os.sep) 检查，rel_in 也没过 _path_component_ok）→ rel 传 '..\\_audit_outside_tmp\\outside.png' 能解析到仓库外的 PNG 并被登记成该资产的参考图（实测构造仓外 PNG 验证：isfile=True、endswith png=True、逃出 ROOT）。同端点的 adir/outfit 都过了 _path_component_ok 白名单，只有 rel_in 漏了；且同文件 _asset_aux_json 就有 startswith(ROOT) 检查——口径不齐。注：同端点的 path 参数（外部绝对路径）是设计允许的，不算缺陷。",
-          "status": "挂起",
+          "status": "采纳",
           "evidence": [
             "_rigcheck/viewer_serve.py:1101"
           ],
-          "status_at": "2026-12-03",
+          "status_at": "2026-12-04",
           "status_history": [
             {
               "status": "挂起",
               "at": "2026-12-03",
               "by": "cli"
+            },
+            {
+              "status": "采纳",
+              "at": "2026-12-04",
+              "by": "cli",
+              "note": "第 13 批：与 F19 同批（同一函数族的路径边界）"
             }
-          ]
+          ],
+          "landed": "POST /api/ref-art 的 rel_in（推测图晋升）原来 join(ROOT, rel) 后只判 isfile + 扩展名：同端点的 adir/outfit 都过了 _path_component_ok，只有 rel 漏了 ⇒ rel=../仓外/x.png 能被登记成该资产参考图。修法：viewer_serve.py 新增 _repo_path_ok（解析成绝对路径后判「在 ROOT 内」，Windows 走 normcase；比字符串前缀可靠——assetsX/../outside 这类也挡得住）+ _ref_art_src（源图解析单源，两条入口边界分开：path=本机绝对路径是**设计允许**的，只判存在与扩展名；rel 必须落在该资产物理根内，跨资产/越仓一律 400 并说明原因）；_asset_bases() 抽出三物理根（主仓根 → rigcheck-assets → rigcheck-dist），_asset_file 与 _ref_art_src 共用一套顺序，免得「账本搬家后 ref 晋升又被判越界」。回归 test_repo_path_ok_rejects_escape / test_ref_art_src_requires_inside_asset / test_viewer_ref_endpoints_use_single_guard；R38-F4"
         },
         {
           "id": "R38-F5",
@@ -7006,18 +7013,25 @@
           "category": "工具",
           "tier": "已复核",
           "claim": "viewer_serve 的 GET /api/refimgs?dir= 无仓库内路径约束，可越出仓库根扫描图片：handler（viewer_serve.py:964-966）直接把 qs['dir'] 交给 _refimgs，后者 line 336 os.path.join(ROOT, adir) 无 startswith(ROOT+os.sep) containment；同文件 /api/partmap(:715)、/api/uv(:796)、/api/obj-three(:984)、/api/render-variant(:1240)、/api/compare-shots(:1291) 全部先 _asset_dir_ok(adir)，refimgs 是唯一漏网。实测：dir='../_audit_outside_tmp'（仓外造 参考图/views/front.png）→ 返回内容，guess.front 的 url = '/../_audit_outside_tmp/%E5%8F%82%E8%80%83%E5%9B%BE/views/front.png'（越界读 + 目录存在性泄露）；os.path.join(ROOT,'C:\\Windows') 遇绝对路径直接返回其本身。与 R38-F4（POST /api/ref-art 的 rel）同族但独立端点与输入。",
-          "status": "挂起",
+          "status": "采纳",
           "evidence": [
             "_rigcheck/viewer_serve.py:336"
           ],
-          "status_at": "2026-12-03",
+          "status_at": "2026-12-04",
           "status_history": [
             {
               "status": "挂起",
               "at": "2026-12-03",
               "by": "cli"
+            },
+            {
+              "status": "采纳",
+              "at": "2026-12-04",
+              "by": "cli",
+              "note": "第 13 批：与 F4 同批；断链部分不混进来"
             }
-          ]
+          ],
+          "landed": "GET /api/refimgs?dir= 原来把 qs 里的 dir 直接交给 _refimgs（只判 isdir）——partmap/uv/obj-three/render-variant/compare-shots 全都先过 _asset_dir_ok，refimgs 是唯一漏网。修法两层：①do_GET 的 refimgs 分支先过 _asset_dir_ok，非法即 400（不再静默回 {}，否则前端把「被拒」读成「这资产没参考图」）；②_refimgs 自己再兜一层（_asset_dir_ok + _repo_path_ok + isdir），给测试与内部预热这类直接调用方。实机复核：改后 dir=../_audit_outside_tmp 返回 400（改前会扫仓外目录并回 url）。回归 test_refimgs_rejects_traversal_dir / test_viewer_ref_endpoints_use_single_guard；R38-F19。**同函数另有跨根/槽位名失效的真断链（对全部资产返回空）已单列 R42-F1 待拍板**——本轮只收边界，不动路径规范。"
         },
         {
           "id": "R38-F20",
@@ -8856,6 +8870,36 @@
             "_rigcheck/run.py",
             "_rigcheck/flowcheck.py",
             ".agents/skills/3d-asset-pipeline/references/s0-intake.md"
+          ],
+          "status_at": "2026-12-04",
+          "status_history": [
+            {
+              "status": "挂起",
+              "at": "2026-12-04",
+              "by": "cli"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "R42-2026-12-04-ref-chain",
+      "date": "2026-12-04",
+      "scope": "viewer 参考图链路在「资产搬进 rigcheck-assets/ + 参考图槽位目录改名」之后是否还通：静态服务 / api/refimgs / POST /api/ref-art 三段的落点一致性",
+      "agents": "主 agent 实机复核：起 serve 后用 curl 对 12 个资产逐个打 /api/refimgs，并对照盘上参考图真实路径与静态路由命中",
+      "declared_categories": [
+        "工具",
+        "流程"
+      ],
+      "findings": [
+        {
+          "id": "R42-F1",
+          "category": "工具",
+          "tier": "待复核",
+          "claim": "参考图链路在 2026-12-03/04 两次结构变更后对全部 12 个资产整体失效。①viewer_serve.py 的 _refimgs 仍按「ROOT/<资产>/」单根解析（base = os.path.join(ROOT, adir)），而资产已搬进 rigcheck-assets/ ⇒ os.path.isdir 为假直接 return None；实机复核：起 serve 后 curl /api/refimgs?dir=千恋万花-丛雨 返回 {}，status.json 里 12 个资产的 dir 全是裸名，即参考图页对每个资产都是空的（无报错、无黄旗，UI 只是「这资产没参考图」）。②同一函数认的槽位目录名是 参考图/{原始立绘,手办图,views}，盘上实际已改成 参考图/{权威源立绘,三视图输入源,整件三视图}（commit e34d2aa「views→三视图输入源」对齐实测）⇒ 即使把根改对，_dir_role 的槽位判定仍全部落空、图掉进 other。③POST /api/ref-art 的目标目录 dest_dir = os.path.join(ROOT, adir, sub) 同病：资产在 rigcheck-assets/ 时会**在主仓根新建同名目录**并把图拷进去，refs 记的是资产相对路径 ⇒ 图与指针分家（旧目录还会污染 repo_hygiene 的根级判据）。三段同根因：路径规范改了、消费方没跟。修法需先定「资产相对 URL 是否带 rigcheck-assets/ 前缀」（静态路由实测 /千恋万花-丛雨/… = 404、/rigcheck-assets/千恋万花-丛雨/… = 200）——这是跨 refimgs / ref-art / 前端 refs 渲染 / asset.json rels 语义的架构级决定，故挂起待拍板。",
+          "status": "挂起",
+          "evidence": [
+            "_rigcheck/viewer_serve.py"
           ],
           "status_at": "2026-12-04",
           "status_history": [
