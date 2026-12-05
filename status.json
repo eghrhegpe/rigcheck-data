@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-05T09:12:36+08:00",
+ "generated": "2026-12-05T09:27:46+08:00",
  "root": ".",
  "invar": false,
  "binding_root": "rigcheck-dist",
@@ -2420,7 +2420,7 @@
    "asset_id": "千恋万花-鞍马小春",
    "status": "PASS_WITH_LIMITS",
    "generated": "2026-12-05T07:02:45+08:00",
-   "known_limits_n": 1,
+   "known_limits_n": 2,
    "tri": 59968,
    "joints": 35,
    "morph": 0,
@@ -2463,11 +2463,11 @@
      "stale_baseline": "freeze"
     },
     "vrm": {
-     "raw": null,
-     "exists": null,
-     "mb": null,
-     "mtime": null,
-     "path": null,
+     "raw": "千恋万花-鞍马小春/和服/绑定工作区（tripo-p2.0）/koharu_tripo_refit_final_anim.vrm.glb",
+     "exists": true,
+     "mb": 38.0,
+     "mtime": "2026-12-05T09:20:57+08:00",
+     "path": "rigcheck-dist/千恋万花-鞍马小春/和服/绑定工作区（tripo-p2.0）/koharu_tripo_refit_final_anim.vrm.glb",
      "stale": null
     },
     "outfits": {}
@@ -2528,7 +2528,8 @@
     5
    ],
    "known_limits": [
-    "C路线重绑+动画(docs/755 §7.1):sym metarig模板+refit网格,LR镜像,35 DEF骨heat全覆盖,手指1088顶点刚性绑hand;idle/walk程序打键,walk缩幅0.42×过闸(9.88mm);动画挂接改active action不建NLA轨(glTF导出器NLA influence写0,重导入不blend;active action引擎按名驱动,walk_cycle实测15°抬腿);峰值124.7mm=DEF-spine几何必然"
+    "C路线重绑+动画(docs/755 §7.1):sym metarig模板+refit网格,LR镜像,35 DEF骨heat全覆盖,手指1088顶点刚性绑hand;idle/walk程序打键,walk缩幅0.42×过闸(9.88mm);动画挂接改active action不建NLA轨(glTF导出器NLA influence写0,重导入不blend;active action引擎按名驱动,walk_cycle实测15°抬腿);峰值124.7mm=DEF-spine几何必然",
+    "VRM 双形态交付(docs/755 §7.6.8):纯 humanoid VRM 已登记(vrm/vrm_mb/vrm_sha 三键,E1-E7 全过);spring bone 版待参数联调(inside 配置作废、重力被 collider 锁死)"
    ],
    "deform_summary": {
     "poses_run": 210,
@@ -2712,7 +2713,7 @@
      "obj_count": 1
     }
    ],
-   "status_class": "VALIDATED_WITH_LIMITS"
+   "status_class": "ENGINE_READY"
   },
   {
    "dir": "千恋万花-马庭芦花",

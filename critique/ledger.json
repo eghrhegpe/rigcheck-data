@@ -9552,6 +9552,181 @@
           ]
         }
       ]
+    },
+    {
+      "id": "R45-2026-12-05-exploration-broadened",
+      "date": "2026-12-05",
+      "scope": "探索难度扩测面（R45）：在 R44（代码符号级反查）之上，把测量面扩到①数据仓 reports/ 读数检索路径与命名一致性、②前端 defect_viewer 测试覆盖与模块耦合、③入口层症状反查能力、④六仓布局跨仓成本。只读不改，数字全部可复跑命令复核。",
+      "agents": "ZCode 主代理（python glob/wc/grep 实测 + 4 只读子代理分片交叉）",
+      "declared_categories": [
+        "工具",
+        "文档",
+        "流程"
+      ],
+      "findings": [
+        {
+          "id": "R45-F1",
+          "category": "工具",
+          "tier": "已复核",
+          "claim": "数据仓读数无「按资产+类型」检索入口：读数分三层（现行=asset.json checks 内联摘要、历史=reports/legacy 35 件、冻结=reports 根级 39 件），但 asset.json 0 处 reports/ 指针、defect/uv/legacy/shots_* 四类目录 0 清单（仅 part/ 有 _provenance 12 资产）；拼「某资产读数清单」要 glob 全树（鞍马小春 18 件散 7 处）。run.py brief 不列读数文件是设计（STAGE_DOCS 指针导航，run.py:612），但「找原始读数」确无工具入口。",
+          "status": "挂起",
+          "evidence": [
+            "_rigcheck/manifest.py",
+            "_rigcheck/reports/status.json",
+            "rigcheck-dist/千恋万花-鞍马小春/asset.json"
+          ],
+          "status_at": "2026-12-05",
+          "status_history": [
+            {
+              "status": "挂起",
+              "at": "2026-12-05",
+              "by": "cli"
+            }
+          ]
+        },
+        {
+          "id": "R45-F2",
+          "category": "文档",
+          "tier": "已复核",
+          "claim": "数据仓命名混杂：reports 70 子目录中英混用（中文 14/英文 56）；shots_* 目录名=生成源 GLB stem（shot_turnaround.py:99）与 asset.json 指针件名（_rigged）天然不同——「按指针找 shots」会断（batch_shots_backfill L7 注释自陈「GLB 文件名≠读数 stem」）；私服 2k/2K 大小写两目录内容不同图；legacy（资产_服装_类型）与 part（双路径拼接）不同构；manifest.py L168 注释自陈「按文件名找会漏两种命名」。",
+          "status": "挂起",
+          "evidence": [
+            "_rigcheck/manifest.py",
+            "_rigcheck/reports_root_baseline.py",
+            "_rigcheck/shot_turnaround.py",
+            "_rigcheck/batch_shots_backfill.py"
+          ],
+          "status_at": "2026-12-05",
+          "status_history": [
+            {
+              "status": "挂起",
+              "at": "2026-12-05",
+              "by": "cli"
+            }
+          ]
+        },
+        {
+          "id": "R45-F3",
+          "category": "流程",
+          "tier": "已复核",
+          "claim": "前端测试覆盖缺口：17 源模块 2,699 行仅 4 个同名 test + 2 个测 util 内函数，13 模块无单测（含判据镜像 readout_contract/configs）；mjs 测试只进 doctor 串（run.py:1891 viewer_js_tests，6 件/31 断言）不进 selftest（run.py:2089 只 glob test_*.py）——AGENTS:33「改 _rigcheck 代码后自测 run.py selftest」口径覆盖不到前端 js/*.js。",
+          "status": "挂起",
+          "evidence": [
+            "_rigcheck/run.py",
+            "_rigcheck/defect_viewer/tsconfig.json",
+            "_rigcheck/defect_viewer/js/uv.js"
+          ],
+          "status_at": "2026-12-05",
+          "status_history": [
+            {
+              "status": "挂起",
+              "at": "2026-12-05",
+              "by": "cli"
+            }
+          ]
+        },
+        {
+          "id": "R45-F4",
+          "category": "工具",
+          "tier": "线索",
+          "claim": "app.js 4,008 行仍是最大单文件（111 函数/38 顶层 let/var），且被 tsconfig 刻意排除类型检查（tsconfig.json:27 只 include js/**，注释自陈 255 条 DOM 类型缺开会让人无视红字）——这是已定权衡不是缺陷；真正可记的是 5 个 ctx getter 工厂（app.js:1221-1264）是隐式契约、无文档列「模块 X 读 app.js 哪几个顶层量」，js/ 无 README/index/barrel。",
+          "status": "挂起",
+          "evidence": [
+            "_rigcheck/defect_viewer/app.js",
+            "docs/169-viewer_split_2026-11-30.md",
+            "_rigcheck/defect_viewer/tsconfig.json"
+          ],
+          "status_at": "2026-12-05",
+          "status_history": [
+            {
+              "status": "挂起",
+              "at": "2026-12-05",
+              "by": "cli"
+            }
+          ]
+        },
+        {
+          "id": "R45-F5",
+          "category": "文档",
+          "tier": "已复核",
+          "claim": "入口层症状反查缺失：症状词 fanout 高（超线 82/焊 78/岛数 56/穿模 20 篇，docs/ 全树）；AGENTS 快速上手表 14 行无「症状→工具」反查列（R44-F1 挂起项同源，测量面在入口层）；实证「穿模」在 AGENTS/SKILL/README/REPO_MAP 四份入口物 0 命中，工具 selfint_peek.py 存在（docs/016:178）但命令藏 docs/719:125 要 3 跳，对照「岛数」0 跳（AGENTS:32 直接给 uv_peek.py）——同类症状可达性不一致。",
+          "status": "挂起",
+          "evidence": [
+            "AGENTS.md",
+            "docs/016-tool_index_2026-11-29.md",
+            "docs/719-selfintersection_rest_census_2026-12-02.md",
+            "docs/README.md"
+          ],
+          "status_at": "2026-12-05",
+          "status_history": [
+            {
+              "status": "挂起",
+              "at": "2026-12-05",
+              "by": "cli"
+            }
+          ]
+        },
+        {
+          "id": "R45-F6",
+          "category": "文档",
+          "tier": "线索",
+          "claim": "reports 一词两义未进术语表：主仓顶层 reports/=生成侧中间件（docs/004/124 认领 reports/gen/，另有 layout_*.json 3 件 docs/214/216 判「已不存在」但盘上是 11-29 旧件）、_rigcheck/reports/=数据仓读数；docs/017 §十已自陈「reports/ 三种文件混称暂不合并」但没区分这两个 reports。",
+          "status": "挂起",
+          "evidence": [
+            "docs/017-GLOSSARY.md",
+            "docs/004-GEN_SIDE_NOTES.md",
+            "docs/124-generation_source_naming_2026-11-29.md"
+          ],
+          "status_at": "2026-12-05",
+          "status_history": [
+            {
+              "status": "挂起",
+              "at": "2026-12-05",
+              "by": "cli"
+            }
+          ]
+        },
+        {
+          "id": "R45-F7",
+          "category": "流程",
+          "tier": "已复核",
+          "claim": "「文档说不存在但盘上有」反向分叉——证伪：3 处候选（fixcheck_front.png/animdefect_fangnai.json/koharu_tripo_refit_final_anim.glb）皆自洽（docs/214 自陈 PNG 还在、docs/506 搬迁说明、docs/755 交付件保持），实测 0 例真分叉。",
+          "status": "证伪",
+          "evidence": [
+            "docs/214-reports_disk_cleanup_2026-12-02.md",
+            "docs/506-anim_defect_viewer_2026-11-29.md",
+            "docs/755-koharu_tripo_split_bind_capability_2026-12-05.md"
+          ],
+          "falsified_by": "docs/214 §三（fixcheck_front.png 自陈仍在盘）；docs/506 L42（平铺件已搬迁进 defect/ 目录，sha256 一致）；docs/755 L149（「试验件已删、交付件保持」是交付语义不是删档）",
+          "status_at": "2026-12-05",
+          "status_history": [
+            {
+              "status": "证伪",
+              "at": "2026-12-05",
+              "by": "cli"
+            }
+          ]
+        },
+        {
+          "id": "R45-F8",
+          "category": "工具",
+          "tier": "已复核",
+          "claim": "code_index.py 只扫 *.py（code_index.py:61 glob），前端符号无反查通道——「这个前端符号在哪算的」只能全仓 grep（R44-F2 同源但测量面扩到前端 JS；defect_viewer 17 模块 2,699 行 + app.js 4,008 行全部不在 symbols/refs 覆盖内）。",
+          "status": "挂起",
+          "evidence": [
+            "_rigcheck/code_index.py",
+            "_rigcheck/defect_viewer/app.js"
+          ],
+          "status_at": "2026-12-05",
+          "status_history": [
+            {
+              "status": "挂起",
+              "at": "2026-12-05",
+              "by": "cli"
+            }
+          ]
+        }
+      ]
     }
   ]
 }
