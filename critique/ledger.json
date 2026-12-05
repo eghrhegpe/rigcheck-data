@@ -9203,19 +9203,29 @@
           "category": "工具",
           "tier": "已复核",
           "claim": "run.py 仍是「编排+领域规则」混合的 god module（R8-F1 未结）：现 2626 行、35 个 cmd_* 处理器、main() 里 326 行 argparse 墙平铺 30+ 子命令，直接 import 21 个兄弟模块；layout 词表（_layout_scan/LAYOUT_*）、viewer doctor 检查（_run_viewer_*）、dedup、docslint 等领域逻辑都塞在编排层。较 R8 时 1022 行翻一倍多，R8-F1 计划的 layout_scan.py/stage_docs.py 至今不存在。",
-          "status": "挂起",
+          "status": "采纳",
           "evidence": [
             "_rigcheck/run.py"
           ],
-          "plan": "抽 layout_scan.py 与 stage_docs.py，cmd_* 保持薄壳；subparser 注册改数据表驱动（同 rigcheck_tools 思路）。",
           "status_at": "2026-12-05",
           "status_history": [
             {
               "status": "挂起",
               "at": "2026-12-05",
               "by": "cli"
+            },
+            {
+              "status": "采纳",
+              "at": "2026-12-05",
+              "by": "cli"
+            },
+            {
+              "status": "采纳",
+              "at": "2026-12-05",
+              "by": "cli"
             }
-          ]
+          ],
+          "landed": "layout 域已外提 _rigcheck/layout_scan.py（LAYOUT_* 词表 + _is_model_dir/_is_outfit_dir/_layout_scan/cmd_layout，约 220 行），run.py 只 import cmd_layout 并 re-export _is_model_dir（test_layout_names.py 旧引用不动）；run.py 2626→2445 行。改前/改后 run.py layout . 的 stdout 逐字节相同、--json 读数 12 资产目录一致；selftest 48/49（唯一红 test_path_portability 为 batch_shots_backfill.py 存量写死路径，非本轮引入）；tools 368258a + main e60f5d6，docs/016 已登记、table 回填 224"
         },
         {
           "id": "R43-F4",
