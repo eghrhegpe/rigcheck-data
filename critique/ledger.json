@@ -9269,21 +9269,29 @@
           "id": "R43-F5",
           "category": "工具",
           "tier": "已复核",
-          "claim": "163 处 except Exception 的静默降级与「读数可信」目标冲突：全仓 163 处（viewer_serve.py 39、status_scan.py 14 居首）。核心价值是读数可信、且历史多次栽在「假读数/静默 skip」（REFUSED_EMPTY_DEFORM、status SCAN_ERROR 都是专门打补丁才暴露）。宽泛 catch 把未知异常降级成看似正常的分支，是同类事故温床。",
-          "status": "挂起",
+          "claim": "163 处 except Exception 的静默降级与「读数可信」目标冲突（viewer_serve 39、status_scan 14 居首）。本轮不做大面积改写（无类型信息，逐处理解风险高），而是加**增量护栏**：新增 toollint 规则 24 check_silent_broad_except，用 AST 只抓「except Exception/BaseException 或裸 except 后仅 pass/continue」的静默吞（带 print/落 flag 的不算）；存量 32 文件/51 处按文件计数冻结在 toollint_rules_baseline.STOCK['silent-broad-except']，同一文件变多即硬红。存量未清零，需逐步收。",
+          "status": "采纳",
           "evidence": [
+            "_rigcheck/toollint_rules.py",
+            "_rigcheck/toollint_rules_baseline.py",
+            "_rigcheck/toollint.py",
             "_rigcheck/viewer_serve.py",
             "_rigcheck/status_scan.py"
           ],
-          "plan": "关键路径（探针/闸门/台账读）未知异常必须落 flag 或 raise，禁止裸降级；toollint 加统计规则 + 白名单。",
           "status_at": "2026-12-05",
           "status_history": [
             {
               "status": "挂起",
               "at": "2026-12-05",
               "by": "cli"
+            },
+            {
+              "status": "采纳",
+              "at": "2026-12-05",
+              "by": "cli"
             }
-          ]
+          ],
+          "landed": "toollint 规则 24（check_silent_broad_except）已接入 r38 规则组；基线 silent-broad-except 冻结 51 处（新增 0/存量 51 实测）；test_regression.TestStatePrimitives.test_silent_broad_except_rule_counts_only_silent_swallows 覆盖"
         },
         {
           "id": "R43-F6",
