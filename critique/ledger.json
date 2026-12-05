@@ -9335,20 +9335,26 @@
           "category": "工具",
           "tier": "已复核",
           "claim": "跨进程接口押在 print/stdout 子串上：全仓 1497 处 print()；run.py 的 DIGEST 机制（rigcheck_tools.digest）靠匹配子进程 stdout 关键词子串取摘要——改一句提示文案就可能静默断掉摘要/回归断言。关键读数虽部分支持 --out JSON，但默认通道仍文本。自动化优先的工具链应「结构化输出为主、人类文本派生」。",
-          "status": "挂起",
+          "status": "采纳",
           "evidence": [
             "_rigcheck/run.py",
             "_rigcheck/rigcheck_tools.py"
           ],
-          "plan": "关键探针默认 --json/--out，stdout 由结构派生；digest 改读结构化字段。",
           "status_at": "2026-12-05",
           "status_history": [
             {
               "status": "挂起",
               "at": "2026-12-05",
               "by": "cli"
+            },
+            {
+              "status": "采纳",
+              "at": "2026-12-05",
+              "by": "cli",
+              "note": "未结部分（仍挂）：全仓 1497 处 print() 仍在，DIGEST 子串通道对另外 5 个探针（probe_deform/glb_export/anim_probe/frame_worst/pose_check）仍是唯一摘要来源；print 主通道移除属架构迁移，需单独立项。"
             }
-          ]
+          ],
+          "landed": "R43-F7 第一刀（护栏 + 探针侧机读出口）：(1) run.py cmd_audit/cmd_where 补 --out；探针 weight_audit/misbind_audit/worst_edges 各加 --out + --quiet + tool_rev，落 <stem>.weight.json / <stem>.misbind.json / 指定路径。(2) keep=None 显式关 DIGEST 摘要——quiet 吞掉关键词后 run() 不再打「keep 关键词 0 命中」假警报。(3) test_regression.TestR43F7DigestGuardrail 5 条：DIGEST token 仍在探针源码（8 脚本 28 token）、keep=None 不告警、keep 有 token 仍告警、命中行才摘要、in_blender 单 args 列表契约；MISBOUND→MISBD 变异验证护栏真变红并点名。工具仓 caf55e7。"
         },
         {
           "id": "R43-F8",
