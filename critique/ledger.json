@@ -9416,42 +9416,52 @@
           "category": "工具",
           "tier": "已复核",
           "claim": "无符号级索引：221 个顶层脚本 57,175 行、1,145 个顶层函数、130 个 def main()，而现役三张图全部停在文件级；brief 停在文档级（实测 2.0s、17 行，只给「该读」不给「该改哪个函数」）。问「这个数在哪算的」只有 grep 一条路：标识符级 2–6 文件可接受，中文现象词（超线/岛数/串色）靠代码里的中文注释也能命中 27/23/2 个脚本，但候选收敛仍要逐个读 docstring 首行。",
-          "status": "挂起",
+          "status": "采纳",
           "evidence": [
             "_rigcheck/run.py",
             "docs/003-PIPELINE.md",
             "docs/016-tool_index_2026-11-29.md"
           ],
-          "plan": "评估 docgen 生成「符号索引」生成块的可行性（AST：模块 → 顶层公开函数 → docstring 首行），或加一个只读 symbols 子命令；先量收益，本轮 grep fanout 可作基线。",
           "status_at": "2026-12-05",
           "status_history": [
             {
               "status": "挂起",
               "at": "2026-12-05",
               "by": "cli"
+            },
+            {
+              "status": "采纳",
+              "at": "2026-12-05",
+              "by": "cli"
             }
-          ]
+          ],
+          "landed": "_rigcheck/code_index.py（新增，AST 扫根级脚本的 symbols/refs 实现体）+ run.py 两个薄壳 cmd_symbols/cmd_refs + test_code_index.py 回归"
         },
         {
           "id": "R44-F3",
           "category": "工具",
           "tier": "已复核",
           "claim": "调用关系不可爬：221 个脚本中 52 个在 run.py 文本里被点名、144 个只被别的脚本以字符串或注释提及、25 个完全孤立（23 个 test_* 靠 selftest glob 发现属合法机制；2 个 batch_shots_backfill/hot_sidecar_backfill 是新增未收编，toollint 现报红）。除 run.py 的 17 键 TOOLS 外没有调用台账：问「谁调用了 X / 改这个签名会炸谁」只能全仓 grep，IDE 跳转只覆盖 import 边（R43-F1 已记 0 个 __init__.py）。",
-          "status": "挂起",
+          "status": "采纳",
           "evidence": [
             "_rigcheck/rigcheck_tools.py",
             "_rigcheck/run.py",
             "_rigcheck/toollint.py"
           ],
-          "plan": "把 toollint 现有的「被谁引用」检查扩成可导出引用表（reports/tool_refs.json 或 toollint --refs），或至少给 144 个字符串契约脚本在头注写明调用方；不新建手写台账，避免第二真源。",
           "status_at": "2026-12-05",
           "status_history": [
             {
               "status": "挂起",
               "at": "2026-12-05",
               "by": "cli"
+            },
+            {
+              "status": "采纳",
+              "at": "2026-12-05",
+              "by": "cli"
             }
-          ]
+          ],
+          "landed": "_rigcheck/code_index.py 的 references()（import 边 / 字符串提及 / docs 引用 / 入口登记四栏分开报，run.py refs 子命令驱动）+ run.py cmd_refs 薄壳 + test_code_index.py 钉三分口径"
         },
         {
           "id": "R44-F4",
@@ -9510,6 +9520,26 @@
           "status_history": [
             {
               "status": "采纳",
+              "at": "2026-12-05",
+              "by": "cli"
+            }
+          ]
+        },
+        {
+          "id": "R44-F7",
+          "category": "工具",
+          "tier": "已复核",
+          "claim": "refs 只答「谁提到我」的实时查询，不产出可分发的引用图：问「改这个签名会炸谁」仍要按脚本逐个查。144 个字符串契约脚本的调用方信息目前无落盘真源（reports/ 新增读数受根级冻结与账仓料判据约束，落点要先定）。",
+          "status": "挂起",
+          "evidence": [
+            "_rigcheck/code_index.py",
+            "_rigcheck/toollint.py"
+          ],
+          "plan": "把 toollint 现有的「被谁引用」检查（_script_refs）扩成可导出引用表，或至少给 144 个字符串契约脚本在头注写明调用方；不新建手写台账，避免第二真源。落点若走 reports/ 需先按 docs/219 判「账还是料」。",
+          "status_at": "2026-12-05",
+          "status_history": [
+            {
+              "status": "挂起",
               "at": "2026-12-05",
               "by": "cli"
             }
