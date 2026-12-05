@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-05T21:00:14+08:00",
+ "generated": "2026-12-06T01:03:17+08:00",
  "root": ".",
  "invar": false,
  "binding_root": "rigcheck-dist",
@@ -60,7 +60,7 @@
     {
      "level": "yellow",
      "code": "S35_CHECK_ABSENT",
-     "msg": "已到 S4+ 但资产根无 S3.5检查.json——贴图观感五项（接缝/颜色/串色/糊/四视图）没有登记处（零 UV/生成端直出贴图特例可忽略；规范 docs/1007、s3.5-texture）"
+     "msg": "已到 S4+ 但资产根无 S3.5检查.json——贴图观感五项（接缝/颜色/串色/糊/四视图）没有登记处（零 UV/生成端直出贴图特例可忽略；规范 docs/1007、s5a-texture-first）"
     },
     {
      "level": "yellow",
@@ -582,7 +582,46 @@
     "over_total": 53281,
     "verdict": "DEFORM_FAIL_KNOWN"
    },
-   "verdict": "DEFORM_FAIL_KNOWN"
+   "split": {
+    "tool_rev": 2,
+    "source": "split_gate",
+    "gate_rev": 1,
+    "verdict": "SPLIT_FAIL",
+    "parts": 1,
+    "materials": 1,
+    "max_part_share": 1.0,
+    "max_tri_share": 1.0,
+    "unbound": 0,
+    "named_parts": 1,
+    "codes": [
+     {
+      "code": "G1",
+      "level": "ERROR",
+      "msg": "件数 1 < 8：这不是部件拆分形态"
+     },
+     {
+      "code": "G2",
+      "level": "ERROR",
+      "msg": "最大件顶点占比 1.00 > 0.45：留了一块大头，拆了等于没拆"
+     },
+     {
+      "code": "G3",
+      "level": "ERROR",
+      "msg": "材质数 1 < 3：材质没分开，换皮要整件重做"
+     },
+     {
+      "code": "G6",
+      "level": "ERROR",
+      "msg": "单件面数占比 1.00 > 0.6：存在整模级大件"
+     },
+     {
+      "code": "G4",
+      "level": "ERROR",
+      "msg": "眼部件不齐（命中 []）：左/右各至少一件"
+     }
+    ]
+   },
+   "verdict": "SPLIT_BLOCKED"
   },
   {
    "dir": "千恋万花-常陆茉子",
@@ -640,7 +679,7 @@
     {
      "level": "yellow",
      "code": "S35_CHECK_ABSENT",
-     "msg": "已到 S4+ 但资产根无 S3.5检查.json——贴图观感五项（接缝/颜色/串色/糊/四视图）没有登记处（零 UV/生成端直出贴图特例可忽略；规范 docs/1007、s3.5-texture）"
+     "msg": "已到 S4+ 但资产根无 S3.5检查.json——贴图观感五项（接缝/颜色/串色/糊/四视图）没有登记处（零 UV/生成端直出贴图特例可忽略；规范 docs/1007、s5a-texture-first）"
     },
     {
      "level": "yellow",
@@ -1189,6 +1228,7 @@
     "over_total": 105733,
     "verdict": "DEFORM_FAIL_KNOWN"
    },
+   "split": null,
    "verdict": "DEFORM_FAIL_KNOWN"
   },
   {
@@ -2178,23 +2218,81 @@
     "over_total": 26496,
     "verdict": "DEFORM_FAIL_KNOWN"
    },
-   "verdict": "DEFORM_FAIL_KNOWN"
+   "split": {
+    "tool_rev": 2,
+    "source": "split_gate",
+    "gate_rev": 1,
+    "verdict": "SPLIT_FAIL",
+    "parts": 1,
+    "materials": 1,
+    "max_part_share": 1.0,
+    "max_tri_share": 1.0,
+    "unbound": 0,
+    "named_parts": 1,
+    "codes": [
+     {
+      "code": "G1",
+      "level": "ERROR",
+      "msg": "件数 1 < 8：这不是部件拆分形态"
+     },
+     {
+      "code": "G2",
+      "level": "ERROR",
+      "msg": "最大件顶点占比 1.00 > 0.45：留了一块大头，拆了等于没拆"
+     },
+     {
+      "code": "G3",
+      "level": "ERROR",
+      "msg": "材质数 1 < 3：材质没分开，换皮要整件重做"
+     },
+     {
+      "code": "G6",
+      "level": "ERROR",
+      "msg": "单件面数占比 1.00 > 0.6：存在整模级大件"
+     },
+     {
+      "code": "G4",
+      "level": "ERROR",
+      "msg": "眼部件不齐（命中 []）：左/右各至少一件"
+     }
+    ]
+   },
+   "verdict": "SPLIT_BLOCKED"
   },
   {
    "dir": "千恋万花-蕾娜",
-   "flags": [],
+   "flags": [
+    {
+     "level": "yellow",
+     "code": "NO_SHUOMING",
+     "msg": "缺 说明.md（权威账本在 rigcheck-dist/千恋万花-蕾娜，日记须与账本同树）（目录约定）"
+    }
+   ],
    "actions": [],
    "out_of_layer": 0,
    "asset_id": "千恋万花-蕾娜",
    "status": "PASS",
    "generated": "2026-12-04T23:10:00+08:00",
-   "known_limits_n": 1,
+   "known_limits_n": 2,
    "tri": null,
    "joints": null,
    "morph": null,
-   "refs": null,
+   "refs": {
+    "character_art": "当地服饰/参考图/权威源立绘/蕾娜-原始立绘.png",
+    "outfits": {
+     "当地服饰": {
+      "character_art": "当地服饰/参考图/权威源立绘/蕾娜-原始立绘.png",
+      "views": {
+       "back": "当地服饰/参考图/三视图输入源/back.png",
+       "front": "当地服饰/参考图/三视图输入源/front.png",
+       "left": "当地服饰/参考图/三视图输入源/left.png",
+       "tpose": "当地服饰/参考图/三视图输入源/tpose.png"
+      }
+     }
+    }
+   },
    "material": null,
-   "primary_outfit": null,
+   "primary_outfit": "当地服饰",
    "files": {
     "blend": {
      "raw": null,
@@ -2253,17 +2351,18 @@
    "upstream_glb": 1,
    "has_work": false,
    "views": [],
-   "pointer": 1,
-   "pointer_src": "当前阶段：S1",
-   "next_step": "S2 绑定 —— 走 `docs/117` 莲链（焊接跳过 → Rigify → heat → 重定向），",
+   "pointer": null,
+   "pointer_src": null,
+   "next_step": null,
    "dir_path": "rigcheck-assets/千恋万花-蕾娜",
-   "diary": "rigcheck-assets/千恋万花-蕾娜/说明.md",
-   "ledger": "rigcheck-assets/千恋万花-蕾娜/asset.json",
+   "diary": "rigcheck-dist/千恋万花-蕾娜/说明.md",
+   "ledger": "rigcheck-dist/千恋万花-蕾娜/asset.json",
    "stage_gen": "G4",
    "stage_ledger": "S1",
    "evidence": [],
    "known_limits": [
-    "G4 台账化：混元v1 单件（59,854 tri / 连通块1 / 边界边0 / 非流形0），s3gate PASS_WITH_LIMITS（UV岛1,437>200禁采样取色；面朝+Z待facing复核；关节quad流0%绑前需remesh或补二级骨链）；贴图生成端直给4张4096²PBR，不走投影链；绑骨后由 deliver 链整份重建"
+    "G4 台账化：混元v1 单件（59,854 tri / 连通块1 / 边界边0 / 非流形0），s3gate PASS_WITH_LIMITS（UV岛1,437>200禁采样取色；面朝+Z待facing复核；关节quad流0%绑前需remesh或补二级骨链）；贴图生成端直给4张4096²PBR，不走投影链；绑骨后由 deliver 链整份重建",
+    "仅素材/G4 入库：只有参考图与生成源，无绑定件"
    ],
    "reasons": [],
    "bone_axis": [],
@@ -2275,10 +2374,10 @@
      "stage": "S0",
      "role": "design_basis",
      "label": "基准立绘（设计意图）",
-     "path": null,
-     "url": null,
-     "available": false,
-     "note": "无登记立绘，也无三视图目录候选"
+     "path": "千恋万花-蕾娜/当地服饰/参考图/权威源立绘/蕾娜-原始立绘.png",
+     "url": "/千恋万花-蕾娜/当地服饰/参考图/权威源立绘/蕾娜-原始立绘.png",
+     "available": true,
+     "note": null
     },
     {
      "stage": "S1",
@@ -2340,12 +2439,12 @@
    ],
    "outfits": [
     {
-     "name": "默认",
-     "art": null,
-     "url": null,
-     "has_art": false,
+     "name": "当地服饰",
+     "art": "当地服饰/参考图/权威源立绘/蕾娜-原始立绘.png",
+     "url": "/千恋万花-蕾娜/当地服饰/参考图/权威源立绘/蕾娜-原始立绘.png",
+     "has_art": true,
      "delivered": true,
-     "source": "derived:default"
+     "source": "asset.json"
     }
    ],
    "generations": [
@@ -2358,7 +2457,8 @@
    ],
    "status_class": "PASS",
    "deform": null,
-   "verdict": "S3_PASS"
+   "split": null,
+   "verdict": "PASS_NO_DEFORM"
   },
   {
    "dir": "千恋万花-鞍马小春",
@@ -2381,7 +2481,7 @@
     {
      "level": "yellow",
      "code": "S35_CHECK_ABSENT",
-     "msg": "已到 S4+ 但资产根无 S3.5检查.json——贴图观感五项（接缝/颜色/串色/糊/四视图）没有登记处（零 UV/生成端直出贴图特例可忽略；规范 docs/1007、s3.5-texture）"
+     "msg": "已到 S4+ 但资产根无 S3.5检查.json——贴图观感五项（接缝/颜色/串色/糊/四视图）没有登记处（零 UV/生成端直出贴图特例可忽略；规范 docs/1007、s5a-texture-first）"
     },
     {
      "level": "yellow",
@@ -2713,6 +2813,7 @@
     "over_total": 59716,
     "verdict": "DEFORM_FAIL_KNOWN"
    },
+   "split": null,
    "verdict": "DEFORM_FAIL_KNOWN"
   },
   {
@@ -2751,7 +2852,7 @@
     {
      "level": "yellow",
      "code": "S35_CHECK_ABSENT",
-     "msg": "已到 S4+ 但资产根无 S3.5检查.json——贴图观感五项（接缝/颜色/串色/糊/四视图）没有登记处（零 UV/生成端直出贴图特例可忽略；规范 docs/1007、s3.5-texture）"
+     "msg": "已到 S4+ 但资产根无 S3.5检查.json——贴图观感五项（接缝/颜色/串色/糊/四视图）没有登记处（零 UV/生成端直出贴图特例可忽略；规范 docs/1007、s5a-texture-first）"
     },
     {
      "level": "yellow",
@@ -3038,7 +3139,46 @@
     "over_total": 38103,
     "verdict": "DEFORM_FAIL_KNOWN"
    },
-   "verdict": "DEFORM_FAIL_KNOWN"
+   "split": {
+    "tool_rev": 2,
+    "source": "split_gate",
+    "gate_rev": 1,
+    "verdict": "SPLIT_FAIL",
+    "parts": 1,
+    "materials": 1,
+    "max_part_share": 1.0,
+    "max_tri_share": 1.0,
+    "unbound": 0,
+    "named_parts": 1,
+    "codes": [
+     {
+      "code": "G1",
+      "level": "ERROR",
+      "msg": "件数 1 < 8：这不是部件拆分形态"
+     },
+     {
+      "code": "G2",
+      "level": "ERROR",
+      "msg": "最大件顶点占比 1.00 > 0.45：留了一块大头，拆了等于没拆"
+     },
+     {
+      "code": "G3",
+      "level": "ERROR",
+      "msg": "材质数 1 < 3：材质没分开，换皮要整件重做"
+     },
+     {
+      "code": "G6",
+      "level": "ERROR",
+      "msg": "单件面数占比 1.00 > 0.6：存在整模级大件"
+     },
+     {
+      "code": "G4",
+      "level": "ERROR",
+      "msg": "眼部件不齐（命中 []）：左/右各至少一件"
+     }
+    ]
+   },
+   "verdict": "SPLIT_BLOCKED"
   },
   {
    "dir": "战舰少女-独角兽",
@@ -3081,7 +3221,7 @@
     {
      "level": "yellow",
      "code": "S35_CHECK_ABSENT",
-     "msg": "已到 S4+ 但资产根无 S3.5检查.json——贴图观感五项（接缝/颜色/串色/糊/四视图）没有登记处（零 UV/生成端直出贴图特例可忽略；规范 docs/1007、s3.5-texture）"
+     "msg": "已到 S4+ 但资产根无 S3.5检查.json——贴图观感五项（接缝/颜色/串色/糊/四视图）没有登记处（零 UV/生成端直出贴图特例可忽略；规范 docs/1007、s5a-texture-first）"
     },
     {
      "level": "yellow",
@@ -3403,23 +3543,43 @@
     "over_total": 19515,
     "verdict": "DEFORM_FAIL_KNOWN"
    },
+   "split": null,
    "verdict": "DEFORM_FAIL_KNOWN"
   },
   {
    "dir": "樱花云-所长",
-   "flags": [],
+   "flags": [
+    {
+     "level": "yellow",
+     "code": "NO_SHUOMING",
+     "msg": "缺 说明.md（权威账本在 rigcheck-dist/樱花云-所长，日记须与账本同树）（目录约定）"
+    }
+   ],
    "actions": [],
    "out_of_layer": 0,
    "asset_id": "樱花云-所长",
    "status": "PASS",
    "generated": "2026-12-04T23:12:00+08:00",
-   "known_limits_n": 1,
+   "known_limits_n": 2,
    "tri": null,
    "joints": null,
    "morph": null,
-   "refs": null,
+   "refs": {
+    "character_art": "常服/参考图/权威源立绘/所长1.jpeg",
+    "outfits": {
+     "常服": {
+      "character_art": "常服/参考图/权威源立绘/所长1.jpeg",
+      "views": {
+       "back": "常服/参考图/三视图输入源/back.png",
+       "front": "常服/参考图/三视图输入源/front.png",
+       "left": "常服/参考图/三视图输入源/left.png",
+       "tpose": "常服/参考图/三视图输入源/tpose.png"
+      }
+     }
+    }
+   },
    "material": null,
-   "primary_outfit": null,
+   "primary_outfit": "常服",
    "files": {
     "blend": {
      "raw": null,
@@ -3478,17 +3638,18 @@
    "upstream_glb": 1,
    "has_work": false,
    "views": [],
-   "pointer": 1,
-   "pointer_src": "当前阶段：S1",
-   "next_step": "S2 绑定（`docs/117` 莲链或 `docs/116` smart_metarig 起手）。",
+   "pointer": null,
+   "pointer_src": null,
+   "next_step": null,
    "dir_path": "rigcheck-assets/樱花云-所长",
-   "diary": "rigcheck-assets/樱花云-所长/说明.md",
-   "ledger": "rigcheck-assets/樱花云-所长/asset.json",
+   "diary": "rigcheck-dist/樱花云-所长/说明.md",
+   "ledger": "rigcheck-dist/樱花云-所长/asset.json",
    "stage_gen": "G4",
    "stage_ledger": "S1",
    "evidence": [],
    "known_limits": [
-    "G4 台账化：混元v1 单件（59,938 tri / 连通块1 / 边界边0 / 重合顶点1 / 绕向冲突边1→非流形3），s3gate PASS_WITH_LIMITS（UV岛1,742>200禁采样取色；绕向冲突1条翻面薄片；面朝+Z待facing复核；关节quad流0%绑前需remesh或补二级骨链）；长发遮肩袖交界绑后重点看seam_slip/穿模；贴图生成端直给4张4096²PBR；绑骨后由 deliver 链整份重建"
+    "G4 台账化：混元v1 单件（59,938 tri / 连通块1 / 边界边0 / 重合顶点1 / 绕向冲突边1→非流形3），s3gate PASS_WITH_LIMITS（UV岛1,742>200禁采样取色；绕向冲突1条翻面薄片；面朝+Z待facing复核；关节quad流0%绑前需remesh或补二级骨链）；长发遮肩袖交界绑后重点看seam_slip/穿模；贴图生成端直给4张4096²PBR；绑骨后由 deliver 链整份重建",
+    "仅素材/G4 入库：只有参考图与生成源，无绑定件"
    ],
    "reasons": [],
    "bone_axis": [],
@@ -3500,10 +3661,10 @@
      "stage": "S0",
      "role": "design_basis",
      "label": "基准立绘（设计意图）",
-     "path": null,
-     "url": null,
-     "available": false,
-     "note": "无登记立绘，也无三视图目录候选"
+     "path": "樱花云-所长/常服/参考图/权威源立绘/所长1.jpeg",
+     "url": "/樱花云-所长/常服/参考图/权威源立绘/所长1.jpeg",
+     "available": true,
+     "note": null
     },
     {
      "stage": "S1",
@@ -3565,12 +3726,12 @@
    ],
    "outfits": [
     {
-     "name": "默认",
-     "art": null,
-     "url": null,
-     "has_art": false,
+     "name": "常服",
+     "art": "常服/参考图/权威源立绘/所长1.jpeg",
+     "url": "/樱花云-所长/常服/参考图/权威源立绘/所长1.jpeg",
+     "has_art": true,
      "delivered": true,
-     "source": "derived:default"
+     "source": "asset.json"
     }
    ],
    "generations": [
@@ -3583,7 +3744,8 @@
    ],
    "status_class": "PASS",
    "deform": null,
-   "verdict": "S3_PASS"
+   "split": null,
+   "verdict": "PASS_NO_DEFORM"
   },
   {
    "dir": "永不枯萎的世界与终焉之花-莲",
@@ -3631,7 +3793,7 @@
     {
      "level": "yellow",
      "code": "S35_CHECK_ABSENT",
-     "msg": "已到 S4+ 但资产根无 S3.5检查.json——贴图观感五项（接缝/颜色/串色/糊/四视图）没有登记处（零 UV/生成端直出贴图特例可忽略；规范 docs/1007、s3.5-texture）"
+     "msg": "已到 S4+ 但资产根无 S3.5检查.json——贴图观感五项（接缝/颜色/串色/糊/四视图）没有登记处（零 UV/生成端直出贴图特例可忽略；规范 docs/1007、s5a-texture-first）"
     },
     {
      "level": "yellow",
@@ -4307,7 +4469,36 @@
     "over_total": 13037,
     "verdict": "DEFORM_FAIL_KNOWN"
    },
-   "verdict": "DEFORM_FAIL_KNOWN"
+   "split": {
+    "tool_rev": 2,
+    "source": "split_gate",
+    "gate_rev": 1,
+    "verdict": "SPLIT_FAIL",
+    "parts": 105,
+    "materials": 2,
+    "max_part_share": 0.314,
+    "max_tri_share": 0.499,
+    "unbound": 1,
+    "named_parts": 0,
+    "codes": [
+     {
+      "code": "G3",
+      "level": "ERROR",
+      "msg": "材质数 2 < 3：材质没分开，换皮要整件重做"
+     },
+     {
+      "code": "G4",
+      "level": "ERROR",
+      "msg": "眼部件不齐（命中 []）：左/右各至少一件"
+     },
+     {
+      "code": "G5",
+      "level": "ERROR",
+      "msg": "1/105 件无绑定（1%），且不全是眼部卡片：['Icosphere']"
+     }
+    ]
+   },
+   "verdict": "SPLIT_BLOCKED"
   },
   {
    "dir": "碧蓝航线-独角兽",
@@ -4350,7 +4541,7 @@
     {
      "level": "yellow",
      "code": "S35_CHECK_ABSENT",
-     "msg": "已到 S4+ 但资产根无 S3.5检查.json——贴图观感五项（接缝/颜色/串色/糊/四视图）没有登记处（零 UV/生成端直出贴图特例可忽略；规范 docs/1007、s3.5-texture）"
+     "msg": "已到 S4+ 但资产根无 S3.5检查.json——贴图观感五项（接缝/颜色/串色/糊/四视图）没有登记处（零 UV/生成端直出贴图特例可忽略；规范 docs/1007、s5a-texture-first）"
     },
     {
      "level": "yellow",
@@ -4654,23 +4845,42 @@
     "over_total": 6247,
     "verdict": "DEFORM_FAIL_KNOWN"
    },
+   "split": null,
    "verdict": "DEFORM_FAIL_KNOWN"
   },
   {
    "dir": "闪耀星骑士-百可花",
-   "flags": [],
+   "flags": [
+    {
+     "level": "yellow",
+     "code": "NO_SHUOMING",
+     "msg": "缺 说明.md（权威账本在 rigcheck-dist/闪耀星骑士-百可花，日记须与账本同树）（目录约定）"
+    }
+   ],
    "actions": [],
    "out_of_layer": 0,
    "asset_id": "闪耀星骑士-百可花",
    "status": "PASS",
    "generated": "2026-12-04T07:49:30+08:00",
-   "known_limits_n": 1,
+   "known_limits_n": 2,
    "tri": null,
    "joints": null,
    "morph": null,
-   "refs": null,
+   "refs": {
+    "character_art": "和服/参考图/权威源立绘/百可花-原始立绘.png",
+    "outfits": {
+     "和服": {
+      "character_art": "和服/参考图/权威源立绘/百可花-原始立绘.png",
+      "views": {
+       "back": "和服/参考图/三视图输入源/back.png",
+       "front": "和服/参考图/三视图输入源/front.png",
+       "left": "和服/参考图/三视图输入源/left.png"
+      }
+     }
+    }
+   },
    "material": null,
-   "primary_outfit": null,
+   "primary_outfit": "和服",
    "files": {
     "blend": {
      "raw": null,
@@ -4740,17 +4950,18 @@
    "upstream_glb": 6,
    "has_work": false,
    "views": [],
-   "pointer": 1,
-   "pointer_src": "当前阶段：S1",
-   "next_step": "S2 绑定 —— 用 `生成源（混元3d-3.0）/原始/百可花-混元v2-多视图.obj`（v2，帽子已修好、岛最少 1,560、连通块 1）；",
+   "pointer": null,
+   "pointer_src": null,
+   "next_step": null,
    "dir_path": "rigcheck-assets/闪耀星骑士-百可花",
-   "diary": "rigcheck-assets/闪耀星骑士-百可花/说明.md",
-   "ledger": "rigcheck-assets/闪耀星骑士-百可花/asset.json",
+   "diary": "rigcheck-dist/闪耀星骑士-百可花/说明.md",
+   "ledger": "rigcheck-dist/闪耀星骑士-百可花/asset.json",
    "stage_gen": "G4",
    "stage_ledger": "S1",
    "evidence": [],
    "known_limits": [
-    "G4 台账化：三版全登记（tripo v1/v3/v4 + v2 拆件贴图动作版），定版=v2 多视图版（帽子已修、岛最少 1,560、连通块 1）；绑骨后由 deliver 链整份重建"
+    "G4 台账化：三版全登记（tripo v1/v3/v4 + v2 拆件贴图动作版），定版=v2 多视图版（帽子已修、岛最少 1,560、连通块 1）；绑骨后由 deliver 链整份重建",
+    "仅素材/G4 入库：只有参考图与生成源，无绑定件"
    ],
    "reasons": [],
    "bone_axis": [],
@@ -4762,10 +4973,10 @@
      "stage": "S0",
      "role": "design_basis",
      "label": "基准立绘（设计意图）",
-     "path": null,
-     "url": null,
-     "available": false,
-     "note": "无登记立绘，也无三视图目录候选"
+     "path": "闪耀星骑士-百可花/和服/参考图/权威源立绘/百可花-原始立绘.png",
+     "url": "/闪耀星骑士-百可花/和服/参考图/权威源立绘/百可花-原始立绘.png",
+     "available": true,
+     "note": null
     },
     {
      "stage": "S1",
@@ -4827,12 +5038,12 @@
    ],
    "outfits": [
     {
-     "name": "默认",
-     "art": null,
-     "url": null,
-     "has_art": false,
+     "name": "和服",
+     "art": "和服/参考图/权威源立绘/百可花-原始立绘.png",
+     "url": "/闪耀星骑士-百可花/和服/参考图/权威源立绘/百可花-原始立绘.png",
+     "has_art": true,
      "delivered": true,
-     "source": "derived:default"
+     "source": "asset.json"
     }
    ],
    "generations": [
@@ -4851,23 +5062,40 @@
    ],
    "status_class": "PASS",
    "deform": null,
-   "verdict": "S3_PASS"
+   "split": null,
+   "verdict": "PASS_NO_DEFORM"
   },
   {
    "dir": "闪耀星骑士-静羽-心愿",
-   "flags": [],
+   "flags": [
+    {
+     "level": "yellow",
+     "code": "NO_SHUOMING",
+     "msg": "缺 说明.md（权威账本在 rigcheck-dist/闪耀星骑士-静羽-心愿，日记须与账本同树）（目录约定）"
+    }
+   ],
    "actions": [],
    "out_of_layer": 0,
    "asset_id": "闪耀星骑士-静羽-心愿",
    "status": "PASS",
    "generated": "2026-12-04T07:49:25+08:00",
-   "known_limits_n": 1,
+   "known_limits_n": 2,
    "tri": null,
    "joints": null,
    "morph": null,
-   "refs": null,
+   "refs": {
+    "character_art": "魔法少女/参考图/权威源立绘/静羽-心愿-原始立绘.png",
+    "outfits": {
+     "魔法少女": {
+      "character_art": "魔法少女/参考图/权威源立绘/静羽-心愿-原始立绘.png",
+      "views": {
+       "tpose": "魔法少女/参考图/三视图输入源/tpose.png"
+      }
+     }
+    }
+   },
    "material": null,
-   "primary_outfit": null,
+   "primary_outfit": "魔法少女",
    "files": {
     "blend": {
      "raw": null,
@@ -4938,17 +5166,18 @@
    "upstream_glb": 1,
    "has_work": false,
    "views": [],
-   "pointer": 1,
-   "pointer_src": "当前阶段：S1",
-   "next_step": "v1/v3 为 S2 起手候选（凝聚主体，权重好铺），v2/v4 存档备局部重建；",
+   "pointer": null,
+   "pointer_src": null,
+   "next_step": null,
    "dir_path": "rigcheck-assets/闪耀星骑士-静羽-心愿",
-   "diary": "rigcheck-assets/闪耀星骑士-静羽-心愿/说明.md",
-   "ledger": "rigcheck-assets/闪耀星骑士-静羽-心愿/asset.json",
+   "diary": "rigcheck-dist/闪耀星骑士-静羽-心愿/说明.md",
+   "ledger": "rigcheck-dist/闪耀星骑士-静羽-心愿/asset.json",
    "stage_gen": "G4",
    "stage_ledger": "S1",
    "evidence": [],
    "known_limits": [
-    "G4 台账化：四变体已登记（.work/variants 读数链），定版=绑骨换 v3（重绘1 观感第一但绑不动）；本 asset.json 由 G4 补入库建立，绑骨后由 deliver 链整份重建"
+    "G4 台账化：四变体已登记（.work/variants 读数链），定版=绑骨换 v3（重绘1 观感第一但绑不动）；本 asset.json 由 G4 补入库建立，绑骨后由 deliver 链整份重建",
+    "仅素材/G4 入库：只有参考图与生成源，无绑定件"
    ],
    "reasons": [],
    "bone_axis": [],
@@ -4960,10 +5189,10 @@
      "stage": "S0",
      "role": "design_basis",
      "label": "基准立绘（设计意图）",
-     "path": null,
-     "url": null,
-     "available": false,
-     "note": "无登记立绘，也无三视图目录候选"
+     "path": "闪耀星骑士-静羽-心愿/魔法少女/参考图/权威源立绘/静羽-心愿-原始立绘.png",
+     "url": "/闪耀星骑士-静羽-心愿/魔法少女/参考图/权威源立绘/静羽-心愿-原始立绘.png",
+     "available": true,
+     "note": null
     },
     {
      "stage": "S1",
@@ -5025,12 +5254,12 @@
    ],
    "outfits": [
     {
-     "name": "默认",
-     "art": null,
-     "url": null,
-     "has_art": false,
+     "name": "魔法少女",
+     "art": "魔法少女/参考图/权威源立绘/静羽-心愿-原始立绘.png",
+     "url": "/闪耀星骑士-静羽-心愿/魔法少女/参考图/权威源立绘/静羽-心愿-原始立绘.png",
+     "has_art": true,
      "delivered": true,
-     "source": "derived:default"
+     "source": "asset.json"
     }
    ],
    "generations": [
@@ -5049,7 +5278,8 @@
    ],
    "status_class": "PASS",
    "deform": null,
-   "verdict": "S3_PASS"
+   "split": null,
+   "verdict": "PASS_NO_DEFORM"
   }
  ],
  "other_dirs": [
@@ -5483,7 +5713,7 @@
   }
  ],
  "red": 4,
- "yellow": 129,
+ "yellow": 133,
  "pending_adrs": [
   {
    "adr": "ADR-003",
