@@ -28,3 +28,6 @@ defect/**/*.log
 
 # 迁移打包件是料不是账，别被 git add -A 扫进库（docs/219 账/料判据）
 *.tar.gz
+
+# 跨进程锁的旁路文件（R43-F3 file_lock 运行时生成，瞬态，不入账仓）
+*.lock
