@@ -1,0 +1,169 @@
+{
+ "generated": "2026-12-05T22:07:49+08:00",
+ "root": "rigcheck-dist/战舰少女-独角兽/常服/绑定工作区（tripo-p2.0）/unicorn_tripo_animated.glb",
+ "tool_rev": 1,
+ "rule_deps": {
+  "rig_families": "2026-12-04"
+ },
+ "src_sha256": "1bad116e318267ea",
+ "counts": {
+  "PASS": 1,
+  "WARN": 0,
+  "FAIL": 0
+ },
+ "counts_source": {
+  "PASS": 0,
+  "WARN": 0,
+  "FAIL": 0
+ },
+ "records": [
+  {
+   "file": "rigcheck-dist/战舰少女-独角兽/常服/绑定工作区（tripo-p2.0）/unicorn_tripo_animated.glb",
+   "src_sha256": "1bad116e318267ea",
+   "findings": [],
+   "bytes": 4923012,
+   "meshes": 1,
+   "primitives": 1,
+   "materials": 1,
+   "images": 1,
+   "skins": 1,
+   "joints": 73,
+   "animations": [
+    "Armature|angry_01.001_retarget"
+   ],
+   "extensionsUsed": [],
+   "vertices": 27674,
+   "triangles": 45360,
+   "morph_targets": 0,
+   "has_JOINTS_0": true,
+   "has_WEIGHTS_0": true,
+   "has_JOINTS_1": false,
+   "primitives_j_no_w": 0,
+   "primitives_w_no_j": 0,
+   "max_influences": 4,
+   "joint_index_max": 72,
+   "weight_sum_range": [
+    1.0,
+    1.0
+   ],
+   "weight_sum_bad_rows": 0,
+   "unweighted_vertices": 0,
+   "bbox": {
+    "min": [
+     -0.2671,
+     -0.0,
+     -0.1521
+    ],
+    "max": [
+     0.2671,
+     0.9995,
+     0.1521
+    ]
+   },
+   "height": 0.9995,
+   "up_extent": [
+    0.5342,
+    0.9995,
+    0.3042
+   ],
+   "anim_keys": [
+    {
+     "name": "Armature|angry_01.001_retarget",
+     "channels": 219,
+     "max_keys": 85
+    }
+   ],
+   "anatomy": {
+    "verdict": "OK",
+    "flags": [],
+    "bones_weighted": 62,
+    "families": [
+     {
+      "family": "hip",
+      "own_pct": 1.76,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "spine",
+      "own_pct": 5.95,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "neck",
+      "own_pct": 7.63,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "head",
+      "own_pct": 14.14,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "clavicle",
+      "own_pct": 2.3,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "upperarm",
+      "own_pct": 6.01,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "forearm",
+      "own_pct": 2.98,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "hand",
+      "own_pct": 0.96,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "thigh",
+      "own_pct": 23.31,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "calf",
+      "own_pct": 11.68,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "foot",
+      "own_pct": 2.86,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "toe",
+      "own_pct": 0.18,
+      "helper_pct": 0.0
+     }
+    ],
+    "top_bones": [
+     {
+      "bone": "DEF-spine.006",
+      "pct": 14.14
+     },
+     {
+      "bone": "DEF-thigh.L.001",
+      "pct": 8.27
+     },
+     {
+      "bone": "DEF-spine.005",
+      "pct": 7.63
+     },
+     {
+      "bone": "DEF-thigh.R.001",
+      "pct": 5.93
+     },
+     {
+      "bone": "DEF-thigh.L",
+      "pct": 5.4
+     }
+    ]
+   },
+   "verdict": "PASS",
+   "counted": true
+  }
+ ]
+}

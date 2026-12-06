@@ -31,3 +31,6 @@ defect/**/*.log
 
 # 跨进程锁的旁路文件（R43-F3 file_lock 运行时生成，瞬态，不入账仓）
 *.lock
+
+# e1_synthetic_test.py 的合成缺陷产物（每跑一次全量重建，属料不属账；docs/219 口径）
+synthetic/

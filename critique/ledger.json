@@ -1042,16 +1042,21 @@
           "evidence": [
             "AGENTS.md"
           ],
-          "status": "挂起",
-          "plan": "AGENTS.md 顶部加「目录 + 每节对应 docs 编号」，重复条目标「权威在 docs/00x」，长段落收缩为「见 docs/xxx」",
+          "status": "采纳",
           "status_history": [
             {
               "status": "挂起",
               "at": "2026-11-29",
               "by": "migrate"
+            },
+            {
+              "status": "采纳",
+              "at": "2026-12-06",
+              "by": "cli"
             }
           ],
-          "status_at": "2026-11-29"
+          "status_at": "2026-12-06",
+          "landed": "AGENTS.md 46 行（E1 ≤70 行卡住），只留 10 条红线 + 路由表；细节全在 skill/docs（docs/829 §二、831）"
         },
         {
           "id": "R7-F19",
@@ -1100,16 +1105,26 @@
           "evidence": [
             "docs/1008-oversize_bind_purge_2026-12-03.md"
           ],
-          "status": "挂起",
-          "plan": "_animlib/catalog.md 进 docs/README.md 清单并标「唯一不可再生资产」；unicorn_girl_rig_QC.md 迁 docs/ 编号存档（2026-12-03 该件随清仓删除，证据灭失，改为仅 catalog.md 待办）",
+          "status": "采纳",
           "status_history": [
             {
               "status": "挂起",
               "at": "2026-11-29",
               "by": "migrate"
+            },
+            {
+              "status": "采纳",
+              "at": "2026-12-06",
+              "by": "cli"
+            },
+            {
+              "status": "采纳",
+              "at": "2026-12-06",
+              "by": "cli"
             }
           ],
-          "status_at": "2026-11-29"
+          "status_at": "2026-12-06",
+          "landed": "docs/README L435 已把 _animlib/catalog.md 列入按用途索引，并标注 clips/src 为本机不可再生（2026-12-06 复核）"
         },
         {
           "id": "R7-F22",
@@ -1372,16 +1387,21 @@
           "evidence": [
             "docs/README.md"
           ],
-          "status": "挂起",
-          "plan": "docs/vrm-tutorial/ 加 README.md（指向 00-总纲 + 逐集清单），或 docs/README「按用途读」补逐集清单",
+          "status": "采纳",
           "status_history": [
             {
               "status": "挂起",
               "at": "2026-11-29",
               "by": "migrate"
+            },
+            {
+              "status": "采纳",
+              "at": "2026-12-06",
+              "by": "cli"
             }
           ],
-          "status_at": "2026-11-29"
+          "status_at": "2026-12-06",
+          "landed": "docs/vrm-tutorial/README.md（00-总纲入口 + 15 集清单）；tutorial-map 目录名改真链接；E17 守可达性（docs/833）"
         },
         {
           "id": "R7-F36",
@@ -1651,7 +1671,6 @@
           "evidence": [
             "_rigcheck/rigcheck_util.py",
             "_rigcheck/anim_probe.py",
-            "_rigcheck/expr_render.py",
             "_rigcheck/geodesic_bind.py",
             "_rigcheck/seam_slip.py",
             "_rigcheck/reports/critique/dup_scan_R9.json"
@@ -5373,8 +5392,7 @@
           "claim": "3D 指导栏取 D.parts（obj-three 读数），逐件表与「下一步建议」取 part_peek parts.json；丛雨-和服1 实测指导栏 16 件可疑（含负体积 4），逐件表/建议区 12 件（负体积按 docs/709 记体积不适用），同一变体两处件数与处置计数不等。rank 过滤修好后仍存在。",
           "status": "采纳",
           "evidence": [
-            "_rigcheck/defect_viewer/app.js",
-            "_rigcheck/reports/variant_crossview_fix_check.png"
+            "_rigcheck/defect_viewer/app.js"
           ],
           "status_at": "2026-12-01",
           "status_history": [
@@ -5394,7 +5412,14 @@
               "by": "cli"
             }
           ],
-          "landed": "权威=part_peek parts.json；viewer_serve.py 缓存键并入 parts.json mtime + obj_three.build(parts_override) 按权威判据铺色；app.js 指导栏改读 partmap；toollint/three-cache-fresh 闸；docs/1000 §七。49 组活跃变体 suspect 全对齐，真浏览器 12=12=12。"
+          "landed": "权威=part_peek parts.json；viewer_serve.py 缓存键并入 parts.json mtime + obj_three.build(parts_override) 按权威判据铺色；app.js 指导栏改读 partmap；toollint/three-cache-fresh 闸；docs/1000 §七。49 组活跃变体 suspect 全对齐，真浏览器 12=12=12。",
+          "evidence_retired": [
+            {
+              "path": "_rigcheck/reports/variant_crossview_fix_check.png",
+              "reason": "reports 证据图已随 dump 清理移除（2026-12-06 可达性/台账分诊轮）；结论本身已 landed，按 219 账料分治可由命令重跑",
+              "date": "2026-12-06"
+            }
+          ]
         },
         {
           "id": "R28-F9",
@@ -5474,8 +5499,7 @@
           "status": "采纳",
           "evidence": [
             "_rigcheck/defect_viewer/app.js:162",
-            "_rigcheck/defect_viewer/app.js:666",
-            "_rigcheck/reports/variant_crossview_fix_check.png"
+            "_rigcheck/defect_viewer/app.js:666"
           ],
           "landed": "app.js：emitStateHook 改为可提升的函数声明 function emitStateHook() {}，模块末尾仍可重绑定到 emitState；真浏览器 __viewerReady=true、变体页 4 卡与引导栏正常。",
           "status_at": "2026-12-01",
@@ -5484,6 +5508,13 @@
               "status": "采纳",
               "at": "2026-12-01",
               "by": "cli"
+            }
+          ],
+          "evidence_retired": [
+            {
+              "path": "_rigcheck/reports/variant_crossview_fix_check.png",
+              "reason": "reports 证据图已随 dump 清理移除（2026-12-06 可达性/台账分诊轮）；结论本身已 landed，按 219 账料分治可由命令重跑",
+              "date": "2026-12-06"
             }
           ]
         },
@@ -5495,8 +5526,7 @@
           "status": "采纳",
           "evidence": [
             "_rigcheck/viewer_serve.py:1341",
-            "_rigcheck/variant_redesign_check.py:53",
-            "_rigcheck/reports/repro_temp_serve.png"
+            "_rigcheck/variant_redesign_check.py:53"
           ],
           "status_at": "2026-12-01",
           "status_history": [
@@ -5511,7 +5541,14 @@
               "by": "cli"
             }
           ],
-          "landed": "viewer_serve 新增 _ViewerHTTPServer(request_queue_size=128) 替换裸 ThreadingHTTPServer；variant_redesign_check 就绪失败带 diag（viewerReady/hasV/readyState/scriptCount/vcard）；新代码连跑 3/3 PASS"
+          "landed": "viewer_serve 新增 _ViewerHTTPServer(request_queue_size=128) 替换裸 ThreadingHTTPServer；variant_redesign_check 就绪失败带 diag（viewerReady/hasV/readyState/scriptCount/vcard）；新代码连跑 3/3 PASS",
+          "evidence_retired": [
+            {
+              "path": "_rigcheck/reports/repro_temp_serve.png",
+              "reason": "reports 证据图已随 dump 清理移除（2026-12-06 可达性/台账分诊轮）；结论本身已 landed，按 219 账料分治可由命令重跑",
+              "date": "2026-12-06"
+            }
+          ]
         },
         {
           "id": "R28-F13",
@@ -6228,14 +6265,12 @@
           "category": "文档",
           "tier": "已复核",
           "claim": "八件镜像取证的主证据指针已死：docs/125:120/:137 把 _rigcheck/reports/mirror_forensics.json 当作 L3b 八件结论的证据源，该文件在盘上不存在（只剩同名目录 reports/mirror_forensics/ 内 8 张 PNG）——L3b『7 件未镜像 / 1 件碧蓝航线-独角兽底模镜像 / 战舰少女-独角兽不确定』这组结论目前无任何可复核读数支撑（docs/219 料不进库的清理把 JSON 删了，PNG 未被点名）",
-          "status": "挂起",
+          "status": "采纳",
           "evidence": [
             "docs/125-facing_axis_2026-11-29.md",
-            "_rigcheck/reports/mirror_forensics",
             "docs/219-reports_ledger_vs_dump_2026-12-02.md"
           ],
-          "plan": "125:120 与 :137 两处已改：证据指针改指现存可点的 reports/mirror_forensics/ 八张对照图，正文明写「机读读数已按 docs/219 出库、结论按已转述读」。余项：八件结论整体复核一次（重跑地标法取证、按 219 判据归档 dump），或明确降级为目视结论——需另开一轮",
-          "status_at": "2026-12-02",
+          "status_at": "2026-12-06",
           "status_history": [
             {
               "status": "挂起",
@@ -6247,8 +6282,21 @@
               "at": "2026-12-02",
               "by": "cli",
               "note": "R35 部分落地：指针可点了，机读读数仍缺"
+            },
+            {
+              "status": "采纳",
+              "at": "2026-12-06",
+              "by": "cli"
             }
-          ]
+          ],
+          "evidence_retired": [
+            {
+              "path": "_rigcheck/reports/mirror_forensics",
+              "reason": "reports 证据图已随 dump 清理移除（2026-12-06 可达性/台账分诊轮）；结论本身已 landed，按 219 账料分治可由命令重跑",
+              "date": "2026-12-06"
+            }
+          ],
+          "landed": "docs/125 L3b 指针对齐：json 与 8 张对照图均已按 docs/219 退役，行内写明「结论按已转述读、重取证按口径重跑」（2026-12-06）"
         },
         {
           "id": "R35-F4",
@@ -6314,8 +6362,7 @@
           "status": "采纳",
           "evidence": [
             "docs/125-facing_axis_2026-11-29.md",
-            "docs/127-ref_overlay_2026-11-29.md",
-            "_rigcheck/reports/mirror_forensics"
+            "docs/127-ref_overlay_2026-11-29.md"
           ],
           "status_at": "2026-12-02",
           "status_history": [
@@ -6331,7 +6378,14 @@
               "note": "R35 落地：单行内基准切换拆开"
             }
           ],
-          "landed": "docs/125 L3b 行重写：列首基准改为「网格相对原始立绘」（明写基准只认原始立绘，源网格非基准，见 127 §六）；结论拆成「相对原始立绘：7 件未镜像（丛雨/茉子/芳乃/小春/芦花/莲/战舰少女-独角兽）」与「碧蓝航线-独角兽 = 源 FBX 相对立绘镜像但交付件与立绘一致」，源网格侧那组另起一句不与立绘组混读"
+          "landed": "docs/125 L3b 行重写：列首基准改为「网格相对原始立绘」（明写基准只认原始立绘，源网格非基准，见 127 §六）；结论拆成「相对原始立绘：7 件未镜像（丛雨/茉子/芳乃/小春/芦花/莲/战舰少女-独角兽）」与「碧蓝航线-独角兽 = 源 FBX 相对立绘镜像但交付件与立绘一致」，源网格侧那组另起一句不与立绘组混读",
+          "evidence_retired": [
+            {
+              "path": "_rigcheck/reports/mirror_forensics",
+              "reason": "reports 证据图已随 dump 清理移除（2026-12-06 可达性/台账分诊轮）；结论本身已 landed，按 219 账料分治可由命令重跑",
+              "date": "2026-12-06"
+            }
+          ]
         },
         {
           "id": "R35-F7",
@@ -8836,8 +8890,8 @@
           "claim": "why层判据是约定不是结构：产物层(A)与机器判据层(B)真正共享，why层(C)靠人肉重发现。实锤断点：四视图观感五项fv_*三处各活一次机器零挂钩（s3.5-texture定义、s5-texturing重写、status_scan/deliver零消费）；S4入口'白模直接开绑属跳级'纯prose，rigfit/budget不查前置。改进：fv_*接status_scan信息项+s5卡改引用、asset.json加why_ref字段指回tutorial卡",
           "status": "挂起",
           "evidence": [
-            ".agents/skills/3d-asset-pipeline/references/s3.5-texture.md",
-            ".agents/skills/3d-asset-pipeline/references/s5-texturing.md",
+            ".agents/skills/3d-asset-pipeline/references/s4a-smart-uv.md",
+            ".agents/skills/3d-asset-pipeline/references/s5a-texture-first.md",
             "docs/204-s35_bridge_check_2026-12-01.md",
             "docs/210-texture_review_gap_and_plan_2026-12-01.md",
             "_rigcheck/status_scan.py",
@@ -8914,7 +8968,7 @@
             "docs/193-viewer_deform_ui_review_2026-12-01.md",
             "docs/152-viewer_ai_contract_2026-11-30.md"
           ],
-          "status_at": "2026-12-04",
+          "status_at": "2026-12-06",
           "status_history": [
             {
               "status": "挂起",
@@ -8932,9 +8986,14 @@
               "at": "2026-12-04",
               "by": "cli",
               "note": "2026-12-04 复核补记：快照外露 verdict_note/by/label；跨根读取回归测试"
+            },
+            {
+              "status": "采纳",
+              "at": "2026-12-06",
+              "by": "cli"
             }
           ],
-          "landed": "viewer_serve.py POST /api/verdict + _s35_apply_verdict（原子写/锁/fv_*白名单）；js/uv.js S3.5 三项按钮与 window.__S35；app.js snapshot().s35 归属守卫（checks 增 verdict_label/at/by/note，人给的判定理由可机读）；contract.json vw-s35-verdict/s35；test_s35_verdict.py 19 项（含 rigcheck-assets 跨根读取回归）；docs/204 §七、docs/1007 §四补记"
+          "landed": "viewer_serve.py POST /api/verdict + _s35_apply_verdict（原子写/锁/fv_*白名单）；js/uv.js S3.5 三项按钮与 window.__S35；app.js snapshot().s35 归属守卫；contract.json vw-s35-verdict/s35；测试 19 项（2026-12-06 已归并进 _rigcheck/test_verdict.py）；docs/204 §七、docs/1007 §四补记"
         },
         {
           "id": "R41-F4",
