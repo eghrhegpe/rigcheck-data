@@ -1,0 +1,101 @@
+{
+ "rev": "2026-12-01b",
+ "glb_sha256": "95afd67261012433",
+ "tool_rev": "2026-12-01b",
+ "file": "koharu_tripo_refit_final_anim.glb",
+ "vt": 179874,
+ "uv_tri": 59968,
+ "uv_islands": 1322,
+ "texel_density_px_per_m": {
+  "median": 17900.6,
+  "p10": 5096.5,
+  "p90": 41992.6,
+  "spread_x": 8.2
+ },
+ "island_density": {
+  "n": 1322,
+  "median": 22020.8,
+  "worst": 2253.1,
+  "blurred_lt500": 0,
+  "blur_area_pct": 0.0,
+  "worst_major": 5792.1,
+  "blur_px_per_m": 500,
+  "major_island_area_pct": 0.5,
+  "ample_px_per_m": 2000,
+  "over_px_per_m": 10000
+ },
+ "worst_islands_world": [
+  {
+   "px_per_m": 2253.1,
+   "center_xyz_m": [
+    -0.003,
+    0.558,
+    0.092
+   ],
+   "area_pct": 0.018
+  },
+  {
+   "px_per_m": 2371.5,
+   "center_xyz_m": [
+    0.009,
+    0.789,
+    0.099
+   ],
+   "area_pct": 0.003
+  },
+  {
+   "px_per_m": 2372.7,
+   "center_xyz_m": [
+    0.117,
+    0.779,
+    -0.053
+   ],
+   "area_pct": 0.006
+  },
+  {
+   "px_per_m": 2539.1,
+   "center_xyz_m": [
+    0.117,
+    0.611,
+    0.011
+   ],
+   "area_pct": 0.001
+  },
+  {
+   "px_per_m": 2600.9,
+   "center_xyz_m": [
+    -0.125,
+    0.216,
+    -0.026
+   ],
+   "area_pct": 0.002
+  }
+ ],
+ "uv_area_sum": 34.1126,
+ "degenerate_tri": 0,
+ "materials": 1,
+ "textures": 3,
+ "tex_desc": "4096x4096",
+ "total_texels": 50331648,
+ "images": 3,
+ "pot_ok": true,
+ "vram_mb": 201.3,
+ "uvmap": "_rigcheck/reports/uv/千恋万花-鞍马小春/koharu_tripo_refit_final_anim_uv.png",
+ "uvmap_bytes": 84837,
+ "uvmap_note": null,
+ "mat_note": "50.3M texel ≈ 201 MB 显存(RGBA8) · 1 材质（单图集 ✓）",
+ "verdict": "PASS（观感与成本无红线；取色方法见「①方法」）",
+ "verdict_code": "PASS",
+ "check_method": {
+  "text": "岛数 1322 > 200：本地采样型取色（立绘投影/岛均值/反投烘）禁做（602 四条全灭）；结构型逐岛平涂与直接用生成端贴图不受限",
+  "code": "SAMPLE_FORBIDDEN"
+ },
+ "check_quality": {
+  "text": "无 <500px/m 岛（岛级 median 22020.8、最糊 2253.1）→ 观感过；极差 8.2× >3.0 → 局部糊/过密并存，反投不可",
+  "code": "OK"
+ },
+ "check_cost": {
+  "text": "50.3M texel ≈ 201 MB 显存(RGBA8) · 1 材质（单图集 ✓）",
+  "code": "OK"
+ }
+}

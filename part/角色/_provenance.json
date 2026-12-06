@@ -1,0 +1,37 @@
+{
+ "schema": 1,
+ "asset": "角色",
+ "batches": {
+  "角色/生成源（tripo3d-p2）/智能网格": {
+   "updated": "2026-12-07T00:49:24",
+   "variants": {
+    "v1::x.obj::x.obj": {
+     "tag": "v1",
+     "tag_src": "auto",
+     "order": 1,
+     "origin": "x.obj",
+     "member": "x.obj",
+     "obj": "角色/生成源（tripo3d-p2）/智能网格/x-v1.obj",
+     "fbx": "",
+     "sha16": "fcb37ff9b0f7b28f"
+    }
+   }
+  },
+  "角色/甜品店服/生成源（tripo3d-p2）/智能网格": {
+   "updated": "2026-12-07T00:50:20",
+   "variants": {
+    "v1::x.obj::x.obj": {
+     "tag": "v1",
+     "tag_src": "auto",
+     "order": 1,
+     "origin": "x.obj",
+     "member": "x.obj",
+     "obj": "角色/甜品店服/生成源（tripo3d-p2）/智能网格/x-v1.obj",
+     "fbx": "",
+     "sha16": "fcb37ff9b0f7b28f"
+    }
+   }
+  }
+ },
+ "note": "genintake 入库溯源（docs/720）：tag_src=name 表示 -vN 抄自下载文件名，auto 表示按 --zip 自然序补号；order = 本次 --zip 的源序号；sha16 是入库后网格件指纹，与 *_parts.json 的 src_sha 同口径"
+}
