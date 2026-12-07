@@ -48,7 +48,7 @@
   "boundary",
   "name"
  ],
- "caveat": "同批互比，不对其他资产外推；碎≠碎，可疑件多为发丝/裙褶薄壳（docs/712）。基准版 = 当前批次加工起点，非最终版、非最优版，可替换（docs/717）。名次带 freshness 标注：stale/missing/unpinned/rev_skew 的读数不参与「可信冠军」口径（docs/720）。",
+ "caveat": "同批互比，不对其他资产外推；碎≠碎，可疑件多为发丝/裙褶薄壳（docs/712）。基准版 = 当前批次加工起点，非最终版、非最优版，可替换（docs/717）。名次带 freshness 标注：非 fresh 的读数不参与「可信冠军」口径（docs/720、1091）。",
  "variants": [
   {
    "name": "智能网格/x-v1.obj",

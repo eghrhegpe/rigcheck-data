@@ -1,0 +1,593 @@
+{
+ "tool_rev": 1,
+ "skin_mm": 2.0,
+ "n_deform": 73,
+ "bare": 0,
+ "out_of_piece": 32,
+ "bones": [
+  {
+   "bone": "DEF-spine",
+   "cover": 0.0,
+   "bare_mm": -229.5,
+   "own_gap_mm": 34.4,
+   "piece": "Body#4",
+   "verdict": "OK"
+  },
+  {
+   "bone": "DEF-spine.001",
+   "cover": 0.0,
+   "bare_mm": -199.6,
+   "own_gap_mm": -2.2,
+   "piece": "Body#15",
+   "verdict": "OK"
+  },
+  {
+   "bone": "DEF-spine.002",
+   "cover": 0.0,
+   "bare_mm": -169.7,
+   "own_gap_mm": -33.7,
+   "piece": "Body#41",
+   "verdict": "OK"
+  },
+  {
+   "bone": "DEF-spine.003",
+   "cover": 0.0,
+   "bare_mm": -139.9,
+   "own_gap_mm": -15.7,
+   "piece": "Body#15",
+   "verdict": "OK"
+  },
+  {
+   "bone": "DEF-spine.004",
+   "cover": 0.0,
+   "bare_mm": -129.4,
+   "own_gap_mm": -0.2,
+   "piece": "Body#15",
+   "verdict": "OK"
+  },
+  {
+   "bone": "DEF-spine.005",
+   "cover": 0.0,
+   "bare_mm": -87.6,
+   "own_gap_mm": 5.1,
+   "piece": "Body#18",
+   "verdict": "OK"
+  },
+  {
+   "bone": "DEF-spine.006",
+   "cover": 0.0,
+   "bare_mm": -67.7,
+   "own_gap_mm": -0.1,
+   "piece": "Body#18",
+   "verdict": "OK"
+  },
+  {
+   "bone": "DEF-pelvis.L",
+   "cover": 0.0,
+   "bare_mm": -256.1,
+   "own_gap_mm": 19.7,
+   "piece": "Body#3",
+   "verdict": "OK"
+  },
+  {
+   "bone": "DEF-pelvis.R",
+   "cover": 0.0,
+   "bare_mm": -262.1,
+   "own_gap_mm": 36.5,
+   "piece": "Body#4",
+   "verdict": "OK"
+  },
+  {
+   "bone": "DEF-thigh.L",
+   "cover": 0.0,
+   "bare_mm": -244.1,
+   "own_gap_mm": 37.2,
+   "piece": "Body#4",
+   "verdict": "OK"
+  },
+  {
+   "bone": "DEF-thigh.L.001",
+   "cover": 0.0,
+   "bare_mm": -379.1,
+   "own_gap_mm": 26.3,
+   "piece": "Body#6",
+   "verdict": "OK"
+  },
+  {
+   "bone": "DEF-shin.L",
+   "cover": 0.0,
+   "bare_mm": -510.4,
+   "own_gap_mm": 31.3,
+   "piece": "Body#3",
+   "verdict": "OK"
+  },
+  {
+   "bone": "DEF-shin.L.001",
+   "cover": 0.0,
+   "bare_mm": -599.5,
+   "own_gap_mm": 105.4,
+   "piece": "Body#0",
+   "verdict": "OK"
+  },
+  {
+   "bone": "DEF-foot.L",
+   "cover": 0.286,
+   "bare_mm": -686.7,
+   "own_gap_mm": null,
+   "piece": null,
+   "verdict": "OK"
+  },
+  {
+   "bone": "DEF-toe.L",
+   "cover": 0.0,
+   "bare_mm": -749.0,
+   "own_gap_mm": null,
+   "piece": null,
+   "verdict": "OK"
+  },
+  {
+   "bone": "DEF-thigh.R",
+   "cover": 0.0,
+   "bare_mm": -301.5,
+   "own_gap_mm": 49.5,
+   "piece": "Body#4",
+   "verdict": "OK"
+  },
+  {
+   "bone": "DEF-thigh.R.001",
+   "cover": 0.0,
+   "bare_mm": -366.9,
+   "own_gap_mm": 2.1,
+   "piece": "Body#34",
+   "verdict": "OK"
+  },
+  {
+   "bone": "DEF-shin.R",
+   "cover": 0.0,
+   "bare_mm": -431.6,
+   "own_gap_mm": -18.8,
+   "piece": "Body#3",
+   "verdict": "OK"
+  },
+  {
+   "bone": "DEF-shin.R.001",
+   "cover": 0.0,
+   "bare_mm": -486.8,
+   "own_gap_mm": 4.8,
+   "piece": "Body#3",
+   "verdict": "OK"
+  },
+  {
+   "bone": "DEF-foot.R",
+   "cover": 0.143,
+   "bare_mm": -541.9,
+   "own_gap_mm": 2.2,
+   "piece": "Body#30",
+   "verdict": "OK"
+  },
+  {
+   "bone": "DEF-toe.R",
+   "cover": 0.0,
+   "bare_mm": -600.1,
+   "own_gap_mm": 8.6,
+   "piece": "Body#30",
+   "verdict": "OK"
+  },
+  {
+   "bone": "DEF-shoulder.L",
+   "cover": 0.0,
+   "bare_mm": -98.7,
+   "own_gap_mm": 36.5,
+   "piece": "Body#15",
+   "verdict": "OK"
+  },
+  {
+   "bone": "DEF-upper_arm.L",
+   "cover": 0.0,
+   "bare_mm": -170.3,
+   "own_gap_mm": 54.1,
+   "piece": "Body#17",
+   "verdict": "OK"
+  },
+  {
+   "bone": "DEF-upper_arm.L.001",
+   "cover": 0.0,
+   "bare_mm": -132.8,
+   "own_gap_mm": 152.8,
+   "piece": "Body#8",
+   "verdict": "OK"
+  },
+  {
+   "bone": "DEF-forearm.L",
+   "cover": 0.0,
+   "bare_mm": -139.0,
+   "own_gap_mm": 78.0,
+   "piece": "Body#17",
+   "verdict": "OK"
+  },
+  {
+   "bone": "DEF-forearm.L.001",
+   "cover": 0.0,
+   "bare_mm": -178.3,
+   "own_gap_mm": -62.3,
+   "piece": "Body#4",
+   "verdict": "OK"
+  },
+  {
+   "bone": "DEF-hand.L",
+   "cover": 0.0,
+   "bare_mm": -231.4,
+   "own_gap_mm": null,
+   "piece": null,
+   "verdict": "OK"
+  },
+  {
+   "bone": "DEF-f_index.01.L",
+   "cover": 0.0,
+   "bare_mm": -273.3,
+   "own_gap_mm": null,
+   "piece": null,
+   "verdict": "OK"
+  },
+  {
+   "bone": "DEF-f_index.02.L",
+   "cover": 0.0,
+   "bare_mm": -292.3,
+   "own_gap_mm": null,
+   "piece": null,
+   "verdict": "OK"
+  },
+  {
+   "bone": "DEF-f_index.03.L",
+   "cover": 0.0,
+   "bare_mm": -303.8,
+   "own_gap_mm": null,
+   "piece": null,
+   "verdict": "OK"
+  },
+  {
+   "bone": "DEF-thumb.01.L",
+   "cover": 0.0,
+   "bare_mm": -239.8,
+   "own_gap_mm": -33.9,
+   "piece": "Body#4",
+   "verdict": "OK"
+  },
+  {
+   "bone": "DEF-thumb.02.L",
+   "cover": 0.0,
+   "bare_mm": -254.9,
+   "own_gap_mm": null,
+   "piece": null,
+   "verdict": "OK"
+  },
+  {
+   "bone": "DEF-thumb.03.L",
+   "cover": 0.0,
+   "bare_mm": -268.9,
+   "own_gap_mm": -13.2,
+   "piece": "Body#4",
+   "verdict": "OK"
+  },
+  {
+   "bone": "DEF-palm.01.L",
+   "cover": 0.0,
+   "bare_mm": -243.9,
+   "own_gap_mm": null,
+   "piece": null,
+   "verdict": "OK"
+  },
+  {
+   "bone": "DEF-f_middle.01.L",
+   "cover": 0.0,
+   "bare_mm": -275.0,
+   "own_gap_mm": null,
+   "piece": null,
+   "verdict": "OK"
+  },
+  {
+   "bone": "DEF-f_middle.02.L",
+   "cover": 0.0,
+   "bare_mm": -295.4,
+   "own_gap_mm": null,
+   "piece": null,
+   "verdict": "OK"
+  },
+  {
+   "bone": "DEF-f_middle.03.L",
+   "cover": 0.0,
+   "bare_mm": -307.3,
+   "own_gap_mm": null,
+   "piece": null,
+   "verdict": "OK"
+  },
+  {
+   "bone": "DEF-palm.02.L",
+   "cover": 0.0,
+   "bare_mm": -245.7,
+   "own_gap_mm": null,
+   "piece": null,
+   "verdict": "OK"
+  },
+  {
+   "bone": "DEF-f_ring.01.L",
+   "cover": 0.0,
+   "bare_mm": -275.6,
+   "own_gap_mm": null,
+   "piece": null,
+   "verdict": "OK"
+  },
+  {
+   "bone": "DEF-f_ring.02.L",
+   "cover": 0.0,
+   "bare_mm": -293.4,
+   "own_gap_mm": null,
+   "piece": null,
+   "verdict": "OK"
+  },
+  {
+   "bone": "DEF-f_ring.03.L",
+   "cover": 0.0,
+   "bare_mm": -304.7,
+   "own_gap_mm": 20.7,
+   "piece": "Body#4",
+   "verdict": "OK"
+  },
+  {
+   "bone": "DEF-palm.03.L",
+   "cover": 0.0,
+   "bare_mm": -245.6,
+   "own_gap_mm": null,
+   "piece": null,
+   "verdict": "OK"
+  },
+  {
+   "bone": "DEF-f_pinky.01.L",
+   "cover": 0.0,
+   "bare_mm": -276.2,
+   "own_gap_mm": null,
+   "piece": null,
+   "verdict": "OK"
+  },
+  {
+   "bone": "DEF-f_pinky.02.L",
+   "cover": 0.0,
+   "bare_mm": -286.2,
+   "own_gap_mm": null,
+   "piece": null,
+   "verdict": "OK"
+  },
+  {
+   "bone": "DEF-f_pinky.03.L",
+   "cover": 0.0,
+   "bare_mm": -293.6,
+   "own_gap_mm": -18.2,
+   "piece": "Body#4",
+   "verdict": "OK"
+  },
+  {
+   "bone": "DEF-palm.04.L",
+   "cover": 0.0,
+   "bare_mm": -244.6,
+   "own_gap_mm": null,
+   "piece": null,
+   "verdict": "OK"
+  },
+  {
+   "bone": "DEF-shoulder.R",
+   "cover": 0.0,
+   "bare_mm": -161.9,
+   "own_gap_mm": 17.3,
+   "piece": "Body#15",
+   "verdict": "OK"
+  },
+  {
+   "bone": "DEF-upper_arm.R",
+   "cover": 0.0,
+   "bare_mm": -243.3,
+   "own_gap_mm": 16.5,
+   "piece": "Body#29",
+   "verdict": "OK"
+  },
+  {
+   "bone": "DEF-upper_arm.R.001",
+   "cover": 0.0,
+   "bare_mm": -288.5,
+   "own_gap_mm": 36.2,
+   "piece": "Body#29",
+   "verdict": "OK"
+  },
+  {
+   "bone": "DEF-forearm.R",
+   "cover": 0.0,
+   "bare_mm": -332.2,
+   "own_gap_mm": 43.9,
+   "piece": "Body#29",
+   "verdict": "OK"
+  },
+  {
+   "bone": "DEF-forearm.R.001",
+   "cover": 0.0,
+   "bare_mm": -358.7,
+   "own_gap_mm": 14.5,
+   "piece": "Body#29",
+   "verdict": "OK"
+  },
+  {
+   "bone": "DEF-hand.R",
+   "cover": 0.0,
+   "bare_mm": -386.8,
+   "own_gap_mm": 131.2,
+   "piece": "Body#4",
+   "verdict": "OK"
+  },
+  {
+   "bone": "DEF-f_index.01.R",
+   "cover": 0.0,
+   "bare_mm": -418.5,
+   "own_gap_mm": null,
+   "piece": null,
+   "verdict": "OK"
+  },
+  {
+   "bone": "DEF-f_index.02.R",
+   "cover": 0.0,
+   "bare_mm": -424.0,
+   "own_gap_mm": null,
+   "piece": null,
+   "verdict": "OK"
+  },
+  {
+   "bone": "DEF-f_index.03.R",
+   "cover": 0.0,
+   "bare_mm": -424.7,
+   "own_gap_mm": -41.8,
+   "piece": "Body#29",
+   "verdict": "OK"
+  },
+  {
+   "bone": "DEF-thumb.01.R",
+   "cover": 0.0,
+   "bare_mm": -389.5,
+   "own_gap_mm": 48.9,
+   "piece": "Body#4",
+   "verdict": "OK"
+  },
+  {
+   "bone": "DEF-thumb.02.R",
+   "cover": 0.0,
+   "bare_mm": -395.1,
+   "own_gap_mm": null,
+   "piece": null,
+   "verdict": "OK"
+  },
+  {
+   "bone": "DEF-thumb.03.R",
+   "cover": 0.0,
+   "bare_mm": -400.8,
+   "own_gap_mm": 28.6,
+   "piece": "Body#29",
+   "verdict": "OK"
+  },
+  {
+   "bone": "DEF-palm.01.R",
+   "cover": 0.0,
+   "bare_mm": -400.4,
+   "own_gap_mm": 9.9,
+   "piece": "Body#29",
+   "verdict": "OK"
+  },
+  {
+   "bone": "DEF-f_middle.01.R",
+   "cover": 0.0,
+   "bare_mm": -415.9,
+   "own_gap_mm": null,
+   "piece": null,
+   "verdict": "OK"
+  },
+  {
+   "bone": "DEF-f_middle.02.R",
+   "cover": 0.0,
+   "bare_mm": -420.1,
+   "own_gap_mm": null,
+   "piece": null,
+   "verdict": "OK"
+  },
+  {
+   "bone": "DEF-f_middle.03.R",
+   "cover": 0.0,
+   "bare_mm": -418.9,
+   "own_gap_mm": null,
+   "piece": null,
+   "verdict": "OK"
+  },
+  {
+   "bone": "DEF-palm.02.R",
+   "cover": 0.0,
+   "bare_mm": -398.8,
+   "own_gap_mm": null,
+   "piece": null,
+   "verdict": "OK"
+  },
+  {
+   "bone": "DEF-f_ring.01.R",
+   "cover": 0.0,
+   "bare_mm": -411.5,
+   "own_gap_mm": null,
+   "piece": null,
+   "verdict": "OK"
+  },
+  {
+   "bone": "DEF-f_ring.02.R",
+   "cover": 0.0,
+   "bare_mm": -412.6,
+   "own_gap_mm": null,
+   "piece": null,
+   "verdict": "OK"
+  },
+  {
+   "bone": "DEF-f_ring.03.R",
+   "cover": 0.0,
+   "bare_mm": -409.8,
+   "own_gap_mm": 18.3,
+   "piece": "Body#4",
+   "verdict": "OK"
+  },
+  {
+   "bone": "DEF-palm.03.R",
+   "cover": 0.0,
+   "bare_mm": -395.2,
+   "own_gap_mm": null,
+   "piece": null,
+   "verdict": "OK"
+  },
+  {
+   "bone": "DEF-f_pinky.01.R",
+   "cover": 0.0,
+   "bare_mm": -404.2,
+   "own_gap_mm": null,
+   "piece": null,
+   "verdict": "OK"
+  },
+  {
+   "bone": "DEF-f_pinky.02.R",
+   "cover": 0.0,
+   "bare_mm": -402.4,
+   "own_gap_mm": null,
+   "piece": null,
+   "verdict": "OK"
+  },
+  {
+   "bone": "DEF-f_pinky.03.R",
+   "cover": 0.0,
+   "bare_mm": -400.3,
+   "own_gap_mm": 3.7,
+   "piece": "Body#4",
+   "verdict": "OK"
+  },
+  {
+   "bone": "DEF-palm.04.R",
+   "cover": 0.0,
+   "bare_mm": -390.7,
+   "own_gap_mm": 53.7,
+   "piece": "Body#4",
+   "verdict": "OK"
+  },
+  {
+   "bone": "DEF-breast.L",
+   "cover": 0.0,
+   "bare_mm": -124.2,
+   "own_gap_mm": 4.9,
+   "piece": "Body#10",
+   "verdict": "OK"
+  },
+  {
+   "bone": "DEF-breast.R",
+   "cover": 0.0,
+   "bare_mm": -224.1,
+   "own_gap_mm": 34.4,
+   "piece": "Body#9",
+   "verdict": "OK"
+  }
+ ]
+}

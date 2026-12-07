@@ -1,0 +1,29 @@
+{
+ "tool_rev": 2,
+ "source": "split_gate",
+ "gate_rev": 1,
+ "verdict": "SPLIT_FAIL",
+ "parts": 105,
+ "materials": 2,
+ "max_part_share": 0.314,
+ "max_tri_share": 0.499,
+ "unbound": 1,
+ "named_parts": 0,
+ "codes": [
+  {
+   "code": "G3",
+   "level": "ERROR",
+   "msg": "材质数 2 < 3：材质没分开，换皮要整件重做"
+  },
+  {
+   "code": "G4",
+   "level": "ERROR",
+   "msg": "眼部件不齐（命中 []）：左/右各至少一件"
+  },
+  {
+   "code": "G5",
+   "level": "ERROR",
+   "msg": "1/105 件无绑定（1%），且不全是眼部卡片：['Icosphere']"
+  }
+ ]
+}

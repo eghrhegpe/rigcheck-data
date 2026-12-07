@@ -1,0 +1,528 @@
+{
+ "rows": [
+  {
+   "fam": "A/B 对照(obj_diff)",
+   "key": "boundary_edges",
+   "n": 151,
+   "fire": 72,
+   "rate": 0.477,
+   "verdict": "饱和"
+  },
+  {
+   "fam": "A/B 对照(obj_diff)",
+   "key": "components",
+   "n": 151,
+   "fire": 82,
+   "rate": 0.543,
+   "verdict": "饱和"
+  },
+  {
+   "fam": "A/B 对照(obj_diff)",
+   "key": "dup_verts",
+   "n": 151,
+   "fire": 58,
+   "rate": 0.384,
+   "verdict": "饱和"
+  },
+  {
+   "fam": "A/B 对照(obj_diff)",
+   "key": "faces",
+   "n": 151,
+   "fire": 0,
+   "rate": 0.0,
+   "verdict": "零区分·恒通过"
+  },
+  {
+   "fam": "A/B 对照(obj_diff)",
+   "key": "flip_edges",
+   "n": 151,
+   "fire": 60,
+   "rate": 0.397,
+   "verdict": "饱和"
+  },
+  {
+   "fam": "A/B 对照(obj_diff)",
+   "key": "nonmanifold_edges",
+   "n": 151,
+   "fire": 53,
+   "rate": 0.351,
+   "verdict": "饱和"
+  },
+  {
+   "fam": "A/B 对照(obj_diff)",
+   "key": "sheet_comps",
+   "n": 151,
+   "fire": 40,
+   "rate": 0.265,
+   "verdict": "有区分"
+  },
+  {
+   "fam": "A/B 对照(obj_diff)",
+   "key": "tri_equiv",
+   "n": 151,
+   "fire": 75,
+   "rate": 0.497,
+   "verdict": "饱和"
+  },
+  {
+   "fam": "A/B 对照(obj_diff)",
+   "key": "uv",
+   "n": 151,
+   "fire": 14,
+   "rate": 0.093,
+   "verdict": "有区分"
+  },
+  {
+   "fam": "A/B 对照(obj_diff)",
+   "key": "verts",
+   "n": 151,
+   "fire": 0,
+   "rate": 0.0,
+   "verdict": "零区分·恒通过"
+  },
+  {
+   "fam": "A/B 对照(obj_diff)",
+   "key": "weld_boundary_edges",
+   "n": 151,
+   "fire": 65,
+   "rate": 0.43,
+   "verdict": "饱和"
+  },
+  {
+   "fam": "A/B 对照(obj_diff)",
+   "key": "weld_components",
+   "n": 151,
+   "fire": 66,
+   "rate": 0.437,
+   "verdict": "饱和"
+  },
+  {
+   "fam": "multipart L0",
+   "key": "TEXTURE_MISSING",
+   "n": 2,
+   "fire": 1,
+   "rate": 0.5,
+   "verdict": "样本不足"
+  },
+  {
+   "fam": "split_gate",
+   "key": "G1",
+   "n": 4,
+   "fire": 3,
+   "rate": 0.75,
+   "verdict": "饱和"
+  },
+  {
+   "fam": "split_gate",
+   "key": "G2",
+   "n": 4,
+   "fire": 3,
+   "rate": 0.75,
+   "verdict": "饱和"
+  },
+  {
+   "fam": "split_gate",
+   "key": "G3",
+   "n": 4,
+   "fire": 4,
+   "rate": 1.0,
+   "verdict": "零区分·恒红"
+  },
+  {
+   "fam": "split_gate",
+   "key": "G4",
+   "n": 4,
+   "fire": 4,
+   "rate": 1.0,
+   "verdict": "零区分·恒红"
+  },
+  {
+   "fam": "split_gate",
+   "key": "G5",
+   "n": 4,
+   "fire": 1,
+   "rate": 0.25,
+   "verdict": "有区分"
+  },
+  {
+   "fam": "split_gate",
+   "key": "G6",
+   "n": 4,
+   "fire": 3,
+   "rate": 0.75,
+   "verdict": "饱和"
+  }
+ ],
+ "density": {
+  "A/B 对照(obj_diff)": {
+   "n": 151,
+   "keys": 12,
+   "mean_fired": 3.87,
+   "green": 10
+  }
+ },
+ "neutral": [
+  {
+   "fam": "A/B 对照(obj_diff)",
+   "key": "faces",
+   "n": 151
+  },
+  {
+   "fam": "A/B 对照(obj_diff)",
+   "key": "verts",
+   "n": 151
+  }
+ ],
+ "selection": [
+  {
+   "asset": "千恋万花-丛雨",
+   "n_var": 19,
+   "key": "n_suspect",
+   "distinct": 12,
+   "blank": false
+  },
+  {
+   "asset": "千恋万花-丛雨",
+   "n_var": 19,
+   "key": "nonmanifold",
+   "distinct": 18,
+   "blank": false
+  },
+  {
+   "asset": "千恋万花-丛雨",
+   "n_var": 19,
+   "key": "flip",
+   "distinct": 17,
+   "blank": false
+  },
+  {
+   "asset": "千恋万花-丛雨",
+   "n_var": 19,
+   "key": "components",
+   "distinct": 16,
+   "blank": false
+  },
+  {
+   "asset": "千恋万花-丛雨",
+   "n_var": 19,
+   "key": "boundary",
+   "distinct": 18,
+   "blank": false
+  },
+  {
+   "asset": "千恋万花-常陆茉子",
+   "n_var": 22,
+   "key": "n_suspect",
+   "distinct": 15,
+   "blank": false
+  },
+  {
+   "asset": "千恋万花-常陆茉子",
+   "n_var": 22,
+   "key": "nonmanifold",
+   "distinct": 18,
+   "blank": false
+  },
+  {
+   "asset": "千恋万花-常陆茉子",
+   "n_var": 22,
+   "key": "flip",
+   "distinct": 17,
+   "blank": false
+  },
+  {
+   "asset": "千恋万花-常陆茉子",
+   "n_var": 22,
+   "key": "components",
+   "distinct": 16,
+   "blank": false
+  },
+  {
+   "asset": "千恋万花-常陆茉子",
+   "n_var": 22,
+   "key": "boundary",
+   "distinct": 18,
+   "blank": false
+  },
+  {
+   "asset": "千恋万花-朝武芳乃",
+   "n_var": 24,
+   "key": "n_suspect",
+   "distinct": 10,
+   "blank": false
+  },
+  {
+   "asset": "千恋万花-朝武芳乃",
+   "n_var": 24,
+   "key": "nonmanifold",
+   "distinct": 16,
+   "blank": false
+  },
+  {
+   "asset": "千恋万花-朝武芳乃",
+   "n_var": 24,
+   "key": "flip",
+   "distinct": 16,
+   "blank": false
+  },
+  {
+   "asset": "千恋万花-朝武芳乃",
+   "n_var": 24,
+   "key": "components",
+   "distinct": 15,
+   "blank": false
+  },
+  {
+   "asset": "千恋万花-朝武芳乃",
+   "n_var": 24,
+   "key": "boundary",
+   "distinct": 16,
+   "blank": false
+  },
+  {
+   "asset": "千恋万花-鞍马小春",
+   "n_var": 2,
+   "key": "n_suspect",
+   "distinct": 2,
+   "blank": false
+  },
+  {
+   "asset": "千恋万花-鞍马小春",
+   "n_var": 2,
+   "key": "nonmanifold",
+   "distinct": 2,
+   "blank": false
+  },
+  {
+   "asset": "千恋万花-鞍马小春",
+   "n_var": 2,
+   "key": "flip",
+   "distinct": 2,
+   "blank": false
+  },
+  {
+   "asset": "千恋万花-鞍马小春",
+   "n_var": 2,
+   "key": "components",
+   "distinct": 2,
+   "blank": false
+  },
+  {
+   "asset": "千恋万花-鞍马小春",
+   "n_var": 2,
+   "key": "boundary",
+   "distinct": 2,
+   "blank": false
+  },
+  {
+   "asset": "千恋万花-马庭芦花",
+   "n_var": 7,
+   "key": "n_suspect",
+   "distinct": 5,
+   "blank": false
+  },
+  {
+   "asset": "千恋万花-马庭芦花",
+   "n_var": 7,
+   "key": "nonmanifold",
+   "distinct": 6,
+   "blank": false
+  },
+  {
+   "asset": "千恋万花-马庭芦花",
+   "n_var": 7,
+   "key": "flip",
+   "distinct": 5,
+   "blank": false
+  },
+  {
+   "asset": "千恋万花-马庭芦花",
+   "n_var": 7,
+   "key": "components",
+   "distinct": 5,
+   "blank": false
+  },
+  {
+   "asset": "千恋万花-马庭芦花",
+   "n_var": 7,
+   "key": "boundary",
+   "distinct": 6,
+   "blank": false
+  },
+  {
+   "asset": "战舰少女-独角兽",
+   "n_var": 7,
+   "key": "n_suspect",
+   "distinct": 6,
+   "blank": false
+  },
+  {
+   "asset": "战舰少女-独角兽",
+   "n_var": 7,
+   "key": "nonmanifold",
+   "distinct": 7,
+   "blank": false
+  },
+  {
+   "asset": "战舰少女-独角兽",
+   "n_var": 7,
+   "key": "flip",
+   "distinct": 6,
+   "blank": false
+  },
+  {
+   "asset": "战舰少女-独角兽",
+   "n_var": 7,
+   "key": "components",
+   "distinct": 6,
+   "blank": false
+  },
+  {
+   "asset": "战舰少女-独角兽",
+   "n_var": 7,
+   "key": "boundary",
+   "distinct": 7,
+   "blank": false
+  },
+  {
+   "asset": "永不枯萎的世界与终焉之花-莲",
+   "n_var": 7,
+   "key": "n_suspect",
+   "distinct": 2,
+   "blank": false
+  },
+  {
+   "asset": "永不枯萎的世界与终焉之花-莲",
+   "n_var": 7,
+   "key": "nonmanifold",
+   "distinct": 2,
+   "blank": false
+  },
+  {
+   "asset": "永不枯萎的世界与终焉之花-莲",
+   "n_var": 7,
+   "key": "flip",
+   "distinct": 2,
+   "blank": false
+  },
+  {
+   "asset": "永不枯萎的世界与终焉之花-莲",
+   "n_var": 7,
+   "key": "components",
+   "distinct": 2,
+   "blank": false
+  },
+  {
+   "asset": "永不枯萎的世界与终焉之花-莲",
+   "n_var": 7,
+   "key": "boundary",
+   "distinct": 4,
+   "blank": false
+  },
+  {
+   "asset": "碧蓝航线-独角兽",
+   "n_var": 6,
+   "key": "n_suspect",
+   "distinct": 4,
+   "blank": false
+  },
+  {
+   "asset": "碧蓝航线-独角兽",
+   "n_var": 6,
+   "key": "nonmanifold",
+   "distinct": 6,
+   "blank": false
+  },
+  {
+   "asset": "碧蓝航线-独角兽",
+   "n_var": 6,
+   "key": "flip",
+   "distinct": 5,
+   "blank": false
+  },
+  {
+   "asset": "碧蓝航线-独角兽",
+   "n_var": 6,
+   "key": "components",
+   "distinct": 5,
+   "blank": false
+  },
+  {
+   "asset": "碧蓝航线-独角兽",
+   "n_var": 6,
+   "key": "boundary",
+   "distinct": 6,
+   "blank": false
+  },
+  {
+   "asset": "闪耀星骑士-百可花",
+   "n_var": 6,
+   "key": "n_suspect",
+   "distinct": 5,
+   "blank": false
+  },
+  {
+   "asset": "闪耀星骑士-百可花",
+   "n_var": 6,
+   "key": "nonmanifold",
+   "distinct": 5,
+   "blank": false
+  },
+  {
+   "asset": "闪耀星骑士-百可花",
+   "n_var": 6,
+   "key": "flip",
+   "distinct": 5,
+   "blank": false
+  },
+  {
+   "asset": "闪耀星骑士-百可花",
+   "n_var": 6,
+   "key": "components",
+   "distinct": 5,
+   "blank": false
+  },
+  {
+   "asset": "闪耀星骑士-百可花",
+   "n_var": 6,
+   "key": "boundary",
+   "distinct": 5,
+   "blank": false
+  },
+  {
+   "asset": "闪耀星骑士-静羽-心愿",
+   "n_var": 7,
+   "key": "n_suspect",
+   "distinct": 5,
+   "blank": false
+  },
+  {
+   "asset": "闪耀星骑士-静羽-心愿",
+   "n_var": 7,
+   "key": "nonmanifold",
+   "distinct": 7,
+   "blank": false
+  },
+  {
+   "asset": "闪耀星骑士-静羽-心愿",
+   "n_var": 7,
+   "key": "flip",
+   "distinct": 7,
+   "blank": false
+  },
+  {
+   "asset": "闪耀星骑士-静羽-心愿",
+   "n_var": 7,
+   "key": "components",
+   "distinct": 7,
+   "blank": false
+  },
+  {
+   "asset": "闪耀星骑士-静羽-心愿",
+   "n_var": 7,
+   "key": "boundary",
+   "distinct": 7,
+   "blank": false
+  }
+ ]
+}

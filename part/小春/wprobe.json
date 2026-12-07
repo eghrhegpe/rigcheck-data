@@ -1,0 +1,226 @@
+{
+ "tool_rev": 1,
+ "meshes": [
+  "arm_L",
+  "arm_R",
+  "body",
+  "brow_L",
+  "brow_R",
+  "brow_tail_R",
+  "eyelid_L",
+  "eyelid_R",
+  "face",
+  "glint_L_01",
+  "glint_L_02",
+  "glint_R_01",
+  "glint_R_02",
+  "hair_bun_L",
+  "hair_bun_R",
+  "hair_cap",
+  "hair_tail_L",
+  "hair_tail_R",
+  "iris_L",
+  "iris_R",
+  "kimono_01",
+  "kimono_02",
+  "kimono_03",
+  "lash_L",
+  "lash_lower_L",
+  "lash_lower_R",
+  "lash_R",
+  "lash_upper_L",
+  "lash_upper_R",
+  "mouth_inner",
+  "mouth_lower",
+  "mouth_upper",
+  "neck_head",
+  "obi_band",
+  "obi_bow_01",
+  "obi_bow_02",
+  "shoe_L_01",
+  "shoe_L_02",
+  "shoe_L_03",
+  "shoe_L_04",
+  "shoe_L_05",
+  "shoe_L_06",
+  "shoe_R_01",
+  "shoe_R_02",
+  "shoe_R_03",
+  "shoe_R_04",
+  "shoe_R_05",
+  "shoe_R_06",
+  "skirt",
+  "sleeve_trim_L_01",
+  "sleeve_trim_L_02",
+  "sleeve_trim_L_03",
+  "sleeve_trim_L_04",
+  "sleeve_trim_L_05",
+  "sleeve_trim_R_01",
+  "sleeve_trim_R_02",
+  "sleeve_trim_R_03",
+  "sleeve_trim_R_04"
+ ],
+ "pure_w": 0.2,
+ "deg": 25.0,
+ "thr_mm": 2.0,
+ "expect": {
+  "hand": [
+   80.0,
+   50.0
+  ],
+  "arm": [
+   80.0,
+   50.0
+  ],
+  "leg": [
+   55.0,
+   30.0
+  ]
+ },
+ "chains": [
+  {
+   "chain": "hand",
+   "side": "L",
+   "driver": "hand_fk.L",
+   "moved": 1003,
+   "pure": 1003,
+   "purity": 100.0,
+   "seize": 0,
+   "dist_p50_mm": 10.9,
+   "dist_p90_mm": 29.5,
+   "bone_len_mm": 64.7,
+   "dyn_p50_mm": 18.4,
+   "dyn_p90_mm": 27.7,
+   "top_dom": [
+    [
+     "DEF-hand.L",
+     986
+    ],
+    [
+     "DEF-forearm.L",
+     17
+    ]
+   ],
+   "verdict": "CLEAN",
+   "tried": [
+    "hand_fk.L",
+    "hand.L",
+    "DEF-hand.L"
+   ]
+  },
+  {
+   "chain": "hand",
+   "side": "R",
+   "driver": "hand_fk.R",
+   "moved": 997,
+   "pure": 997,
+   "purity": 100.0,
+   "seize": 0,
+   "dist_p50_mm": 9.7,
+   "dist_p90_mm": 26.6,
+   "bone_len_mm": 64.7,
+   "dyn_p50_mm": 18.5,
+   "dyn_p90_mm": 27.7,
+   "top_dom": [
+    [
+     "DEF-hand.R",
+     980
+    ],
+    [
+     "DEF-forearm.R",
+     17
+    ]
+   ],
+   "verdict": "CLEAN",
+   "tried": [
+    "hand_fk.R",
+    "hand.R",
+    "DEF-hand.R"
+   ]
+  },
+  {
+   "chain": "leg",
+   "side": "L",
+   "driver": "thigh_fk.L",
+   "moved": 3761,
+   "pure": 3164,
+   "purity": 84.1,
+   "seize": 597,
+   "dist_p50_mm": 32.6,
+   "dist_p90_mm": 179.2,
+   "bone_len_mm": 85.7,
+   "dyn_p50_mm": 138.1,
+   "dyn_p90_mm": 168.0,
+   "top_dom": [
+    [
+     "DEF-foot.L",
+     1079
+    ],
+    [
+     "DEF-thigh.L",
+     735
+    ],
+    [
+     "DEF-toe.L",
+     669
+    ],
+    [
+     "DEF-spine.001",
+     373
+    ],
+    [
+     "DEF-spine",
+     337
+    ]
+   ],
+   "verdict": "CLEAN",
+   "tried": [
+    "thigh_fk.L",
+    "thigh.L",
+    "DEF-thigh.L"
+   ]
+  },
+  {
+   "chain": "leg",
+   "side": "R",
+   "driver": "thigh_fk.R",
+   "moved": 4017,
+   "pure": 3272,
+   "purity": 81.5,
+   "seize": 745,
+   "dist_p50_mm": 36.8,
+   "dist_p90_mm": 158.0,
+   "bone_len_mm": 85.7,
+   "dyn_p50_mm": 138.1,
+   "dyn_p90_mm": 167.4,
+   "top_dom": [
+    [
+     "DEF-foot.R",
+     1250
+    ],
+    [
+     "DEF-spine",
+     871
+    ],
+    [
+     "DEF-toe.R",
+     626
+    ],
+    [
+     "DEF-thigh.R",
+     486
+    ],
+    [
+     "DEF-spine.001",
+     291
+    ]
+   ],
+   "verdict": "CLEAN",
+   "tried": [
+    "thigh_fk.R",
+    "thigh.R",
+    "DEF-thigh.R"
+   ]
+  }
+ ]
+}

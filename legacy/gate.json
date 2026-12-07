@@ -1,0 +1,193 @@
+{
+ "generated": "2026-12-06T10:59:43+08:00",
+ "root": "/tmp/congyu_rebuilt.glb",
+ "tool_rev": 1,
+ "rule_deps": {
+  "rig_families": "2026-12-04"
+ },
+ "src_sha256": "82e0a7ffb538eaf9",
+ "counts": {
+  "PASS": 1,
+  "WARN": 0,
+  "FAIL": 0
+ },
+ "counts_source": {
+  "PASS": 0,
+  "WARN": 0,
+  "FAIL": 0
+ },
+ "records": [
+  {
+   "file": "/tmp/congyu_rebuilt.glb",
+   "src_sha256": "82e0a7ffb538eaf9",
+   "findings": [],
+   "bytes": 3342236,
+   "meshes": 1,
+   "primitives": 1,
+   "materials": 1,
+   "images": 1,
+   "skins": 1,
+   "joints": 73,
+   "animations": [
+    "afraid_retarget",
+    "agree_retarget",
+    "angry_01_retarget",
+    "idle",
+    "walk_cycle"
+   ],
+   "extensionsUsed": [],
+   "vertices": 31878,
+   "triangles": 49777,
+   "morph_targets": 0,
+   "has_JOINTS_0": true,
+   "has_WEIGHTS_0": true,
+   "has_JOINTS_1": false,
+   "primitives_j_no_w": 0,
+   "primitives_w_no_j": 0,
+   "max_influences": 4,
+   "joint_index_max": 72,
+   "weight_sum_range": [
+    1.0,
+    1.0
+   ],
+   "weight_sum_bad_rows": 0,
+   "unweighted_vertices": 0,
+   "bbox": {
+    "min": [
+     -0.2052,
+     0.0039,
+     -0.2302
+    ],
+    "max": [
+     0.222,
+     1.0161,
+     0.1704
+    ]
+   },
+   "height": 1.0123,
+   "up_extent": [
+    0.4271,
+    1.0123,
+    0.4005
+   ],
+   "anim_keys": [
+    {
+     "name": "afraid_retarget",
+     "channels": 219,
+     "max_keys": 63
+    },
+    {
+     "name": "agree_retarget",
+     "channels": 219,
+     "max_keys": 97
+    },
+    {
+     "name": "angry_01_retarget",
+     "channels": 219,
+     "max_keys": 85
+    },
+    {
+     "name": "idle",
+     "channels": 219,
+     "max_keys": 121
+    },
+    {
+     "name": "walk_cycle",
+     "channels": 219,
+     "max_keys": 61
+    }
+   ],
+   "anatomy": {
+    "verdict": "OK",
+    "flags": [],
+    "bones_weighted": 53,
+    "families": [
+     {
+      "family": "hip",
+      "own_pct": 2.49,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "spine",
+      "own_pct": 14.03,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "neck",
+      "own_pct": 9.02,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "head",
+      "own_pct": 17.61,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "clavicle",
+      "own_pct": 8.9,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "upperarm",
+      "own_pct": 3.63,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "forearm",
+      "own_pct": 2.05,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "hand",
+      "own_pct": 0.45,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "thigh",
+      "own_pct": 19.39,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "calf",
+      "own_pct": 2.14,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "foot",
+      "own_pct": 1.65,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "toe",
+      "own_pct": 0.4,
+      "helper_pct": 0.0
+     }
+    ],
+    "top_bones": [
+     {
+      "bone": "DEF-spine.006",
+      "pct": 17.61
+     },
+     {
+      "bone": "DEF-spine.005",
+      "pct": 9.02
+     },
+     {
+      "bone": "DEF-breast.R",
+      "pct": 8.28
+     },
+     {
+      "bone": "DEF-thigh.L",
+      "pct": 6.63
+     },
+     {
+      "bone": "DEF-thigh.R",
+      "pct": 5.27
+     }
+    ]
+   },
+   "verdict": "PASS",
+   "counted": true
+  }
+ ]
+}
