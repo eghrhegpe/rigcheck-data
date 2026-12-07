@@ -1,5 +1,5 @@
 rc=1
-toollint/index：386 个脚本（工具 98 / 独立 92 / 库 63 / 测试 133）/ 未挂 0 / 临时 0
+toollint/index：387 个脚本（工具 98 / 独立 92 / 库 63 / 测试 134）/ 未挂 0 / 临时 0
 toollint/blender-path：旁路 0
 toollint/shim-copies：0
 · `def main():` 裸摸 sys.argv 19 个（只告警；新脚本请用 def main(argv=None)，R9-F9）：
@@ -40,11 +40,11 @@ toollint/stdio-guard：缺兜底 2
    - test_s3gate_freeze（疑似 test_s3gate 的变体/副本）
    - test_verdict（疑似 test_verdict_audit 的变体/副本）
    - test_verdict_audit（疑似 test_verdict 的变体/副本）
-toollint/tools-registry：台账 102 / 盘上 386 / 缺文件 0 / 坏entry 0 / 未收编 156（疑似重复 10）
-  未收编口径：测试(selftest) 122 / viewer CLI 0 / Blender 直跑 27 / 独立 CLI 3 / 纯库(真无入口) 4
+toollint/tools-registry：台账 102 / 盘上 387 / 缺文件 0 / 坏entry 0 / 未收编 157（疑似重复 10）
+  未收编口径：测试(selftest) 123 / viewer CLI 0 / Blender 直跑 27 / 独立 CLI 3 / 纯库(真无入口) 4
 · 存量未收编 34 个（基线内，只报数不红——只罚增量不罚存量，docs/218 §二「冻结即止损」）：Blender 直跑 27 / 独立 CLI 1 / 纯库 6——三种处置不同，按桶定规则见 docs/760 §四
 toollint/scripts-increment：新增未收编 0 / 存量未收编 34 / 名单缺项 0
-toollint/index-coverage：016 覆盖 386 / 386，缺 0
+toollint/index-coverage：016 覆盖 387 / 387，缺 0
 toollint/blender-dep：台账宿主声明分叉 0 / import bpy 未进台账 68（盘上 import bpy 共 117 件，只报数）
 toollint/pose-mode：存盘件踩默认 0
 toollint/uv-mirror：12 个镜像值一致
@@ -65,7 +65,9 @@ toollint/readout-fp：新增缺指纹 0 / 裸 rev 无归属 0 / 名单缺项 0
 toollint/unbound-name：未绑定 0
 toollint/render-common-mirror：三脚本口径同源 render_common
 toollint/exit-code：新增 0 / 存量 0
-toollint/test-exit：新增 0 / 存量 0
+× test_*.py 的 __main__ 不传失败码（selftest 对判据漂移零判别力）：新增 1 处（存量 0 处已冻结）：
+   - test_clip_util.py:49  __main__ 块没有 sys.exit / raise SystemExit ⇒ 失败也退 0
+toollint/test-exit：新增 1 / 存量 0
 toollint/dead-fallback：新增 0 / 存量 24
 toollint/polygon-fan：新增 0 / 存量 0
 toollint/atomic-tmp：新增 0 / 存量 0
