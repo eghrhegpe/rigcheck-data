@@ -1,5 +1,5 @@
 rc=0
-toollint/index：380 个脚本（工具 95 / 独立 92 / 库 62 / 测试 131）/ 未挂 0 / 临时 0
+toollint/index：381 个脚本（工具 95 / 独立 92 / 库 62 / 测试 132）/ 未挂 0 / 临时 0
 toollint/blender-path：旁路 0
 toollint/shim-copies：0
 · `def main():` 裸摸 sys.argv 17 个（只告警；新脚本请用 def main(argv=None)，R9-F9）：
@@ -35,12 +35,12 @@ toollint/stdio-guard：缺兜底 0
    - test_s3gate_freeze（疑似 test_s3gate 的变体/副本）
    - test_verdict（疑似 test_verdict_audit 的变体/副本）
    - test_verdict_audit（疑似 test_verdict 的变体/副本）
-toollint/tools-registry：台账 99 / 盘上 380 / 缺文件 0 / 坏entry 0 / 未收编 154（疑似重复 10）
-  未收编口径：测试(selftest) 120 / viewer CLI 0 / Blender 直跑 27 / 独立 CLI 3 / 纯库(真无入口) 4
+toollint/tools-registry：台账 100 / 盘上 381 / 缺文件 0 / 坏entry 0 / 未收编 155（疑似重复 10）
+  未收编口径：测试(selftest) 121 / viewer CLI 0 / Blender 直跑 27 / 独立 CLI 3 / 纯库(真无入口) 4
 · 存量未收编 34 个（基线内，只报数不红——只罚增量不罚存量，docs/218 §二「冻结即止损」）：Blender 直跑 27 / 独立 CLI 1 / 纯库 6——三种处置不同，按桶定规则见 docs/760 §四
 toollint/scripts-increment：新增未收编 0 / 存量未收编 34 / 名单缺项 0
-toollint/index-coverage：016 覆盖 380 / 380，缺 0
-toollint/blender-dep：台账宿主声明分叉 0 / import bpy 未进台账 67（盘上 import bpy 共 115 件，只报数）
+toollint/index-coverage：016 覆盖 381 / 381，缺 0
+toollint/blender-dep：台账宿主声明分叉 0 / import bpy 未进台账 69（盘上 import bpy 共 117 件，只报数）
 toollint/pose-mode：存盘件踩默认 0
 toollint/uv-mirror：12 个镜像值一致
 toollint/flag-spec-mirror：5 条类别一致
@@ -65,15 +65,3 @@ toollint/silent-broad-except：新增 0 / 存量 44
 toollint/tripo-config：漂移 0
 toollint/hardcoded-asset-name：新增 0 / 冻结 45
 toollint：OK
-<unknown>:4: SyntaxWarning: invalid escape sequence '\m'
-<unknown>:3: SyntaxWarning: invalid escape sequence '\p'
-<unknown>:4: SyntaxWarning: invalid escape sequence '\m'
-<unknown>:3: SyntaxWarning: invalid escape sequence '\p'
-<unknown>:4: SyntaxWarning: invalid escape sequence '\m'
-<unknown>:3: SyntaxWarning: invalid escape sequence '\p'
-<unknown>:4: SyntaxWarning: invalid escape sequence '\m'
-<unknown>:3: SyntaxWarning: invalid escape sequence '\p'
-<unknown>:4: SyntaxWarning: invalid escape sequence '\m'
-<unknown>:3: SyntaxWarning: invalid escape sequence '\p'
-<unknown>:4: SyntaxWarning: invalid escape sequence '\m'
-<unknown>:3: SyntaxWarning: invalid escape sequence '\p'
