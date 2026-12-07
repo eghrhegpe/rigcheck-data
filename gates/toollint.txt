@@ -2,7 +2,7 @@ rc=1
 toollint/index：386 个脚本（工具 98 / 独立 92 / 库 63 / 测试 133）/ 未挂 0 / 临时 0
 toollint/blender-path：旁路 0
 toollint/shim-copies：0
-· `def main():` 裸摸 sys.argv 17 个（只告警；新脚本请用 def main(argv=None)，R9-F9）：
+· `def main():` 裸摸 sys.argv 18 个（只告警；新脚本请用 def main(argv=None)，R9-F9）：
    - anim_rot_probe.py
    - arp_headless_patch.py
    - arp_trial.py
@@ -12,6 +12,7 @@ toollint/shim-copies：0
    - fix_joints_sym.py
    - geodesic_bind.py
    - glb_probe.py
+   - head_align_search.py
    - head_split_scan.py
    - island_motion_bind.py
    - obj_peek.py
@@ -20,10 +21,12 @@ toollint/shim-copies：0
    - rig_anatomy.py
    - selfint_peek.py
    - uv_area_budget.py
-toollint/entry-conv：17
+toollint/entry-conv：18
 toollint/docs-work-refs：未自陈 0 / 已退役 85
 toollint/docs-refs：悬空 0
-toollint/stdio-guard：缺兜底 0
+× 直跑件打印 ✓⚠→ 却没有 stdio 编码兜底 1 个（入口加 rigcheck_util.ensure_utf8_stdio()，见 docs/143 修复 #6）：
+   - head_align_search.py
+toollint/stdio-guard：缺兜底 1
 · 未收编且疑似重复的脚本 10 个（只告警；R15-F4——两套实现干同一件事，收编/合并/确认留档）：
    - test_archive（疑似 test_archived_refs 的变体/副本）
    - test_bind_views（疑似 test_bind_views_iso 的变体/副本）
