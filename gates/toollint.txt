@@ -2,7 +2,7 @@ rc=1
 toollint/index：386 个脚本（工具 98 / 独立 92 / 库 63 / 测试 133）/ 未挂 0 / 临时 0
 toollint/blender-path：旁路 0
 toollint/shim-copies：0
-· `def main():` 裸摸 sys.argv 18 个（只告警；新脚本请用 def main(argv=None)，R9-F9）：
+· `def main():` 裸摸 sys.argv 19 个（只告警；新脚本请用 def main(argv=None)，R9-F9）：
    - anim_rot_probe.py
    - arp_headless_patch.py
    - arp_trial.py
@@ -13,6 +13,7 @@ toollint/shim-copies：0
    - geodesic_bind.py
    - glb_probe.py
    - head_align_search.py
+   - head_align_viz.py
    - head_split_scan.py
    - island_motion_bind.py
    - obj_peek.py
@@ -21,12 +22,13 @@ toollint/shim-copies：0
    - rig_anatomy.py
    - selfint_peek.py
    - uv_area_budget.py
-toollint/entry-conv：18
+toollint/entry-conv：19
 toollint/docs-work-refs：未自陈 0 / 已退役 85
 toollint/docs-refs：悬空 0
-× 直跑件打印 ✓⚠→ 却没有 stdio 编码兜底 1 个（入口加 rigcheck_util.ensure_utf8_stdio()，见 docs/143 修复 #6）：
+× 直跑件打印 ✓⚠→ 却没有 stdio 编码兜底 2 个（入口加 rigcheck_util.ensure_utf8_stdio()，见 docs/143 修复 #6）：
    - head_align_search.py
-toollint/stdio-guard：缺兜底 1
+   - head_align_viz.py
+toollint/stdio-guard：缺兜底 2
 · 未收编且疑似重复的脚本 10 个（只告警；R15-F4——两套实现干同一件事，收编/合并/确认留档）：
    - test_archive（疑似 test_archived_refs 的变体/副本）
    - test_bind_views（疑似 test_bind_views_iso 的变体/副本）
@@ -68,12 +70,13 @@ toollint/dead-fallback：新增 0 / 存量 24
 toollint/polygon-fan：新增 0 / 存量 0
 toollint/atomic-tmp：新增 0 / 存量 0
 toollint/asset-ptr：新增 0 / 存量 0
-× 静默吞未知异常（except Exception 后仅 pass/continue）只罚增量，R43-F5：新增 2 处（存量 44 处已冻结）：
-   - run.py:2577  except Exception 后仅 pass/continue（静默吞未知异常）
-   - run.py:1282  except Exception 后仅 pass/continue（静默吞未知异常）
-   - run.py:2557  except Exception 后仅 pass/continue（静默吞未知异常）
 · toollint/silent-broad-except 名单可下调：viewer_serve.py（实际低于名单值 → 改小 toollint_rules_baseline.STOCK）
-toollint/silent-broad-except：新增 2 / 存量 44
+toollint/silent-broad-except：新增 0 / 存量 44
 toollint/tripo-config：漂移 0
-toollint/hardcoded-asset-name：新增 0 / 冻结 45
+× 脚本代码字面量里新写死资产名/服装名 3 处（该从 status 派生，改名会静默失效；docs/773 轴 2）：
+   - head_align_viz.py:139  「<ROOT>/rigcheck-assets/千恋万花-鞍马小春」
+   - head_align_viz.py:139  「tpose-私服」
+   - head_align_viz.py:140  「<ROOT>/rigcheck-assets/千恋万花-鞍马小春」
+   改法三选一：搬进数据（configs/*.json 或 asset.json）/ 改成从 status 派生 / 确属冻结件就加 `# name-ok: 理由`
+toollint/hardcoded-asset-name：新增 3 / 冻结 45
 toollint：FAIL
