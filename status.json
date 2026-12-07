@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-06T01:27:12+08:00",
- "root": ".",
- "invar": false,
+ "generated": "2026-12-07T09:04:12+08:00",
+ "root": "rigcheck-assets",
+ "invar": true,
  "binding_root": "rigcheck-dist",
  "assets": [
   {
@@ -9,33 +9,18 @@
    "flags": [
     {
      "level": "yellow",
-     "code": "GLB_REBUILDABLE",
-     "msg": "files.glb → rigcheck-dist/千恋万花-丛雨/私服/绑定工作区（tripo-p2.0）/congyu_sym_animated.glb 不存在但 blend 工程源在库：glb 为派生件，重建 python _rigcheck\\run.py glb-export <blend> <该路径>；交付验收前需重建并复核指针 sha"
-    },
-    {
-     "level": "yellow",
-     "code": "GLB_REBUILDABLE",
-     "msg": "files.outfits.制服.glb → rigcheck-dist/千恋万花-丛雨/制服/绑定工作区（tripo-p2.0）/congyu_school_v4.glb 不存在但 blend 工程源在库：glb 为派生件，重建 python _rigcheck\\run.py glb-export <blend> <该路径>；交付验收前需重建并复核指针 sha"
-    },
-    {
-     "level": "yellow",
-     "code": "GLB_REBUILDABLE",
-     "msg": "files.outfits.刀服.glb → rigcheck-dist/千恋万花-丛雨/刀服/绑定工作区（tripo-p2.0）/congyu_jindoufu_v4.glb 不存在但 blend 工程源在库：glb 为派生件，重建 python _rigcheck\\run.py glb-export <blend> <该路径>；交付验收前需重建并复核指针 sha"
+     "code": "STALE_FREEZE",
+     "msg": "files.blend 内容与 asset.json 的冻结指纹不一致（c7d339ff→a8165270，指纹来源 relink，mtime 2026-12-05T12:32:49+08:00 vs 固化 2026-11-29T13:34:40+08:00）：探针读数测的不是现在这份交付件 → 重跑 glb_gate + manifest --note"
     },
     {
      "level": "yellow",
      "code": "STALE_FREEZE",
-     "msg": "files.blend 内容与 asset.json 的冻结指纹不一致（c7d339ff→a8165270，指纹来源 stamped，mtime 2026-12-05T12:32:49+08:00 vs 固化 2026-11-29T13:34:40+08:00）：探针读数测的不是现在这份交付件 → 重跑 glb_gate + manifest --note"
+     "msg": "files.outfits.制服.blend 内容与 asset.json 的冻结指纹不一致（31c0b75f→f3c14794，指纹来源 relink，mtime 2026-12-05T12:32:54+08:00 vs 固化 2026-12-02T01:33:42+08:00）：探针读数测的不是现在这份交付件 → 重跑 glb_gate + manifest --note"
     },
     {
      "level": "yellow",
      "code": "STALE_FREEZE",
-     "msg": "files.outfits.制服.blend 内容与 asset.json 的冻结指纹不一致（31c0b75f→f3c14794，指纹来源 freeze，mtime 2026-12-05T12:32:54+08:00 vs 固化 2026-12-02T01:33:42+08:00）：探针读数测的不是现在这份交付件 → 重跑 glb_gate + manifest --note"
-    },
-    {
-     "level": "yellow",
-     "code": "STALE_FREEZE",
-     "msg": "files.outfits.刀服.blend 内容与 asset.json 的冻结指纹不一致（66e9ff6f→446e4bc9，指纹来源 freeze，mtime 2026-12-05T12:32:57+08:00 vs 固化 2026-12-02T01:48:25+08:00）：探针读数测的不是现在这份交付件 → 重跑 glb_gate + manifest --note"
+     "msg": "files.outfits.刀服.blend 内容与 asset.json 的冻结指纹不一致（66e9ff6f→446e4bc9，指纹来源 relink，mtime 2026-12-05T12:32:57+08:00 vs 固化 2026-12-02T01:48:25+08:00）：探针读数测的不是现在这份交付件 → 重跑 glb_gate + manifest --note"
     },
     {
      "level": "yellow",
@@ -45,22 +30,22 @@
     {
      "level": "yellow",
      "code": "RULE_REV_UNKNOWN",
-     "msg": "checks.deform_probe 没记判据版本（tool_rev）——判据一改这份读数的判词就悄悄过期，而现在查不出；当前判据版本 probe_deform=2026-12-03。重跑一次该读数并固化即可（存量件普遍缺，属已知历史，不是坏件）"
+     "msg": "checks.deform_probe 没记判据版本（tool_rev）——判据一改这份读数的判词就悄悄过期，而现在查不出；当前判据版本 probe_deform=2026-12-06c。重跑一次该读数并固化即可（存量件普遍缺，属已知历史，不是坏件）"
     },
     {
      "level": "yellow",
      "code": "RULE_REV_UNKNOWN",
-     "msg": "checks.deform_pose 没记判据版本（tool_rev）——判据一改这份读数的判词就悄悄过期，而现在查不出；当前判据版本 probe_deform=2026-12-03。重跑一次该读数并固化即可（存量件普遍缺，属已知历史，不是坏件）"
+     "msg": "checks.deform_pose 没记判据版本（tool_rev）——判据一改这份读数的判词就悄悄过期，而现在查不出；当前判据版本 probe_deform=2026-12-06c。重跑一次该读数并固化即可（存量件普遍缺，属已知历史，不是坏件）"
     },
     {
      "level": "yellow",
      "code": "S3GATE_NOT_FROZEN",
-     "msg": "已到 S4+ 但 checks.s3gate 缺失——「S3 白模判定已过」没有机器证据，S4 入口只能靠人记得先跑。补法：python _rigcheck\\run.py s3gate <S3基准件> --json reports\\s3gate\\<件名>.json，再 manifest.py --s3gate 该报告（存量件普遍缺，属已知历史，不是坏件）"
+     "msg": "已到 U2+ 但 checks.s3gate 缺失——「S3 白模判定已过」没有机器证据，U2 入口只能靠人记得先跑。补法：python _rigcheck\\run.py s3gate <基准件> --json reports\\s3gate\\<件名>.json，再 manifest.py --s3gate 该报告（存量件普遍缺，属已知历史，不是坏件）"
     },
     {
      "level": "yellow",
      "code": "S35_CHECK_ABSENT",
-     "msg": "已到 S4+ 但资产根无 S5贴图观感.json——贴图观感五项（接缝/颜色/串色/糊/四视图）没有登记处（零 UV/生成端直出贴图特例可忽略；规范 docs/1007、s5a-texture-first）"
+     "msg": "已到 U2+ 但资产根无 S5贴图观感.json——贴图观感五项（接缝/颜色/串色/糊/四视图）没有登记处（零 UV/生成端直出贴图特例可忽略；规范 docs/1007、s5a-texture-first）"
     },
     {
      "level": "yellow",
@@ -68,14 +53,12 @@
      "msg": "形变段没记读数出处（measured_from）：分不清 over_total/peak_mm 量的是 .blend 工程还是交付 GLB——修改器栈不导出、每顶点>4 骨被裁剪归一，两边实测可差 2 倍（AGENTS 硬规矩「交付数字只认 GLB」）。补法：重跑 deliver，固化后带 measured_from=glb"
     }
    ],
-   "actions": [
-    "glb 缺失（派生件，blend 工程源在库）：重跑 deliver --poses（完整验收，固化指针 sha）；仅预览可 glb-export 快导"
-   ],
+   "actions": [],
    "out_of_layer": 0,
    "asset_id": "congyu_tripo",
    "status": "PASS_WITH_LIMITS",
    "generated": "2026-11-29T13:34:40+08:00",
-   "known_limits_n": 2,
+   "known_limits_n": 5,
    "tri": 49777,
    "joints": 73,
    "morph": 0,
@@ -129,16 +112,19 @@
      "path": "rigcheck-dist/千恋万花-丛雨/私服/绑定工作区（tripo-p2.0）/congyu_sym_animated.blend",
      "stale": "content_changed",
      "freeze_sha": "c7d339ff334f9e0a443874e515b44ca699c4b67ba31a28d4e5e2ea7cdfbfa997",
-     "sha_src": "stamped",
+     "sha_src": "relink",
      "stale_baseline": "freeze"
     },
     "glb": {
      "raw": "千恋万花-丛雨/私服/绑定工作区（tripo-p2.0）/congyu_sym_animated.glb",
-     "exists": false,
-     "mb": null,
-     "mtime": null,
+     "exists": true,
+     "mb": 6.9,
+     "mtime": "2026-12-06T12:42:06+08:00",
      "path": "rigcheck-dist/千恋万花-丛雨/私服/绑定工作区（tripo-p2.0）/congyu_sym_animated.glb",
-     "stale": null
+     "stale": "copy_only",
+     "freeze_sha": "1abe0c91a176e1f4028ad0bd04eead5e04d95cfa29cb698414227fd5f5cea1da",
+     "sha_src": "relink",
+     "stale_baseline": "freeze"
     },
     "vrm": {
      "raw": null,
@@ -158,16 +144,19 @@
        "path": "rigcheck-dist/千恋万花-丛雨/制服/绑定工作区（tripo-p2.0）/congyu_school_v4.blend",
        "stale": "content_changed",
        "freeze_sha": "31c0b75f9a82420956cfc0a79fae3137667ebc2749d943cc6972061fc6941a7c",
-       "sha_src": "freeze",
+       "sha_src": "relink",
        "stale_baseline": "freeze"
       },
       "glb": {
        "raw": "千恋万花-丛雨/制服/绑定工作区（tripo-p2.0）/congyu_school_v4.glb",
-       "exists": false,
-       "mb": null,
-       "mtime": null,
+       "exists": true,
+       "mb": 18.4,
+       "mtime": "2026-12-06T12:42:19+08:00",
        "path": "rigcheck-dist/千恋万花-丛雨/制服/绑定工作区（tripo-p2.0）/congyu_school_v4.glb",
-       "stale": null
+       "stale": "copy_only",
+       "freeze_sha": "a8598ba441de0b7e53839d873b0d0d43dba5b3d325b503d6e6afa4160cc9ce7f",
+       "sha_src": "relink",
+       "stale_baseline": "freeze"
       },
       "vrm": {
        "raw": null,
@@ -187,16 +176,19 @@
        "path": "rigcheck-dist/千恋万花-丛雨/刀服/绑定工作区（tripo-p2.0）/congyu_jindoufu_v4.blend",
        "stale": "content_changed",
        "freeze_sha": "66e9ff6f06cbff4a5fd40a267bdba05b2d4ee34a85c9f560e51e655f3fd130c3",
-       "sha_src": "freeze",
+       "sha_src": "relink",
        "stale_baseline": "freeze"
       },
       "glb": {
        "raw": "千恋万花-丛雨/刀服/绑定工作区（tripo-p2.0）/congyu_jindoufu_v4.glb",
-       "exists": false,
-       "mb": null,
-       "mtime": null,
+       "exists": true,
+       "mb": 7.5,
+       "mtime": "2026-12-06T12:42:28+08:00",
        "path": "rigcheck-dist/千恋万花-丛雨/刀服/绑定工作区（tripo-p2.0）/congyu_jindoufu_v4.glb",
-       "stale": null
+       "stale": "copy_only",
+       "freeze_sha": "fd7dea7a73afac3e408cd0c2b0f2a4184ed7379f13259a0fed997d84bb79bfef",
+       "sha_src": "relink",
+       "stale_baseline": "freeze"
       },
       "vrm": {
        "raw": null,
@@ -219,16 +211,19 @@
       "path": "rigcheck-dist/千恋万花-丛雨/制服/绑定工作区（tripo-p2.0）/congyu_school_v4.blend",
       "stale": "content_changed",
       "freeze_sha": "31c0b75f9a82420956cfc0a79fae3137667ebc2749d943cc6972061fc6941a7c",
-      "sha_src": "freeze",
+      "sha_src": "relink",
       "stale_baseline": "freeze"
      },
      "glb": {
       "raw": "千恋万花-丛雨/制服/绑定工作区（tripo-p2.0）/congyu_school_v4.glb",
-      "exists": false,
-      "mb": null,
-      "mtime": null,
+      "exists": true,
+      "mb": 18.4,
+      "mtime": "2026-12-06T12:42:19+08:00",
       "path": "rigcheck-dist/千恋万花-丛雨/制服/绑定工作区（tripo-p2.0）/congyu_school_v4.glb",
-      "stale": null
+      "stale": "copy_only",
+      "freeze_sha": "a8598ba441de0b7e53839d873b0d0d43dba5b3d325b503d6e6afa4160cc9ce7f",
+      "sha_src": "relink",
+      "stale_baseline": "freeze"
      },
      "vrm": {
       "raw": null,
@@ -248,16 +243,19 @@
       "path": "rigcheck-dist/千恋万花-丛雨/刀服/绑定工作区（tripo-p2.0）/congyu_jindoufu_v4.blend",
       "stale": "content_changed",
       "freeze_sha": "66e9ff6f06cbff4a5fd40a267bdba05b2d4ee34a85c9f560e51e655f3fd130c3",
-      "sha_src": "freeze",
+      "sha_src": "relink",
       "stale_baseline": "freeze"
      },
      "glb": {
       "raw": "千恋万花-丛雨/刀服/绑定工作区（tripo-p2.0）/congyu_jindoufu_v4.glb",
-      "exists": false,
-      "mb": null,
-      "mtime": null,
+      "exists": true,
+      "mb": 7.5,
+      "mtime": "2026-12-06T12:42:28+08:00",
       "path": "rigcheck-dist/千恋万花-丛雨/刀服/绑定工作区（tripo-p2.0）/congyu_jindoufu_v4.glb",
-      "stale": null
+      "stale": "copy_only",
+      "freeze_sha": "fd7dea7a73afac3e408cd0c2b0f2a4184ed7379f13259a0fed997d84bb79bfef",
+      "sha_src": "relink",
+      "stale_baseline": "freeze"
      },
      "vrm": {
       "raw": null,
@@ -353,7 +351,7 @@
      "glbs": []
     }
    ],
-   "upstream_glb": 1,
+   "upstream_glb": 0,
    "has_work": false,
    "views": [],
    "pointer": 5,
@@ -373,11 +371,14 @@
    ],
    "known_limits": [
     "Tripo 重做线 v1（同芦花 116 管线）：Tripo 网格 50,956 tri + 自烘 8192 贴图直用 + smart_metarig + Rigify 73 形变骨；S2 单骨最坏 85mm（四件最优）；动画 idle 120f（3.1mm）+ walk 60f（32.6mm/156 条）+ angry_01 85f 重定向（39.7mm/160 条）；遗留：翻面冲突边 185/负体积块 9、46 拆件 2483 边界边",
-    "2026-11-29 ARP侧偏特征右臂深度崩→镜像左臂修（sym骨架，rest对称，idle 8.01mm真驱动）；sym骨架 DEF-upper_arm 单骨±45°最坏95mm 超线边几百条=商用同量级"
+    "2026-11-29 ARP侧偏特征右臂深度崩→镜像左臂修（sym骨架，rest对称，idle 8.01mm真驱动）；sym骨架 DEF-upper_arm 单骨±45°最坏95mm 超线边几百条=商用同量级",
+    "2026-12-07 T 原版（Tripo p2 和服3，50,956 tri）重绑线交付：congyu_tpose_p2_bind.blend，canonical VERDICT OK（skin 1.63×/hair 1.00×/cloth 2.31×、越区 749、权重和<0.9 0.1%、发滑移 15.6mm）；布料峰值 2.98×（p99.9 1.80×）@cloth_top_01 在 ±90° 扫描的最坏格，属连片前襟的权重上限（局部减/整体砍/band 平滑三试均更差），承接 ACCEPT_STRETCH_CLOTH=3.0",
+    "2026-12-07 同上：抬臂 90° 时袖口端面敞开一道口子=模型自带开口筒端（rest 可见），袖壳全硬单骨所致；改 @ramp 过渡保肩缝会把 skin 单格推到 2.07× 越 2.0 线，故保留全硬",
+    "2026-12-07 同上：发滑移 15.6mm 依赖 head_01 绑刚体；长发滑移阈值 20mm 未按长发重定"
    ],
    "deform_summary": {
     "poses_run": 438,
-    "failed_poses": 268,
+    "failed_poses": 162,
     "over_line_poses": 268,
     "over": 53281,
     "over_worst5": 5934,
@@ -391,7 +392,12 @@
     "peak_src": "peak",
     "measured_from": null,
     "readout_caveat": null,
-    "non_exported_modifiers": []
+    "non_exported_modifiers": [],
+    "failed_poses_any": 268,
+    "verdict_caliber": "p99>gate 或 max>2×gate",
+    "failed_poses_p99": 13,
+    "failed_poses_spike": 162,
+    "over_by_obj": null
    },
    "reasons": [],
    "bone_axis": [
@@ -512,7 +518,7 @@
      "art": "私服/参考图/权威源立绘/丛雨-私服-原始立绘.png",
      "url": "/千恋万花-丛雨/私服/参考图/权威源立绘/丛雨-私服-原始立绘.png",
      "has_art": true,
-     "delivered": false,
+     "delivered": true,
      "source": "asset.json"
     },
     {
@@ -520,7 +526,7 @@
      "art": "制服/参考图/权威源立绘/丛雨-制服-原始立绘.png",
      "url": "/千恋万花-丛雨/制服/参考图/权威源立绘/丛雨-制服-原始立绘.png",
      "has_art": true,
-     "delivered": false,
+     "delivered": true,
      "source": "derived:refs"
     },
     {
@@ -536,7 +542,7 @@
      "art": null,
      "url": null,
      "has_art": false,
-     "delivered": false,
+     "delivered": true,
      "source": "derived:refs"
     }
    ],
@@ -575,12 +581,14 @@
    "status_class": "VALIDATED_WITH_LIMITS",
    "deform": {
     "poses_run": 438,
-    "failed_poses": 268,
-    "fail_ratio": 0.6118721461187214,
+    "failed_poses": 162,
+    "fail_ratio": 0.3698630136986301,
     "gate_mm": 9.11,
     "peak_mm": 95.35,
     "over_total": 53281,
-    "verdict": "DEFORM_FAIL_KNOWN"
+    "verdict": "DEFORM_FAIL_KNOWN",
+    "failed_poses_any": 268,
+    "caliber": "p99>gate 或 max>2×gate"
    },
    "split": {
     "tool_rev": 2,
@@ -628,28 +636,8 @@
    "flags": [
     {
      "level": "yellow",
-     "code": "GLB_REBUILDABLE",
-     "msg": "files.glb → rigcheck-dist/千恋万花-常陆茉子/制服/绑定工作区（tripo-p2.0）/matsuri_tripo_animated.glb 不存在但 blend 工程源在库：glb 为派生件，重建 python _rigcheck\\run.py glb-export <blend> <该路径>；交付验收前需重建并复核指针 sha"
-    },
-    {
-     "level": "yellow",
-     "code": "GLB_REBUILDABLE",
-     "msg": "files.outfits.忍者服.glb → rigcheck-dist/千恋万花-常陆茉子/忍者服/绑定工作区（tripo-p2.0）/matsuri_ninja_v4_rigged.glb 不存在但 blend 工程源在库：glb 为派生件，重建 python _rigcheck\\run.py glb-export <blend> <该路径>；交付验收前需重建并复核指针 sha"
-    },
-    {
-     "level": "yellow",
-     "code": "GLB_REBUILDABLE",
-     "msg": "files.outfits.私服2.glb → rigcheck-dist/千恋万花-常陆茉子/私服2/绑定工作区（tripo-p2.0）/matsuri_casual_tripo.glb 不存在但 blend 工程源在库：glb 为派生件，重建 python _rigcheck\\run.py glb-export <blend> <该路径>；交付验收前需重建并复核指针 sha"
-    },
-    {
-     "level": "yellow",
-     "code": "STAMPED_BASELINE",
-     "msg": "files.blend 内容 = 补写指纹（2db98d1e，建于 2026-12-01T07:59:15+08:00），但固化在 2026-11-29T02:11:55+08:00、文件 mtime 2026-12-05T10:50:21+08:00：冻结→mtime 之间是否重导过，事后指纹查不出来。要真自证就重跑 deliver/manifest 一起冻结。"
-    },
-    {
-     "level": "yellow",
      "code": "STALE_FREEZE",
-     "msg": "files.outfits.忍者服.blend 内容与 asset.json 的冻结指纹不一致（9bde1eaf→1cef8085，指纹来源 freeze，mtime 2026-12-05T12:33:05+08:00 vs 固化 2026-12-02T04:19:51+08:00）：探针读数测的不是现在这份交付件 → 重跑 glb_gate + manifest --note"
+     "msg": "files.outfits.忍者服.blend 内容与 asset.json 的冻结指纹不一致（9bde1eaf→1cef8085，指纹来源 relink，mtime 2026-12-05T12:33:05+08:00 vs 固化 2026-12-02T04:19:51+08:00）：探针读数测的不是现在这份交付件 → 重跑 glb_gate + manifest --note"
     },
     {
      "level": "yellow",
@@ -659,27 +647,27 @@
     {
      "level": "yellow",
      "code": "RULE_REV_UNKNOWN",
-     "msg": "checks.deform_probe 没记判据版本（tool_rev）——判据一改这份读数的判词就悄悄过期，而现在查不出；当前判据版本 probe_deform=2026-12-03。重跑一次该读数并固化即可（存量件普遍缺，属已知历史，不是坏件）"
+     "msg": "checks.deform_probe 没记判据版本（tool_rev）——判据一改这份读数的判词就悄悄过期，而现在查不出；当前判据版本 probe_deform=2026-12-06c。重跑一次该读数并固化即可（存量件普遍缺，属已知历史，不是坏件）"
     },
     {
      "level": "yellow",
      "code": "RULE_REV_UNKNOWN",
-     "msg": "checks.deform_pose 没记判据版本（tool_rev）——判据一改这份读数的判词就悄悄过期，而现在查不出；当前判据版本 probe_deform=2026-12-03。重跑一次该读数并固化即可（存量件普遍缺，属已知历史，不是坏件）"
+     "msg": "checks.deform_pose 没记判据版本（tool_rev）——判据一改这份读数的判词就悄悄过期，而现在查不出；当前判据版本 probe_deform=2026-12-06c。重跑一次该读数并固化即可（存量件普遍缺，属已知历史，不是坏件）"
     },
     {
      "level": "yellow",
      "code": "RULE_REV_UNKNOWN",
-     "msg": "checks.anim_probe 没记判据版本（tool_rev）——判据一改这份读数的判词就悄悄过期，而现在查不出；当前判据版本 anim_probe=2026-12-04/glb_probe=2。重跑一次该读数并固化即可（存量件普遍缺，属已知历史，不是坏件）"
+     "msg": "checks.anim_probe 没记判据版本（tool_rev）——判据一改这份读数的判词就悄悄过期，而现在查不出；当前判据版本 anim_probe=2026-12-04/glb_probe=3。重跑一次该读数并固化即可（存量件普遍缺，属已知历史，不是坏件）"
     },
     {
      "level": "yellow",
      "code": "S3GATE_NOT_FROZEN",
-     "msg": "已到 S4+ 但 checks.s3gate 缺失——「S3 白模判定已过」没有机器证据，S4 入口只能靠人记得先跑。补法：python _rigcheck\\run.py s3gate <S3基准件> --json reports\\s3gate\\<件名>.json，再 manifest.py --s3gate 该报告（存量件普遍缺，属已知历史，不是坏件）"
+     "msg": "已到 U2+ 但 checks.s3gate 缺失——「S3 白模判定已过」没有机器证据，U2 入口只能靠人记得先跑。补法：python _rigcheck\\run.py s3gate <基准件> --json reports\\s3gate\\<件名>.json，再 manifest.py --s3gate 该报告（存量件普遍缺，属已知历史，不是坏件）"
     },
     {
      "level": "yellow",
      "code": "S35_CHECK_ABSENT",
-     "msg": "已到 S4+ 但资产根无 S5贴图观感.json——贴图观感五项（接缝/颜色/串色/糊/四视图）没有登记处（零 UV/生成端直出贴图特例可忽略；规范 docs/1007、s5a-texture-first）"
+     "msg": "已到 U2+ 但资产根无 S5贴图观感.json——贴图观感五项（接缝/颜色/串色/糊/四视图）没有登记处（零 UV/生成端直出贴图特例可忽略；规范 docs/1007、s5a-texture-first）"
     },
     {
      "level": "yellow",
@@ -687,9 +675,7 @@
      "msg": "形变段没记读数出处（measured_from）：分不清 over_total/peak_mm 量的是 .blend 工程还是交付 GLB——修改器栈不导出、每顶点>4 骨被裁剪归一，两边实测可差 2 倍（AGENTS 硬规矩「交付数字只认 GLB」）。补法：重跑 deliver，固化后带 measured_from=glb"
     }
    ],
-   "actions": [
-    "glb 缺失（派生件，blend 工程源在库）：重跑 deliver --poses（完整验收，固化指针 sha）；仅预览可 glb-export 快导"
-   ],
+   "actions": [],
    "out_of_layer": 0,
    "asset_id": "matsuri_tripo",
    "status": "PASS_WITH_LIMITS",
@@ -747,16 +733,19 @@
      "path": "rigcheck-dist/千恋万花-常陆茉子/制服/绑定工作区（tripo-p2.0）/matsuri_tripo_animated.blend",
      "stale": "copy_only",
      "freeze_sha": "2db98d1e41997aee13776da0d0af46f96b50a4d2b57273769cc2b644ee6b6ea6",
-     "sha_src": "stamped",
+     "sha_src": "relink",
      "stale_baseline": "freeze"
     },
     "glb": {
      "raw": "千恋万花-常陆茉子/制服/绑定工作区（tripo-p2.0）/matsuri_tripo_animated.glb",
-     "exists": false,
-     "mb": null,
-     "mtime": null,
+     "exists": true,
+     "mb": 21.8,
+     "mtime": "2026-12-06T12:42:44+08:00",
      "path": "rigcheck-dist/千恋万花-常陆茉子/制服/绑定工作区（tripo-p2.0）/matsuri_tripo_animated.glb",
-     "stale": null
+     "stale": "copy_only",
+     "freeze_sha": "0fa05c125001d52fcf91edc325e5391d5c3f86288454e76f6b2b4970d333381c",
+     "sha_src": "relink",
+     "stale_baseline": "freeze"
     },
     "vrm": {
      "raw": null,
@@ -776,16 +765,19 @@
        "path": "rigcheck-dist/千恋万花-常陆茉子/忍者服/绑定工作区（tripo-p2.0）/matsuri_ninja_v4_rigged.blend",
        "stale": "content_changed",
        "freeze_sha": "9bde1eaff17293260315c0464b6c5a6429ecff4b3ea11ad22f898c32c1ca20da",
-       "sha_src": "freeze",
+       "sha_src": "relink",
        "stale_baseline": "freeze"
       },
       "glb": {
        "raw": "千恋万花-常陆茉子/忍者服/绑定工作区（tripo-p2.0）/matsuri_ninja_v4_rigged.glb",
-       "exists": false,
-       "mb": null,
-       "mtime": null,
+       "exists": true,
+       "mb": 18.5,
+       "mtime": "2026-12-06T12:42:55+08:00",
        "path": "rigcheck-dist/千恋万花-常陆茉子/忍者服/绑定工作区（tripo-p2.0）/matsuri_ninja_v4_rigged.glb",
-       "stale": null
+       "stale": "copy_only",
+       "freeze_sha": "82a94d7576f1cb3549a4094c182db1e9f8307fa72839179be983a7dac26302e7",
+       "sha_src": "relink",
+       "stale_baseline": "freeze"
       },
       "vrm": {
        "raw": null,
@@ -805,16 +797,19 @@
        "path": "rigcheck-dist/千恋万花-常陆茉子/私服2/绑定工作区（tripo-p2.0）/matsuri_casual_tripo.blend",
        "stale": "copy_only",
        "freeze_sha": "4c65379e3e402c498af99abec5289efcbf6826736429a375b4da8ddbd4304ccc",
-       "sha_src": "freeze",
+       "sha_src": "relink",
        "stale_baseline": "freeze"
       },
       "glb": {
        "raw": "千恋万花-常陆茉子/私服2/绑定工作区（tripo-p2.0）/matsuri_casual_tripo.glb",
-       "exists": false,
-       "mb": null,
-       "mtime": null,
+       "exists": true,
+       "mb": 14.0,
+       "mtime": "2026-12-06T12:43:07+08:00",
        "path": "rigcheck-dist/千恋万花-常陆茉子/私服2/绑定工作区（tripo-p2.0）/matsuri_casual_tripo.glb",
-       "stale": null
+       "stale": "copy_only",
+       "freeze_sha": "37b918de8d0c3977828aa63ab792679d826ca4f9fd7abfaf94a63b4faa4405b2",
+       "sha_src": "relink",
+       "stale_baseline": "freeze"
       },
       "vrm": {
        "raw": null,
@@ -837,16 +832,19 @@
       "path": "rigcheck-dist/千恋万花-常陆茉子/忍者服/绑定工作区（tripo-p2.0）/matsuri_ninja_v4_rigged.blend",
       "stale": "content_changed",
       "freeze_sha": "9bde1eaff17293260315c0464b6c5a6429ecff4b3ea11ad22f898c32c1ca20da",
-      "sha_src": "freeze",
+      "sha_src": "relink",
       "stale_baseline": "freeze"
      },
      "glb": {
       "raw": "千恋万花-常陆茉子/忍者服/绑定工作区（tripo-p2.0）/matsuri_ninja_v4_rigged.glb",
-      "exists": false,
-      "mb": null,
-      "mtime": null,
+      "exists": true,
+      "mb": 18.5,
+      "mtime": "2026-12-06T12:42:55+08:00",
       "path": "rigcheck-dist/千恋万花-常陆茉子/忍者服/绑定工作区（tripo-p2.0）/matsuri_ninja_v4_rigged.glb",
-      "stale": null
+      "stale": "copy_only",
+      "freeze_sha": "82a94d7576f1cb3549a4094c182db1e9f8307fa72839179be983a7dac26302e7",
+      "sha_src": "relink",
+      "stale_baseline": "freeze"
      },
      "vrm": {
       "raw": null,
@@ -866,16 +864,19 @@
       "path": "rigcheck-dist/千恋万花-常陆茉子/私服2/绑定工作区（tripo-p2.0）/matsuri_casual_tripo.blend",
       "stale": "copy_only",
       "freeze_sha": "4c65379e3e402c498af99abec5289efcbf6826736429a375b4da8ddbd4304ccc",
-      "sha_src": "freeze",
+      "sha_src": "relink",
       "stale_baseline": "freeze"
      },
      "glb": {
       "raw": "千恋万花-常陆茉子/私服2/绑定工作区（tripo-p2.0）/matsuri_casual_tripo.glb",
-      "exists": false,
-      "mb": null,
-      "mtime": null,
+      "exists": true,
+      "mb": 14.0,
+      "mtime": "2026-12-06T12:43:07+08:00",
       "path": "rigcheck-dist/千恋万花-常陆茉子/私服2/绑定工作区（tripo-p2.0）/matsuri_casual_tripo.glb",
-      "stale": null
+      "stale": "copy_only",
+      "freeze_sha": "37b918de8d0c3977828aa63ab792679d826ca4f9fd7abfaf94a63b4faa4405b2",
+      "sha_src": "relink",
+      "stale_baseline": "freeze"
      },
      "vrm": {
       "raw": null,
@@ -974,7 +975,7 @@
      "glbs": []
     }
    ],
-   "upstream_glb": 1,
+   "upstream_glb": 0,
    "has_work": false,
    "views": [],
    "pointer": 5,
@@ -1158,7 +1159,7 @@
      "art": null,
      "url": null,
      "has_art": false,
-     "delivered": false,
+     "delivered": true,
      "source": "asset.json"
     },
     {
@@ -1166,7 +1167,7 @@
      "art": "私服2/参考图/权威源立绘/常陆茉子-私服2-原始立绘.png",
      "url": "/千恋万花-常陆茉子/私服2/参考图/权威源立绘/常陆茉子-私服2-原始立绘.png",
      "has_art": true,
-     "delivered": false,
+     "delivered": true,
      "source": "derived:refs"
     },
     {
@@ -1174,7 +1175,7 @@
      "art": "忍者服/参考图/权威源立绘/常陆茉子-忍者服-原始立绘.png",
      "url": "/千恋万花-常陆茉子/忍者服/参考图/权威源立绘/常陆茉子-忍者服-原始立绘.png",
      "has_art": true,
-     "delivered": false,
+     "delivered": true,
      "source": "derived:refs"
     },
     {
@@ -1236,28 +1237,8 @@
    "flags": [
     {
      "level": "yellow",
-     "code": "GLB_REBUILDABLE",
-     "msg": "files.glb → rigcheck-dist/千恋万花-朝武芳乃/制服/绑定工作区（tripo-p2.0）/fangnai_sym_animated.glb 不存在但 blend 工程源在库：glb 为派生件，重建 python _rigcheck\\run.py glb-export <blend> <该路径>；交付验收前需重建并复核指针 sha"
-    },
-    {
-     "level": "yellow",
-     "code": "GLB_REBUILDABLE",
-     "msg": "files.outfits.私服.glb → rigcheck-dist/千恋万花-朝武芳乃/私服/绑定工作区（tripo-p2.0）/朝武芳乃-私服-v4-4k_rigged.glb 不存在但 blend 工程源在库：glb 为派生件，重建 python _rigcheck\\run.py glb-export <blend> <该路径>；交付验收前需重建并复核指针 sha"
-    },
-    {
-     "level": "yellow",
-     "code": "GLB_REBUILDABLE",
-     "msg": "files.outfits.寝衣装.glb → rigcheck-dist/千恋万花-朝武芳乃/寝衣装/绑定工作区（tripo-p2.0）/朝武芳乃-居家服-v4-4k_rigged.glb 不存在但 blend 工程源在库：glb 为派生件，重建 python _rigcheck\\run.py glb-export <blend> <该路径>；交付验收前需重建并复核指针 sha"
-    },
-    {
-     "level": "yellow",
-     "code": "STAMPED_BASELINE",
-     "msg": "files.blend 内容 = 补写指纹（e82b9c21，建于 2026-12-01T07:59:15+08:00），但固化在 2026-11-29T20:12:15+08:00、文件 mtime 2026-12-05T10:50:21+08:00：冻结→mtime 之间是否重导过，事后指纹查不出来。要真自证就重跑 deliver/manifest 一起冻结。"
-    },
-    {
-     "level": "yellow",
      "code": "STALE_FREEZE",
-     "msg": "files.outfits.私服.blend 内容与 asset.json 的冻结指纹不一致（c2794713→fd62f5a6，指纹来源 freeze，mtime 2026-12-05T12:33:12+08:00 vs 固化 2026-12-01T23:36:04+08:00）：探针读数测的不是现在这份交付件 → 重跑 glb_gate + manifest --note"
+     "msg": "files.outfits.私服.blend 内容与 asset.json 的冻结指纹不一致（c2794713→fd62f5a6，指纹来源 relink，mtime 2026-12-05T12:33:12+08:00 vs 固化 2026-12-01T23:36:04+08:00）：探针读数测的不是现在这份交付件 → 重跑 glb_gate + manifest --note"
     },
     {
      "level": "yellow",
@@ -1267,22 +1248,22 @@
     {
      "level": "yellow",
      "code": "RULE_REV_UNKNOWN",
-     "msg": "checks.deform_probe 没记判据版本（tool_rev）——判据一改这份读数的判词就悄悄过期，而现在查不出；当前判据版本 probe_deform=2026-12-03。重跑一次该读数并固化即可（存量件普遍缺，属已知历史，不是坏件）"
+     "msg": "checks.deform_probe 没记判据版本（tool_rev）——判据一改这份读数的判词就悄悄过期，而现在查不出；当前判据版本 probe_deform=2026-12-06c。重跑一次该读数并固化即可（存量件普遍缺，属已知历史，不是坏件）"
     },
     {
      "level": "yellow",
      "code": "RULE_REV_UNKNOWN",
-     "msg": "checks.deform_pose 没记判据版本（tool_rev）——判据一改这份读数的判词就悄悄过期，而现在查不出；当前判据版本 probe_deform=2026-12-03。重跑一次该读数并固化即可（存量件普遍缺，属已知历史，不是坏件）"
+     "msg": "checks.deform_pose 没记判据版本（tool_rev）——判据一改这份读数的判词就悄悄过期，而现在查不出；当前判据版本 probe_deform=2026-12-06c。重跑一次该读数并固化即可（存量件普遍缺，属已知历史，不是坏件）"
     },
     {
      "level": "yellow",
      "code": "RULE_REV_UNKNOWN",
-     "msg": "checks.anim_probe 没记判据版本（tool_rev）——判据一改这份读数的判词就悄悄过期，而现在查不出；当前判据版本 anim_probe=2026-12-04/glb_probe=2。重跑一次该读数并固化即可（存量件普遍缺，属已知历史，不是坏件）"
+     "msg": "checks.anim_probe 没记判据版本（tool_rev）——判据一改这份读数的判词就悄悄过期，而现在查不出；当前判据版本 anim_probe=2026-12-04/glb_probe=3。重跑一次该读数并固化即可（存量件普遍缺，属已知历史，不是坏件）"
     },
     {
      "level": "yellow",
      "code": "S3GATE_NOT_FROZEN",
-     "msg": "已到 S4+ 但 checks.s3gate 缺失——「S3 白模判定已过」没有机器证据，S4 入口只能靠人记得先跑。补法：python _rigcheck\\run.py s3gate <S3基准件> --json reports\\s3gate\\<件名>.json，再 manifest.py --s3gate 该报告（存量件普遍缺，属已知历史，不是坏件）"
+     "msg": "已到 U2+ 但 checks.s3gate 缺失——「S3 白模判定已过」没有机器证据，U2 入口只能靠人记得先跑。补法：python _rigcheck\\run.py s3gate <基准件> --json reports\\s3gate\\<件名>.json，再 manifest.py --s3gate 该报告（存量件普遍缺，属已知历史，不是坏件）"
     },
     {
      "level": "yellow",
@@ -1291,18 +1272,11 @@
     },
     {
      "level": "yellow",
-     "code": "ADR_PENDING",
-     "msg": "ADR-003 状态待拍板且点名本资产（ADR-003 · 芳乃：眼部细节走 A（局部重绘重生成）还是 B（保留贴图区））：见 docs/decisions/ADR-003-芳乃眼部AB.md"
-    },
-    {
-     "level": "yellow",
      "code": "DEFORM_SOURCE_UNRECORDED",
      "msg": "形变段没记读数出处（measured_from）：分不清 over_total/peak_mm 量的是 .blend 工程还是交付 GLB——修改器栈不导出、每顶点>4 骨被裁剪归一，两边实测可差 2 倍（AGENTS 硬规矩「交付数字只认 GLB」）。补法：重跑 deliver，固化后带 measured_from=glb"
     }
    ],
-   "actions": [
-    "glb 缺失（派生件，blend 工程源在库）：重跑 deliver --poses（完整验收，固化指针 sha）；仅预览可 glb-export 快导"
-   ],
+   "actions": [],
    "out_of_layer": 0,
    "asset_id": "千恋万花-朝武芳乃",
    "status": "PASS_WITH_LIMITS",
@@ -1353,16 +1327,19 @@
      "path": "rigcheck-dist/千恋万花-朝武芳乃/制服/绑定工作区（tripo-p2.0）/fangnai_sym_animated.blend",
      "stale": "copy_only",
      "freeze_sha": "e82b9c21a0e5a279cf9e51f233bd842085eea69c01c508b9db4ac60205271076",
-     "sha_src": "stamped",
+     "sha_src": "relink",
      "stale_baseline": "freeze"
     },
     "glb": {
      "raw": "千恋万花-朝武芳乃/制服/绑定工作区（tripo-p2.0）/fangnai_sym_animated.glb",
-     "exists": false,
-     "mb": null,
-     "mtime": null,
+     "exists": true,
+     "mb": 9.8,
+     "mtime": "2026-12-06T12:43:19+08:00",
      "path": "rigcheck-dist/千恋万花-朝武芳乃/制服/绑定工作区（tripo-p2.0）/fangnai_sym_animated.glb",
-     "stale": null
+     "stale": "copy_only",
+     "freeze_sha": "1e5c7970c0e31d02bf7439720fabd8c2531ed856bd2bb629e7ea1ce8f591aaec",
+     "sha_src": "relink",
+     "stale_baseline": "freeze"
     },
     "vrm": {
      "raw": null,
@@ -1382,16 +1359,19 @@
        "path": "rigcheck-dist/千恋万花-朝武芳乃/私服/绑定工作区（tripo-p2.0）/朝武芳乃-私服-v4-4k_rigged.blend",
        "stale": "content_changed",
        "freeze_sha": "c279471316c481ecb51e4b86401cdc2dfc134939591449263c94a2423b99d1d0",
-       "sha_src": "freeze",
+       "sha_src": "relink",
        "stale_baseline": "freeze"
       },
       "glb": {
        "raw": "千恋万花-朝武芳乃/私服/绑定工作区（tripo-p2.0）/朝武芳乃-私服-v4-4k_rigged.glb",
-       "exists": false,
-       "mb": null,
-       "mtime": null,
+       "exists": true,
+       "mb": 6.4,
+       "mtime": "2026-12-06T12:43:28+08:00",
        "path": "rigcheck-dist/千恋万花-朝武芳乃/私服/绑定工作区（tripo-p2.0）/朝武芳乃-私服-v4-4k_rigged.glb",
-       "stale": null
+       "stale": "copy_only",
+       "freeze_sha": "74d224ba3e0e5dbc06b5568b8a3af2e669d973c7346e6c0e234c05e122c26ef1",
+       "sha_src": "relink",
+       "stale_baseline": "freeze"
       },
       "vrm": {
        "raw": null,
@@ -1411,16 +1391,19 @@
        "path": "rigcheck-dist/千恋万花-朝武芳乃/寝衣装/绑定工作区（tripo-p2.0）/朝武芳乃-居家服-v4-4k_rigged.blend",
        "stale": "copy_only",
        "freeze_sha": "30299a13779a0b6d65db950bb037839a1519142adfc052e5b015fe77cd4d9ae9",
-       "sha_src": "freeze",
+       "sha_src": "relink",
        "stale_baseline": "freeze"
       },
       "glb": {
        "raw": "千恋万花-朝武芳乃/寝衣装/绑定工作区（tripo-p2.0）/朝武芳乃-居家服-v4-4k_rigged.glb",
-       "exists": false,
-       "mb": null,
-       "mtime": null,
+       "exists": true,
+       "mb": 15.1,
+       "mtime": "2026-12-06T12:43:41+08:00",
        "path": "rigcheck-dist/千恋万花-朝武芳乃/寝衣装/绑定工作区（tripo-p2.0）/朝武芳乃-居家服-v4-4k_rigged.glb",
-       "stale": null
+       "stale": "copy_only",
+       "freeze_sha": "c6985b8e69d18086fe3262f94219742a0244b602d055db347aa1c27a0f82c84d",
+       "sha_src": "relink",
+       "stale_baseline": "freeze"
       },
       "vrm": {
        "raw": null,
@@ -1432,19 +1415,12 @@
       }
      }
     },
-    "gen_fbx": {
-     "raw": "千恋万花-朝武芳乃/私服/生成源（tripo3d-p2）/智能网格/v4/朝武芳乃-私服-v4.fbx",
-     "exists": true,
-     "mb": 1.1,
-     "mtime": "2026-12-05T10:51:43+08:00",
-     "path": "rigcheck-assets/千恋万花-朝武芳乃/私服/生成源（tripo3d-p2）/智能网格/v4/朝武芳乃-私服-v4.fbx"
-    },
     "gen_obj": {
-     "raw": "千恋万花-朝武芳乃/私服/生成源（tripo3d-p2）/智能网格/v4/朝武芳乃-私服-v4.obj",
+     "raw": "千恋万花-朝武芳乃/私服/生成源（tripo3d-p2）/贴图生成（2Kpbr）/朝武芳乃-私服-v4_2K.obj",
      "exists": true,
-     "mb": 3.6,
-     "mtime": "2026-12-05T10:51:43+08:00",
-     "path": "rigcheck-assets/千恋万花-朝武芳乃/私服/生成源（tripo3d-p2）/智能网格/v4/朝武芳乃-私服-v4.obj"
+     "mb": 5.5,
+     "mtime": "2026-12-05T10:51:44+08:00",
+     "path": "rigcheck-assets/千恋万花-朝武芳乃/私服/生成源（tripo3d-p2）/贴图生成（2Kpbr）/朝武芳乃-私服-v4_2K.obj"
     }
    },
    "outfit_files": {
@@ -1457,16 +1433,19 @@
       "path": "rigcheck-dist/千恋万花-朝武芳乃/私服/绑定工作区（tripo-p2.0）/朝武芳乃-私服-v4-4k_rigged.blend",
       "stale": "content_changed",
       "freeze_sha": "c279471316c481ecb51e4b86401cdc2dfc134939591449263c94a2423b99d1d0",
-      "sha_src": "freeze",
+      "sha_src": "relink",
       "stale_baseline": "freeze"
      },
      "glb": {
       "raw": "千恋万花-朝武芳乃/私服/绑定工作区（tripo-p2.0）/朝武芳乃-私服-v4-4k_rigged.glb",
-      "exists": false,
-      "mb": null,
-      "mtime": null,
+      "exists": true,
+      "mb": 6.4,
+      "mtime": "2026-12-06T12:43:28+08:00",
       "path": "rigcheck-dist/千恋万花-朝武芳乃/私服/绑定工作区（tripo-p2.0）/朝武芳乃-私服-v4-4k_rigged.glb",
-      "stale": null
+      "stale": "copy_only",
+      "freeze_sha": "74d224ba3e0e5dbc06b5568b8a3af2e669d973c7346e6c0e234c05e122c26ef1",
+      "sha_src": "relink",
+      "stale_baseline": "freeze"
      },
      "vrm": {
       "raw": null,
@@ -1486,16 +1465,19 @@
       "path": "rigcheck-dist/千恋万花-朝武芳乃/寝衣装/绑定工作区（tripo-p2.0）/朝武芳乃-居家服-v4-4k_rigged.blend",
       "stale": "copy_only",
       "freeze_sha": "30299a13779a0b6d65db950bb037839a1519142adfc052e5b015fe77cd4d9ae9",
-      "sha_src": "freeze",
+      "sha_src": "relink",
       "stale_baseline": "freeze"
      },
      "glb": {
       "raw": "千恋万花-朝武芳乃/寝衣装/绑定工作区（tripo-p2.0）/朝武芳乃-居家服-v4-4k_rigged.glb",
-      "exists": false,
-      "mb": null,
-      "mtime": null,
+      "exists": true,
+      "mb": 15.1,
+      "mtime": "2026-12-06T12:43:41+08:00",
       "path": "rigcheck-dist/千恋万花-朝武芳乃/寝衣装/绑定工作区（tripo-p2.0）/朝武芳乃-居家服-v4-4k_rigged.glb",
-      "stale": null
+      "stale": "copy_only",
+      "freeze_sha": "c6985b8e69d18086fe3262f94219742a0244b602d055db347aa1c27a0f82c84d",
+      "sha_src": "relink",
+      "stale_baseline": "freeze"
      },
      "vrm": {
       "raw": null,
@@ -1518,13 +1500,7 @@
    "gate_verdict": "PASS",
    "versions": [],
    "candidates": [],
-   "pending_decisions": [
-    {
-     "adr": "ADR-003",
-     "file": "docs/decisions/ADR-003-芳乃眼部AB.md",
-     "title": "ADR-003 · 芳乃：眼部细节走 A（局部重绘重生成）还是 B（保留贴图区）"
-    }
-   ],
+   "pending_decisions": [],
    "uv_reports": 34,
    "texture_reports": 0,
    "obj_count": 24,
@@ -1598,7 +1574,7 @@
      "glbs": []
     }
    ],
-   "upstream_glb": 7,
+   "upstream_glb": 5,
    "has_work": false,
    "views": [],
    "pointer": 4,
@@ -2155,7 +2131,7 @@
      "art": "制服/参考图/权威源立绘/朝武芳乃-原始立绘.png",
      "url": "/千恋万花-朝武芳乃/制服/参考图/权威源立绘/朝武芳乃-原始立绘.png",
      "has_art": true,
-     "delivered": false,
+     "delivered": true,
      "source": "asset.json"
     },
     {
@@ -2163,7 +2139,7 @@
      "art": "私服/参考图/权威源立绘/朝武芳乃-私服-原始立绘.png",
      "url": "/千恋万花-朝武芳乃/私服/参考图/权威源立绘/朝武芳乃-私服-原始立绘.png",
      "has_art": true,
-     "delivered": false,
+     "delivered": true,
      "source": "derived:refs"
     },
     {
@@ -2171,7 +2147,7 @@
      "art": "寝衣装/参考图/权威源立绘/朝武芳乃-寝衣装-原始立绘.png",
      "url": "/千恋万花-朝武芳乃/寝衣装/参考图/权威源立绘/朝武芳乃-寝衣装-原始立绘.png",
      "has_art": true,
-     "delivered": false,
+     "delivered": true,
      "source": "derived:refs"
     }
    ],
@@ -2303,15 +2279,12 @@
      "stale": null
     },
     "glb": {
-     "raw": "千恋万花-蕾娜/生成源（混元3d-3.0）/蕾娜-混元v1.glb",
-     "exists": true,
-     "mb": 30.0,
-     "mtime": "2026-12-05T10:51:46+08:00",
-     "path": "rigcheck-assets/千恋万花-蕾娜/生成源（混元3d-3.0）/蕾娜-混元v1.glb",
-     "stale": "copy_only",
-     "freeze_sha": "374a16609b9f82608ff7c48b9df1149b2250e66a7ffb1035538d6f8a1d879660",
-     "sha_src": "freeze",
-     "stale_baseline": "freeze"
+     "raw": null,
+     "exists": null,
+     "mb": null,
+     "mtime": null,
+     "path": null,
+     "stale": null
     },
     "vrm": {
      "raw": null,
@@ -2321,7 +2294,14 @@
      "path": null,
      "stale": null
     },
-    "outfits": {}
+    "outfits": {},
+    "gen_obj": {
+     "raw": "千恋万花-蕾娜/当地服饰/生成源（混元3d-3.0）/蕾娜-混元v1.obj",
+     "exists": true,
+     "mb": 3.8,
+     "mtime": "2026-12-07T08:03:18+08:00",
+     "path": "rigcheck-assets/千恋万花-蕾娜/当地服饰/生成源（混元3d-3.0）/蕾娜-混元v1.obj"
+    }
    },
    "outfit_files": {},
    "outfit_limits_n": {},
@@ -2335,20 +2315,20 @@
    "obj_count": 1,
    "obj_by_outfit": [
     {
-     "name": null,
+     "name": "当地服饰",
      "obj_count": 1
     }
    ],
    "model_dirs": [
     {
-     "dir": "千恋万花-蕾娜/生成源（混元3d-3.0）",
+     "dir": "千恋万花-蕾娜/当地服饰/生成源（混元3d-3.0）",
      "objs": [
       "蕾娜-混元v1.obj"
      ],
      "glbs": []
     }
    ],
-   "upstream_glb": 1,
+   "upstream_glb": 0,
    "has_work": false,
    "views": [],
    "pointer": null,
@@ -2443,31 +2423,26 @@
      "art": "当地服饰/参考图/权威源立绘/蕾娜-原始立绘.png",
      "url": "/千恋万花-蕾娜/当地服饰/参考图/权威源立绘/蕾娜-原始立绘.png",
      "has_art": true,
-     "delivered": true,
+     "delivered": false,
      "source": "asset.json"
     }
    ],
    "generations": [
     {
-     "name": "混元3d-3.0",
-     "dir": "千恋万花-蕾娜/生成源（混元3d-3.0）",
-     "outfit": null,
+     "name": "当地服饰·混元3d-3.0",
+     "dir": "千恋万花-蕾娜/当地服饰/生成源（混元3d-3.0）",
+     "outfit": "当地服饰",
      "obj_count": 1
     }
    ],
    "status_class": "PASS",
    "deform": null,
    "split": null,
-   "verdict": "PASS_NO_DEFORM"
+   "verdict": "STAGE_UNKNOWN"
   },
   {
    "dir": "千恋万花-鞍马小春",
    "flags": [
-    {
-     "level": "yellow",
-     "code": "GLB_REBUILDABLE",
-     "msg": "files.glb → rigcheck-dist/千恋万花-鞍马小春/私服/绑定工作区（tripo-p2.0）/koharu_tripo_refit_final_anim.glb 不存在但 blend 工程源在库：glb 为派生件，重建 python _rigcheck\\run.py glb-export <blend> <该路径>；交付验收前需重建并复核指针 sha"
-    },
     {
      "level": "yellow",
      "code": "VRM_MISSING",
@@ -2475,23 +2450,26 @@
     },
     {
      "level": "yellow",
+     "code": "RULE_REV_OLD",
+     "msg": "checks.deform_probe 记的判据版本 2026-12-03 与当前工具不一致（当前 probe_deform=2026-12-06c）——这份读数的**数值**仍有效，但**判词**（红绿）可能已过期；重跑该读数即可"
+    },
+    {
+     "level": "yellow",
+     "code": "RULE_REV_OLD",
+     "msg": "checks.deform_pose 记的判据版本 2026-12-03 与当前工具不一致（当前 probe_deform=2026-12-06c）——这份读数的**数值**仍有效，但**判词**（红绿）可能已过期；重跑该读数即可"
+    },
+    {
+     "level": "yellow",
      "code": "S3GATE_NOT_FROZEN",
-     "msg": "已到 S4+ 但 checks.s3gate 缺失——「S3 白模判定已过」没有机器证据，S4 入口只能靠人记得先跑。补法：python _rigcheck\\run.py s3gate <S3基准件> --json reports\\s3gate\\<件名>.json，再 manifest.py --s3gate 该报告（存量件普遍缺，属已知历史，不是坏件）"
+     "msg": "已到 U2+ 但 checks.s3gate 缺失——「S3 白模判定已过」没有机器证据，U2 入口只能靠人记得先跑。补法：python _rigcheck\\run.py s3gate <基准件> --json reports\\s3gate\\<件名>.json，再 manifest.py --s3gate 该报告（存量件普遍缺，属已知历史，不是坏件）"
     },
     {
      "level": "yellow",
      "code": "S35_CHECK_ABSENT",
-     "msg": "已到 S4+ 但资产根无 S5贴图观感.json——贴图观感五项（接缝/颜色/串色/糊/四视图）没有登记处（零 UV/生成端直出贴图特例可忽略；规范 docs/1007、s5a-texture-first）"
-    },
-    {
-     "level": "yellow",
-     "code": "ADR_PENDING",
-     "msg": "ADR-004 状态待拍板且点名本资产（ADR-004 · 小春：PBR 版是否转正为主指针）：见 docs/decisions/ADR-004-小春PBR转正.md"
+     "msg": "已到 U2+ 但资产根无 S5贴图观感.json——贴图观感五项（接缝/颜色/串色/糊/四视图）没有登记处（零 UV/生成端直出贴图特例可忽略；规范 docs/1007、s5a-texture-first）"
     }
    ],
-   "actions": [
-    "glb 缺失（派生件，blend 工程源在库）：重跑 deliver --poses（完整验收，固化指针 sha）；仅预览可 glb-export 快导"
-   ],
+   "actions": [],
    "out_of_layer": 0,
    "asset_id": "千恋万花-鞍马小春",
    "status": "PASS_WITH_LIMITS",
@@ -2510,6 +2488,9 @@
        "back": "私服/参考图/三视图输入源/back.png",
        "tpose": "私服/参考图/三视图输入源/tpose.png"
       }
+     },
+     "甜品店服": {
+      "character_art": "甜品店服/参考图/权威源立绘/小春六花-甜品店服-权威源立绘.jpg"
      }
     }
    },
@@ -2524,16 +2505,19 @@
      "path": "rigcheck-dist/千恋万花-鞍马小春/私服/绑定工作区（tripo-p2.0）/koharu_tripo_refit_final_anim.blend",
      "stale": "copy_only",
      "freeze_sha": "fd24430fc211ee0645c2e9db0fe0aeded93fe179913fd9432637cba729a21b39",
-     "sha_src": "freeze",
+     "sha_src": "relink",
      "stale_baseline": "freeze"
     },
     "glb": {
      "raw": "千恋万花-鞍马小春/私服/绑定工作区（tripo-p2.0）/koharu_tripo_refit_final_anim.glb",
-     "exists": false,
-     "mb": null,
-     "mtime": null,
+     "exists": true,
+     "mb": 12.2,
+     "mtime": "2026-12-06T12:43:50+08:00",
      "path": "rigcheck-dist/千恋万花-鞍马小春/私服/绑定工作区（tripo-p2.0）/koharu_tripo_refit_final_anim.glb",
-     "stale": null
+     "stale": "copy_only",
+     "freeze_sha": "8f95c9c790719d65c24655928c012f81e85a88820d1776d468ad99e963fa1e5e",
+     "sha_src": "relink",
+     "stale_baseline": "freeze"
     },
     "vrm": {
      "raw": "千恋万花-鞍马小春/私服/绑定工作区（tripo-p2.0）/koharu_tripo_refit_final_anim.vrm.glb",
@@ -2551,38 +2535,36 @@
    "gate_verdict": "WARN",
    "versions": [],
    "candidates": [],
-   "pending_decisions": [
-    {
-     "adr": "ADR-004",
-     "file": "docs/decisions/ADR-004-小春PBR转正.md",
-     "title": "ADR-004 · 小春：PBR 版是否转正为主指针"
-    }
-   ],
-   "uv_reports": 4,
+   "pending_decisions": [],
+   "uv_reports": 18,
    "texture_reports": 0,
-   "obj_count": 2,
+   "obj_count": 14,
    "obj_by_outfit": [
     {
-     "name": null,
-     "obj_count": 1
+     "name": "甜品店服",
+     "obj_count": 12
     },
     {
      "name": "私服",
-     "obj_count": 1
+     "obj_count": 2
     }
    ],
    "model_dirs": [
     {
-     "dir": "千恋万花-鞍马小春/生成源（tripo3d-p2）",
-     "objs": [],
-     "glbs": [
-      "智能网格/鞍马小春-带贴图.glb"
-     ]
-    },
-    {
-     "dir": "千恋万花-鞍马小春/生成源（混元3d-3.1）",
+     "dir": "千恋万花-鞍马小春/甜品店服/生成源（tripo3d-p2）",
      "objs": [
-      "原始/鞍马小春-和服.obj"
+      "智能网格/小春六花-甜品店服-下1-v1.obj",
+      "智能网格/小春六花-甜品店服-下2-v2.obj",
+      "智能网格/小春六花-甜品店服-下2_副本-v1.obj",
+      "智能网格/小春六花-甜品店服-下3-v3.obj",
+      "智能网格/小春六花-甜品店服-下4-v4.obj",
+      "智能网格/小春六花-甜品店服-头1-v5.obj",
+      "智能网格/小春六花-甜品店服-头2-v6.obj",
+      "智能网格/小春六花-甜品店服-头3-v7.obj",
+      "智能网格/小春六花-甜品店服-头4-v8.obj",
+      "智能网格/小春六花-甜品店服-头4_副本-v2.obj",
+      "贴图生成（tripo3d-p2）/小春六花-甜品店服-下2_副本-v1.obj",
+      "贴图生成（tripo3d-p2）/小春六花-甜品店服-头4_副本-v2.obj"
      ],
      "glbs": []
     },
@@ -2592,9 +2574,16 @@
       "转换（obj-8K）/鞍马小春-和服-obj8K.obj"
      ],
      "glbs": []
+    },
+    {
+     "dir": "千恋万花-鞍马小春/私服/生成源（混元3d-3.1）",
+     "objs": [
+      "原始/鞍马小春-和服.obj"
+     ],
+     "glbs": []
     }
    ],
-   "upstream_glb": 1,
+   "upstream_glb": 0,
    "has_work": false,
    "views": [],
    "pointer": 4,
@@ -2728,11 +2717,11 @@
      "stage": "S1-S2",
      "role": "part",
      "label": "分件读数 JSON",
-     "path": "_rigcheck/reports/part/千恋万花-鞍马小春/鞍马小春-和服_parts.json",
-     "url": "/_rigcheck/reports/part/千恋万花-鞍马小春/鞍马小春-和服_parts.json",
+     "path": "_rigcheck/reports/part/千恋万花-鞍马小春/千恋万花-鞍马小春__甜品店服__生成源（tripo3d-p2）__智能网格__小春六花-甜品店服-下2_副本-v1_parts.json",
+     "url": "/_rigcheck/reports/part/千恋万花-鞍马小春/千恋万花-鞍马小春__甜品店服__生成源（tripo3d-p2）__智能网格__小春六花-甜品店服-下2_副本-v1_parts.json",
      "available": true,
      "note": null,
-     "count": 2
+     "count": 15
     },
     {
      "stage": "S2-S3",
@@ -2751,7 +2740,7 @@
      "url": "/_rigcheck/reports/uv/千恋万花-鞍马小春/koharu_sym_animated_uv.json",
      "available": true,
      "note": null,
-     "count": 4
+     "count": 18
     },
     {
      "stage": "S4",
@@ -2779,26 +2768,34 @@
      "art": null,
      "url": null,
      "has_art": false,
-     "delivered": false,
+     "delivered": true,
      "source": "asset.json"
+    },
+    {
+     "name": "甜品店服",
+     "art": "甜品店服/参考图/权威源立绘/小春六花-甜品店服-权威源立绘.jpg",
+     "url": "/千恋万花-鞍马小春/甜品店服/参考图/权威源立绘/小春六花-甜品店服-权威源立绘.jpg",
+     "has_art": true,
+     "delivered": false,
+     "source": "derived:refs"
     }
    ],
    "generations": [
     {
-     "name": "tripo3d-p2",
-     "dir": "千恋万花-鞍马小春/生成源（tripo3d-p2）",
-     "outfit": null,
-     "obj_count": 0
-    },
-    {
-     "name": "混元3d-3.1",
-     "dir": "千恋万花-鞍马小春/生成源（混元3d-3.1）",
-     "outfit": null,
-     "obj_count": 1
+     "name": "甜品店服·tripo3d-p2",
+     "dir": "千恋万花-鞍马小春/甜品店服/生成源（tripo3d-p2）",
+     "outfit": "甜品店服",
+     "obj_count": 12
     },
     {
      "name": "私服·tripo3d-p2",
      "dir": "千恋万花-鞍马小春/私服/生成源（tripo3d-p2）",
+     "outfit": "私服",
+     "obj_count": 1
+    },
+    {
+     "name": "私服·混元3d-3.1",
+     "dir": "千恋万花-鞍马小春/私服/生成源（混元3d-3.1）",
      "outfit": "私服",
      "obj_count": 1
     }
@@ -2821,38 +2818,28 @@
    "flags": [
     {
      "level": "yellow",
-     "code": "GLB_REBUILDABLE",
-     "msg": "files.glb → rigcheck-dist/千恋万花-马庭芦花/私服/绑定工作区（tripo-p2.0）/luhua_sym_animated.glb 不存在但 blend 工程源在库：glb 为派生件，重建 python _rigcheck\\run.py glb-export <blend> <该路径>；交付验收前需重建并复核指针 sha"
-    },
-    {
-     "level": "yellow",
-     "code": "STAMPED_BASELINE",
-     "msg": "files.blend 内容 = 补写指纹（2d3e438c，建于 2026-12-01T07:59:15+08:00），但固化在 2026-11-29T19:14:38+08:00、文件 mtime 2026-12-05T10:50:21+08:00：冻结→mtime 之间是否重导过，事后指纹查不出来。要真自证就重跑 deliver/manifest 一起冻结。"
-    },
-    {
-     "level": "yellow",
      "code": "RULE_REV_UNKNOWN",
      "msg": "checks.glb_gate 没记判据版本（tool_rev）——判据一改这份读数的判词就悄悄过期，而现在查不出；当前判据版本 glb_gate=1。重跑一次该读数并固化即可（存量件普遍缺，属已知历史，不是坏件）"
     },
     {
      "level": "yellow",
      "code": "RULE_REV_UNKNOWN",
-     "msg": "checks.deform_probe 没记判据版本（tool_rev）——判据一改这份读数的判词就悄悄过期，而现在查不出；当前判据版本 probe_deform=2026-12-03。重跑一次该读数并固化即可（存量件普遍缺，属已知历史，不是坏件）"
+     "msg": "checks.deform_probe 没记判据版本（tool_rev）——判据一改这份读数的判词就悄悄过期，而现在查不出；当前判据版本 probe_deform=2026-12-06c。重跑一次该读数并固化即可（存量件普遍缺，属已知历史，不是坏件）"
     },
     {
      "level": "yellow",
      "code": "RULE_REV_UNKNOWN",
-     "msg": "checks.deform_pose 没记判据版本（tool_rev）——判据一改这份读数的判词就悄悄过期，而现在查不出；当前判据版本 probe_deform=2026-12-03。重跑一次该读数并固化即可（存量件普遍缺，属已知历史，不是坏件）"
+     "msg": "checks.deform_pose 没记判据版本（tool_rev）——判据一改这份读数的判词就悄悄过期，而现在查不出；当前判据版本 probe_deform=2026-12-06c。重跑一次该读数并固化即可（存量件普遍缺，属已知历史，不是坏件）"
     },
     {
      "level": "yellow",
      "code": "S3GATE_NOT_FROZEN",
-     "msg": "已到 S4+ 但 checks.s3gate 缺失——「S3 白模判定已过」没有机器证据，S4 入口只能靠人记得先跑。补法：python _rigcheck\\run.py s3gate <S3基准件> --json reports\\s3gate\\<件名>.json，再 manifest.py --s3gate 该报告（存量件普遍缺，属已知历史，不是坏件）"
+     "msg": "已到 U2+ 但 checks.s3gate 缺失——「S3 白模判定已过」没有机器证据，U2 入口只能靠人记得先跑。补法：python _rigcheck\\run.py s3gate <基准件> --json reports\\s3gate\\<件名>.json，再 manifest.py --s3gate 该报告（存量件普遍缺，属已知历史，不是坏件）"
     },
     {
      "level": "yellow",
      "code": "S35_CHECK_ABSENT",
-     "msg": "已到 S4+ 但资产根无 S5贴图观感.json——贴图观感五项（接缝/颜色/串色/糊/四视图）没有登记处（零 UV/生成端直出贴图特例可忽略；规范 docs/1007、s5a-texture-first）"
+     "msg": "已到 U2+ 但资产根无 S5贴图观感.json——贴图观感五项（接缝/颜色/串色/糊/四视图）没有登记处（零 UV/生成端直出贴图特例可忽略；规范 docs/1007、s5a-texture-first）"
     },
     {
      "level": "yellow",
@@ -2860,9 +2847,7 @@
      "msg": "形变段没记读数出处（measured_from）：分不清 over_total/peak_mm 量的是 .blend 工程还是交付 GLB——修改器栈不导出、每顶点>4 骨被裁剪归一，两边实测可差 2 倍（AGENTS 硬规矩「交付数字只认 GLB」）。补法：重跑 deliver，固化后带 measured_from=glb"
     }
    ],
-   "actions": [
-    "glb 缺失（派生件，blend 工程源在库）：重跑 deliver --poses（完整验收，固化指针 sha）；仅预览可 glb-export 快导"
-   ],
+   "actions": [],
    "out_of_layer": 0,
    "asset_id": "luhua_tripo",
    "status": "PASS_WITH_LIMITS",
@@ -2894,16 +2879,19 @@
      "path": "rigcheck-dist/千恋万花-马庭芦花/私服/绑定工作区（tripo-p2.0）/luhua_sym_animated.blend",
      "stale": "copy_only",
      "freeze_sha": "2d3e438c7ebb5750e39166325d0028d7fa0b20cbd9f576b9e74ef69bb2ed9230",
-     "sha_src": "stamped",
+     "sha_src": "relink",
      "stale_baseline": "freeze"
     },
     "glb": {
      "raw": "千恋万花-马庭芦花/私服/绑定工作区（tripo-p2.0）/luhua_sym_animated.glb",
-     "exists": false,
-     "mb": null,
-     "mtime": null,
+     "exists": true,
+     "mb": 23.4,
+     "mtime": "2026-12-06T12:44:07+08:00",
      "path": "rigcheck-dist/千恋万花-马庭芦花/私服/绑定工作区（tripo-p2.0）/luhua_sym_animated.glb",
-     "stale": null
+     "stale": "copy_only",
+     "freeze_sha": "a047bb7ea2ed35036eee5718ff8d47ef3655a41dea9f09468d81a93074ac34ee",
+     "sha_src": "relink",
+     "stale_baseline": "freeze"
     },
     "vrm": {
      "raw": null,
@@ -2927,13 +2915,13 @@
    "obj_count": 7,
    "obj_by_outfit": [
     {
-     "name": null,
+     "name": "私服",
      "obj_count": 7
     }
    ],
    "model_dirs": [
     {
-     "dir": "千恋万花-马庭芦花/生成源（tripo3d-p2）",
+     "dir": "千恋万花-马庭芦花/私服/生成源（tripo3d-p2）",
      "objs": [
       "动作生成/马庭芦花-v3.obj",
       "智能网格/马庭芦花-v1.obj",
@@ -2945,14 +2933,14 @@
      "glbs": []
     },
     {
-     "dir": "千恋万花-马庭芦花/生成源（混元3d-3.1）",
+     "dir": "千恋万花-马庭芦花/私服/生成源（混元3d-3.1）",
      "objs": [
       "原始/马庭芦花-和服-混元v1.obj"
      ],
      "glbs": []
     }
    ],
-   "upstream_glb": 1,
+   "upstream_glb": 0,
    "has_work": false,
    "views": [],
    "pointer": 5,
@@ -2976,7 +2964,7 @@
    ],
    "deform_summary": {
     "poses_run": 438,
-    "failed_poses": 333,
+    "failed_poses": 201,
     "over_line_poses": 333,
     "over": 38103,
     "over_worst5": 4635,
@@ -2990,7 +2978,12 @@
     "peak_src": "peak",
     "measured_from": null,
     "readout_caveat": null,
-    "non_exported_modifiers": []
+    "non_exported_modifiers": [],
+    "failed_poses_any": 333,
+    "verdict_caliber": "p99>gate 或 max>2×gate",
+    "failed_poses_p99": 4,
+    "failed_poses_spike": 201,
+    "over_by_obj": null
    },
    "reasons": [],
    "bone_axis": [
@@ -3111,33 +3104,35 @@
      "art": null,
      "url": null,
      "has_art": false,
-     "delivered": false,
+     "delivered": true,
      "source": "asset.json"
     }
    ],
    "generations": [
     {
-     "name": "tripo3d-p2",
-     "dir": "千恋万花-马庭芦花/生成源（tripo3d-p2）",
-     "outfit": null,
+     "name": "私服·tripo3d-p2",
+     "dir": "千恋万花-马庭芦花/私服/生成源（tripo3d-p2）",
+     "outfit": "私服",
      "obj_count": 6
     },
     {
-     "name": "混元3d-3.1",
-     "dir": "千恋万花-马庭芦花/生成源（混元3d-3.1）",
-     "outfit": null,
+     "name": "私服·混元3d-3.1",
+     "dir": "千恋万花-马庭芦花/私服/生成源（混元3d-3.1）",
+     "outfit": "私服",
      "obj_count": 1
     }
    ],
    "status_class": "VALIDATED_WITH_LIMITS",
    "deform": {
     "poses_run": 438,
-    "failed_poses": 333,
-    "fail_ratio": 0.7602739726027398,
+    "failed_poses": 201,
+    "fail_ratio": 0.4589041095890411,
     "gate_mm": 8.95,
     "peak_mm": 207.61,
     "over_total": 38103,
-    "verdict": "DEFORM_FAIL_KNOWN"
+    "verdict": "DEFORM_FAIL_KNOWN",
+    "failed_poses_any": 333,
+    "caliber": "p99>gate 或 max>2×gate"
    },
    "split": {
     "tool_rev": 2,
@@ -3184,16 +3179,6 @@
    "dir": "战舰少女-独角兽",
    "flags": [
     {
-     "level": "red",
-     "code": "DELIVERABLE_MISSING",
-     "msg": "files.blend → rigcheck-dist/战舰少女-独角兽/常服/绑定工作区（tripo-p2.0）/unicorn_tripo_animated.blend 不存在（asset.json 2026-12-03T18:27:57+08:00 固化）"
-    },
-    {
-     "level": "red",
-     "code": "DELIVERABLE_MISSING",
-     "msg": "files.glb → rigcheck-dist/战舰少女-独角兽/常服/绑定工作区（tripo-p2.0）/unicorn_tripo_animated.glb 不存在（asset.json 2026-12-03T18:27:57+08:00 固化）"
-    },
-    {
      "level": "yellow",
      "code": "RULE_REV_OLD",
      "msg": "checks.glb_gate.rule_deps.rig_families 记 2026-12-03b，当前判据是 2026-12-04——判据侧改过（rig_families），这份读数的判词可能已过期；重跑该读数即可"
@@ -3201,27 +3186,27 @@
     {
      "level": "yellow",
      "code": "RULE_REV_UNKNOWN",
-     "msg": "checks.deform_probe 没记判据版本（tool_rev）——判据一改这份读数的判词就悄悄过期，而现在查不出；当前判据版本 probe_deform=2026-12-03。重跑一次该读数并固化即可（存量件普遍缺，属已知历史，不是坏件）"
+     "msg": "checks.deform_probe 没记判据版本（tool_rev）——判据一改这份读数的判词就悄悄过期，而现在查不出；当前判据版本 probe_deform=2026-12-06c。重跑一次该读数并固化即可（存量件普遍缺，属已知历史，不是坏件）"
     },
     {
      "level": "yellow",
      "code": "RULE_REV_UNKNOWN",
-     "msg": "checks.deform_pose 没记判据版本（tool_rev）——判据一改这份读数的判词就悄悄过期，而现在查不出；当前判据版本 probe_deform=2026-12-03。重跑一次该读数并固化即可（存量件普遍缺，属已知历史，不是坏件）"
+     "msg": "checks.deform_pose 没记判据版本（tool_rev）——判据一改这份读数的判词就悄悄过期，而现在查不出；当前判据版本 probe_deform=2026-12-06c。重跑一次该读数并固化即可（存量件普遍缺，属已知历史，不是坏件）"
     },
     {
      "level": "yellow",
      "code": "RULE_REV_UNKNOWN",
-     "msg": "checks.anim_probe 没记判据版本（tool_rev）——判据一改这份读数的判词就悄悄过期，而现在查不出；当前判据版本 anim_probe=2026-12-04/glb_probe=2。重跑一次该读数并固化即可（存量件普遍缺，属已知历史，不是坏件）"
+     "msg": "checks.anim_probe 没记判据版本（tool_rev）——判据一改这份读数的判词就悄悄过期，而现在查不出；当前判据版本 anim_probe=2026-12-04/glb_probe=3。重跑一次该读数并固化即可（存量件普遍缺，属已知历史，不是坏件）"
     },
     {
      "level": "yellow",
      "code": "S3GATE_NOT_FROZEN",
-     "msg": "已到 S4+ 但 checks.s3gate 缺失——「S3 白模判定已过」没有机器证据，S4 入口只能靠人记得先跑。补法：python _rigcheck\\run.py s3gate <S3基准件> --json reports\\s3gate\\<件名>.json，再 manifest.py --s3gate 该报告（存量件普遍缺，属已知历史，不是坏件）"
+     "msg": "已到 U2+ 但 checks.s3gate 缺失——「S3 白模判定已过」没有机器证据，U2 入口只能靠人记得先跑。补法：python _rigcheck\\run.py s3gate <基准件> --json reports\\s3gate\\<件名>.json，再 manifest.py --s3gate 该报告（存量件普遍缺，属已知历史，不是坏件）"
     },
     {
      "level": "yellow",
      "code": "S35_CHECK_ABSENT",
-     "msg": "已到 S4+ 但资产根无 S5贴图观感.json——贴图观感五项（接缝/颜色/串色/糊/四视图）没有登记处（零 UV/生成端直出贴图特例可忽略；规范 docs/1007、s5a-texture-first）"
+     "msg": "已到 U2+ 但资产根无 S5贴图观感.json——贴图观感五项（接缝/颜色/串色/糊/四视图）没有登记处（零 UV/生成端直出贴图特例可忽略；规范 docs/1007、s5a-texture-first）"
     },
     {
      "level": "yellow",
@@ -3232,7 +3217,7 @@
    "actions": [
     "交付成品丢失：找回原文件，或回 S2 重出（deliver --poses + --note）"
    ],
-   "out_of_layer": 0,
+   "out_of_layer": 2,
    "asset_id": "战舰少女-独角兽",
    "status": "PASS_WITH_LIMITS",
    "generated": "2026-12-03T18:27:57+08:00",
@@ -3261,7 +3246,8 @@
      "mb": null,
      "mtime": null,
      "path": "rigcheck-dist/战舰少女-独角兽/常服/绑定工作区（tripo-p2.0）/unicorn_tripo_animated.blend",
-     "stale": null
+     "stale": null,
+     "layer": "out"
     },
     "glb": {
      "raw": "战舰少女-独角兽/常服/绑定工作区（tripo-p2.0）/unicorn_tripo_animated.glb",
@@ -3269,7 +3255,8 @@
      "mb": null,
      "mtime": null,
      "path": "rigcheck-dist/战舰少女-独角兽/常服/绑定工作区（tripo-p2.0）/unicorn_tripo_animated.glb",
-     "stale": null
+     "stale": null,
+     "layer": "out"
     },
     "vrm": {
      "raw": null,
@@ -3279,7 +3266,14 @@
      "path": null,
      "stale": null
     },
-    "outfits": {}
+    "outfits": {},
+    "gen_obj": {
+     "raw": "常服/生成源（tripo3d-p2）/贴图生成（4Kpbr）/战舰少女-独角兽-v1.obj",
+     "exists": true,
+     "mb": 9.3,
+     "mtime": "2026-12-05T10:51:50+08:00",
+     "path": "rigcheck-assets/战舰少女-独角兽/常服/生成源（tripo3d-p2）/贴图生成（4Kpbr）/战舰少女-独角兽-v1.obj"
+    }
    },
    "outfit_files": {},
    "outfit_limits_n": {},
@@ -3324,7 +3318,7 @@
      "glbs": []
     }
    ],
-   "upstream_glb": 2,
+   "upstream_glb": 1,
    "has_work": false,
    "views": [],
    "pointer": 4,
@@ -3525,12 +3519,6 @@
      "dir": "战舰少女-独角兽/常服/生成源（混元3d-3.1）",
      "outfit": "常服",
      "obj_count": 1
-    },
-    {
-     "name": "常服·混元3d-图生低模 - V3.0",
-     "dir": "战舰少女-独角兽/常服/生成源（混元3d-图生低模 - V3.0）",
-     "outfit": "常服",
-     "obj_count": 0
     }
    ],
    "status_class": "VALIDATED_WITH_LIMITS",
@@ -3590,15 +3578,12 @@
      "stale": null
     },
     "glb": {
-     "raw": "樱花云-所长/生成源（混元3d-3.0）/所长-混元v1.glb",
-     "exists": true,
-     "mb": 25.2,
-     "mtime": "2026-12-05T10:51:53+08:00",
-     "path": "rigcheck-assets/樱花云-所长/生成源（混元3d-3.0）/所长-混元v1.glb",
-     "stale": "copy_only",
-     "freeze_sha": "64178faa1039f0fde9d52e90366e2163ab794aaec5268a260028033bc7c028d7",
-     "sha_src": "freeze",
-     "stale_baseline": "freeze"
+     "raw": null,
+     "exists": null,
+     "mb": null,
+     "mtime": null,
+     "path": null,
+     "stale": null
     },
     "vrm": {
      "raw": null,
@@ -3608,7 +3593,14 @@
      "path": null,
      "stale": null
     },
-    "outfits": {}
+    "outfits": {},
+    "gen_obj": {
+     "raw": "樱花云-所长/常服/生成源（混元3d-3.0）/所长-混元v1.obj",
+     "exists": true,
+     "mb": 3.8,
+     "mtime": "2026-12-07T08:03:20+08:00",
+     "path": "rigcheck-assets/樱花云-所长/常服/生成源（混元3d-3.0）/所长-混元v1.obj"
+    }
    },
    "outfit_files": {},
    "outfit_limits_n": {},
@@ -3622,20 +3614,20 @@
    "obj_count": 1,
    "obj_by_outfit": [
     {
-     "name": null,
+     "name": "常服",
      "obj_count": 1
     }
    ],
    "model_dirs": [
     {
-     "dir": "樱花云-所长/生成源（混元3d-3.0）",
+     "dir": "樱花云-所长/常服/生成源（混元3d-3.0）",
      "objs": [
       "所长-混元v1.obj"
      ],
      "glbs": []
     }
    ],
-   "upstream_glb": 1,
+   "upstream_glb": 0,
    "has_work": false,
    "views": [],
    "pointer": null,
@@ -3730,40 +3722,30 @@
      "art": "常服/参考图/权威源立绘/所长1.jpeg",
      "url": "/樱花云-所长/常服/参考图/权威源立绘/所长1.jpeg",
      "has_art": true,
-     "delivered": true,
+     "delivered": false,
      "source": "asset.json"
     }
    ],
    "generations": [
     {
-     "name": "混元3d-3.0",
-     "dir": "樱花云-所长/生成源（混元3d-3.0）",
-     "outfit": null,
+     "name": "常服·混元3d-3.0",
+     "dir": "樱花云-所长/常服/生成源（混元3d-3.0）",
+     "outfit": "常服",
      "obj_count": 1
     }
    ],
    "status_class": "PASS",
    "deform": null,
    "split": null,
-   "verdict": "PASS_NO_DEFORM"
+   "verdict": "STAGE_UNKNOWN"
   },
   {
    "dir": "永不枯萎的世界与终焉之花-莲",
    "flags": [
     {
      "level": "yellow",
-     "code": "GLB_REBUILDABLE",
-     "msg": "files.glb → rigcheck-dist/永不枯萎的世界与终焉之花-莲/常服/绑定工作区（tripo-p2.0）/lian_tri_atlas_animated.glb 不存在但 blend 工程源在库：glb 为派生件，重建 python _rigcheck\\run.py glb-export <blend> <该路径>；交付验收前需重建并复核指针 sha"
-    },
-    {
-     "level": "yellow",
      "code": "VRM_MISSING",
      "msg": "files.vrm → rigcheck-dist/永不枯萎的世界与终焉之花-莲/常服/绑定工作区（tripo-p2.0）/lian_tri_atlas_vrm.glb 不存在：重跑 python _rigcheck\\run.py vrm <glb> --out rigcheck-dist/永不枯萎的世界与终焉之花-莲/常服/绑定工作区（tripo-p2.0）/lian_tri_atlas_vrm.glb"
-    },
-    {
-     "level": "yellow",
-     "code": "STAMPED_BASELINE",
-     "msg": "files.blend 内容 = 补写指纹（41a8d2a4，建于 2026-12-02T19:44:19+08:00），但固化在 2026-12-02T17:25:24+08:00、文件 mtime 2026-12-05T10:50:22+08:00：冻结→mtime 之间是否重导过，事后指纹查不出来。要真自证就重跑 deliver/manifest 一起冻结。"
     },
     {
      "level": "yellow",
@@ -3773,27 +3755,27 @@
     {
      "level": "yellow",
      "code": "RULE_REV_UNKNOWN",
-     "msg": "checks.deform_probe 没记判据版本（tool_rev）——判据一改这份读数的判词就悄悄过期，而现在查不出；当前判据版本 probe_deform=2026-12-03。重跑一次该读数并固化即可（存量件普遍缺，属已知历史，不是坏件）"
+     "msg": "checks.deform_probe 没记判据版本（tool_rev）——判据一改这份读数的判词就悄悄过期，而现在查不出；当前判据版本 probe_deform=2026-12-06c。重跑一次该读数并固化即可（存量件普遍缺，属已知历史，不是坏件）"
     },
     {
      "level": "yellow",
      "code": "RULE_REV_UNKNOWN",
-     "msg": "checks.deform_pose 没记判据版本（tool_rev）——判据一改这份读数的判词就悄悄过期，而现在查不出；当前判据版本 probe_deform=2026-12-03。重跑一次该读数并固化即可（存量件普遍缺，属已知历史，不是坏件）"
+     "msg": "checks.deform_pose 没记判据版本（tool_rev）——判据一改这份读数的判词就悄悄过期，而现在查不出；当前判据版本 probe_deform=2026-12-06c。重跑一次该读数并固化即可（存量件普遍缺，属已知历史，不是坏件）"
     },
     {
      "level": "yellow",
      "code": "RULE_REV_UNKNOWN",
-     "msg": "checks.anim_probe 没记判据版本（tool_rev）——判据一改这份读数的判词就悄悄过期，而现在查不出；当前判据版本 anim_probe=2026-12-04/glb_probe=2。重跑一次该读数并固化即可（存量件普遍缺，属已知历史，不是坏件）"
+     "msg": "checks.anim_probe 没记判据版本（tool_rev）——判据一改这份读数的判词就悄悄过期，而现在查不出；当前判据版本 anim_probe=2026-12-04/glb_probe=3。重跑一次该读数并固化即可（存量件普遍缺，属已知历史，不是坏件）"
     },
     {
      "level": "yellow",
      "code": "S3GATE_NOT_FROZEN",
-     "msg": "已到 S4+ 但 checks.s3gate 缺失——「S3 白模判定已过」没有机器证据，S4 入口只能靠人记得先跑。补法：python _rigcheck\\run.py s3gate <S3基准件> --json reports\\s3gate\\<件名>.json，再 manifest.py --s3gate 该报告（存量件普遍缺，属已知历史，不是坏件）"
+     "msg": "已到 U2+ 但 checks.s3gate 缺失——「S3 白模判定已过」没有机器证据，U2 入口只能靠人记得先跑。补法：python _rigcheck\\run.py s3gate <基准件> --json reports\\s3gate\\<件名>.json，再 manifest.py --s3gate 该报告（存量件普遍缺，属已知历史，不是坏件）"
     },
     {
      "level": "yellow",
      "code": "S35_CHECK_ABSENT",
-     "msg": "已到 S4+ 但资产根无 S5贴图观感.json——贴图观感五项（接缝/颜色/串色/糊/四视图）没有登记处（零 UV/生成端直出贴图特例可忽略；规范 docs/1007、s5a-texture-first）"
+     "msg": "已到 U2+ 但资产根无 S5贴图观感.json——贴图观感五项（接缝/颜色/串色/糊/四视图）没有登记处（零 UV/生成端直出贴图特例可忽略；规范 docs/1007、s5a-texture-first）"
     },
     {
      "level": "yellow",
@@ -3801,9 +3783,7 @@
      "msg": "形变段没记读数出处（measured_from）：分不清 over_total/peak_mm 量的是 .blend 工程还是交付 GLB——修改器栈不导出、每顶点>4 骨被裁剪归一，两边实测可差 2 倍（AGENTS 硬规矩「交付数字只认 GLB」）。补法：重跑 deliver，固化后带 measured_from=glb"
     }
    ],
-   "actions": [
-    "glb 缺失（派生件，blend 工程源在库）：重跑 deliver --poses（完整验收，固化指针 sha）；仅预览可 glb-export 快导"
-   ],
+   "actions": [],
    "out_of_layer": 0,
    "asset_id": "ch_lian",
    "status": "PASS_WITH_LIMITS",
@@ -3836,16 +3816,19 @@
      "path": "rigcheck-dist/永不枯萎的世界与终焉之花-莲/常服/绑定工作区（tripo-p2.0）/lian_tri_atlas_animated.blend",
      "stale": "copy_only",
      "freeze_sha": "41a8d2a4774873b2c67d9643f84412632fc0942302a16bea041f359e327b88e1",
-     "sha_src": "stamped",
+     "sha_src": "relink",
      "stale_baseline": "freeze"
     },
     "glb": {
      "raw": "永不枯萎的世界与终焉之花-莲/常服/绑定工作区（tripo-p2.0）/lian_tri_atlas_animated.glb",
-     "exists": false,
-     "mb": null,
-     "mtime": null,
+     "exists": true,
+     "mb": 7.9,
+     "mtime": "2026-12-06T12:44:20+08:00",
      "path": "rigcheck-dist/永不枯萎的世界与终焉之花-莲/常服/绑定工作区（tripo-p2.0）/lian_tri_atlas_animated.glb",
-     "stale": null
+     "stale": "copy_only",
+     "freeze_sha": "85cfce28f3e56fdbd56d9e3566a3e59bd59c8b2b1d72f4a16396ae7bc88b900b",
+     "sha_src": "relink",
+     "stale_baseline": "freeze"
     },
     "vrm": {
      "raw": "永不枯萎的世界与终焉之花-莲/常服/绑定工作区（tripo-p2.0）/lian_tri_atlas_vrm.glb",
@@ -3869,13 +3852,13 @@
    "obj_count": 2,
    "obj_by_outfit": [
     {
-     "name": null,
+     "name": "常服",
      "obj_count": 2
     }
    ],
    "model_dirs": [
     {
-     "dir": "永不枯萎的世界与终焉之花-莲/生成源（tripo3d-p2）",
+     "dir": "永不枯萎的世界与终焉之花-莲/常服/生成源（tripo3d-p2）",
      "objs": [
       "智能网格/3-blender拆四边面模型/莲-水手服2 (1).obj",
       "贴图生成（2Kpbr）/莲-水手服-v1-2kpbr.obj"
@@ -4447,15 +4430,15 @@
      "art": null,
      "url": null,
      "has_art": false,
-     "delivered": false,
+     "delivered": true,
      "source": "asset.json"
     }
    ],
    "generations": [
     {
-     "name": "tripo3d-p2",
-     "dir": "永不枯萎的世界与终焉之花-莲/生成源（tripo3d-p2）",
-     "outfit": null,
+     "name": "常服·tripo3d-p2",
+     "dir": "永不枯萎的世界与终焉之花-莲/常服/生成源（tripo3d-p2）",
+     "outfit": "常服",
      "obj_count": 2
     }
    ],
@@ -4504,16 +4487,6 @@
    "dir": "碧蓝航线-独角兽",
    "flags": [
     {
-     "level": "red",
-     "code": "DELIVERABLE_MISSING",
-     "msg": "files.blend → rigcheck-dist/碧蓝航线-独角兽/幸福乐章/绑定工作区（tripo-p2.0）/unicorn_animated.blend 不存在（asset.json 2026-12-03T18:27:58+08:00 固化）"
-    },
-    {
-     "level": "red",
-     "code": "DELIVERABLE_MISSING",
-     "msg": "files.glb → rigcheck-dist/碧蓝航线-独角兽/幸福乐章/绑定工作区（tripo-p2.0）/unicorn_animated.glb 不存在（asset.json 2026-12-03T18:27:58+08:00 固化）"
-    },
-    {
      "level": "yellow",
      "code": "RULE_REV_OLD",
      "msg": "checks.glb_gate.rule_deps.rig_families 记 2026-12-03b，当前判据是 2026-12-04——判据侧改过（rig_families），这份读数的判词可能已过期；重跑该读数即可"
@@ -4521,27 +4494,27 @@
     {
      "level": "yellow",
      "code": "RULE_REV_UNKNOWN",
-     "msg": "checks.deform_probe 没记判据版本（tool_rev）——判据一改这份读数的判词就悄悄过期，而现在查不出；当前判据版本 probe_deform=2026-12-03。重跑一次该读数并固化即可（存量件普遍缺，属已知历史，不是坏件）"
+     "msg": "checks.deform_probe 没记判据版本（tool_rev）——判据一改这份读数的判词就悄悄过期，而现在查不出；当前判据版本 probe_deform=2026-12-06c。重跑一次该读数并固化即可（存量件普遍缺，属已知历史，不是坏件）"
     },
     {
      "level": "yellow",
      "code": "RULE_REV_UNKNOWN",
-     "msg": "checks.deform_pose 没记判据版本（tool_rev）——判据一改这份读数的判词就悄悄过期，而现在查不出；当前判据版本 probe_deform=2026-12-03。重跑一次该读数并固化即可（存量件普遍缺，属已知历史，不是坏件）"
+     "msg": "checks.deform_pose 没记判据版本（tool_rev）——判据一改这份读数的判词就悄悄过期，而现在查不出；当前判据版本 probe_deform=2026-12-06c。重跑一次该读数并固化即可（存量件普遍缺，属已知历史，不是坏件）"
     },
     {
      "level": "yellow",
      "code": "RULE_REV_UNKNOWN",
-     "msg": "checks.anim_probe 没记判据版本（tool_rev）——判据一改这份读数的判词就悄悄过期，而现在查不出；当前判据版本 anim_probe=2026-12-04/glb_probe=2。重跑一次该读数并固化即可（存量件普遍缺，属已知历史，不是坏件）"
+     "msg": "checks.anim_probe 没记判据版本（tool_rev）——判据一改这份读数的判词就悄悄过期，而现在查不出；当前判据版本 anim_probe=2026-12-04/glb_probe=3。重跑一次该读数并固化即可（存量件普遍缺，属已知历史，不是坏件）"
     },
     {
      "level": "yellow",
      "code": "S3GATE_NOT_FROZEN",
-     "msg": "已到 S4+ 但 checks.s3gate 缺失——「S3 白模判定已过」没有机器证据，S4 入口只能靠人记得先跑。补法：python _rigcheck\\run.py s3gate <S3基准件> --json reports\\s3gate\\<件名>.json，再 manifest.py --s3gate 该报告（存量件普遍缺，属已知历史，不是坏件）"
+     "msg": "已到 U2+ 但 checks.s3gate 缺失——「S3 白模判定已过」没有机器证据，U2 入口只能靠人记得先跑。补法：python _rigcheck\\run.py s3gate <基准件> --json reports\\s3gate\\<件名>.json，再 manifest.py --s3gate 该报告（存量件普遍缺，属已知历史，不是坏件）"
     },
     {
      "level": "yellow",
      "code": "S35_CHECK_ABSENT",
-     "msg": "已到 S4+ 但资产根无 S5贴图观感.json——贴图观感五项（接缝/颜色/串色/糊/四视图）没有登记处（零 UV/生成端直出贴图特例可忽略；规范 docs/1007、s5a-texture-first）"
+     "msg": "已到 U2+ 但资产根无 S5贴图观感.json——贴图观感五项（接缝/颜色/串色/糊/四视图）没有登记处（零 UV/生成端直出贴图特例可忽略；规范 docs/1007、s5a-texture-first）"
     },
     {
      "level": "yellow",
@@ -4552,7 +4525,7 @@
    "actions": [
     "交付成品丢失：找回原文件，或回 S2 重出（deliver --poses + --note）"
    ],
-   "out_of_layer": 0,
+   "out_of_layer": 2,
    "asset_id": "碧蓝航线-独角兽",
    "status": "PASS_WITH_LIMITS",
    "generated": "2026-12-03T18:27:58+08:00",
@@ -4582,7 +4555,8 @@
      "mb": null,
      "mtime": null,
      "path": "rigcheck-dist/碧蓝航线-独角兽/幸福乐章/绑定工作区（tripo-p2.0）/unicorn_animated.blend",
-     "stale": null
+     "stale": null,
+     "layer": "out"
     },
     "glb": {
      "raw": "碧蓝航线-独角兽/幸福乐章/绑定工作区（tripo-p2.0）/unicorn_animated.glb",
@@ -4590,7 +4564,8 @@
      "mb": null,
      "mtime": null,
      "path": "rigcheck-dist/碧蓝航线-独角兽/幸福乐章/绑定工作区（tripo-p2.0）/unicorn_animated.glb",
-     "stale": null
+     "stale": null,
+     "layer": "out"
     },
     "vrm": {
      "raw": null,
@@ -4600,7 +4575,14 @@
      "path": null,
      "stale": null
     },
-    "outfits": {}
+    "outfits": {},
+    "gen_obj": {
+     "raw": "幸福乐章/生成源（tripo3d-p2）/贴图生成（4Kpbr）/独角兽-幸福乐章3-v1.obj",
+     "exists": true,
+     "mb": 10.3,
+     "mtime": "2026-12-05T10:51:55+08:00",
+     "path": "rigcheck-assets/碧蓝航线-独角兽/幸福乐章/生成源（tripo3d-p2）/贴图生成（4Kpbr）/独角兽-幸福乐章3-v1.obj"
+    }
    },
    "outfit_files": {},
    "outfit_limits_n": {},
@@ -4662,7 +4644,7 @@
    ],
    "deform_summary": {
     "poses_run": 438,
-    "failed_poses": 204,
+    "failed_poses": 76,
     "over_line_poses": 204,
     "over": 6247,
     "over_worst5": 1545,
@@ -4676,7 +4658,12 @@
     "peak_src": "peak",
     "measured_from": null,
     "readout_caveat": null,
-    "non_exported_modifiers": []
+    "non_exported_modifiers": [],
+    "failed_poses_any": 204,
+    "verdict_caliber": "p99>gate 或 max>2×gate",
+    "failed_poses_p99": 0,
+    "failed_poses_spike": 76,
+    "over_by_obj": null
    },
    "anim_summary": {
     "Armature|angry_01.001": {
@@ -4838,12 +4825,14 @@
    "status_class": "VALIDATED_WITH_LIMITS",
    "deform": {
     "poses_run": 438,
-    "failed_poses": 204,
-    "fail_ratio": 0.4657534246575342,
+    "failed_poses": 76,
+    "fail_ratio": 0.1735159817351598,
     "gate_mm": 9.0,
     "peak_mm": 83.38,
     "over_total": 6247,
-    "verdict": "DEFORM_FAIL_KNOWN"
+    "verdict": "DEFORM_FAIL_KNOWN",
+    "failed_poses_any": 204,
+    "caliber": "p99>gate 或 max>2×gate"
    },
    "split": null,
    "verdict": "DEFORM_FAIL_KNOWN"
@@ -4891,15 +4880,12 @@
      "stale": null
     },
     "glb": {
-     "raw": "闪耀星骑士-百可花/生成源（混元3d-3.0）/原始/百可花-混元v1.glb",
-     "exists": true,
-     "mb": 31.5,
-     "mtime": "2026-12-05T10:51:57+08:00",
-     "path": "rigcheck-assets/闪耀星骑士-百可花/生成源（混元3d-3.0）/原始/百可花-混元v1.glb",
-     "stale": "copy_only",
-     "freeze_sha": "2b8e579a38cc4a379f996fcd72f971889a6753c5cd7cbbd8e6563076378efa43",
-     "sha_src": "freeze",
-     "stale_baseline": "freeze"
+     "raw": null,
+     "exists": null,
+     "mb": null,
+     "mtime": null,
+     "path": null,
+     "stale": null
     },
     "vrm": {
      "raw": null,
@@ -4909,7 +4895,14 @@
      "path": null,
      "stale": null
     },
-    "outfits": {}
+    "outfits": {},
+    "gen_obj": {
+     "raw": "闪耀星骑士-百可花/和服/生成源（混元3d-3.0）/原始/百可花-混元v2-多视图.obj",
+     "exists": true,
+     "mb": 3.8,
+     "mtime": "2026-12-07T08:03:22+08:00",
+     "path": "rigcheck-assets/闪耀星骑士-百可花/和服/生成源（混元3d-3.0）/原始/百可花-混元v2-多视图.obj"
+    }
    },
    "outfit_files": {},
    "outfit_limits_n": {},
@@ -4920,34 +4913,33 @@
    "pending_decisions": [],
    "uv_reports": 6,
    "texture_reports": 0,
-   "obj_count": 2,
+   "obj_count": 5,
    "obj_by_outfit": [
     {
-     "name": null,
-     "obj_count": 2
+     "name": "和服",
+     "obj_count": 5
     }
    ],
    "model_dirs": [
     {
-     "dir": "闪耀星骑士-百可花/生成源（tripo3d-p2）",
-     "objs": [],
-     "glbs": [
-      "智能网格/百可花-v1.glb",
-      "智能网格/百可花-v3.glb",
-      "智能网格/百可花-v4.glb",
-      "贴图/百可花-v2-拆件-贴图-动作.glb"
-     ]
+     "dir": "闪耀星骑士-百可花/和服/生成源（tripo3d-p2）",
+     "objs": [
+      "智能网格/百可花-v1.obj",
+      "智能网格/百可花-v3.obj",
+      "智能网格/百可花-v4.obj",
+      "贴图/百可花-v2.obj"
+     ],
+     "glbs": []
     },
     {
-     "dir": "闪耀星骑士-百可花/生成源（混元3d-3.0）",
+     "dir": "闪耀星骑士-百可花/和服/生成源（混元3d-3.0）",
      "objs": [
-      "原始/百可花-混元v1.obj",
       "原始/百可花-混元v2-多视图.obj"
      ],
      "glbs": []
     }
    ],
-   "upstream_glb": 6,
+   "upstream_glb": 0,
    "has_work": false,
    "views": [],
    "pointer": null,
@@ -5042,28 +5034,28 @@
      "art": "和服/参考图/权威源立绘/百可花-原始立绘.png",
      "url": "/闪耀星骑士-百可花/和服/参考图/权威源立绘/百可花-原始立绘.png",
      "has_art": true,
-     "delivered": true,
+     "delivered": false,
      "source": "asset.json"
     }
    ],
    "generations": [
     {
-     "name": "tripo3d-p2",
-     "dir": "闪耀星骑士-百可花/生成源（tripo3d-p2）",
-     "outfit": null,
-     "obj_count": 0
+     "name": "和服·tripo3d-p2",
+     "dir": "闪耀星骑士-百可花/和服/生成源（tripo3d-p2）",
+     "outfit": "和服",
+     "obj_count": 4
     },
     {
-     "name": "混元3d-3.0",
-     "dir": "闪耀星骑士-百可花/生成源（混元3d-3.0）",
-     "outfit": null,
-     "obj_count": 2
+     "name": "和服·混元3d-3.0",
+     "dir": "闪耀星骑士-百可花/和服/生成源（混元3d-3.0）",
+     "outfit": "和服",
+     "obj_count": 1
     }
    ],
    "status_class": "PASS",
    "deform": null,
    "split": null,
-   "verdict": "PASS_NO_DEFORM"
+   "verdict": "STAGE_UNKNOWN"
   },
   {
    "dir": "闪耀星骑士-静羽-心愿",
@@ -5106,15 +5098,12 @@
      "stale": null
     },
     "glb": {
-     "raw": "闪耀星骑士-静羽-心愿/生成源（混元3d-3.0）/静羽-混元v1.glb",
-     "exists": true,
-     "mb": 27.0,
-     "mtime": "2026-12-05T10:51:59+08:00",
-     "path": "rigcheck-assets/闪耀星骑士-静羽-心愿/生成源（混元3d-3.0）/静羽-混元v1.glb",
-     "stale": "copy_only",
-     "freeze_sha": "089e3cf62ee81264379e02e930752cdea3659282c60567c15dce89638718cd59",
-     "sha_src": "freeze",
-     "stale_baseline": "freeze"
+     "raw": null,
+     "exists": null,
+     "mb": null,
+     "mtime": null,
+     "path": null,
+     "stale": null
     },
     "vrm": {
      "raw": null,
@@ -5124,7 +5113,14 @@
      "path": null,
      "stale": null
     },
-    "outfits": {}
+    "outfits": {},
+    "gen_obj": {
+     "raw": "闪耀星骑士-静羽-心愿/魔法少女/生成源（混元3d-3.0）/静羽-混元v1.obj",
+     "exists": true,
+     "mb": 4.0,
+     "mtime": "2026-12-07T08:03:22+08:00",
+     "path": "rigcheck-assets/闪耀星骑士-静羽-心愿/魔法少女/生成源（混元3d-3.0）/静羽-混元v1.obj"
+    }
    },
    "outfit_files": {},
    "outfit_limits_n": {},
@@ -5138,13 +5134,13 @@
    "obj_count": 7,
    "obj_by_outfit": [
     {
-     "name": null,
+     "name": "魔法少女",
      "obj_count": 7
     }
    ],
    "model_dirs": [
     {
-     "dir": "闪耀星骑士-静羽-心愿/生成源（tripo3d-p2）",
+     "dir": "闪耀星骑士-静羽-心愿/魔法少女/生成源（tripo3d-p2）",
      "objs": [
       "局部重绘/静羽-心愿-v1-局部重绘1.obj",
       "局部重绘/静羽-心愿-v2-局部重绘1.obj",
@@ -5156,14 +5152,14 @@
      "glbs": []
     },
     {
-     "dir": "闪耀星骑士-静羽-心愿/生成源（混元3d-3.0）",
+     "dir": "闪耀星骑士-静羽-心愿/魔法少女/生成源（混元3d-3.0）",
      "objs": [
       "静羽-混元v1.obj"
      ],
      "glbs": []
     }
    ],
-   "upstream_glb": 1,
+   "upstream_glb": 0,
    "has_work": false,
    "views": [],
    "pointer": null,
@@ -5258,500 +5254,46 @@
      "art": "魔法少女/参考图/权威源立绘/静羽-心愿-原始立绘.png",
      "url": "/闪耀星骑士-静羽-心愿/魔法少女/参考图/权威源立绘/静羽-心愿-原始立绘.png",
      "has_art": true,
-     "delivered": true,
+     "delivered": false,
      "source": "asset.json"
     }
    ],
    "generations": [
     {
-     "name": "tripo3d-p2",
-     "dir": "闪耀星骑士-静羽-心愿/生成源（tripo3d-p2）",
-     "outfit": null,
+     "name": "魔法少女·tripo3d-p2",
+     "dir": "闪耀星骑士-静羽-心愿/魔法少女/生成源（tripo3d-p2）",
+     "outfit": "魔法少女",
      "obj_count": 6
     },
     {
-     "name": "混元3d-3.0",
-     "dir": "闪耀星骑士-静羽-心愿/生成源（混元3d-3.0）",
-     "outfit": null,
+     "name": "魔法少女·混元3d-3.0",
+     "dir": "闪耀星骑士-静羽-心愿/魔法少女/生成源（混元3d-3.0）",
+     "outfit": "魔法少女",
      "obj_count": 1
     }
    ],
    "status_class": "PASS",
    "deform": null,
    "split": null,
-   "verdict": "PASS_NO_DEFORM"
+   "verdict": "STAGE_UNKNOWN"
   }
  ],
- "other_dirs": [
-  "docs",
-  "rigcheck-binding"
- ],
+ "other_dirs": [],
  "md_dangling": [
   {
-   "md": "docs/1002-unified_dedup_2026-12-01.md",
+   "md": "闪耀星骑士-百可花/说明.md",
    "misses": [
     {
-     "ref": "绑定成品/unicorn_tripo_basecolor.jpg",
-     "kind": "dir_missing"
-    }
-   ],
-   "n": 1
-  },
-  {
-   "md": "docs/1005-project_limitations_census_2026-12-02.md",
-   "misses": [
-    {
-     "ref": "绑定成品/lian_tri_atlas_animated.glb",
-     "kind": "dir_missing"
-    }
-   ],
-   "n": 1
-  },
-  {
-   "md": "docs/106-view_workshop_trial_2026-11-28.md",
-   "misses": [
-    {
-     "ref": "千恋万花-丛雨/绑定成品/congyu_textured.glb",
-     "kind": "dir_missing"
-    },
-    {
-     "ref": "绑定成品/congyu_textured.glb",
-     "kind": "dir_missing"
-    }
-   ],
-   "n": 2
-  },
-  {
-   "md": "docs/114-fbx_vs_glb_export_2026-11-29.md",
-   "misses": [
-    {
-     "ref": "千恋万花-马庭芦花/绑定成品/luhua_animated.glb",
-     "kind": "dir_missing"
-    },
-    {
-     "ref": "千恋万花-鞍马小春/绑定成品/koharu_textured_pbr.glb",
-     "kind": "dir_missing"
-    }
-   ],
-   "n": 2
-  },
-  {
-   "md": "docs/121-unicorn_ijn_tripo_redo_2026-11-29.md",
-   "misses": [
-    {
-     "ref": "绑定成品/unicorn_tripo_animated.blend",
-     "kind": "dir_missing"
-    }
-   ],
-   "n": 1
-  },
-  {
-   "md": "docs/125-facing_axis_2026-11-29.md",
-   "misses": [
-    {
-     "ref": "千恋万花-丛雨/绑定成品/congyu_animated.glb",
-     "kind": "dir_missing"
-    }
-   ],
-   "n": 1
-  },
-  {
-   "md": "docs/134-dead_anim_fix_2026-11-29.md",
-   "misses": [
-    {
-     "ref": "千恋万花-朝武芳乃/绑定成品/fangnai_sym_animated.blend",
-     "kind": "dir_missing"
-    }
-   ],
-   "n": 1
-  },
-  {
-   "md": "docs/137-dual_vendor_ab_2026-11-29.md",
-   "misses": [
-    {
-     "ref": "生成源（混元3d-3.1）/原始/鞍马小春-和服.obj",
-     "kind": "dir_missing"
-    },
-    {
-     "ref": "生成源（tripo3d-p2）/智能网格/鞍马小春-带贴图.glb",
-     "kind": "dir_missing"
-    }
-   ],
-   "n": 2
-  },
-  {
-   "md": "docs/168-weight_source_ab_2026-11-30.md",
-   "misses": [
-    {
-     "ref": "千恋万花-丛雨/绑定成品/congyu_sym_animated.blend",
-     "kind": "dir_missing"
-    },
-    {
-     "ref": "千恋万花-丛雨/绑定成品/congyu_sym_animated.blend",
-     "kind": "dir_missing"
-    },
-    {
-     "ref": "千恋万花-丛雨/绑定成品/congyu_sym_animated.glb",
-     "kind": "dir_missing"
-    }
-   ],
-   "n": 3
-  },
-  {
-   "md": "docs/172-facing_axis_audit_2026-11-30.md",
-   "misses": [
-    {
-     "ref": "千恋万花-丛雨/绑定成品/congyu_sym_animated.glb",
-     "kind": "dir_missing"
-    },
-    {
-     "ref": "千恋万花-丛雨/绑定成品/congyu_sym_animated.glb",
-     "kind": "dir_missing"
-    }
-   ],
-   "n": 2
-  },
-  {
-   "md": "docs/173-arp_kimono_hair_failure_2026-11-30.md",
-   "misses": [
-    {
-     "ref": "千恋万花-丛雨/绑定成品/ARP绑骨成品.blend",
-     "kind": "dir_missing"
-    },
-    {
-     "ref": "千恋万花-丛雨/绑定成品/ARP绑骨成品.blend",
-     "kind": "dir_missing"
-    },
-    {
-     "ref": "千恋万花-丛雨/绑定成品/ARP绑骨成品.blend",
-     "kind": "dir_missing"
-    },
-    {
-     "ref": "千恋万花-丛雨/绑定成品/ARP绑骨成品.blend",
-     "kind": "dir_missing"
-    },
-    {
-     "ref": "千恋万花-丛雨/绑定成品/ARP绑骨成品.blend",
-     "kind": "dir_missing"
-    }
-   ],
-   "n": 5
-  },
-  {
-   "md": "docs/174-hair_split_rebind_2026-11-30.md",
-   "misses": [
-    {
-     "ref": "千恋万花-丛雨/绑定成品/ARP绑骨成品.blend",
-     "kind": "dir_missing"
-    },
-    {
-     "ref": "千恋万花-丛雨/绑定成品/ARP绑骨成品.blend",
-     "kind": "dir_missing"
-    }
-   ],
-   "n": 2
-  },
-  {
-   "md": "docs/175-skirt_split_rebind_2026-11-30.md",
-   "misses": [
-    {
-     "ref": "千恋万花-丛雨/绑定成品/ARP绑骨成品.blend",
-     "kind": "dir_missing"
-    },
-    {
-     "ref": "千恋万花-丛雨/绑定成品/ARP绑骨成品.blend",
-     "kind": "dir_missing"
-    }
-   ],
-   "n": 2
-  },
-  {
-   "md": "docs/176-sleeve_welded_shell_2026-11-30.md",
-   "misses": [
-    {
-     "ref": "千恋万花-丛雨/绑定成品/ARP绑骨成品.blend",
-     "kind": "dir_missing"
-    },
-    {
-     "ref": "千恋万花-丛雨/绑定成品/ARP绑骨成品.blend",
-     "kind": "dir_missing"
-    }
-   ],
-   "n": 2
-  },
-  {
-   "md": "docs/177-hy31_same_input_multiview_ab_2026-11-30.md",
-   "misses": [
-    {
-     "ref": "千恋万花-丛雨/绑定成品/congyu_tripo_animated.glb",
-     "kind": "dir_missing"
-    }
-   ],
-   "n": 1
-  },
-  {
-   "md": "docs/178-arp73_deliver_gate_2026-11-30.md",
-   "misses": [
-    {
-     "ref": "千恋万花-丛雨/绑定成品/ARP绑骨成品.blend",
-     "kind": "dir_missing"
-    }
-   ],
-   "n": 1
-  },
-  {
-   "md": "docs/179-jiangu_animate_trial_2026-11-30.md",
-   "misses": [
-    {
-     "ref": "千恋万花-丛雨/绑定成品/congyu_animated.blend",
-     "kind": "dir_missing"
-    }
-   ],
-   "n": 1
-  },
-  {
-   "md": "docs/180-hy31_quad_remesh_split_probe_2026-11-30.md",
-   "misses": [
-    {
-     "ref": "战舰少女-独角兽/生成源（混元3d-3.1）/原始/独角兽-常服-混元v1.obj",
-     "kind": "dir_missing"
-    }
-   ],
-   "n": 1
-  },
-  {
-   "md": "docs/182-hy31_unicorn_component_bind_2026-12-01.md",
-   "misses": [
-    {
-     "ref": "战舰少女-独角兽/生成源（混元3d-3.1）/原始/独角兽-常服-混元v1.obj",
-     "kind": "dir_missing"
-    }
-   ],
-   "n": 1
-  },
-  {
-   "md": "docs/191-perf_round3_viewer_probe_2026-12-01.md",
-   "misses": [
-    {
-     "ref": "千恋万花-鞍马小春/绑定成品/koharu_sym_animated.glb",
-     "kind": "dir_missing"
-    }
-   ],
-   "n": 1
-  },
-  {
-   "md": "docs/201-congyu_rigify_redo_2026-11-28.md",
-   "misses": [
-    {
-     "ref": "../千恋万花-丛雨/绑定成品/congyu_animated.blend",
-     "kind": "dir_missing"
-    }
-   ],
-   "n": 1
-  },
-  {
-   "md": "docs/500-koharu_rigify_delivery_2026-11-28.md",
-   "misses": [
-    {
-     "ref": "../千恋万花-鞍马小春/绑定成品/koharu_rigged_v2.blend",
-     "kind": "dir_missing"
-    },
-    {
-     "ref": "绑定成品/koharu_animated.blend",
-     "kind": "dir_missing"
-    }
-   ],
-   "n": 2
-  },
-  {
-   "md": "docs/503-koharu_frame_mismatch_2026-11-29.md",
-   "misses": [
-    {
-     "ref": "千恋万花-鞍马小春/绑定成品/koharu_sym_animated.glb",
-     "kind": "dir_missing"
-    },
-    {
-     "ref": "千恋万花-鞍马小春/绑定成品/koharu_sym_animated.glb",
-     "kind": "dir_missing"
-    },
-    {
-     "ref": "千恋万花-鞍马小春/绑定成品/koharu_sym_animated.glb",
-     "kind": "dir_missing"
-    },
-    {
-     "ref": "绑定成品/koharu_sym_animated.blend",
-     "kind": "dir_missing"
-    }
-   ],
-   "n": 4
-  },
-  {
-   "md": "docs/504-fangnai_leg_rig_2026-11-29.md",
-   "misses": [
-    {
-     "ref": "千恋万花-朝武芳乃/绑定成品/fangnai_sym_animated.glb",
-     "kind": "dir_missing"
-    },
-    {
-     "ref": "千恋万花-朝武芳乃/绑定成品/fangnai_sym_animated.blend",
-     "kind": "dir_missing"
-    },
-    {
-     "ref": "千恋万花-朝武芳乃/绑定成品/fangnai_sym_animated.blend",
-     "kind": "dir_missing"
-    }
-   ],
-   "n": 3
-  },
-  {
-   "md": "docs/505-fangnai_anim_tear_trials_2026-11-29.md",
-   "misses": [
-    {
-     "ref": "千恋万花-朝武芳乃/绑定成品/fangnai_sym_animated.glb",
-     "kind": "dir_missing"
-    }
-   ],
-   "n": 1
-  },
-  {
-   "md": "docs/506-anim_defect_viewer_2026-11-29.md",
-   "misses": [
-    {
-     "ref": "千恋万花-朝武芳乃/绑定成品/fangnai_sym_animated.glb",
-     "kind": "dir_missing"
-    }
-   ],
-   "n": 1
-  },
-  {
-   "md": "docs/601-luhua_rig_2026-11-28.md",
-   "misses": [
-    {
-     "ref": "绑定成品/luhua_rigged_v2.blend",
-     "kind": "dir_missing"
-    }
-   ],
-   "n": 1
-  },
-  {
-   "md": "docs/702-lian_atlas_delivery_2026-11-29.md",
-   "misses": [
-    {
-     "ref": "绑定成品/lian_tri_atlas_animated.blend",
-     "kind": "dir_missing"
-    }
-   ],
-   "n": 1
-  },
-  {
-   "md": "docs/717-version_selection_statement_spec_2026-12-01.md",
-   "misses": [
-    {
-     "ref": "私服/生成源（tripo3d-p2）/对照记录.md",
-     "kind": "dir_missing"
-    }
-   ],
-   "n": 1
-  },
-  {
-   "md": "docs/728-vrm_inject_tool_2026-12-02.md",
-   "misses": [
-    {
-     "ref": "永不枯萎的世界与终焉之花-莲/绑定成品/lian_tri_atlas_animated.glb",
-     "kind": "dir_missing"
-    }
-   ],
-   "n": 1
-  },
-  {
-   "md": "docs/731-vrm_morph_texture_route_blocked_2026-12-02.md",
-   "misses": [
-    {
-     "ref": "永不枯萎的世界与终焉之花-莲/绑定成品/lian_tri_atlas_vrm.glb",
-     "kind": "dir_missing"
-    }
-   ],
-   "n": 1
-  },
-  {
-   "md": "docs/738-bloat_and_judgment_audit_2026-12-03.md",
-   "misses": [
-    {
-     "ref": "千恋万花-丛雨/绑定成品/congyu_sym_animated.glb",
-     "kind": "dir_missing"
-    },
-    {
-     "ref": "千恋万花-丛雨/绑定成品/congyu_sym_animated.glb",
-     "kind": "dir_missing"
-    },
-    {
-     "ref": "绑定成品/koharu_sym_animated.glb",
-     "kind": "dir_missing"
-    }
-   ],
-   "n": 3
-  },
-  {
-   "md": "docs/755-koharu_tripo_split_bind_capability_2026-12-05.md",
-   "misses": [
-    {
-     "ref": "生成源（tripo3d-p2）/智能网格/鞍马小春-带贴图.glb",
-     "kind": "dir_missing"
-    }
-   ],
-   "n": 1
-  },
-  {
-   "md": "docs/760-manifest_main_anatomy_2026-12-05.md",
-   "misses": [
-    {
-     "ref": "千恋万花-常陆茉子/绑定成品/matsuri_ninja_v4_rigged.glb",
+     "ref": "生成源（混元3d-3.0）/原始/百可花-混元v1.obj",
      "kind": "dir_missing"
     }
    ],
    "n": 1
   }
  ],
- "red": 4,
- "yellow": 133,
- "pending_adrs": [
-  {
-   "adr": "ADR-003",
-   "file": "docs/decisions/ADR-003-芳乃眼部AB.md",
-   "title": "ADR-003 · 芳乃：眼部细节走 A（局部重绘重生成）还是 B（保留贴图区）",
-   "status": "待拍板（记录倾向 B）",
-   "pending": true,
-   "assets": [
-    "千恋万花-朝武芳乃"
-   ]
-  },
-  {
-   "adr": "ADR-004",
-   "file": "docs/decisions/ADR-004-小春PBR转正.md",
-   "title": "ADR-004 · 小春：PBR 版是否转正为主指针",
-   "status": "待拍板",
-   "pending": true,
-   "assets": [
-    "千恋万花-鞍马小春"
-   ]
-  },
-  {
-   "adr": "ADR-005",
-   "file": "docs/decisions/ADR-005-两仓分治复盘.md",
-   "title": "ADR-005 · 两仓分治复盘：文档与项目分开是否收为单仓",
-   "status": "待拍板（2026-11-30 用户倾向「文档与项目分开会带来严重负面影响」，未定案）",
-   "pending": true,
-   "assets": []
-  }
- ],
- "global_adrs": [
-  {
-   "adr": "ADR-005",
-   "file": "docs/decisions/ADR-005-两仓分治复盘.md",
-   "title": "ADR-005 · 两仓分治复盘：文档与项目分开是否收为单仓",
-   "status": "待拍板（2026-11-30 用户倾向「文档与项目分开会带来严重负面影响」，未定案）",
-   "pending": true,
-   "assets": []
-  }
- ]
+ "red": 0,
+ "yellow": 63,
+ "partial": false,
+ "pending_adrs": [],
+ "global_adrs": []
 }

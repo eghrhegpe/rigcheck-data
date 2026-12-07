@@ -1,0 +1,95 @@
+{
+ "rows": [
+  {
+   "perturb": "删一个面（开口）",
+   "key": "boundary_edges",
+   "delta": 4,
+   "worse": true,
+   "expect_worse": true,
+   "ok": true,
+   "direction": -1
+  },
+  {
+   "perturb": "翻一个面的绕向",
+   "key": "flip_edges",
+   "delta": 4,
+   "worse": true,
+   "expect_worse": true,
+   "ok": true,
+   "direction": -1
+  },
+  {
+   "perturb": "加一片鳍面（非流形）",
+   "key": "nonmanifold_edges",
+   "delta": 1,
+   "worse": true,
+   "expect_worse": true,
+   "ok": true,
+   "direction": -1
+  },
+  {
+   "perturb": "复制顶点造裂缝",
+   "key": "dup_verts",
+   "delta": 1,
+   "worse": true,
+   "expect_worse": true,
+   "ok": true,
+   "direction": -1
+  },
+  {
+   "perturb": "拆成两块",
+   "key": "components",
+   "delta": 1,
+   "worse": true,
+   "expect_worse": true,
+   "ok": true,
+   "direction": -1
+  },
+  {
+   "perturb": "加一组 UV",
+   "key": "uv",
+   "delta": 8,
+   "worse": false,
+   "expect_worse": false,
+   "ok": true,
+   "direction": 1
+  },
+  {
+   "perturb": "加一片开口薄片",
+   "key": "sheet_comps",
+   "delta": 0,
+   "worse": false,
+   "expect_worse": true,
+   "ok": false,
+   "direction": -1
+  }
+ ],
+ "ladder": {
+  "steps": [
+   {
+    "holes": 1,
+    "quads_removed": 1,
+    "delta": 4
+   },
+   {
+    "holes": 2,
+    "quads_removed": 4,
+    "delta": 8
+   },
+   {
+    "holes": 3,
+    "quads_removed": 9,
+    "delta": 12
+   }
+  ],
+  "monotone": true
+ },
+ "translate": {
+  "cases": {
+   "过原点 z=0": 1,
+   "平移 z+0.5": 0
+  },
+  "stable": false
+ },
+ "ok": false
+}

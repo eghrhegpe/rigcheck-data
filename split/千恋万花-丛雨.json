@@ -1,0 +1,39 @@
+{
+ "tool_rev": 2,
+ "source": "split_gate",
+ "gate_rev": 1,
+ "verdict": "SPLIT_FAIL",
+ "parts": 1,
+ "materials": 1,
+ "max_part_share": 1.0,
+ "max_tri_share": 1.0,
+ "unbound": 0,
+ "named_parts": 1,
+ "codes": [
+  {
+   "code": "G1",
+   "level": "ERROR",
+   "msg": "件数 1 < 8：这不是部件拆分形态"
+  },
+  {
+   "code": "G2",
+   "level": "ERROR",
+   "msg": "最大件顶点占比 1.00 > 0.45：留了一块大头，拆了等于没拆"
+  },
+  {
+   "code": "G3",
+   "level": "ERROR",
+   "msg": "材质数 1 < 3：材质没分开，换皮要整件重做"
+  },
+  {
+   "code": "G6",
+   "level": "ERROR",
+   "msg": "单件面数占比 1.00 > 0.6：存在整模级大件"
+  },
+  {
+   "code": "G4",
+   "level": "ERROR",
+   "msg": "眼部件不齐（命中 []）：左/右各至少一件"
+  }
+ ]
+}

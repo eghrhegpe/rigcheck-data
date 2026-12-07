@@ -1,0 +1,191 @@
+{
+ "tool_rev": 1,
+ "mesh": "Body",
+ "pure_w": 0.2,
+ "deg": 20.0,
+ "thr_mm": 2.0,
+ "expect": {
+  "hand": [
+   80.0,
+   50.0
+  ],
+  "arm": [
+   80.0,
+   50.0
+  ],
+  "leg": [
+   55.0,
+   30.0
+  ]
+ },
+ "chains": [
+  {
+   "chain": "hand",
+   "side": "L",
+   "driver": "hand_fk.L",
+   "moved": 2404,
+   "pure": 982,
+   "purity": 40.8,
+   "seize": 1422,
+   "dist_p50_mm": 123.5,
+   "dist_p90_mm": 227.3,
+   "bone_len_mm": 198.7,
+   "dyn_p50_mm": 7.6,
+   "dyn_p90_mm": 29.6,
+   "top_dom": [
+    [
+     "DEF-thigh.L",
+     1039
+    ],
+    [
+     "DEF-thigh.L.001",
+     433
+    ],
+    [
+     "DEF-spine",
+     399
+    ],
+    [
+     "DEF-f_pinky.03.L",
+     191
+    ],
+    [
+     "DEF-thumb.03.L",
+     163
+    ]
+   ],
+   "verdict": "LEAK",
+   "tried": [
+    "hand_fk.L",
+    "hand.L",
+    "DEF-hand.L"
+   ]
+  },
+  {
+   "chain": "hand",
+   "side": "R",
+   "driver": "hand_fk.R",
+   "moved": 2088,
+   "pure": 904,
+   "purity": 43.3,
+   "seize": 1184,
+   "dist_p50_mm": 133.6,
+   "dist_p90_mm": 194.0,
+   "bone_len_mm": 198.7,
+   "dyn_p50_mm": 8.3,
+   "dyn_p90_mm": 29.7,
+   "top_dom": [
+    [
+     "DEF-thigh.R",
+     822
+    ],
+    [
+     "DEF-spine",
+     375
+    ],
+    [
+     "DEF-thumb.03.R",
+     295
+    ],
+    [
+     "DEF-breast.R",
+     236
+    ],
+    [
+     "DEF-f_pinky.03.R",
+     123
+    ]
+   ],
+   "verdict": "LEAK",
+   "tried": [
+    "hand_fk.R",
+    "hand.R",
+    "DEF-hand.R"
+   ]
+  },
+  {
+   "chain": "leg",
+   "side": "L",
+   "driver": "thigh_fk.L",
+   "moved": 6390,
+   "pure": 2896,
+   "purity": 45.3,
+   "seize": 3494,
+   "dist_p50_mm": 116.0,
+   "dist_p90_mm": 221.6,
+   "bone_len_mm": 139.7,
+   "dyn_p50_mm": 29.9,
+   "dyn_p90_mm": 156.8,
+   "top_dom": [
+    [
+     "DEF-thigh.L",
+     2222
+    ],
+    [
+     "DEF-thigh.R",
+     969
+    ],
+    [
+     "DEF-thigh.L.001",
+     779
+    ],
+    [
+     "DEF-shin.L.001",
+     485
+    ],
+    [
+     "DEF-thigh.R.001",
+     375
+    ]
+   ],
+   "verdict": "PARTIAL",
+   "tried": [
+    "thigh_fk.L",
+    "thigh.L",
+    "DEF-thigh.L"
+   ]
+  },
+  {
+   "chain": "leg",
+   "side": "R",
+   "driver": "thigh_fk.R",
+   "moved": 8388,
+   "pure": 2841,
+   "purity": 33.9,
+   "seize": 5547,
+   "dist_p50_mm": 133.8,
+   "dist_p90_mm": 233.6,
+   "bone_len_mm": 139.7,
+   "dyn_p50_mm": 28.4,
+   "dyn_p90_mm": 93.9,
+   "top_dom": [
+    [
+     "DEF-thigh.L",
+     2213
+    ],
+    [
+     "DEF-thigh.R",
+     1839
+    ],
+    [
+     "DEF-thigh.R.001",
+     881
+    ],
+    [
+     "DEF-thigh.L.001",
+     779
+    ],
+    [
+     "DEF-shin.L.001",
+     485
+    ]
+   ],
+   "verdict": "PARTIAL",
+   "tried": [
+    "thigh_fk.R",
+    "thigh.R",
+    "DEF-thigh.R"
+   ]
+  }
+ ]
+}

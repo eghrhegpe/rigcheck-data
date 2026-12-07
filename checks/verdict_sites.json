@@ -1,0 +1,207 @@
+{
+ "sites": [
+  {
+   "line": 2088,
+   "labels": [
+    "NOT_DELIVERED"
+   ],
+   "corpus_hits": 0,
+   "corpus_verdicts": {},
+   "grid_witness": 140,
+   "example": {
+    "status": null,
+    "pointer": null,
+    "split": null,
+    "has_data": false
+   },
+   "dead": false
+  },
+  {
+   "line": 2091,
+   "labels": [
+    "BLOCKED"
+   ],
+   "corpus_hits": 0,
+   "corpus_verdicts": {},
+   "grid_witness": 60,
+   "example": {
+    "status": "BLOCKED",
+    "pointer": null,
+    "split": null,
+    "has_data": true
+   },
+   "dead": false
+  },
+  {
+   "line": 2094,
+   "labels": [
+    "S3_PASS",
+    "S3_PASS_WITH_LIMITS"
+   ],
+   "corpus_hits": 0,
+   "corpus_verdicts": {},
+   "grid_witness": 30,
+   "example": {
+    "status": "PASS",
+    "pointer": 3,
+    "split": null,
+    "has_data": true
+   },
+   "dead": false
+  },
+  {
+   "line": 2100,
+   "labels": [
+    "SPLIT_BLOCKED"
+   ],
+   "corpus_hits": 4,
+   "corpus_verdicts": {
+    "SPLIT_BLOCKED": 4
+   },
+   "grid_witness": 36,
+   "example": {
+    "status": "PASS",
+    "pointer": null,
+    "split": "SPLIT_FAIL",
+    "has_data": true
+   },
+   "dead": false
+  },
+  {
+   "line": 2102,
+   "labels": [
+    "PASS_NO_DEFORM",
+    "SPLIT_PARTIAL"
+   ],
+   "corpus_hits": 4,
+   "corpus_verdicts": {
+    "PASS_NO_DEFORM": 4
+   },
+   "grid_witness": 18,
+   "example": {
+    "status": "PASS",
+    "pointer": null,
+    "split": null,
+    "has_data": true
+   },
+   "dead": false
+  },
+  {
+   "line": 2104,
+   "labels": [
+    "DEFORM_FAIL_KNOWN"
+   ],
+   "corpus_hits": 4,
+   "corpus_verdicts": {
+    "DEFORM_FAIL_KNOWN": 4
+   },
+   "grid_witness": 18,
+   "example": {
+    "status": "PASS",
+    "pointer": null,
+    "split": null,
+    "has_data": true
+   },
+   "dead": false
+  },
+  {
+   "line": 2106,
+   "labels": [
+    "SPLIT_PARTIAL"
+   ],
+   "corpus_hits": 0,
+   "corpus_verdicts": {},
+   "grid_witness": 6,
+   "example": {
+    "status": "PASS",
+    "pointer": null,
+    "split": "PARTIAL",
+    "has_data": true
+   },
+   "dead": false
+  },
+  {
+   "line": 2108,
+   "labels": [
+    "SPLIT_UNKNOWN"
+   ],
+   "corpus_hits": 0,
+   "corpus_verdicts": {},
+   "grid_witness": 6,
+   "example": {
+    "status": "PASS",
+    "pointer": null,
+    "split": null,
+    "has_data": true
+   },
+   "dead": false
+  },
+  {
+   "line": 2109,
+   "labels": [
+    "PASS"
+   ],
+   "corpus_hits": 0,
+   "corpus_verdicts": {},
+   "grid_witness": 6,
+   "example": {
+    "status": "PASS",
+    "pointer": null,
+    "split": "PASS",
+    "has_data": true
+   },
+   "dead": false
+  }
+ ],
+ "labels": {
+  "2088": [
+   "NOT_DELIVERED"
+  ],
+  "2091": [
+   "BLOCKED"
+  ],
+  "2094": [
+   "S3_PASS",
+   "S3_PASS_WITH_LIMITS"
+  ],
+  "2100": [
+   "SPLIT_BLOCKED"
+  ],
+  "2102": [
+   "PASS_NO_DEFORM",
+   "SPLIT_PARTIAL"
+  ],
+  "2104": [
+   "DEFORM_FAIL_KNOWN"
+  ],
+  "2106": [
+   "SPLIT_PARTIAL"
+  ],
+  "2108": [
+   "SPLIT_UNKNOWN"
+  ],
+  "2109": [
+   "PASS"
+  ]
+ },
+ "label_ways": {
+  "NOT_DELIVERED": 1,
+  "BLOCKED": 1,
+  "PASS_NO_DEFORM": 1,
+  "SPLIT_UNKNOWN": 1,
+  "DEFORM_FAIL_KNOWN": 1,
+  "SPLIT_BLOCKED": 1,
+  "SPLIT_PARTIAL": 2,
+  "PASS": 1,
+  "S3_PASS": 1,
+  "S3_PASS_WITH_LIMITS": 1
+ },
+ "multi_way_labels": {
+  "SPLIT_PARTIAL": [
+   2102,
+   2106
+  ]
+ },
+ "corpus_n": 12,
+ "grid_n": 320
+}

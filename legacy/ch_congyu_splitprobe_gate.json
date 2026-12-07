@@ -1,0 +1,170 @@
+{
+ "generated": "2026-12-06T21:12:24+08:00",
+ "root": "/tmp/splitcheck/congyu.glb",
+ "tool_rev": 1,
+ "rule_deps": {
+  "rig_families": "2026-12-04"
+ },
+ "src_sha256": "2531419c6aaa4894",
+ "counts": {
+  "PASS": 0,
+  "WARN": 0,
+  "FAIL": 1
+ },
+ "counts_source": {
+  "PASS": 0,
+  "WARN": 0,
+  "FAIL": 0
+ },
+ "records": [
+  {
+   "file": "/tmp/splitcheck/congyu.glb",
+   "src_sha256": "2531419c6aaa4894",
+   "findings": [
+    {
+     "level": "INFO",
+     "code": "NO_ANIM",
+     "msg": "有骨架但无动画（静态绑定交付，正常）"
+    },
+    {
+     "level": "WARN",
+     "code": "EMPTY_CHAIN",
+     "msg": "hip 整族 0 权重：这条链在引擎里不会动"
+    },
+    {
+     "level": "WARN",
+     "code": "EMPTY_CHAIN",
+     "msg": "spine 整族 0 权重：这条链在引擎里不会动"
+    },
+    {
+     "level": "WARN",
+     "code": "EMPTY_CHAIN",
+     "msg": "neck 整族 0 权重：这条链在引擎里不会动"
+    },
+    {
+     "level": "WARN",
+     "code": "EMPTY_CHAIN",
+     "msg": "clavicle 整族 0 权重：这条链在引擎里不会动"
+    },
+    {
+     "level": "FAIL",
+     "code": "EMPTY_CHAIN",
+     "msg": "upperarm 整族 0 权重：这条链在引擎里不会动"
+    },
+    {
+     "level": "FAIL",
+     "code": "EMPTY_CHAIN",
+     "msg": "forearm 整族 0 权重：这条链在引擎里不会动"
+    },
+    {
+     "level": "WARN",
+     "code": "EMPTY_CHAIN",
+     "msg": "hand 整族 0 权重：这条链在引擎里不会动"
+    },
+    {
+     "level": "FAIL",
+     "code": "EMPTY_CHAIN",
+     "msg": "thigh 整族 0 权重：这条链在引擎里不会动"
+    },
+    {
+     "level": "FAIL",
+     "code": "EMPTY_CHAIN",
+     "msg": "calf 整族 0 权重：这条链在引擎里不会动"
+    },
+    {
+     "level": "WARN",
+     "code": "EMPTY_CHAIN",
+     "msg": "foot 整族 0 权重：这条链在引擎里不会动"
+    },
+    {
+     "level": "WARN",
+     "code": "EMPTY_CHAIN",
+     "msg": "toe 整族 0 权重：这条链在引擎里不会动"
+    },
+    {
+     "level": "WARN",
+     "code": "TOO_DOMINANT",
+     "msg": "DEF-spine.006 单骨吃 100.0% 权重（>40%）：整片糊在一根骨上，弯曲会整块拖动"
+    }
+   ],
+   "bytes": 338572,
+   "meshes": 1,
+   "primitives": 1,
+   "materials": 1,
+   "images": 0,
+   "skins": 1,
+   "joints": 79,
+   "animations": [],
+   "extensionsUsed": [
+    "KHR_materials_specular"
+   ],
+   "vertices": 5608,
+   "triangles": 11027,
+   "morph_targets": 0,
+   "has_JOINTS_0": true,
+   "has_WEIGHTS_0": true,
+   "has_JOINTS_1": false,
+   "primitives_j_no_w": 0,
+   "primitives_w_no_j": 0,
+   "max_influences": 1,
+   "joint_index_max": 42,
+   "weight_sum_range": [
+    1.0,
+    1.0
+   ],
+   "weight_sum_bad_rows": 0,
+   "unweighted_vertices": 0,
+   "bbox": {
+    "min": [
+     -0.071,
+     0.7378,
+     -0.1321
+    ],
+    "max": [
+     0.0842,
+     0.9761,
+     0.0266
+    ]
+   },
+   "height": 0.2383,
+   "up_extent": [
+    0.1553,
+    0.2383,
+    0.1587
+   ],
+   "anatomy": {
+    "verdict": "SUSPECT",
+    "flags": [
+     "EMPTY_CHAIN:hip（整族 0 权重）",
+     "EMPTY_CHAIN:spine（整族 0 权重）",
+     "EMPTY_CHAIN:neck（整族 0 权重）",
+     "EMPTY_CHAIN:clavicle（整族 0 权重）",
+     "EMPTY_CHAIN:upperarm（整族 0 权重）",
+     "EMPTY_CHAIN:forearm（整族 0 权重）",
+     "EMPTY_CHAIN:hand（整族 0 权重）",
+     "EMPTY_CHAIN:thigh（整族 0 权重）",
+     "EMPTY_CHAIN:calf（整族 0 权重）",
+     "EMPTY_CHAIN:foot（整族 0 权重）",
+     "EMPTY_CHAIN:toe（整族 0 权重）",
+     "TOO_DOMINANT:DEF-spine.006 100.0%"
+    ],
+    "bones_weighted": 1,
+    "families": [
+     {
+      "family": "head",
+      "own_pct": 100.0,
+      "helper_pct": 0.0
+     }
+    ],
+    "top_bones": [
+     {
+      "bone": "DEF-spine.006",
+      "pct": 100.0
+     }
+    ]
+   },
+   "verdict": "FAIL",
+   "counted": true
+  }
+ ]
+}

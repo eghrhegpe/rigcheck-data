@@ -1,0 +1,595 @@
+{
+ "tool_rev": 1,
+ "solid_min": 0.5,
+ "thin_min": 0.1,
+ "n_deform": 73,
+ "solid": 17,
+ "thin": 2,
+ "out": 54,
+ "bones": [
+  {
+   "bone": "DEF-spine",
+   "w": 1.107,
+   "w_min": 1.087,
+   "piece": "Body#3",
+   "w_piece": 0.999,
+   "verdict": "SOLID"
+  },
+  {
+   "bone": "DEF-spine.001",
+   "w": 1.073,
+   "w_min": 1.048,
+   "piece": "Body#3",
+   "w_piece": 0.999,
+   "verdict": "SOLID"
+  },
+  {
+   "bone": "DEF-spine.002",
+   "w": 1.034,
+   "w_min": 1.032,
+   "piece": "Body#15",
+   "w_piece": 0.988,
+   "verdict": "SOLID"
+  },
+  {
+   "bone": "DEF-spine.003",
+   "w": 1.051,
+   "w_min": 1.036,
+   "piece": "Body#15",
+   "w_piece": 0.994,
+   "verdict": "SOLID"
+  },
+  {
+   "bone": "DEF-spine.004",
+   "w": 1.156,
+   "w_min": 0.288,
+   "piece": "Body#15",
+   "w_piece": 0.996,
+   "verdict": "SOLID"
+  },
+  {
+   "bone": "DEF-spine.005",
+   "w": 0.884,
+   "w_min": -0.32,
+   "piece": "Body#18",
+   "w_piece": 0.997,
+   "verdict": "SOLID"
+  },
+  {
+   "bone": "DEF-spine.006",
+   "w": 1.873,
+   "w_min": 0.934,
+   "piece": "Body#18",
+   "w_piece": 1.956,
+   "verdict": "SOLID"
+  },
+  {
+   "bone": "DEF-pelvis.L",
+   "w": 1.162,
+   "w_min": 0.308,
+   "piece": "Body#3",
+   "w_piece": 0.999,
+   "verdict": "SOLID"
+  },
+  {
+   "bone": "DEF-pelvis.R",
+   "w": 1.203,
+   "w_min": 1.157,
+   "piece": "Body#3",
+   "w_piece": 0.999,
+   "verdict": "SOLID"
+  },
+  {
+   "bone": "DEF-thigh.L",
+   "w": 0.307,
+   "w_min": 0.079,
+   "piece": "Body#4",
+   "w_piece": 0.684,
+   "verdict": "THIN"
+  },
+  {
+   "bone": "DEF-thigh.L.001",
+   "w": 0.04,
+   "w_min": 0.037,
+   "piece": "Body#4",
+   "w_piece": 0.063,
+   "verdict": "OUT"
+  },
+  {
+   "bone": "DEF-shin.L",
+   "w": 0.023,
+   "w_min": 0.017,
+   "piece": "Body#4",
+   "w_piece": 0.016,
+   "verdict": "OUT"
+  },
+  {
+   "bone": "DEF-shin.L.001",
+   "w": 0.012,
+   "w_min": 0.007,
+   "piece": "Body#30",
+   "w_piece": 0.019,
+   "verdict": "OUT"
+  },
+  {
+   "bone": "DEF-foot.L",
+   "w": 0.009,
+   "w_min": 0.006,
+   "piece": "Body#3",
+   "w_piece": 0.031,
+   "verdict": "OUT"
+  },
+  {
+   "bone": "DEF-toe.L",
+   "w": 0.01,
+   "w_min": 0.009,
+   "piece": "Body#3",
+   "w_piece": 0.024,
+   "verdict": "OUT"
+  },
+  {
+   "bone": "DEF-thigh.R",
+   "w": 1.185,
+   "w_min": 0.182,
+   "piece": "Body#3",
+   "w_piece": 0.999,
+   "verdict": "SOLID"
+  },
+  {
+   "bone": "DEF-thigh.R.001",
+   "w": 1.107,
+   "w_min": 1.045,
+   "piece": "Body#3",
+   "w_piece": 0.998,
+   "verdict": "SOLID"
+  },
+  {
+   "bone": "DEF-shin.R",
+   "w": 1.024,
+   "w_min": 1.017,
+   "piece": "Body#3",
+   "w_piece": 0.995,
+   "verdict": "SOLID"
+  },
+  {
+   "bone": "DEF-shin.R.001",
+   "w": 1.012,
+   "w_min": 0.01,
+   "piece": "Body#3",
+   "w_piece": 0.985,
+   "verdict": "SOLID"
+  },
+  {
+   "bone": "DEF-foot.R",
+   "w": 1.033,
+   "w_min": 0.16,
+   "piece": "Body#30",
+   "w_piece": 0.869,
+   "verdict": "SOLID"
+  },
+  {
+   "bone": "DEF-toe.R",
+   "w": 0.014,
+   "w_min": 0.012,
+   "piece": "Body#3",
+   "w_piece": 0.096,
+   "verdict": "OUT"
+  },
+  {
+   "bone": "DEF-shoulder.L",
+   "w": 0.785,
+   "w_min": -0.117,
+   "piece": "Body#15",
+   "w_piece": 0.994,
+   "verdict": "SOLID"
+  },
+  {
+   "bone": "DEF-upper_arm.L",
+   "w": -0.041,
+   "w_min": -0.081,
+   "piece": "Body#18",
+   "w_piece": 0.009,
+   "verdict": "OUT"
+  },
+  {
+   "bone": "DEF-upper_arm.L.001",
+   "w": -0.022,
+   "w_min": -0.03,
+   "piece": "Body#10",
+   "w_piece": 0.01,
+   "verdict": "OUT"
+  },
+  {
+   "bone": "DEF-forearm.L",
+   "w": -0.045,
+   "w_min": -0.059,
+   "piece": "Body#10",
+   "w_piece": 0.009,
+   "verdict": "OUT"
+  },
+  {
+   "bone": "DEF-forearm.L.001",
+   "w": -0.075,
+   "w_min": -0.081,
+   "piece": "Body#10",
+   "w_piece": 0.008,
+   "verdict": "OUT"
+  },
+  {
+   "bone": "DEF-hand.L",
+   "w": -0.031,
+   "w_min": -0.077,
+   "piece": "Body#10",
+   "w_piece": 0.006,
+   "verdict": "OUT"
+  },
+  {
+   "bone": "DEF-f_index.01.L",
+   "w": -0.02,
+   "w_min": -0.028,
+   "piece": "Body#18",
+   "w_piece": 0.004,
+   "verdict": "OUT"
+  },
+  {
+   "bone": "DEF-f_index.02.L",
+   "w": -0.004,
+   "w_min": -0.009,
+   "piece": "Body#18",
+   "w_piece": 0.004,
+   "verdict": "OUT"
+  },
+  {
+   "bone": "DEF-f_index.03.L",
+   "w": 0.005,
+   "w_min": 0.002,
+   "piece": "Body#4",
+   "w_piece": 0.006,
+   "verdict": "OUT"
+  },
+  {
+   "bone": "DEF-thumb.01.L",
+   "w": -0.07,
+   "w_min": -0.076,
+   "piece": "Body#10",
+   "w_piece": 0.005,
+   "verdict": "OUT"
+  },
+  {
+   "bone": "DEF-thumb.02.L",
+   "w": -0.051,
+   "w_min": -0.059,
+   "piece": "Body#10",
+   "w_piece": 0.005,
+   "verdict": "OUT"
+  },
+  {
+   "bone": "DEF-thumb.03.L",
+   "w": -0.033,
+   "w_min": -0.039,
+   "piece": "Body#10",
+   "w_piece": 0.004,
+   "verdict": "OUT"
+  },
+  {
+   "bone": "DEF-palm.01.L",
+   "w": -0.047,
+   "w_min": -0.059,
+   "piece": "Body#10",
+   "w_piece": 0.005,
+   "verdict": "OUT"
+  },
+  {
+   "bone": "DEF-f_middle.01.L",
+   "w": -0.019,
+   "w_min": -0.03,
+   "piece": "Body#18",
+   "w_piece": 0.004,
+   "verdict": "OUT"
+  },
+  {
+   "bone": "DEF-f_middle.02.L",
+   "w": 0.002,
+   "w_min": -0.004,
+   "piece": "Body#4",
+   "w_piece": 0.005,
+   "verdict": "OUT"
+  },
+  {
+   "bone": "DEF-f_middle.03.L",
+   "w": 0.012,
+   "w_min": 0.009,
+   "piece": "Body#4",
+   "w_piece": 0.013,
+   "verdict": "OUT"
+  },
+  {
+   "bone": "DEF-palm.02.L",
+   "w": -0.05,
+   "w_min": -0.064,
+   "piece": "Body#10",
+   "w_piece": 0.005,
+   "verdict": "OUT"
+  },
+  {
+   "bone": "DEF-f_ring.01.L",
+   "w": -0.02,
+   "w_min": -0.032,
+   "piece": "Body#10",
+   "w_piece": 0.004,
+   "verdict": "OUT"
+  },
+  {
+   "bone": "DEF-f_ring.02.L",
+   "w": 0.009,
+   "w_min": -0.001,
+   "piece": "Body#4",
+   "w_piece": 0.015,
+   "verdict": "OUT"
+  },
+  {
+   "bone": "DEF-f_ring.03.L",
+   "w": 0.025,
+   "w_min": 0.02,
+   "piece": "Body#4",
+   "w_piece": 0.026,
+   "verdict": "OUT"
+  },
+  {
+   "bone": "DEF-palm.03.L",
+   "w": -0.056,
+   "w_min": -0.07,
+   "piece": "Body#10",
+   "w_piece": 0.005,
+   "verdict": "OUT"
+  },
+  {
+   "bone": "DEF-f_pinky.01.L",
+   "w": -0.028,
+   "w_min": -0.036,
+   "piece": "Body#10",
+   "w_piece": 0.004,
+   "verdict": "OUT"
+  },
+  {
+   "bone": "DEF-f_pinky.02.L",
+   "w": 0.001,
+   "w_min": -0.012,
+   "piece": "Body#4",
+   "w_piece": 0.011,
+   "verdict": "OUT"
+  },
+  {
+   "bone": "DEF-f_pinky.03.L",
+   "w": 0.035,
+   "w_min": 0.022,
+   "piece": "Body#4",
+   "w_piece": 0.045,
+   "verdict": "OUT"
+  },
+  {
+   "bone": "DEF-palm.04.L",
+   "w": -0.064,
+   "w_min": -0.079,
+   "piece": "Body#10",
+   "w_piece": 0.005,
+   "verdict": "OUT"
+  },
+  {
+   "bone": "DEF-shoulder.R",
+   "w": 0.813,
+   "w_min": 0.367,
+   "piece": "Body#15",
+   "w_piece": 0.999,
+   "verdict": "SOLID"
+  },
+  {
+   "bone": "DEF-upper_arm.R",
+   "w": -0.021,
+   "w_min": -0.125,
+   "piece": "Body#40",
+   "w_piece": 0.013,
+   "verdict": "OUT"
+  },
+  {
+   "bone": "DEF-upper_arm.R.001",
+   "w": 0.031,
+   "w_min": 0.027,
+   "piece": "Body#40",
+   "w_piece": 0.015,
+   "verdict": "OUT"
+  },
+  {
+   "bone": "DEF-forearm.R",
+   "w": 0.026,
+   "w_min": 0.024,
+   "piece": "Body#40",
+   "w_piece": 0.011,
+   "verdict": "OUT"
+  },
+  {
+   "bone": "DEF-forearm.R.001",
+   "w": 0.019,
+   "w_min": 0.014,
+   "piece": "Body#40",
+   "w_piece": 0.011,
+   "verdict": "OUT"
+  },
+  {
+   "bone": "DEF-hand.R",
+   "w": 0.007,
+   "w_min": 0.003,
+   "piece": "Body#40",
+   "w_piece": 0.009,
+   "verdict": "OUT"
+  },
+  {
+   "bone": "DEF-f_index.01.R",
+   "w": 0.016,
+   "w_min": 0.015,
+   "piece": "Body#4",
+   "w_piece": 0.009,
+   "verdict": "OUT"
+  },
+  {
+   "bone": "DEF-f_index.02.R",
+   "w": 0.02,
+   "w_min": 0.019,
+   "piece": "Body#4",
+   "w_piece": 0.013,
+   "verdict": "OUT"
+  },
+  {
+   "bone": "DEF-f_index.03.R",
+   "w": 0.024,
+   "w_min": 0.023,
+   "piece": "Body#4",
+   "w_piece": 0.018,
+   "verdict": "OUT"
+  },
+  {
+   "bone": "DEF-thumb.01.R",
+   "w": 0.01,
+   "w_min": 0.01,
+   "piece": "Body#40",
+   "w_piece": 0.007,
+   "verdict": "OUT"
+  },
+  {
+   "bone": "DEF-thumb.02.R",
+   "w": 0.01,
+   "w_min": 0.01,
+   "piece": "Body#40",
+   "w_piece": 0.006,
+   "verdict": "OUT"
+  },
+  {
+   "bone": "DEF-thumb.03.R",
+   "w": 0.013,
+   "w_min": 0.012,
+   "piece": "Body#40",
+   "w_piece": 0.006,
+   "verdict": "OUT"
+  },
+  {
+   "bone": "DEF-palm.01.R",
+   "w": 0.013,
+   "w_min": 0.012,
+   "piece": "Body#40",
+   "w_piece": 0.007,
+   "verdict": "OUT"
+  },
+  {
+   "bone": "DEF-f_middle.01.R",
+   "w": 0.016,
+   "w_min": 0.014,
+   "piece": "Body#4",
+   "w_piece": 0.009,
+   "verdict": "OUT"
+  },
+  {
+   "bone": "DEF-f_middle.02.R",
+   "w": 0.022,
+   "w_min": 0.02,
+   "piece": "Body#4",
+   "w_piece": 0.015,
+   "verdict": "OUT"
+  },
+  {
+   "bone": "DEF-f_middle.03.R",
+   "w": 0.027,
+   "w_min": 0.025,
+   "piece": "Body#4",
+   "w_piece": 0.021,
+   "verdict": "OUT"
+  },
+  {
+   "bone": "DEF-palm.02.R",
+   "w": 0.012,
+   "w_min": 0.012,
+   "piece": "Body#40",
+   "w_piece": 0.007,
+   "verdict": "OUT"
+  },
+  {
+   "bone": "DEF-f_ring.01.R",
+   "w": 0.015,
+   "w_min": 0.013,
+   "piece": "Body#4",
+   "w_piece": 0.008,
+   "verdict": "OUT"
+  },
+  {
+   "bone": "DEF-f_ring.02.R",
+   "w": 0.021,
+   "w_min": 0.019,
+   "piece": "Body#4",
+   "w_piece": 0.015,
+   "verdict": "OUT"
+  },
+  {
+   "bone": "DEF-f_ring.03.R",
+   "w": 0.028,
+   "w_min": 0.025,
+   "piece": "Body#4",
+   "w_piece": 0.021,
+   "verdict": "OUT"
+  },
+  {
+   "bone": "DEF-palm.03.R",
+   "w": 0.011,
+   "w_min": 0.011,
+   "piece": "Body#40",
+   "w_piece": 0.007,
+   "verdict": "OUT"
+  },
+  {
+   "bone": "DEF-f_pinky.01.R",
+   "w": 0.013,
+   "w_min": 0.012,
+   "piece": "Body#40",
+   "w_piece": 0.006,
+   "verdict": "OUT"
+  },
+  {
+   "bone": "DEF-f_pinky.02.R",
+   "w": 0.016,
+   "w_min": 0.014,
+   "piece": "Body#4",
+   "w_piece": 0.007,
+   "verdict": "OUT"
+  },
+  {
+   "bone": "DEF-f_pinky.03.R",
+   "w": 0.02,
+   "w_min": 0.019,
+   "piece": "Body#4",
+   "w_piece": 0.012,
+   "verdict": "OUT"
+  },
+  {
+   "bone": "DEF-palm.04.R",
+   "w": 0.01,
+   "w_min": 0.01,
+   "piece": "Body#40",
+   "w_piece": 0.008,
+   "verdict": "OUT"
+  },
+  {
+   "bone": "DEF-breast.L",
+   "w": 0.556,
+   "w_min": -0.177,
+   "piece": "Body#10",
+   "w_piece": 0.811,
+   "verdict": "SOLID"
+  },
+  {
+   "bone": "DEF-breast.R",
+   "w": 0.117,
+   "w_min": -0.12,
+   "piece": "Body#40",
+   "w_piece": 0.116,
+   "verdict": "THIN"
+  }
+ ]
+}

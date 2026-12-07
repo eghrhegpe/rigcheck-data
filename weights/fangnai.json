@@ -1,0 +1,191 @@
+{
+ "tool_rev": 1,
+ "mesh": "Fangnai_Sym_Body",
+ "pure_w": 0.2,
+ "deg": 20.0,
+ "thr_mm": 2.0,
+ "expect": {
+  "hand": [
+   80.0,
+   50.0
+  ],
+  "arm": [
+   80.0,
+   50.0
+  ],
+  "leg": [
+   55.0,
+   30.0
+  ]
+ },
+ "chains": [
+  {
+   "chain": "hand",
+   "side": "L",
+   "driver": "hand_fk.L",
+   "moved": 1220,
+   "pure": 391,
+   "purity": 32.0,
+   "seize": 829,
+   "dist_p50_mm": 130.9,
+   "dist_p90_mm": 207.7,
+   "bone_len_mm": 22.3,
+   "dyn_p50_mm": 3.6,
+   "dyn_p90_mm": 11.8,
+   "top_dom": [
+    [
+     "DEF-forearm.L.001",
+     486
+    ],
+    [
+     "DEF-forearm.L",
+     342
+    ],
+    [
+     "DEF-thigh.L",
+     107
+    ],
+    [
+     "DEF-thumb.01.L",
+     76
+    ],
+    [
+     "DEF-palm.04.L",
+     69
+    ]
+   ],
+   "verdict": "LEAK",
+   "tried": [
+    "hand_fk.L",
+    "hand.L",
+    "DEF-hand.L"
+   ]
+  },
+  {
+   "chain": "hand",
+   "side": "R",
+   "driver": "hand_fk.R",
+   "moved": 596,
+   "pure": 92,
+   "purity": 15.4,
+   "seize": 504,
+   "dist_p50_mm": 125.6,
+   "dist_p90_mm": 173.6,
+   "bone_len_mm": 22.3,
+   "dyn_p50_mm": 3.8,
+   "dyn_p90_mm": 5.6,
+   "top_dom": [
+    [
+     "DEF-forearm.R.001",
+     290
+    ],
+    [
+     "DEF-pelvis.R",
+     120
+    ],
+    [
+     "DEF-forearm.R",
+     71
+    ],
+    [
+     "DEF-thumb.02.R",
+     67
+    ],
+    [
+     "DEF-thumb.01.L",
+     27
+    ]
+   ],
+   "verdict": "LEAK",
+   "tried": [
+    "hand_fk.R",
+    "hand.R",
+    "DEF-hand.R"
+   ]
+  },
+  {
+   "chain": "leg",
+   "side": "L",
+   "driver": "thigh_fk.L",
+   "moved": 5619,
+   "pure": 4550,
+   "purity": 81.0,
+   "seize": 1069,
+   "dist_p50_mm": 89.0,
+   "dist_p90_mm": 131.2,
+   "bone_len_mm": 149.2,
+   "dyn_p50_mm": 54.2,
+   "dyn_p90_mm": 427.4,
+   "top_dom": [
+    [
+     "DEF-thigh.L",
+     2588
+    ],
+    [
+     "DEF-foot.L",
+     1695
+    ],
+    [
+     "DEF-forearm.L.001",
+     219
+    ],
+    [
+     "DEF-thigh.L.001",
+     190
+    ],
+    [
+     "DEF-thigh.R",
+     180
+    ]
+   ],
+   "verdict": "CLEAN",
+   "tried": [
+    "thigh_fk.L",
+    "thigh.L",
+    "DEF-thigh.L"
+   ]
+  },
+  {
+   "chain": "leg",
+   "side": "R",
+   "driver": "thigh_fk.R",
+   "moved": 8174,
+   "pure": 2363,
+   "purity": 28.9,
+   "seize": 5811,
+   "dist_p50_mm": 97.8,
+   "dist_p90_mm": 145.4,
+   "bone_len_mm": 148.3,
+   "dyn_p50_mm": 67.6,
+   "dyn_p90_mm": 250.6,
+   "top_dom": [
+    [
+     "DEF-thigh.L",
+     2576
+    ],
+    [
+     "DEF-foot.L",
+     1695
+    ],
+    [
+     "DEF-foot.R",
+     1671
+    ],
+    [
+     "DEF-forearm.L.001",
+     323
+    ],
+    [
+     "DEF-thigh.R",
+     322
+    ]
+   ],
+   "verdict": "LEAK",
+   "tried": [
+    "thigh_fk.R",
+    "thigh.R",
+    "DEF-thigh.R"
+   ]
+  }
+ ]
+}

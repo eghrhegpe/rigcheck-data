@@ -1,0 +1,595 @@
+{
+ "tool_rev": 1,
+ "solid_min": 0.5,
+ "thin_min": 0.1,
+ "n_deform": 73,
+ "solid": 40,
+ "thin": 0,
+ "out": 33,
+ "bones": [
+  {
+   "bone": "DEF-spine",
+   "w": 1.815,
+   "w_min": 1.722,
+   "piece": "LianBody#1",
+   "w_piece": 0.92,
+   "verdict": "SOLID"
+  },
+  {
+   "bone": "DEF-spine.001",
+   "w": 1.281,
+   "w_min": 1.088,
+   "piece": "LianBody#13",
+   "w_piece": 0.88,
+   "verdict": "SOLID"
+  },
+  {
+   "bone": "DEF-spine.002",
+   "w": 1.012,
+   "w_min": 1.007,
+   "piece": "LianBody#13",
+   "w_piece": 0.885,
+   "verdict": "SOLID"
+  },
+  {
+   "bone": "DEF-spine.003",
+   "w": 1.062,
+   "w_min": 1.017,
+   "piece": "LianBody#13",
+   "w_piece": 0.872,
+   "verdict": "SOLID"
+  },
+  {
+   "bone": "DEF-spine.004",
+   "w": 1.175,
+   "w_min": 1.173,
+   "piece": "LianBody#13",
+   "w_piece": 0.713,
+   "verdict": "SOLID"
+  },
+  {
+   "bone": "DEF-spine.005",
+   "w": 1.199,
+   "w_min": 1.102,
+   "piece": "LianBody#0",
+   "w_piece": 1.424,
+   "verdict": "SOLID"
+  },
+  {
+   "bone": "DEF-spine.006",
+   "w": 1.371,
+   "w_min": 1.188,
+   "piece": "LianBody#0",
+   "w_piece": 1.488,
+   "verdict": "SOLID"
+  },
+  {
+   "bone": "DEF-pelvis.L",
+   "w": 1.802,
+   "w_min": 1.77,
+   "piece": "LianBody#1",
+   "w_piece": 0.971,
+   "verdict": "SOLID"
+  },
+  {
+   "bone": "DEF-pelvis.R",
+   "w": 1.802,
+   "w_min": 1.771,
+   "piece": "LianBody#1",
+   "w_piece": 0.971,
+   "verdict": "SOLID"
+  },
+  {
+   "bone": "DEF-thigh.L",
+   "w": 1.713,
+   "w_min": 1.539,
+   "piece": "LianBody#1",
+   "w_piece": 0.99,
+   "verdict": "SOLID"
+  },
+  {
+   "bone": "DEF-thigh.L.001",
+   "w": 1.307,
+   "w_min": 1.202,
+   "piece": "LianBody#1",
+   "w_piece": 0.998,
+   "verdict": "SOLID"
+  },
+  {
+   "bone": "DEF-shin.L",
+   "w": 1.129,
+   "w_min": 1.103,
+   "piece": "LianBody#1",
+   "w_piece": 1.005,
+   "verdict": "SOLID"
+  },
+  {
+   "bone": "DEF-shin.L.001",
+   "w": 1.103,
+   "w_min": 1.097,
+   "piece": "LianBody#1",
+   "w_piece": 1.012,
+   "verdict": "SOLID"
+  },
+  {
+   "bone": "DEF-foot.L",
+   "w": 1.471,
+   "w_min": 0.873,
+   "piece": "LianBody#1",
+   "w_piece": 1.004,
+   "verdict": "SOLID"
+  },
+  {
+   "bone": "DEF-toe.L",
+   "w": -0.015,
+   "w_min": -0.069,
+   "piece": "LianBody#13",
+   "w_piece": 0.032,
+   "verdict": "OUT"
+  },
+  {
+   "bone": "DEF-thigh.R",
+   "w": 1.714,
+   "w_min": 1.54,
+   "piece": "LianBody#1",
+   "w_piece": 0.99,
+   "verdict": "SOLID"
+  },
+  {
+   "bone": "DEF-thigh.R.001",
+   "w": 1.308,
+   "w_min": 1.203,
+   "piece": "LianBody#1",
+   "w_piece": 0.999,
+   "verdict": "SOLID"
+  },
+  {
+   "bone": "DEF-shin.R",
+   "w": 1.128,
+   "w_min": 1.103,
+   "piece": "LianBody#1",
+   "w_piece": 1.008,
+   "verdict": "SOLID"
+  },
+  {
+   "bone": "DEF-shin.R.001",
+   "w": 1.101,
+   "w_min": 1.096,
+   "piece": "LianBody#1",
+   "w_piece": 1.134,
+   "verdict": "SOLID"
+  },
+  {
+   "bone": "DEF-foot.R",
+   "w": 1.362,
+   "w_min": 0.808,
+   "piece": "LianBody#1",
+   "w_piece": 1.658,
+   "verdict": "SOLID"
+  },
+  {
+   "bone": "DEF-toe.R",
+   "w": -0.013,
+   "w_min": -0.06,
+   "piece": "LianBody#13",
+   "w_piece": 0.032,
+   "verdict": "OUT"
+  },
+  {
+   "bone": "DEF-shoulder.L",
+   "w": 1.039,
+   "w_min": 0.976,
+   "piece": "LianBody#13",
+   "w_piece": 0.911,
+   "verdict": "SOLID"
+  },
+  {
+   "bone": "DEF-upper_arm.L",
+   "w": 0.943,
+   "w_min": 0.925,
+   "piece": "LianBody#13",
+   "w_piece": 0.919,
+   "verdict": "SOLID"
+  },
+  {
+   "bone": "DEF-upper_arm.L.001",
+   "w": 0.88,
+   "w_min": 0.669,
+   "piece": "LianBody#13",
+   "w_piece": 0.887,
+   "verdict": "SOLID"
+  },
+  {
+   "bone": "DEF-forearm.L",
+   "w": 1.021,
+   "w_min": 0.989,
+   "piece": "LianBody#9",
+   "w_piece": 0.988,
+   "verdict": "SOLID"
+  },
+  {
+   "bone": "DEF-forearm.L.001",
+   "w": 0.98,
+   "w_min": -0.021,
+   "piece": "LianBody#9",
+   "w_piece": 0.995,
+   "verdict": "SOLID"
+  },
+  {
+   "bone": "DEF-hand.L",
+   "w": -0.021,
+   "w_min": -0.021,
+   "piece": "LianBody#1",
+   "w_piece": 0.002,
+   "verdict": "OUT"
+  },
+  {
+   "bone": "DEF-f_index.01.L",
+   "w": -0.019,
+   "w_min": -0.019,
+   "piece": "LianBody#1",
+   "w_piece": 0.001,
+   "verdict": "OUT"
+  },
+  {
+   "bone": "DEF-f_index.02.L",
+   "w": -0.018,
+   "w_min": -0.018,
+   "piece": "LianBody#1",
+   "w_piece": 0.001,
+   "verdict": "OUT"
+  },
+  {
+   "bone": "DEF-f_index.03.L",
+   "w": -0.018,
+   "w_min": -0.018,
+   "piece": "LianBody#1",
+   "w_piece": 0.001,
+   "verdict": "OUT"
+  },
+  {
+   "bone": "DEF-thumb.01.L",
+   "w": -0.021,
+   "w_min": -0.021,
+   "piece": "LianBody#9",
+   "w_piece": 0.997,
+   "verdict": "OUT"
+  },
+  {
+   "bone": "DEF-thumb.02.L",
+   "w": -0.021,
+   "w_min": -0.021,
+   "piece": "LianBody#1",
+   "w_piece": 0.002,
+   "verdict": "OUT"
+  },
+  {
+   "bone": "DEF-thumb.03.L",
+   "w": -0.021,
+   "w_min": -0.021,
+   "piece": "LianBody#1",
+   "w_piece": 0.001,
+   "verdict": "OUT"
+  },
+  {
+   "bone": "DEF-palm.01.L",
+   "w": -0.02,
+   "w_min": -0.02,
+   "piece": "LianBody#1",
+   "w_piece": 0.002,
+   "verdict": "OUT"
+  },
+  {
+   "bone": "DEF-f_middle.01.L",
+   "w": 0.982,
+   "w_min": 0.981,
+   "piece": "LianBody#9",
+   "w_piece": 0.999,
+   "verdict": "SOLID"
+  },
+  {
+   "bone": "DEF-f_middle.02.L",
+   "w": -0.018,
+   "w_min": -0.018,
+   "piece": "LianBody#1",
+   "w_piece": 0.001,
+   "verdict": "OUT"
+  },
+  {
+   "bone": "DEF-f_middle.03.L",
+   "w": -0.017,
+   "w_min": -0.018,
+   "piece": "LianBody#1",
+   "w_piece": 0.001,
+   "verdict": "OUT"
+  },
+  {
+   "bone": "DEF-palm.02.L",
+   "w": -0.02,
+   "w_min": -0.02,
+   "piece": "LianBody#9",
+   "w_piece": 0.998,
+   "verdict": "OUT"
+  },
+  {
+   "bone": "DEF-f_ring.01.L",
+   "w": 0.982,
+   "w_min": 0.982,
+   "piece": "LianBody#9",
+   "w_piece": 0.999,
+   "verdict": "SOLID"
+  },
+  {
+   "bone": "DEF-f_ring.02.L",
+   "w": -0.018,
+   "w_min": -0.018,
+   "piece": "LianBody#1",
+   "w_piece": 0.001,
+   "verdict": "OUT"
+  },
+  {
+   "bone": "DEF-f_ring.03.L",
+   "w": -0.017,
+   "w_min": -0.017,
+   "piece": "LianBody#1",
+   "w_piece": 0.001,
+   "verdict": "OUT"
+  },
+  {
+   "bone": "DEF-palm.03.L",
+   "w": 0.981,
+   "w_min": -0.02,
+   "piece": "LianBody#9",
+   "w_piece": 0.998,
+   "verdict": "SOLID"
+  },
+  {
+   "bone": "DEF-f_pinky.01.L",
+   "w": -0.018,
+   "w_min": -0.018,
+   "piece": "LianBody#9",
+   "w_piece": 0.998,
+   "verdict": "OUT"
+  },
+  {
+   "bone": "DEF-f_pinky.02.L",
+   "w": -0.018,
+   "w_min": -0.018,
+   "piece": "LianBody#1",
+   "w_piece": 0.001,
+   "verdict": "OUT"
+  },
+  {
+   "bone": "DEF-f_pinky.03.L",
+   "w": -0.018,
+   "w_min": -0.018,
+   "piece": "LianBody#1",
+   "w_piece": 0.001,
+   "verdict": "OUT"
+  },
+  {
+   "bone": "DEF-palm.04.L",
+   "w": 0.981,
+   "w_min": 0.98,
+   "piece": "LianBody#9",
+   "w_piece": 0.998,
+   "verdict": "SOLID"
+  },
+  {
+   "bone": "DEF-shoulder.R",
+   "w": 1.042,
+   "w_min": 0.978,
+   "piece": "LianBody#13",
+   "w_piece": 0.913,
+   "verdict": "SOLID"
+  },
+  {
+   "bone": "DEF-upper_arm.R",
+   "w": 0.941,
+   "w_min": 0.917,
+   "piece": "LianBody#13",
+   "w_piece": 0.921,
+   "verdict": "SOLID"
+  },
+  {
+   "bone": "DEF-upper_arm.R.001",
+   "w": 0.874,
+   "w_min": 0.317,
+   "piece": "LianBody#10",
+   "w_piece": 0.893,
+   "verdict": "SOLID"
+  },
+  {
+   "bone": "DEF-forearm.R",
+   "w": 0.99,
+   "w_min": 0.979,
+   "piece": "LianBody#10",
+   "w_piece": 0.99,
+   "verdict": "SOLID"
+  },
+  {
+   "bone": "DEF-forearm.R.001",
+   "w": 0.977,
+   "w_min": 0.977,
+   "piece": "LianBody#10",
+   "w_piece": 0.997,
+   "verdict": "SOLID"
+  },
+  {
+   "bone": "DEF-hand.R",
+   "w": -0.022,
+   "w_min": -0.022,
+   "piece": "LianBody#10",
+   "w_piece": 0.997,
+   "verdict": "OUT"
+  },
+  {
+   "bone": "DEF-f_index.01.R",
+   "w": -0.02,
+   "w_min": -0.02,
+   "piece": "LianBody#1",
+   "w_piece": 0.002,
+   "verdict": "OUT"
+  },
+  {
+   "bone": "DEF-f_index.02.R",
+   "w": -0.019,
+   "w_min": -0.019,
+   "piece": "LianBody#1",
+   "w_piece": 0.001,
+   "verdict": "OUT"
+  },
+  {
+   "bone": "DEF-f_index.03.R",
+   "w": -0.019,
+   "w_min": -0.019,
+   "piece": "LianBody#1",
+   "w_piece": 0.001,
+   "verdict": "OUT"
+  },
+  {
+   "bone": "DEF-thumb.01.R",
+   "w": -0.023,
+   "w_min": -0.023,
+   "piece": "LianBody#10",
+   "w_piece": 0.998,
+   "verdict": "OUT"
+  },
+  {
+   "bone": "DEF-thumb.02.R",
+   "w": -0.022,
+   "w_min": -0.023,
+   "piece": "LianBody#1",
+   "w_piece": 0.002,
+   "verdict": "OUT"
+  },
+  {
+   "bone": "DEF-thumb.03.R",
+   "w": -0.022,
+   "w_min": -0.022,
+   "piece": "LianBody#1",
+   "w_piece": 0.001,
+   "verdict": "OUT"
+  },
+  {
+   "bone": "DEF-palm.01.R",
+   "w": -0.021,
+   "w_min": -0.022,
+   "piece": "LianBody#1",
+   "w_piece": 0.002,
+   "verdict": "OUT"
+  },
+  {
+   "bone": "DEF-f_middle.01.R",
+   "w": 0.98,
+   "w_min": -0.019,
+   "piece": "LianBody#10",
+   "w_piece": 0.999,
+   "verdict": "SOLID"
+  },
+  {
+   "bone": "DEF-f_middle.02.R",
+   "w": -0.019,
+   "w_min": -0.019,
+   "piece": "LianBody#1",
+   "w_piece": 0.001,
+   "verdict": "OUT"
+  },
+  {
+   "bone": "DEF-f_middle.03.R",
+   "w": -0.018,
+   "w_min": -0.018,
+   "piece": "LianBody#1",
+   "w_piece": 0.001,
+   "verdict": "OUT"
+  },
+  {
+   "bone": "DEF-palm.02.R",
+   "w": 0.979,
+   "w_min": 0.979,
+   "piece": "LianBody#10",
+   "w_piece": 0.998,
+   "verdict": "SOLID"
+  },
+  {
+   "bone": "DEF-f_ring.01.R",
+   "w": 0.981,
+   "w_min": -0.019,
+   "piece": "LianBody#10",
+   "w_piece": 0.999,
+   "verdict": "SOLID"
+  },
+  {
+   "bone": "DEF-f_ring.02.R",
+   "w": -0.018,
+   "w_min": -0.019,
+   "piece": "LianBody#1",
+   "w_piece": 0.001,
+   "verdict": "OUT"
+  },
+  {
+   "bone": "DEF-f_ring.03.R",
+   "w": -0.018,
+   "w_min": -0.018,
+   "piece": "LianBody#1",
+   "w_piece": 0.001,
+   "verdict": "OUT"
+  },
+  {
+   "bone": "DEF-palm.03.R",
+   "w": 0.98,
+   "w_min": 0.979,
+   "piece": "LianBody#10",
+   "w_piece": 0.998,
+   "verdict": "SOLID"
+  },
+  {
+   "bone": "DEF-f_pinky.01.R",
+   "w": -0.019,
+   "w_min": -0.019,
+   "piece": "LianBody#10",
+   "w_piece": 0.998,
+   "verdict": "OUT"
+  },
+  {
+   "bone": "DEF-f_pinky.02.R",
+   "w": -0.019,
+   "w_min": -0.019,
+   "piece": "LianBody#1",
+   "w_piece": 0.001,
+   "verdict": "OUT"
+  },
+  {
+   "bone": "DEF-f_pinky.03.R",
+   "w": -0.018,
+   "w_min": -0.018,
+   "piece": "LianBody#1",
+   "w_piece": 0.001,
+   "verdict": "OUT"
+  },
+  {
+   "bone": "DEF-palm.04.R",
+   "w": 0.98,
+   "w_min": 0.979,
+   "piece": "LianBody#10",
+   "w_piece": 0.998,
+   "verdict": "SOLID"
+  },
+  {
+   "bone": "DEF-breast.L",
+   "w": 0.985,
+   "w_min": -0.027,
+   "piece": "LianBody#13",
+   "w_piece": 0.913,
+   "verdict": "SOLID"
+  },
+  {
+   "bone": "DEF-breast.R",
+   "w": 0.99,
+   "w_min": -0.016,
+   "piece": "LianBody#16",
+   "w_piece": 0.999,
+   "verdict": "SOLID"
+  }
+ ]
+}
