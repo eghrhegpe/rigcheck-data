@@ -1,0 +1,79 @@
+rc=0
+toollint/index：378 个脚本（工具 93 / 独立 92 / 库 62 / 测试 131）/ 未挂 0 / 临时 0
+toollint/blender-path：旁路 0
+toollint/shim-copies：0
+· `def main():` 裸摸 sys.argv 17 个（只告警；新脚本请用 def main(argv=None)，R9-F9）：
+   - anim_rot_probe.py
+   - arp_headless_patch.py
+   - arp_trial.py
+   - blender_shim.py
+   - e1_gate.py
+   - e1_synthetic_test.py
+   - fix_joints_sym.py
+   - geodesic_bind.py
+   - glb_probe.py
+   - head_split_scan.py
+   - island_motion_bind.py
+   - obj_peek.py
+   - part_peek.py
+   - repose.py
+   - rig_anatomy.py
+   - selfint_peek.py
+   - uv_area_budget.py
+toollint/entry-conv：17
+toollint/docs-work-refs：未自陈 0 / 已退役 85
+toollint/docs-refs：悬空 0
+toollint/stdio-guard：缺兜底 0
+· 未收编且疑似重复的脚本 10 个（只告警；R15-F4——两套实现干同一件事，收编/合并/确认留档）：
+   - test_archive（疑似 test_archived_refs 的变体/副本）
+   - test_bind_views（疑似 test_bind_views_iso 的变体/副本）
+   - test_bind_views_iso（疑似 test_bind_views 的变体/副本）
+   - test_mesh_topology（疑似 test_mesh_topo 的变体/副本）
+   - test_relink（疑似 test_relink_stamp 的变体/副本）
+   - test_relink_stamp（疑似 test_relink 的变体/副本）
+   - test_s3gate（疑似 test_s3gate_freeze 的变体/副本）
+   - test_s3gate_freeze（疑似 test_s3gate 的变体/副本）
+   - test_verdict（疑似 test_verdict_audit 的变体/副本）
+   - test_verdict_audit（疑似 test_verdict 的变体/副本）
+toollint/tools-registry：台账 99 / 盘上 378 / 缺文件 0 / 坏entry 0 / 未收编 154（疑似重复 10）
+  未收编口径：测试(selftest) 120 / viewer CLI 0 / Blender 直跑 27 / 独立 CLI 3 / 纯库(真无入口) 4
+· 存量未收编 34 个（基线内，只报数不红——只罚增量不罚存量，docs/218 §二「冻结即止损」）：Blender 直跑 27 / 独立 CLI 1 / 纯库 6——三种处置不同，按桶定规则见 docs/760 §四
+toollint/scripts-increment：新增未收编 0 / 存量未收编 34 / 名单缺项 0
+toollint/index-coverage：016 覆盖 378 / 378，缺 0
+toollint/blender-dep：台账宿主声明分叉 0 / import bpy 未进台账 67（盘上 import bpy 共 115 件，只报数）
+toollint/pose-mode：存盘件踩默认 0
+toollint/uv-mirror：12 个镜像值一致
+toollint/flag-spec-mirror：5 条类别一致
+toollint/uv-code-tables：UV 11 码 / TEX 7 码 / 两 REV 同源
+toollint/three-cache-fresh：落后 0
+toollint/outfit-source：primary_outfit 三处同口径
+toollint/manifest-ref-safety：--ref-view/--ref-art 只改 refs；裸重建被拒
+toollint/readout-abs-path：仓内绝对路径 0 份
+toollint/reports-root-frozen：新增 0 / 名单缺项 95
+toollint/accounts-missing：缺失 0
+toollint/readout-fp：新增缺指纹 0 / 裸 rev 无归属 0 / 名单缺项 0
+toollint/unbound-name：未绑定 0
+toollint/render-common-mirror：三脚本口径同源 render_common
+toollint/exit-code：新增 0 / 存量 0
+toollint/test-exit：新增 0 / 存量 0
+toollint/dead-fallback：新增 0 / 存量 24
+toollint/polygon-fan：新增 0 / 存量 0
+toollint/atomic-tmp：新增 0 / 存量 0
+toollint/asset-ptr：新增 0 / 存量 0
+· toollint/silent-broad-except 名单可下调：viewer_serve.py（实际低于名单值 → 改小 toollint_rules_baseline.STOCK）
+toollint/silent-broad-except：新增 0 / 存量 44
+toollint/tripo-config：漂移 0
+toollint/hardcoded-asset-name：新增 0 / 冻结 45
+toollint：OK
+<unknown>:4: SyntaxWarning: invalid escape sequence '\m'
+<unknown>:3: SyntaxWarning: invalid escape sequence '\p'
+<unknown>:4: SyntaxWarning: invalid escape sequence '\m'
+<unknown>:3: SyntaxWarning: invalid escape sequence '\p'
+<unknown>:4: SyntaxWarning: invalid escape sequence '\m'
+<unknown>:3: SyntaxWarning: invalid escape sequence '\p'
+<unknown>:4: SyntaxWarning: invalid escape sequence '\m'
+<unknown>:3: SyntaxWarning: invalid escape sequence '\p'
+<unknown>:4: SyntaxWarning: invalid escape sequence '\m'
+<unknown>:3: SyntaxWarning: invalid escape sequence '\p'
+<unknown>:4: SyntaxWarning: invalid escape sequence '\m'
+<unknown>:3: SyntaxWarning: invalid escape sequence '\p'

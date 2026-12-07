@@ -1,0 +1,263 @@
+rc=1
+全树状态 status（root=.）
+  绑定根：rigcheck-dist（交付指针第三、四个候选）
+  守卫：缓存过期（12-06 20:00 的判词对应 HEAD 9f274e0，现 cfaf37d；重跑 python3 _rigcheck/run.py guard）
+
+资产                          指针 证据        判定                  形变超线      交付    红/黄
+千恋万花-丛雨                 S5   S2·S4·S5  SPLIT_BLOCKED         162/438 37%   在      0/9
+千恋万花-常陆茉子             S5   S2·S4·S5  DEFORM_FAIL_KNOWN     260/438 59%   在      0/8
+千恋万花-朝武芳乃             S4   S2·S4·S5  SPLIT_BLOCKED         205/438 47%   在      0/9
+千恋万花-蕾娜                 —   —          STAGE_UNKNOWN         未测          —      0/1
+千恋万花-鞍马小春             S4   S2·S4·S5  DEFORM_FAIL_KNOWN     152/210 72%   在      0/6
+千恋万花-马庭芦花             S5   S2·S4·S5  SPLIT_BLOCKED         201/438 46%   在      0/6
+战舰少女-独角兽               S4   S2·S4·S5  DEFORM_FAIL_KNOWN     276/438 63%   缺      2/7
+樱花云-所长                   —   —          STAGE_UNKNOWN         未测          —      0/1
+永不枯萎的世界与终焉之花-莲   S4   S2·S4·S5  SPLIT_BLOCKED         141/438 32%   在      0/8
+碧蓝航线-独角兽               S4   S2·S4·S5  DEFORM_FAIL_KNOWN     76/438 17%    缺      2/7
+闪耀星骑士-百可花             —   —          STAGE_UNKNOWN         未测          —      0/1
+闪耀星骑士-静羽-心愿          —   —          STAGE_UNKNOWN         未测          —      0/1
+
+判定口径：DEFORM_FAIL_KNOWN=结构过闸但单骨姿态超线（缺陷已登记 ≠ 可用）｜S3_*=只过白模闸｜PASS=形变全绿｜PASS_NO_DEFORM=没测
+
+非资产目录: docs  rigcheck-binding
+
+== 要动手的资产（可能需要重新生成）==
+  · 战舰少女-独角兽: 交付成品丢失：找回原文件，或回 S2 重出（deliver --poses + --note）
+  · 碧蓝航线-独角兽: 交付成品丢失：找回原文件，或回 S2 重出（deliver --poses + --note）
+  · 文档悬空引用: 绑定成品/unicorn_tripo_basecolor.jpg（docs/1002-unified_dedup_2026-12-01.md）→ 核对是否已迁移/删除
+  · 文档悬空引用: 私服/生成源（tripo3d-p2）/贴图生成（2Kpbr）/丛雨-和服3-v1.obj（docs/1003-part_split_bind_guide_2026-12-02.md）→ 核对是否已迁移/删除
+  · 文档悬空引用: 生成源（混元3d-3.1）/原始/丛雨-和服-混元v1.obj（docs/1003-part_split_bind_guide_2026-12-02.md）→ 核对是否已迁移/删除
+  · 文档悬空引用: 生成源（tripo3d-p2）/贴图生成（2Kpbr）/丛雨-和服3-v1.obj（docs/1003-part_split_bind_guide_2026-12-02.md）→ 核对是否已迁移/删除
+  · 文档悬空引用: 千恋万花-鞍马小春/生成源（tripo3d-p2）/智能网格/鞍马小春-带贴图.glb（docs/1004-redo_weld_textured_input_2026-12-02.md）→ 核对是否已迁移/删除
+  · 文档悬空引用: 绑定成品/lian_tri_atlas_animated.glb（docs/1005-project_limitations_census_2026-12-02.md）→ 核对是否已迁移/删除
+
+== 红（阻塞口径，退出码 1）==
+  [RED] 战舰少女-独角兽 DELIVERABLE_MISSING: files.blend → rigcheck-dist/战舰少女-独角兽/常服/绑定工作区（tripo-p2.0）/unicorn_tripo_animated.blend 不存在（asset.json 2026-12-03T18:27:57+08:00 固化）
+  [RED] 战舰少女-独角兽 DELIVERABLE_MISSING: files.glb → rigcheck-dist/战舰少女-独角兽/常服/绑定工作区（tripo-p2.0）/unicorn_tripo_animated.glb 不存在（asset.json 2026-12-03T18:27:57+08:00 固化）
+  [RED] 碧蓝航线-独角兽 DELIVERABLE_MISSING: files.blend → rigcheck-dist/碧蓝航线-独角兽/幸福乐章/绑定工作区（tripo-p2.0）/unicorn_animated.blend 不存在（asset.json 2026-12-03T18:27:58+08:00 固化）
+  [RED] 碧蓝航线-独角兽 DELIVERABLE_MISSING: files.glb → rigcheck-dist/碧蓝航线-独角兽/幸福乐章/绑定工作区（tripo-p2.0）/unicorn_animated.glb 不存在（asset.json 2026-12-03T18:27:58+08:00 固化）
+
+== 黄（记录/指针可疑）==
+  [黄] 千恋万花-丛雨 STALE_FREEZE: files.blend 内容与 asset.json 的冻结指纹不一致（c7d339ff→a8165270，指纹来源 relink，mtime 2026-12-05T12:32:49+08:00 vs 固化 2026-11-29T13:34:40+08:00）：探针读数测的不是现在这份交付件 → 重跑 glb_gate + manifest --note
+  [黄] 千恋万花-丛雨 STALE_FREEZE: files.outfits.制服.blend 内容与 asset.json 的冻结指纹不一致（31c0b75f→f3c14794，指纹来源 relink，mtime 2026-12-05T12:32:54+08:00 vs 固化 2026-12-02T01:33:42+08:00）：探针读数测的不是现在这份交付件 → 重跑 glb_gate + manifest --note
+  [黄] 千恋万花-丛雨 STALE_FREEZE: files.outfits.刀服.blend 内容与 asset.json 的冻结指纹不一致（66e9ff6f→446e4bc9，指纹来源 relink，mtime 2026-12-05T12:32:57+08:00 vs 固化 2026-12-02T01:48:25+08:00）：探针读数测的不是现在这份交付件 → 重跑 glb_gate + manifest --note
+  [黄] 千恋万花-丛雨 RULE_REV_UNKNOWN: checks.glb_gate 没记判据版本（tool_rev）——判据一改这份读数的判词就悄悄过期，而现在查不出；当前判据版本 glb_gate=1。重跑一次该读数并固化即可（存量件普遍缺，属已知历史，不是坏件）
+  [黄] 千恋万花-丛雨 RULE_REV_UNKNOWN: checks.deform_probe 没记判据版本（tool_rev）——判据一改这份读数的判词就悄悄过期，而现在查不出；当前判据版本 probe_deform=2026-12-06c。重跑一次该读数并固化即可（存量件普遍缺，属已知历史，不是坏件）
+  [黄] 千恋万花-丛雨 RULE_REV_UNKNOWN: checks.deform_pose 没记判据版本（tool_rev）——判据一改这份读数的判词就悄悄过期，而现在查不出；当前判据版本 probe_deform=2026-12-06c。重跑一次该读数并固化即可（存量件普遍缺，属已知历史，不是坏件）
+  [黄] 千恋万花-丛雨 S3GATE_NOT_FROZEN: 已到 U2+ 但 checks.s3gate 缺失——「S3 白模判定已过」没有机器证据，U2 入口只能靠人记得先跑。补法：python _rigcheck\run.py s3gate <基准件> --json reports\s3gate\<件名>.json，再 manifest.py --s3gate 该报告（存量件普遍缺，属已知历史，不是坏件）
+  [黄] 千恋万花-丛雨 S35_CHECK_ABSENT: 已到 U2+ 但资产根无 S5贴图观感.json——贴图观感五项（接缝/颜色/串色/糊/四视图）没有登记处（零 UV/生成端直出贴图特例可忽略；规范 docs/1007、s5a-texture-first）
+  [黄] 千恋万花-丛雨 DEFORM_SOURCE_UNRECORDED: 形变段没记读数出处（measured_from）：分不清 over_total/peak_mm 量的是 .blend 工程还是交付 GLB——修改器栈不导出、每顶点>4 骨被裁剪归一，两边实测可差 2 倍（AGENTS 硬规矩「交付数字只认 GLB」）。补法：重跑 deliver，固化后带 measured_from=glb
+  [黄] 千恋万花-常陆茉子 STALE_FREEZE: files.outfits.忍者服.blend 内容与 asset.json 的冻结指纹不一致（9bde1eaf→1cef8085，指纹来源 relink，mtime 2026-12-05T12:33:05+08:00 vs 固化 2026-12-02T04:19:51+08:00）：探针读数测的不是现在这份交付件 → 重跑 glb_gate + manifest --note
+  [黄] 千恋万花-常陆茉子 RULE_REV_UNKNOWN: checks.glb_gate 没记判据版本（tool_rev）——判据一改这份读数的判词就悄悄过期，而现在查不出；当前判据版本 glb_gate=1。重跑一次该读数并固化即可（存量件普遍缺，属已知历史，不是坏件）
+  [黄] 千恋万花-常陆茉子 RULE_REV_UNKNOWN: checks.deform_probe 没记判据版本（tool_rev）——判据一改这份读数的判词就悄悄过期，而现在查不出；当前判据版本 probe_deform=2026-12-06c。重跑一次该读数并固化即可（存量件普遍缺，属已知历史，不是坏件）
+  [黄] 千恋万花-常陆茉子 RULE_REV_UNKNOWN: checks.deform_pose 没记判据版本（tool_rev）——判据一改这份读数的判词就悄悄过期，而现在查不出；当前判据版本 probe_deform=2026-12-06c。重跑一次该读数并固化即可（存量件普遍缺，属已知历史，不是坏件）
+  [黄] 千恋万花-常陆茉子 RULE_REV_UNKNOWN: checks.anim_probe 没记判据版本（tool_rev）——判据一改这份读数的判词就悄悄过期，而现在查不出；当前判据版本 anim_probe=2026-12-04/glb_probe=3。重跑一次该读数并固化即可（存量件普遍缺，属已知历史，不是坏件）
+  [黄] 千恋万花-常陆茉子 S3GATE_NOT_FROZEN: 已到 U2+ 但 checks.s3gate 缺失——「S3 白模判定已过」没有机器证据，U2 入口只能靠人记得先跑。补法：python _rigcheck\run.py s3gate <基准件> --json reports\s3gate\<件名>.json，再 manifest.py --s3gate 该报告（存量件普遍缺，属已知历史，不是坏件）
+  [黄] 千恋万花-常陆茉子 S35_CHECK_ABSENT: 已到 U2+ 但资产根无 S5贴图观感.json——贴图观感五项（接缝/颜色/串色/糊/四视图）没有登记处（零 UV/生成端直出贴图特例可忽略；规范 docs/1007、s5a-texture-first）
+  [黄] 千恋万花-常陆茉子 DEFORM_SOURCE_UNRECORDED: 形变段没记读数出处（measured_from）：分不清 over_total/peak_mm 量的是 .blend 工程还是交付 GLB——修改器栈不导出、每顶点>4 骨被裁剪归一，两边实测可差 2 倍（AGENTS 硬规矩「交付数字只认 GLB」）。补法：重跑 deliver，固化后带 measured_from=glb
+  [黄] 千恋万花-朝武芳乃 STALE_FREEZE: files.outfits.私服.blend 内容与 asset.json 的冻结指纹不一致（c2794713→fd62f5a6，指纹来源 relink，mtime 2026-12-05T12:33:12+08:00 vs 固化 2026-12-01T23:36:04+08:00）：探针读数测的不是现在这份交付件 → 重跑 glb_gate + manifest --note
+  [黄] 千恋万花-朝武芳乃 RULE_REV_UNKNOWN: checks.glb_gate 没记判据版本（tool_rev）——判据一改这份读数的判词就悄悄过期，而现在查不出；当前判据版本 glb_gate=1。重跑一次该读数并固化即可（存量件普遍缺，属已知历史，不是坏件）
+  [黄] 千恋万花-朝武芳乃 RULE_REV_UNKNOWN: checks.deform_probe 没记判据版本（tool_rev）——判据一改这份读数的判词就悄悄过期，而现在查不出；当前判据版本 probe_deform=2026-12-06c。重跑一次该读数并固化即可（存量件普遍缺，属已知历史，不是坏件）
+  … 还有 44 条（status.json 看全量）
+
+== 文档悬空指针 ==
+  docs/1002-unified_dedup_2026-12-01.md: 绑定成品/unicorn_tripo_basecolor.jpg（目录不存在）
+  docs/1003-part_split_bind_guide_2026-12-02.md: 私服/生成源（tripo3d-p2）/贴图生成（2Kpbr）/丛雨-和服3-v1.obj（目录不存在）
+  docs/1003-part_split_bind_guide_2026-12-02.md: 生成源（混元3d-3.1）/原始/丛雨-和服-混元v1.obj（目录不存在）
+  docs/1003-part_split_bind_guide_2026-12-02.md: 生成源（tripo3d-p2）/贴图生成（2Kpbr）/丛雨-和服3-v1.obj（目录不存在）
+  docs/1004-redo_weld_textured_input_2026-12-02.md: 千恋万花-鞍马小春/生成源（tripo3d-p2）/智能网格/鞍马小春-带贴图.glb（目录不存在）
+  docs/1005-project_limitations_census_2026-12-02.md: 绑定成品/lian_tri_atlas_animated.glb（目录不存在）
+  docs/106-view_workshop_trial_2026-11-28.md: 千恋万花-丛雨/绑定成品/congyu_textured.glb（目录不存在）
+  docs/106-view_workshop_trial_2026-11-28.md: 绑定成品/congyu_textured.glb（目录不存在）
+  docs/114-fbx_vs_glb_export_2026-11-29.md: 千恋万花-马庭芦花/绑定成品/luhua_animated.glb（目录不存在）
+  docs/114-fbx_vs_glb_export_2026-11-29.md: 千恋万花-鞍马小春/绑定成品/koharu_textured_pbr.glb（目录不存在）
+  docs/121-unicorn_ijn_tripo_redo_2026-11-29.md: 绑定成品/unicorn_tripo_animated.blend（目录不存在）
+  docs/124-generation_source_naming_2026-11-29.md: 千恋万花-蕾娜/生成源（混元3d-3.0）/蕾娜-混元v1.obj（目录不存在）
+  docs/125-facing_axis_2026-11-29.md: 千恋万花-丛雨/绑定成品/congyu_animated.glb（目录不存在）
+  docs/134-dead_anim_fix_2026-11-29.md: 千恋万花-朝武芳乃/绑定成品/fangnai_sym_animated.blend（目录不存在）
+  docs/137-dual_vendor_ab_2026-11-29.md: 千恋万花-鞍马小春/生成源（混元3d-3.1）/原始/鞍马小春-和服.obj（目录不存在）
+  docs/137-dual_vendor_ab_2026-11-29.md: 闪耀星骑士-百可花/生成源（混元3d-3.0）/原始/百可花-混元v1.obj（目录不存在）
+  docs/137-dual_vendor_ab_2026-11-29.md: 闪耀星骑士-百可花/生成源（混元3d-3.0）/原始/百可花-混元v2-多视图.obj（目录不存在）
+  docs/137-dual_vendor_ab_2026-11-29.md: 闪耀星骑士-百可花/生成源（混元3d-3.0）/原始/百可花-混元v2-多视图.glb（目录不存在）
+  docs/137-dual_vendor_ab_2026-11-29.md: 千恋万花-鞍马小春/生成源（tripo3d-p2）/智能网格/鞍马小春-带贴图.glb（目录不存在）
+  docs/137-dual_vendor_ab_2026-11-29.md: 生成源（混元3d-3.1）/原始/鞍马小春-和服.obj（目录不存在）
+  docs/137-dual_vendor_ab_2026-11-29.md: 生成源（tripo3d-p2）/智能网格/鞍马小春-带贴图.glb（目录不存在）
+  docs/168-weight_source_ab_2026-11-30.md: 千恋万花-丛雨/绑定成品/congyu_sym_animated.blend（目录不存在）
+  docs/168-weight_source_ab_2026-11-30.md: 千恋万花-丛雨/绑定成品/congyu_sym_animated.blend（目录不存在）
+  docs/168-weight_source_ab_2026-11-30.md: 千恋万花-丛雨/绑定成品/congyu_sym_animated.glb（目录不存在）
+  docs/172-facing_axis_audit_2026-11-30.md: 千恋万花-丛雨/绑定成品/congyu_sym_animated.glb（目录不存在）
+  docs/172-facing_axis_audit_2026-11-30.md: 千恋万花-丛雨/绑定成品/congyu_sym_animated.glb（目录不存在）
+  docs/173-arp_kimono_hair_failure_2026-11-30.md: 千恋万花-丛雨/绑定成品/ARP绑骨成品.blend（目录不存在）
+  docs/173-arp_kimono_hair_failure_2026-11-30.md: 千恋万花-丛雨/绑定成品/ARP绑骨成品.blend（目录不存在）
+  docs/173-arp_kimono_hair_failure_2026-11-30.md: 千恋万花-丛雨/绑定成品/ARP绑骨成品.blend（目录不存在）
+  docs/173-arp_kimono_hair_failure_2026-11-30.md: 千恋万花-丛雨/绑定成品/ARP绑骨成品.blend（目录不存在）
+  docs/173-arp_kimono_hair_failure_2026-11-30.md: 千恋万花-丛雨/绑定成品/ARP绑骨成品.blend（目录不存在）
+  docs/174-hair_split_rebind_2026-11-30.md: 千恋万花-丛雨/绑定成品/ARP绑骨成品.blend（目录不存在）
+  docs/174-hair_split_rebind_2026-11-30.md: 千恋万花-丛雨/绑定成品/ARP绑骨成品.blend（目录不存在）
+  docs/175-skirt_split_rebind_2026-11-30.md: 千恋万花-丛雨/绑定成品/ARP绑骨成品.blend（目录不存在）
+  docs/175-skirt_split_rebind_2026-11-30.md: 千恋万花-丛雨/绑定成品/ARP绑骨成品.blend（目录不存在）
+  docs/176-sleeve_welded_shell_2026-11-30.md: 千恋万花-丛雨/绑定成品/ARP绑骨成品.blend（目录不存在）
+  docs/176-sleeve_welded_shell_2026-11-30.md: 千恋万花-丛雨/绑定成品/ARP绑骨成品.blend（目录不存在）
+  docs/177-hy31_same_input_multiview_ab_2026-11-30.md: 千恋万花-丛雨/私服/生成源（混元3d-3.1）/原始/丛雨-和服-混元v1.glb（文件不存在）
+  docs/177-hy31_same_input_multiview_ab_2026-11-30.md: 千恋万花-丛雨/绑定成品/congyu_tripo_animated.glb（目录不存在）
+  docs/178-arp73_deliver_gate_2026-11-30.md: 千恋万花-丛雨/绑定成品/ARP绑骨成品.blend（目录不存在）
+  docs/179-jiangu_animate_trial_2026-11-30.md: 千恋万花-丛雨/绑定成品/congyu_animated.blend（目录不存在）
+  docs/180-hy31_quad_remesh_split_probe_2026-11-30.md: 战舰少女-独角兽/生成源（混元3d-3.1）/原始/独角兽-常服-混元v1.obj（目录不存在）
+  docs/182-hy31_unicorn_component_bind_2026-12-01.md: 战舰少女-独角兽/生成源（混元3d-3.1）/原始/独角兽-常服-混元v1.obj（目录不存在）
+  docs/191-perf_round3_viewer_probe_2026-12-01.md: 千恋万花-鞍马小春/绑定成品/koharu_sym_animated.glb（目录不存在）
+  docs/201-congyu_rigify_redo_2026-11-28.md: ../千恋万花-丛雨/绑定成品/congyu_animated.blend（目录不存在）
+  docs/500-koharu_rigify_delivery_2026-11-28.md: ../千恋万花-鞍马小春/绑定成品/koharu_rigged_v2.blend（目录不存在）
+  docs/500-koharu_rigify_delivery_2026-11-28.md: 绑定成品/koharu_animated.blend（目录不存在）
+  docs/502-koharu_refit_aposeless_2026-11-28.md: 千恋万花-鞍马小春/生成源（混元3d-3.1）/原始/鞍马小春-和服.obj（目录不存在）
+  docs/503-koharu_frame_mismatch_2026-11-29.md: 千恋万花-鞍马小春/绑定成品/koharu_sym_animated.glb（目录不存在）
+  docs/503-koharu_frame_mismatch_2026-11-29.md: 千恋万花-鞍马小春/绑定成品/koharu_sym_animated.glb（目录不存在）
+  docs/503-koharu_frame_mismatch_2026-11-29.md: 千恋万花-鞍马小春/绑定成品/koharu_sym_animated.glb（目录不存在）
+  docs/503-koharu_frame_mismatch_2026-11-29.md: 绑定成品/koharu_sym_animated.blend（目录不存在）
+  docs/504-fangnai_leg_rig_2026-11-29.md: 千恋万花-朝武芳乃/绑定成品/fangnai_sym_animated.glb（目录不存在）
+  docs/504-fangnai_leg_rig_2026-11-29.md: 千恋万花-朝武芳乃/绑定成品/fangnai_sym_animated.blend（目录不存在）
+  docs/504-fangnai_leg_rig_2026-11-29.md: 千恋万花-朝武芳乃/绑定成品/fangnai_sym_animated.blend（目录不存在）
+  docs/505-fangnai_anim_tear_trials_2026-11-29.md: 千恋万花-朝武芳乃/绑定成品/fangnai_sym_animated.glb（目录不存在）
+  docs/506-anim_defect_viewer_2026-11-29.md: 千恋万花-朝武芳乃/绑定成品/fangnai_sym_animated.glb（目录不存在）
+  docs/601-luhua_rig_2026-11-28.md: 绑定成品/luhua_rigged_v2.blend（目录不存在）
+  docs/702-lian_atlas_delivery_2026-11-29.md: 绑定成品/lian_tri_atlas_animated.blend（目录不存在）
+  docs/717-version_selection_statement_spec_2026-12-01.md: 私服/生成源（tripo3d-p2）/对照记录.md（目录不存在）
+  docs/728-vrm_inject_tool_2026-12-02.md: 永不枯萎的世界与终焉之花-莲/绑定成品/lian_tri_atlas_animated.glb（目录不存在）
+  docs/731-vrm_morph_texture_route_blocked_2026-12-02.md: 永不枯萎的世界与终焉之花-莲/绑定成品/lian_tri_atlas_vrm.glb（目录不存在）
+  docs/738-bloat_and_judgment_audit_2026-12-03.md: 千恋万花-丛雨/绑定成品/congyu_sym_animated.glb（目录不存在）
+  docs/738-bloat_and_judgment_audit_2026-12-03.md: 千恋万花-丛雨/绑定成品/congyu_sym_animated.glb（目录不存在）
+  docs/738-bloat_and_judgment_audit_2026-12-03.md: 绑定成品/koharu_sym_animated.glb（目录不存在）
+  docs/751-multipart_part_audit_2026-12-04.md: rigcheck-assets/永不枯萎的世界与终焉之花-莲/生成源（tripo3d-p2）/原始/莲-水手服三角面_贴图.glb（目录不存在）
+  docs/751-multipart_part_audit_2026-12-04.md: rigcheck-assets/永不枯萎的世界与终焉之花-莲/生成源（tripo3d-p2）/贴图生成（2Kpbr）/莲-水手服-v1-2kpbr.obj（目录不存在）
+  docs/755-koharu_tripo_split_bind_capability_2026-12-05.md: 生成源（tripo3d-p2）/智能网格/鞍马小春-带贴图.glb（目录不存在）
+  docs/760-manifest_main_anatomy_2026-12-05.md: 千恋万花-常陆茉子/绑定成品/matsuri_ninja_v4_rigged.glb（目录不存在）
+  docs/761-deform_edge_forensics_2026-12-05.md: ../rigcheck-assets/永不枯萎的世界与终焉之花-莲/生成源（tripo3d-p2）/原始/莲-水手服三角面_带动作.glb（目录不存在）
+  docs/815-unicorn_source_alive_2026-12-06.md: 常服/生成源（tripo3d-p2）/贴图生成（4Kpbr）/战舰少女-独角兽-v1.obj（目录不存在）
+
+== 待拍板决策：全树/治理级（docs/decisions 的「状态」行是唯一真源）==
+  · ADR-005（待拍板（2026-11-30 用户倾向「文档与项目分开会带来严重负面影响」，未定案））ADR-005 · 两仓分治复盘：文档与项目分开是否收为单仓｜不点名到件 → 不会变成资产黄条，只有这里看得见：docs/decisions/ADR-005-两仓分治复盘.md
+
+待拍板 ADR 共 3 份：点名到件 2 份（见各资产 ADR_PENDING），全树级 1 份
+
+== 资产明细 ==
+
+  == 千恋万花-丛雨 ==  PASS_WITH_LIMITS @ 2026-11-29 13:34
+    证据: S2·S4·S5 | tri 49,777 / joints 73 / morph 0
+    指针: 说明.md（成品区）→S5（当前 S5 完） | obj×19（刀服4/制服5/寝間着4/私服6） | .work 无
+    [黄] STALE_FREEZE: files.blend 内容与 asset.json 的冻结指纹不一致（c7d339ff→a8165270，指纹来源 relink，mtime 2026-12-05T12:32:49+08:00 vs 固化 2026-11-29T13:34:40+08:00）：探针读数测的不是现在这份交付件 → 重跑 glb_gate + manifest --note
+    [黄] STALE_FREEZE: files.outfits.制服.blend 内容与 asset.json 的冻结指纹不一致（31c0b75f→f3c14794，指纹来源 relink，mtime 2026-12-05T12:32:54+08:00 vs 固化 2026-12-02T01:33:42+08:00）：探针读数测的不是现在这份交付件 → 重跑 glb_gate + manifest --note
+    [黄] STALE_FREEZE: files.outfits.刀服.blend 内容与 asset.json 的冻结指纹不一致（66e9ff6f→446e4bc9，指纹来源 relink，mtime 2026-12-05T12:32:57+08:00 vs 固化 2026-12-02T01:48:25+08:00）：探针读数测的不是现在这份交付件 → 重跑 glb_gate + manifest --note
+    [黄] RULE_REV_UNKNOWN: checks.glb_gate 没记判据版本（tool_rev）——判据一改这份读数的判词就悄悄过期，而现在查不出；当前判据版本 glb_gate=1。重跑一次该读数并固化即可（存量件普遍缺，属已知历史，不是坏件）
+    [黄] RULE_REV_UNKNOWN: checks.deform_probe 没记判据版本（tool_rev）——判据一改这份读数的判词就悄悄过期，而现在查不出；当前判据版本 probe_deform=2026-12-06c。重跑一次该读数并固化即可（存量件普遍缺，属已知历史，不是坏件）
+    [黄] RULE_REV_UNKNOWN: checks.deform_pose 没记判据版本（tool_rev）——判据一改这份读数的判词就悄悄过期，而现在查不出；当前判据版本 probe_deform=2026-12-06c。重跑一次该读数并固化即可（存量件普遍缺，属已知历史，不是坏件）
+    [黄] S3GATE_NOT_FROZEN: 已到 U2+ 但 checks.s3gate 缺失——「S3 白模判定已过」没有机器证据，U2 入口只能靠人记得先跑。补法：python _rigcheck\run.py s3gate <基准件> --json reports\s3gate\<件名>.json，再 manifest.py --s3gate 该报告（存量件普遍缺，属已知历史，不是坏件）
+    [黄] S35_CHECK_ABSENT: 已到 U2+ 但资产根无 S5贴图观感.json——贴图观感五项（接缝/颜色/串色/糊/四视图）没有登记处（零 UV/生成端直出贴图特例可忽略；规范 docs/1007、s5a-texture-first）
+    [黄] DEFORM_SOURCE_UNRECORDED: 形变段没记读数出处（measured_from）：分不清 over_total/peak_mm 量的是 .blend 工程还是交付 GLB——修改器栈不导出、每顶点>4 骨被裁剪归一，两边实测可差 2 倍（AGENTS 硬规矩「交付数字只认 GLB」）。补法：重跑 deliver，固化后带 measured_from=glb
+
+  == 千恋万花-常陆茉子 ==  PASS_WITH_LIMITS @ 2026-11-29 02:11
+    证据: S2·S4·S5 | tri 49,890 / joints 73 / morph 0
+    指针: 说明.md（成品区）→S5（当前 S5 完） | obj×22（制服6/忍者服5/私服14/私服27） | .work 无
+    [黄] STALE_FREEZE: files.outfits.忍者服.blend 内容与 asset.json 的冻结指纹不一致（9bde1eaf→1cef8085，指纹来源 relink，mtime 2026-12-05T12:33:05+08:00 vs 固化 2026-12-02T04:19:51+08:00）：探针读数测的不是现在这份交付件 → 重跑 glb_gate + manifest --note
+    [黄] RULE_REV_UNKNOWN: checks.glb_gate 没记判据版本（tool_rev）——判据一改这份读数的判词就悄悄过期，而现在查不出；当前判据版本 glb_gate=1。重跑一次该读数并固化即可（存量件普遍缺，属已知历史，不是坏件）
+    [黄] RULE_REV_UNKNOWN: checks.deform_probe 没记判据版本（tool_rev）——判据一改这份读数的判词就悄悄过期，而现在查不出；当前判据版本 probe_deform=2026-12-06c。重跑一次该读数并固化即可（存量件普遍缺，属已知历史，不是坏件）
+    [黄] RULE_REV_UNKNOWN: checks.deform_pose 没记判据版本（tool_rev）——判据一改这份读数的判词就悄悄过期，而现在查不出；当前判据版本 probe_deform=2026-12-06c。重跑一次该读数并固化即可（存量件普遍缺，属已知历史，不是坏件）
+    [黄] RULE_REV_UNKNOWN: checks.anim_probe 没记判据版本（tool_rev）——判据一改这份读数的判词就悄悄过期，而现在查不出；当前判据版本 anim_probe=2026-12-04/glb_probe=3。重跑一次该读数并固化即可（存量件普遍缺，属已知历史，不是坏件）
+    [黄] S3GATE_NOT_FROZEN: 已到 U2+ 但 checks.s3gate 缺失——「S3 白模判定已过」没有机器证据，U2 入口只能靠人记得先跑。补法：python _rigcheck\run.py s3gate <基准件> --json reports\s3gate\<件名>.json，再 manifest.py --s3gate 该报告（存量件普遍缺，属已知历史，不是坏件）
+    [黄] S35_CHECK_ABSENT: 已到 U2+ 但资产根无 S5贴图观感.json——贴图观感五项（接缝/颜色/串色/糊/四视图）没有登记处（零 UV/生成端直出贴图特例可忽略；规范 docs/1007、s5a-texture-first）
+    [黄] DEFORM_SOURCE_UNRECORDED: 形变段没记读数出处（measured_from）：分不清 over_total/peak_mm 量的是 .blend 工程还是交付 GLB——修改器栈不导出、每顶点>4 骨被裁剪归一，两边实测可差 2 倍（AGENTS 硬规矩「交付数字只认 GLB」）。补法：重跑 deliver，固化后带 measured_from=glb
+
+  == 千恋万花-朝武芳乃 ==  PASS_WITH_LIMITS @ 2026-11-29 20:12
+    证据: S2·S4·S5 | tri 48,512 / joints 73 / morph 0
+    指针: 说明.md（成品区）→S4（当前 S4 完） | obj×24（制服6/寝衣装7/私服11） + 外来glb×5 | .work 无
+    [黄] STALE_FREEZE: files.outfits.私服.blend 内容与 asset.json 的冻结指纹不一致（c2794713→fd62f5a6，指纹来源 relink，mtime 2026-12-05T12:33:12+08:00 vs 固化 2026-12-01T23:36:04+08:00）：探针读数测的不是现在这份交付件 → 重跑 glb_gate + manifest --note
+    [黄] RULE_REV_UNKNOWN: checks.glb_gate 没记判据版本（tool_rev）——判据一改这份读数的判词就悄悄过期，而现在查不出；当前判据版本 glb_gate=1。重跑一次该读数并固化即可（存量件普遍缺，属已知历史，不是坏件）
+    [黄] RULE_REV_UNKNOWN: checks.deform_probe 没记判据版本（tool_rev）——判据一改这份读数的判词就悄悄过期，而现在查不出；当前判据版本 probe_deform=2026-12-06c。重跑一次该读数并固化即可（存量件普遍缺，属已知历史，不是坏件）
+    [黄] RULE_REV_UNKNOWN: checks.deform_pose 没记判据版本（tool_rev）——判据一改这份读数的判词就悄悄过期，而现在查不出；当前判据版本 probe_deform=2026-12-06c。重跑一次该读数并固化即可（存量件普遍缺，属已知历史，不是坏件）
+    [黄] RULE_REV_UNKNOWN: checks.anim_probe 没记判据版本（tool_rev）——判据一改这份读数的判词就悄悄过期，而现在查不出；当前判据版本 anim_probe=2026-12-04/glb_probe=3。重跑一次该读数并固化即可（存量件普遍缺，属已知历史，不是坏件）
+    [黄] S3GATE_NOT_FROZEN: 已到 U2+ 但 checks.s3gate 缺失——「S3 白模判定已过」没有机器证据，U2 入口只能靠人记得先跑。补法：python _rigcheck\run.py s3gate <基准件> --json reports\s3gate\<件名>.json，再 manifest.py --s3gate 该报告（存量件普遍缺，属已知历史，不是坏件）
+    [黄] S35_FV_OPEN: 贴图观感五项未结清：fv_seam_slip, fv_color_shift, fv_crosstalk, fv_blur_area, fv_fourview_consist（S5贴图观感.json 共 2/12 通过）——观感结论是人工出口，交付前逐项问用户并写回对应 fv_* 项
+    [黄] ADR_PENDING: ADR-003 状态待拍板且点名本资产（ADR-003 · 芳乃：眼部细节走 A（局部重绘重生成）还是 B（保留贴图区））：见 docs/decisions/ADR-003-芳乃眼部AB.md
+    [黄] DEFORM_SOURCE_UNRECORDED: 形变段没记读数出处（measured_from）：分不清 over_total/peak_mm 量的是 .blend 工程还是交付 GLB——修改器栈不导出、每顶点>4 骨被裁剪归一，两边实测可差 2 倍（AGENTS 硬规矩「交付数字只认 GLB」）。补法：重跑 deliver，固化后带 measured_from=glb
+
+  == 千恋万花-蕾娜 ==  PASS @ 2026-12-04 23:10
+    证据: — | tri/joints —（无 asset.json）
+    指针: 缺 说明.md | obj×1 | .work 无
+    [黄] NO_SHUOMING: 缺 说明.md（权威账本在 rigcheck-dist/千恋万花-蕾娜，日记须与账本同树）（目录约定）
+
+  == 千恋万花-鞍马小春 ==  PASS_WITH_LIMITS @ 2026-12-05 07:02
+    证据: S2·S4·S5 | tri 59,968 / joints 35 / morph 0
+    指针: 说明.md（成品区）→S4（当前 S4 完） | obj×14（甜品店服12/私服2） | .work 无
+    [黄] VRM_MISSING: files.vrm → rigcheck-dist/千恋万花-鞍马小春/私服/绑定工作区（tripo-p2.0）/koharu_tripo_refit_final_anim.vrm.glb 不存在：重跑 python _rigcheck\run.py vrm <glb> --out rigcheck-dist/千恋万花-鞍马小春/私服/绑定工作区（tripo-p2.0）/koharu_tripo_refit_final_anim.vrm.glb
+    [黄] RULE_REV_OLD: checks.deform_probe 记的判据版本 2026-12-03 与当前工具不一致（当前 probe_deform=2026-12-06c）——这份读数的**数值**仍有效，但**判词**（红绿）可能已过期；重跑该读数即可
+    [黄] RULE_REV_OLD: checks.deform_pose 记的判据版本 2026-12-03 与当前工具不一致（当前 probe_deform=2026-12-06c）——这份读数的**数值**仍有效，但**判词**（红绿）可能已过期；重跑该读数即可
+    [黄] S3GATE_NOT_FROZEN: 已到 U2+ 但 checks.s3gate 缺失——「S3 白模判定已过」没有机器证据，U2 入口只能靠人记得先跑。补法：python _rigcheck\run.py s3gate <基准件> --json reports\s3gate\<件名>.json，再 manifest.py --s3gate 该报告（存量件普遍缺，属已知历史，不是坏件）
+    [黄] S35_CHECK_ABSENT: 已到 U2+ 但资产根无 S5贴图观感.json——贴图观感五项（接缝/颜色/串色/糊/四视图）没有登记处（零 UV/生成端直出贴图特例可忽略；规范 docs/1007、s5a-texture-first）
+    [黄] ADR_PENDING: ADR-004 状态待拍板且点名本资产（ADR-004 · 小春：PBR 版是否转正为主指针）：见 docs/decisions/ADR-004-小春PBR转正.md
+
+  == 千恋万花-马庭芦花 ==  PASS_WITH_LIMITS @ 2026-11-29 19:14
+    证据: S2·S4·S5 | tri 52,158 / joints 73 / morph 0
+    指针: 说明.md（成品区）→S5（当前 S5 完） | obj×7 | .work 无
+    [黄] RULE_REV_UNKNOWN: checks.glb_gate 没记判据版本（tool_rev）——判据一改这份读数的判词就悄悄过期，而现在查不出；当前判据版本 glb_gate=1。重跑一次该读数并固化即可（存量件普遍缺，属已知历史，不是坏件）
+    [黄] RULE_REV_UNKNOWN: checks.deform_probe 没记判据版本（tool_rev）——判据一改这份读数的判词就悄悄过期，而现在查不出；当前判据版本 probe_deform=2026-12-06c。重跑一次该读数并固化即可（存量件普遍缺，属已知历史，不是坏件）
+    [黄] RULE_REV_UNKNOWN: checks.deform_pose 没记判据版本（tool_rev）——判据一改这份读数的判词就悄悄过期，而现在查不出；当前判据版本 probe_deform=2026-12-06c。重跑一次该读数并固化即可（存量件普遍缺，属已知历史，不是坏件）
+    [黄] S3GATE_NOT_FROZEN: 已到 U2+ 但 checks.s3gate 缺失——「S3 白模判定已过」没有机器证据，U2 入口只能靠人记得先跑。补法：python _rigcheck\run.py s3gate <基准件> --json reports\s3gate\<件名>.json，再 manifest.py --s3gate 该报告（存量件普遍缺，属已知历史，不是坏件）
+    [黄] S35_CHECK_ABSENT: 已到 U2+ 但资产根无 S5贴图观感.json——贴图观感五项（接缝/颜色/串色/糊/四视图）没有登记处（零 UV/生成端直出贴图特例可忽略；规范 docs/1007、s5a-texture-first）
+    [黄] DEFORM_SOURCE_UNRECORDED: 形变段没记读数出处（measured_from）：分不清 over_total/peak_mm 量的是 .blend 工程还是交付 GLB——修改器栈不导出、每顶点>4 骨被裁剪归一，两边实测可差 2 倍（AGENTS 硬规矩「交付数字只认 GLB」）。补法：重跑 deliver，固化后带 measured_from=glb
+
+  == 战舰少女-独角兽 ==  PASS_WITH_LIMITS @ 2026-12-03 18:27
+    证据: S2·S4·S5 | tri 45,824 / joints 73 / morph 0
+    指针: 说明.md（成品区）→S4（当前 S4 完） | obj×6 + 外来glb×1 | .work 无
+    [红] DELIVERABLE_MISSING: files.blend → rigcheck-dist/战舰少女-独角兽/常服/绑定工作区（tripo-p2.0）/unicorn_tripo_animated.blend 不存在（asset.json 2026-12-03T18:27:57+08:00 固化）
+    [红] DELIVERABLE_MISSING: files.glb → rigcheck-dist/战舰少女-独角兽/常服/绑定工作区（tripo-p2.0）/unicorn_tripo_animated.glb 不存在（asset.json 2026-12-03T18:27:57+08:00 固化）
+    [黄] RULE_REV_OLD: checks.glb_gate.rule_deps.rig_families 记 2026-12-03b，当前判据是 2026-12-04——判据侧改过（rig_families），这份读数的判词可能已过期；重跑该读数即可
+    [黄] RULE_REV_UNKNOWN: checks.deform_probe 没记判据版本（tool_rev）——判据一改这份读数的判词就悄悄过期，而现在查不出；当前判据版本 probe_deform=2026-12-06c。重跑一次该读数并固化即可（存量件普遍缺，属已知历史，不是坏件）
+    [黄] RULE_REV_UNKNOWN: checks.deform_pose 没记判据版本（tool_rev）——判据一改这份读数的判词就悄悄过期，而现在查不出；当前判据版本 probe_deform=2026-12-06c。重跑一次该读数并固化即可（存量件普遍缺，属已知历史，不是坏件）
+    [黄] RULE_REV_UNKNOWN: checks.anim_probe 没记判据版本（tool_rev）——判据一改这份读数的判词就悄悄过期，而现在查不出；当前判据版本 anim_probe=2026-12-04/glb_probe=3。重跑一次该读数并固化即可（存量件普遍缺，属已知历史，不是坏件）
+    [黄] S3GATE_NOT_FROZEN: 已到 U2+ 但 checks.s3gate 缺失——「S3 白模判定已过」没有机器证据，U2 入口只能靠人记得先跑。补法：python _rigcheck\run.py s3gate <基准件> --json reports\s3gate\<件名>.json，再 manifest.py --s3gate 该报告（存量件普遍缺，属已知历史，不是坏件）
+    [黄] S35_CHECK_ABSENT: 已到 U2+ 但资产根无 S5贴图观感.json——贴图观感五项（接缝/颜色/串色/糊/四视图）没有登记处（零 UV/生成端直出贴图特例可忽略；规范 docs/1007、s5a-texture-first）
+    [黄] DEFORM_SOURCE_UNRECORDED: 形变段没记读数出处（measured_from）：分不清 over_total/peak_mm 量的是 .blend 工程还是交付 GLB——修改器栈不导出、每顶点>4 骨被裁剪归一，两边实测可差 2 倍（AGENTS 硬规矩「交付数字只认 GLB」）。补法：重跑 deliver，固化后带 measured_from=glb
+    → 行动: 交付成品丢失：找回原文件，或回 S2 重出（deliver --poses + --note）
+
+  == 樱花云-所长 ==  PASS @ 2026-12-04 23:12
+    证据: — | tri/joints —（无 asset.json）
+    指针: 缺 说明.md | obj×1 | .work 无
+    [黄] NO_SHUOMING: 缺 说明.md（权威账本在 rigcheck-dist/樱花云-所长，日记须与账本同树）（目录约定）
+
+  == 永不枯萎的世界与终焉之花-莲 ==  PASS_WITH_LIMITS @ 2026-12-02 17:25
+    证据: S2·S4·S5 | tri 48,248 / joints 73 / morph 0
+    指针: 说明.md（成品区）→S4（当前 S4 完） | obj×2 + 外来glb×5 | .work 无
+    [黄] VRM_MISSING: files.vrm → rigcheck-dist/永不枯萎的世界与终焉之花-莲/常服/绑定工作区（tripo-p2.0）/lian_tri_atlas_vrm.glb 不存在：重跑 python _rigcheck\run.py vrm <glb> --out rigcheck-dist/永不枯萎的世界与终焉之花-莲/常服/绑定工作区（tripo-p2.0）/lian_tri_atlas_vrm.glb
+    [黄] RULE_REV_UNKNOWN: checks.glb_gate 没记判据版本（tool_rev）——判据一改这份读数的判词就悄悄过期，而现在查不出；当前判据版本 glb_gate=1。重跑一次该读数并固化即可（存量件普遍缺，属已知历史，不是坏件）
+    [黄] RULE_REV_UNKNOWN: checks.deform_probe 没记判据版本（tool_rev）——判据一改这份读数的判词就悄悄过期，而现在查不出；当前判据版本 probe_deform=2026-12-06c。重跑一次该读数并固化即可（存量件普遍缺，属已知历史，不是坏件）
+    [黄] RULE_REV_UNKNOWN: checks.deform_pose 没记判据版本（tool_rev）——判据一改这份读数的判词就悄悄过期，而现在查不出；当前判据版本 probe_deform=2026-12-06c。重跑一次该读数并固化即可（存量件普遍缺，属已知历史，不是坏件）
+    [黄] RULE_REV_UNKNOWN: checks.anim_probe 没记判据版本（tool_rev）——判据一改这份读数的判词就悄悄过期，而现在查不出；当前判据版本 anim_probe=2026-12-04/glb_probe=3。重跑一次该读数并固化即可（存量件普遍缺，属已知历史，不是坏件）
+    [黄] S3GATE_NOT_FROZEN: 已到 U2+ 但 checks.s3gate 缺失——「S3 白模判定已过」没有机器证据，U2 入口只能靠人记得先跑。补法：python _rigcheck\run.py s3gate <基准件> --json reports\s3gate\<件名>.json，再 manifest.py --s3gate 该报告（存量件普遍缺，属已知历史，不是坏件）
+    [黄] S35_CHECK_ABSENT: 已到 U2+ 但资产根无 S5贴图观感.json——贴图观感五项（接缝/颜色/串色/糊/四视图）没有登记处（零 UV/生成端直出贴图特例可忽略；规范 docs/1007、s5a-texture-first）
+    [黄] DEFORM_SOURCE_UNRECORDED: 形变段没记读数出处（measured_from）：分不清 over_total/peak_mm 量的是 .blend 工程还是交付 GLB——修改器栈不导出、每顶点>4 骨被裁剪归一，两边实测可差 2 倍（AGENTS 硬规矩「交付数字只认 GLB」）。补法：重跑 deliver，固化后带 measured_from=glb
+
+  == 碧蓝航线-独角兽 ==  PASS_WITH_LIMITS @ 2026-12-03 18:27
+    证据: S2·S4·S5 | tri 51,239 / joints 73 / morph 0
+    指针: 说明.md（成品区）→S4（当前 S4 完） | obj×5 + 外来glb×1 | .work 无
+    [红] DELIVERABLE_MISSING: files.blend → rigcheck-dist/碧蓝航线-独角兽/幸福乐章/绑定工作区（tripo-p2.0）/unicorn_animated.blend 不存在（asset.json 2026-12-03T18:27:58+08:00 固化）
+    [红] DELIVERABLE_MISSING: files.glb → rigcheck-dist/碧蓝航线-独角兽/幸福乐章/绑定工作区（tripo-p2.0）/unicorn_animated.glb 不存在（asset.json 2026-12-03T18:27:58+08:00 固化）
+    [黄] RULE_REV_OLD: checks.glb_gate.rule_deps.rig_families 记 2026-12-03b，当前判据是 2026-12-04——判据侧改过（rig_families），这份读数的判词可能已过期；重跑该读数即可
+    [黄] RULE_REV_UNKNOWN: checks.deform_probe 没记判据版本（tool_rev）——判据一改这份读数的判词就悄悄过期，而现在查不出；当前判据版本 probe_deform=2026-12-06c。重跑一次该读数并固化即可（存量件普遍缺，属已知历史，不是坏件）
+    [黄] RULE_REV_UNKNOWN: checks.deform_pose 没记判据版本（tool_rev）——判据一改这份读数的判词就悄悄过期，而现在查不出；当前判据版本 probe_deform=2026-12-06c。重跑一次该读数并固化即可（存量件普遍缺，属已知历史，不是坏件）
+    [黄] RULE_REV_UNKNOWN: checks.anim_probe 没记判据版本（tool_rev）——判据一改这份读数的判词就悄悄过期，而现在查不出；当前判据版本 anim_probe=2026-12-04/glb_probe=3。重跑一次该读数并固化即可（存量件普遍缺，属已知历史，不是坏件）
+    [黄] S3GATE_NOT_FROZEN: 已到 U2+ 但 checks.s3gate 缺失——「S3 白模判定已过」没有机器证据，U2 入口只能靠人记得先跑。补法：python _rigcheck\run.py s3gate <基准件> --json reports\s3gate\<件名>.json，再 manifest.py --s3gate 该报告（存量件普遍缺，属已知历史，不是坏件）
+    [黄] S35_CHECK_ABSENT: 已到 U2+ 但资产根无 S5贴图观感.json——贴图观感五项（接缝/颜色/串色/糊/四视图）没有登记处（零 UV/生成端直出贴图特例可忽略；规范 docs/1007、s5a-texture-first）
+    [黄] DEFORM_SOURCE_UNRECORDED: 形变段没记读数出处（measured_from）：分不清 over_total/peak_mm 量的是 .blend 工程还是交付 GLB——修改器栈不导出、每顶点>4 骨被裁剪归一，两边实测可差 2 倍（AGENTS 硬规矩「交付数字只认 GLB」）。补法：重跑 deliver，固化后带 measured_from=glb
+    → 行动: 交付成品丢失：找回原文件，或回 S2 重出（deliver --poses + --note）
+
+  == 闪耀星骑士-百可花 ==  PASS @ 2026-12-04 07:49
+    证据: — | tri/joints —（无 asset.json）
+    指针: 缺 说明.md | obj×5 | .work 无
+    [黄] NO_SHUOMING: 缺 说明.md（权威账本在 rigcheck-dist/闪耀星骑士-百可花，日记须与账本同树）（目录约定）
+
+  == 闪耀星骑士-静羽-心愿 ==  PASS @ 2026-12-04 07:49
+    证据: — | tri/joints —（无 asset.json）
+    指针: 缺 说明.md | obj×7 | .work 无
+    [黄] NO_SHUOMING: 缺 说明.md（权威账本在 rigcheck-dist/闪耀星骑士-静羽-心愿，日记须与账本同树）（目录约定）
+
+已交付（PASS*）资产的下一步 = S6 终产物：等定调再动手（docs/002 §十）；预算分档看 run.py budget。
+
+json → <ROOT>/_rigcheck/reports/status.json

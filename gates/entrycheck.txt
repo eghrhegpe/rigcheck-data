@@ -1,0 +1,31 @@
+rc=1
+== 入口收敛守卫 (rev 15) ==
+  [OK] E1 AGENTS 行数：48 行（上限 70）
+  [OK] E2 主 skill 与事实源声明：存在且声明
+  [OK] E3 references 链接闭合：全部命中
+  [OK] E4 AGENTS 无操作代码块：0 个围栏（上限 1）
+  [OK] E5 3d-asset-pipeline description 预算：219 字（上限 220）
+  [OK] E5 rig-binding description 预算：187 字（上限 220）
+  [OK] E5 scope-grill description 预算：183 字（上限 220）
+  [OK] E6 3d-asset-pipeline 分支触发齐全：全在
+  [OK] E6 rig-binding 分支触发齐全：全在
+  [OK] E6 scope-grill 分支触发齐全：全在
+  [OK] E7 3d-asset-pipeline 描述正向表述：无禁令词
+  [OK] E7 rig-binding 描述正向表述：无禁令词
+  [OK] E7 scope-grill 描述正向表述：无禁令词
+  [OK] E8 3d-asset-pipeline 描述不堆同义词：顿号/分号 8 项（上限 14）
+  [OK] E8 rig-binding 描述不堆同义词：顿号/分号 6 项（上限 14）
+  [OK] E8 scope-grill 描述不堆同义词：顿号/分号 3 项（上限 14）
+  [OK] E9 描述口语触发不撞车：无重复
+  [OK] E10 正文禁令句：0 句（基线 0）
+  [OK] E11 引用层无孤儿：全部被引用
+  [FAIL] E12 引用层禁令句：1 句（基线 0）：u1-pre-bind-check.md+1
+  [OK] E13 预算阈值单源：包内无抄写
+  [OK] E14 命令块不跨文件抄写：无重复块
+  [OK] E15 死路表单条长度：7 条，最长 180 字（上限 180）
+  [OK] E16 AGENTS 红线层口径：禁令 0 句、阈值抄写 0 处
+  [OK] E17 无不可达文档：全部可达
+  [OK] E18 立项四问带处置：四问 4/4 带处置
+  [OK] E19 反问归属三类齐备：3/3 类归属、3 条
+  [OK] E20 工具计数与工具仓同步：文档 [378] / 工具仓 HEAD 378
+  判词: ENTRY_DRIFT
