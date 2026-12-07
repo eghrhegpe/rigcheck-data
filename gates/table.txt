@@ -1,5 +1,9 @@
-rc=0
+rc=1
+× docs/016-tool_index_2026-11-29.md: 行内块 auto:tool-count 与实际不符（文件里 '385 个脚本 / 385 入库 + 0 临时'，实际 '386 个脚本 / 386 入库 + 0 临时'）（计数认工具仓 HEAD=386；盘上 glob=387，差的是未提交/未跟踪件，不算文档的账）
+× docs/016-tool_index_2026-11-29.md: 行内块 auto:tool-count-short 与实际不符（文件里 '385'，实际 '386'）（计数认工具仓 HEAD=386；盘上 glob=387，差的是未提交/未跟踪件，不算文档的账）
+× docs/README.md: 行内块 auto:tool-count-short 与实际不符（文件里 '385'，实际 '386'）（计数认工具仓 HEAD=386；盘上 glob=387，差的是未提交/未跟踪件，不算文档的账）
+× README.md: 行内块 auto:tool-count-short 与实际不符（文件里 '385'，实际 '386'）（计数认工具仓 HEAD=386；盘上 glob=387，差的是未提交/未跟踪件，不算文档的账）
 
-table-check：0 个过期/不一致生成块
+table-check：4 个过期/不一致生成块
 <unknown>:4: SyntaxWarning: invalid escape sequence '\m'
 <unknown>:3: SyntaxWarning: invalid escape sequence '\p'
