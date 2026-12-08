@@ -1,0 +1,111 @@
+{
+ "tool": "bone_inside.py --shot",
+ "tool_commit": "e5e78f9",
+ "legacy_tool_commit": "10d5981",
+ "asset": "upstream/DeepSeek_Reset_4K_Lite/DeepSeek_Reset_4K_Lite/DeepSeek_Reset_4K_Lite.blend",
+ "command": "blender -b <blend> --python _rigcheck/bone_inside.py -- --bones mixamorig:LeftArm,mixamorig:LeftForeArm,mixamorig:LeftHand --shot /tmp/bi5_ds.png --views front,side --shot-color chain --shot-all 1 --shot-joints 1 --shot-size 1024x1024",
+ "facing": {
+  "value": "+X",
+  "source": "rig(+X via mixamorig:LeftToeBase)",
+  "legacy": "fallback +Y → 拍到侧脸"
+ },
+ "shot": {
+  "color": "chain",
+  "views": [
+   "front",
+   "side"
+  ],
+  "all_bones": true,
+  "joints": true,
+  "size": [
+   1024,
+   1024
+  ],
+  "body_alpha": 0.35
+ },
+ "run": {
+  "seconds": 13.8,
+  "deform_bones": 67,
+  "weighted": 54,
+  "zero_weight": 13
+ },
+ "chain": {
+  "bones_detail": "LeftArm 14.7 / LeftForeArm 16.0 / LeftHand 8.1 mm",
+  "median_mm": 14.7,
+  "line_mm": 60,
+  "verdict": "FIT"
+ },
+ "visibility": {
+  "legacy": {
+   "size": [
+    640,
+    900
+   ],
+   "colored_pct": 0.0,
+   "strong_pct": 0.0
+  },
+  "new": {
+   "size": [
+    1024,
+    1024
+   ],
+   "colored_pct": 1.21,
+   "strong_pct": 0.92
+  }
+ },
+ "files": [
+  {
+   "name": "compare_old_new.png",
+   "sha256": "5db6e79c8055930b",
+   "bytes": 619507,
+   "size": [
+    1568,
+    1054
+   ],
+   "colored_pct": 0.95,
+   "strong_pct": 0.57
+  },
+  {
+   "name": "overlay_chain_front.png",
+   "sha256": "0a4a2446409cb6de",
+   "bytes": 283352,
+   "size": [
+    1024,
+    1024
+   ],
+   "colored_pct": 1.21,
+   "strong_pct": 0.92
+  },
+  {
+   "name": "overlay_chain_side.png",
+   "sha256": "92d609d10bbf3285",
+   "bytes": 225588,
+   "size": [
+    1024,
+    1024
+   ],
+   "colored_pct": 0.59,
+   "strong_pct": 0.38
+  },
+  {
+   "name": "legacy_before.png",
+   "sha256": "067320e5df0a92b4",
+   "bytes": 488989,
+   "size": [
+    640,
+    900
+   ],
+   "colored_pct": 0.0,
+   "strong_pct": 0.0
+  }
+ ],
+ "notes": [
+  "legacy_before.png 由 e5e78f9 之前的 bone_inside.py 生成：Workbench show_xray 只在视口生效，render 后灰模仍实心，彩像素 0.00%",
+  "新图两趟渲染（灰模透明底 + 骨管透明底）numpy 合成；body_alpha=0.35 由 --shot-xray 缺省给出",
+  "--shot-all 需同时给 --bones 一条链：链判词只算该链，全骨只影响画什么",
+  "chain 着色按骨名分组，不读权重；左右按 Left/.L 判定",
+  "本仓 *.png 默认忽略；readout 里的 sha 是对应本机文件的校验，不是仓库内容"
+ ],
+ "images_in_repo": false,
+ "image_storage": "PNG 按 reports/.gitignore 不入仓；sha256 供本机核对，图随对话目录交付"
+}
