@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08 21:26:27",
+ "generated": "2026-12-08 23:58:24",
  "n_sample": 20,
  "n_done": 20,
  "n_fail": 0,
@@ -708,5 +708,114 @@
    "edge_per_ktri_pose": 0.617,
    "gate_mm": 9.0
   }
- ]
+ ],
+ "ours_owner": {
+  "千恋万花-丛雨": {
+   "weighted_verts": 25901,
+   "far_hung": 1803,
+   "far_pct": 7.0,
+   "far_worst_mm": 324,
+   "far_worst_bone": "DEF-upper_arm.R.001",
+   "owner_off": 0,
+   "rigid": 0,
+   "class_hint": 0,
+   "resp_parts": 1,
+   "single_pct": 7.7
+  },
+  "千恋万花-常陆茉子": {
+   "weighted_verts": 25817,
+   "far_hung": 0,
+   "far_pct": 0.0,
+   "far_worst_mm": null,
+   "far_worst_bone": null,
+   "owner_off": 0,
+   "rigid": 1,
+   "class_hint": 0,
+   "resp_parts": 1,
+   "single_pct": 100.0
+  },
+  "千恋万花-朝武芳乃": {
+   "weighted_verts": 25966,
+   "far_hung": 280,
+   "far_pct": 1.1,
+   "far_worst_mm": 255,
+   "far_worst_bone": "DEF-spine.006",
+   "owner_off": 0,
+   "rigid": 0,
+   "class_hint": 0,
+   "resp_parts": 1,
+   "single_pct": 27.4
+  },
+  "千恋万花-鞍马小春": {
+   "weighted_verts": 29912,
+   "far_hung": 166,
+   "far_pct": 0.6,
+   "far_worst_mm": 161,
+   "far_worst_bone": "DEF-spine.001",
+   "owner_off": 4,
+   "rigid": 31,
+   "class_hint": 3,
+   "resp_parts": 58,
+   "single_pct": 8.6
+  },
+  "千恋万花-马庭芦花": {
+   "weighted_verts": 27196,
+   "far_hung": 0,
+   "far_pct": 0.0,
+   "far_worst_mm": null,
+   "far_worst_bone": null,
+   "owner_off": 0,
+   "rigid": 0,
+   "class_hint": 0,
+   "resp_parts": 1,
+   "single_pct": 7.7
+  },
+  "永不枯萎的世界与终焉之花-莲": {
+   "weighted_verts": 54477,
+   "far_hung": 668,
+   "far_pct": 1.2,
+   "far_worst_mm": 180,
+   "far_worst_bone": "Head",
+   "owner_off": 0,
+   "rigid": 0,
+   "class_hint": 0,
+   "resp_parts": 103,
+   "single_pct": 34.1
+  }
+ },
+ "core_channel": {
+  "pmx": {
+   "n": 20,
+   "median": 0.082,
+   "p10": 0.01,
+   "p90": 0.57,
+   "named_fail_rate": 6.1
+  },
+  "ours": {
+   "n": 7,
+   "median": 17.118,
+   "min": 6.648,
+   "max": 28.811,
+   "named_fail_rate": 72.0
+  },
+  "ratio": 208.8,
+  "per_asset": {
+   "千恋万花-丛雨": 25.998,
+   "千恋万花-常陆茉子": 28.811,
+   "千恋万花-朝武芳乃": 14.754,
+   "千恋万花-鞍马小春": 18.763,
+   "千恋万花-马庭芦花": 17.118,
+   "战舰少女-独角兽": 9.081,
+   "永不枯萎的世界与终焉之花-莲": 6.648
+  },
+  "families": [
+   "arm_raise",
+   "elbow_bend",
+   "fist",
+   "leg_raise",
+   "knee_bend",
+   "torso_twist",
+   "walk"
+  ]
+ }
 }

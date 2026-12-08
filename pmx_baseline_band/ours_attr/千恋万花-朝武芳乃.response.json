@@ -1,0 +1,37 @@
+{
+ "tool_rev": "response_probe/2",
+ "near_k": 1.1,
+ "rmin": 0.5,
+ "deg": 90.0,
+ "parts": [
+  {
+   "part": "Fangnai_Sym_Body",
+   "n": 25966,
+   "dominant": "DEF-spine.006",
+   "dominant_share": 0.225,
+   "anchor": [
+    "DEF-breast.L",
+    "DEF-breast.R",
+    "DEF-forearm.L"
+   ],
+   "anchor_mm": [
+    236.3,
+    240.7,
+    225.9
+   ],
+   "owner_off": false,
+   "owner_mm": 290.6,
+   "p95_mm": 175.0,
+   "arc_mm": 150.4,
+   "r": 1.164,
+   "rigid": "False"
+  }
+ ],
+ "class_hint": [],
+ "summary": {
+  "owner_off": 0,
+  "rigid": 0,
+  "class_hint": 0,
+  "parts": 1
+ }
+}

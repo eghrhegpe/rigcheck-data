@@ -1,0 +1,37 @@
+{
+ "tool_rev": "response_probe/2",
+ "near_k": 1.1,
+ "rmin": 0.5,
+ "deg": 90.0,
+ "parts": [
+  {
+   "part": "Body",
+   "n": 25431,
+   "dominant": "DEF-spine.006",
+   "dominant_share": 0.242,
+   "anchor": [
+    "DEF-breast.L",
+    "DEF-breast.R",
+    "DEF-shoulder.L"
+   ],
+   "anchor_mm": [
+    241.9,
+    244.0,
+    255.8
+   ],
+   "owner_off": false,
+   "owner_mm": 301.3,
+   "p95_mm": 116.5,
+   "arc_mm": 155.6,
+   "r": 0.749,
+   "rigid": "False"
+  }
+ ],
+ "class_hint": [],
+ "summary": {
+  "owner_off": 0,
+  "rigid": 0,
+  "class_hint": 0,
+  "parts": 1
+ }
+}
