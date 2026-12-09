@@ -1,0 +1,41 @@
+{
+ "note": "1mm edge floor; DEF bones driven by Rigify constraints — must measure on exported glb",
+ "rows": {
+  "g_fan.glb": {
+   "DEF-shin.L": {
+    "p99": 1.278,
+    "max": 10.44,
+    "gt10": 1
+   },
+   "DEF-upper_arm.L": {
+    "p99": 1.51,
+    "max": 39.32,
+    "gt10": 7
+   }
+  },
+  "g_orig.glb": {
+   "DEF-shin.L": {
+    "p99": 4.995,
+    "max": 104.28,
+    "gt10": 334
+   },
+   "DEF-upper_arm.L": {
+    "p99": 9.914,
+    "max": 241.2,
+    "gt10": 752
+   }
+  },
+  "g_rr1.glb": {
+   "DEF-shin.L": {
+    "p99": 2.585,
+    "max": 44.56,
+    "gt10": 53
+   },
+   "DEF-upper_arm.L": {
+    "p99": 9.08,
+    "max": 96.61,
+    "gt10": 662
+   }
+  }
+ }
+}

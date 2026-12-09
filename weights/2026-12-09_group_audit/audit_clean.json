@@ -1,0 +1,55 @@
+{
+ "before": {
+  "mesh": "hair_long_L",
+  "arm": "Koharu_Tripo_Refit_Rig",
+  "verts": 29912,
+  "groups_total": 35,
+  "groups_matched": 34,
+  "orphan_count": 1,
+  "orphans": [
+   {
+    "name": "DEF-spine.003",
+    "verts": 3201,
+    "mass": 453.071
+   }
+  ],
+  "nondeform_groups": [],
+  "influence": {
+   "limit": 4,
+   "max": 4,
+   "over_limit": 0,
+   "p99": 4
+  },
+  "weight_sum": {
+   "median": 0.9541,
+   "min": 0.7132,
+   "max": 2.117,
+   "zero_weight_verts": 0
+  },
+  "verdict": "WARN"
+ },
+ "dropped": 1,
+ "after": {
+  "mesh": "hair_long_L",
+  "arm": "Koharu_Tripo_Refit_Rig",
+  "verts": 29912,
+  "groups_total": 34,
+  "groups_matched": 34,
+  "orphan_count": 0,
+  "orphans": [],
+  "nondeform_groups": [],
+  "influence": {
+   "limit": 4,
+   "max": 4,
+   "over_limit": 0,
+   "p99": 4
+  },
+  "weight_sum": {
+   "median": 0.9541,
+   "min": 0.7132,
+   "max": 2.117,
+   "zero_weight_verts": 0
+  },
+  "verdict": "PASS"
+ }
+}

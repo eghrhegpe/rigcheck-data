@@ -1,0 +1,116 @@
+{
+  "glb": "koharu_split_bind_v9.glb",
+  "view": "front",
+  "front_axis": "auto",
+  "ref": "tpose.png",
+  "out_png": "ref_overlay_koharu_split_bind_v9.png",
+  "tool_version": "28dc4ce6e527",
+  "glb_sha256": "ec96ffe8ba8e855e",
+  "glb_mtime": "2026-12-07T13:51:07",
+  "ref_sha256": "f86cb71ac5c6864b",
+  "ref_mtime": "2026-12-07T13:30:13",
+  "ref_mask_mode": "floodfill",
+  "ref_bbox": {
+    "y0": 57,
+    "y1": 1510,
+    "x0": 175,
+    "x1": 1394,
+    "w": 1219,
+    "h": 1453
+  },
+  "model_bbox": {
+    "y0": 56,
+    "y1": 1509,
+    "x0": 571,
+    "x1": 992
+  },
+  "canvas_pad_px": 6,
+  "model_clipped": false,
+  "iou": 0.463,
+  "iou_intersection": 280925,
+  "iou_union": 606780,
+  "bands": [
+    {
+      "band": 0,
+      "y0": 57,
+      "y1": 202,
+      "iou": 0.9152
+    },
+    {
+      "band": 1,
+      "y0": 202,
+      "y1": 348,
+      "iou": 0.7529
+    },
+    {
+      "band": 2,
+      "y0": 348,
+      "y1": 493,
+      "iou": 0.2245
+    },
+    {
+      "band": 3,
+      "y0": 493,
+      "y1": 638,
+      "iou": 0.2504
+    },
+    {
+      "band": 4,
+      "y0": 638,
+      "y1": 783,
+      "iou": 0.4776
+    },
+    {
+      "band": 5,
+      "y0": 783,
+      "y1": 929,
+      "iou": 0.7461
+    },
+    {
+      "band": 6,
+      "y0": 929,
+      "y1": 1074,
+      "iou": 0.7811
+    },
+    {
+      "band": 7,
+      "y0": 1074,
+      "y1": 1219,
+      "iou": 0.4595
+    },
+    {
+      "band": 8,
+      "y0": 1219,
+      "y1": 1365,
+      "iou": 0.1169
+    },
+    {
+      "band": 9,
+      "y0": 1365,
+      "y1": 1510,
+      "iou": 0.2462
+    }
+  ],
+  "torso_band": {
+    "y0": 493,
+    "y1": 1074
+  },
+  "torso_width_err_mean": 0.4089,
+  "torso_width_err_max": 0.7848,
+  "aspect_ref": 0.839,
+  "aspect_model": 0.2897,
+  "aspect_ratio_model_over_ref": 0.3454,
+  "controls": {
+    "mirror_signal_strength": "weak（近对称站姿无判别力，勿据此判镜像）",
+    "iou_mirrored_model": 0.4478,
+    "delta_iou_mirror": 0.0152,
+    "iou_model_squeezed_0.8": 0.1067,
+    "delta_iou_squeeze": 0.3562
+  },
+  "warnings": [
+    "浅色部件保留 30% 像素（近底色但被描边/明暗分开，flood fill 未吃掉）—— 若改走底色模型路线这些像素会丢失",
+    "模型轮廓比设定图画幅宽：画布已横向扩到 1548px（左右各补 6px，像素尺度不变），并按渲染轮廓重新居中"
+  ],
+  "frame": "FRAME  W=1548 H=1536 px_per_world=1202.29044 model_h_world=1.2085 model_w_world=0.3511 aspect=0.2905 coverage=0.1345 file=/tmp/ref_overlay_5oygunim/model_mask.png",
+  "reading": "IoU/分带/宽度误差只做同资产横向比较（换版本/换立绘/换对齐），没有绝对合格线；controls 两项决定该指标在本资产是否失敏"
+}

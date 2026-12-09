@@ -1,0 +1,137 @@
+{
+ "file": "rigcheck-dist/千恋万花-鞍马小春/甜品店服/绑定工作区（tripo-p2.0）/koharu_dessert_2k_refit_bind.glb",
+ "src_sha": "e304bdb5e3424084",
+ "s3gate_rev": 2,
+ "ext": ".glb",
+ "readouts": {
+  "verts": 31778,
+  "tri": 51258,
+  "parts_total": 62,
+  "shells": 62,
+  "shell_merges": 0,
+  "suspect": 6,
+  "uv_islands": 411,
+  "boundary_edges": 2403,
+  "nonmanifold_edges": 292,
+  "lineage_guess": "tripo_split",
+  "strata": {
+   "lineage": "tripo_split",
+   "n_files": 115,
+   "n_parts": 8156,
+   "small_n": false,
+   "metrics": {
+    "shells_per_1k": {
+     "value": 1.21,
+     "p50": 1.77,
+     "p95": 3.54,
+     "p99": 10.41,
+     "max": 11.21
+    },
+    "bnd_per_1k": {
+     "value": 46.88,
+     "p50": 83.42,
+     "p95": 199.07,
+     "p99": 365.62,
+     "max": 458.87
+    },
+    "nm_per_1k": {
+     "value": 5.7,
+     "p50": 25.61,
+     "p95": 73.47,
+     "p99": 110.72,
+     "max": 246.23
+    }
+   }
+  }
+ },
+ "topk": [
+  {
+   "part": 44,
+   "score": 0.965,
+   "nm_pct": 0.97,
+   "hole_pct": 0.54,
+   "faces": 34,
+   "verts": 20,
+   "nm_edges": 5,
+   "hole_ratio": 0.24,
+   "suspect": "非流形25%",
+   "bbox": [
+    0.058,
+    0.062,
+    1.041,
+    1.045,
+    0.056,
+    0.057
+   ],
+   "y_band": 0.89
+  },
+  {
+   "part": 42,
+   "score": 0.955,
+   "nm_pct": 0.95,
+   "hole_pct": 0.53,
+   "faces": 44,
+   "verts": 26,
+   "nm_edges": 4,
+   "hole_ratio": 0.23,
+   "suspect": "非流形15%",
+   "bbox": [
+    -0.009,
+    -0.005,
+    1.041,
+    1.045,
+    0.058,
+    0.06
+   ],
+   "y_band": 0.89
+  },
+  {
+   "part": 14,
+   "score": 0.902,
+   "nm_pct": 0.9,
+   "hole_pct": 0.29,
+   "faces": 717,
+   "verts": 378,
+   "nm_edges": 17,
+   "hole_ratio": 0.1,
+   "suspect": "非流形4%",
+   "bbox": [
+    0.067,
+    0.101,
+    0.06,
+    0.141,
+    0.027,
+    0.051
+   ],
+   "y_band": 0.08
+  }
+ ],
+ "verdict": "PASS_WITH_LIMITS",
+ "rc": 0,
+ "checks": [
+  {
+   "code": "PART_WARN",
+   "level": "PASS_WITH_LIMITS",
+   "detail": "可疑件 6/62（非流形6）",
+   "action": "薄壳/非流形占比级提醒：裙片发片属正常开放薄面（docs/712），目检定夺"
+  },
+  {
+   "code": "TRI_BUDGET",
+   "level": "PASS",
+   "detail": "三角 51,258",
+   "action": ""
+  },
+  {
+   "code": "RIGGED_NOTE",
+   "level": "PASS_WITH_LIMITS",
+   "detail": "已绑（skin 1 / joints 35）",
+   "action": "有权重禁焊/改拓扑（耀星教训）；交付判定走 deliver + glb_probe，别用 s3gate"
+  },
+  {
+   "code": "UV_GATE",
+   "level": "PASS_WITH_LIMITS",
+   "detail": "UV 岛 411（判读 PASS）",
+   "action": ""
+  }
+ ]
+}

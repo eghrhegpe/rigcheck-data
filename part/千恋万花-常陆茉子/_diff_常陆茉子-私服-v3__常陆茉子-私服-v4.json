@@ -3,7 +3,9 @@
  "b": "常陆茉子-私服-v4.obj",
  "src_sha_a": "dcd8f8d81ab117c8",
  "src_sha_b": "9d8e6f1de1f6c325",
- "tool_rev": 1,
+ "tool_rev": 2,
+ "metric_rev": 2,
+ "mode": "rev",
  "metrics": [
   {
    "key": "verts",
@@ -98,11 +100,11 @@
   {
    "key": "sheet_comps",
    "label": "薄片块",
-   "a": 4,
-   "b": 2,
-   "delta": -2,
+   "a": 0,
+   "b": 1,
+   "delta": 1,
    "direction": -1,
-   "worse": false
+   "worse": true
   },
   {
    "key": "uv",

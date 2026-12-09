@@ -1,0 +1,101 @@
+{
+ "rev": "2026-12-01b",
+ "glb_sha256": "5d13e4a04dd2adbc",
+ "tool_rev": "2026-12-01b",
+ "file": "鞍马小春-制服-全身-h31-副本-v1.glb",
+ "vt": 67555,
+ "uv_tri": 90245,
+ "uv_islands": 2064,
+ "texel_density_px_per_m": {
+  "median": 113.0,
+  "p10": 29.9,
+  "p90": 250.0,
+  "spread_x": 8.4
+ },
+ "island_density": {
+  "n": 2064,
+  "median": 167.7,
+  "worst": 3.3,
+  "blurred_lt500": 2048,
+  "blur_area_pct": 99.996,
+  "worst_major": 37.7,
+  "blur_px_per_m": 500,
+  "major_island_area_pct": 0.5,
+  "ample_px_per_m": 2000,
+  "over_px_per_m": 10000
+ },
+ "worst_islands_world": [
+  {
+   "px_per_m": 3.3,
+   "center_xyz_m": [
+    4.994,
+    86.013,
+    -6.604
+   ],
+   "area_pct": 0.001
+  },
+  {
+   "px_per_m": 11.1,
+   "center_xyz_m": [
+    1.0,
+    57.617,
+    6.959
+   ],
+   "area_pct": 0.002
+  },
+  {
+   "px_per_m": 11.8,
+   "center_xyz_m": [
+    -4.949,
+    71.498,
+    -13.109
+   ],
+   "area_pct": 0.01
+  },
+  {
+   "px_per_m": 12.0,
+   "center_xyz_m": [
+    10.339,
+    45.477,
+    3.676
+   ],
+   "area_pct": 0.003
+  },
+  {
+   "px_per_m": 13.7,
+   "center_xyz_m": [
+    -7.701,
+    46.121,
+    5.097
+   ],
+   "area_pct": 0.0
+  }
+ ],
+ "uv_area_sum": 40.1877,
+ "degenerate_tri": 0,
+ "materials": 1,
+ "textures": 1,
+ "tex_desc": "2048x2048",
+ "total_texels": 4194304,
+ "images": 1,
+ "pot_ok": true,
+ "vram_mb": 16.8,
+ "uvmap": "_rigcheck/reports/uv/千恋万花-鞍马小春/鞍马小春-制服-全身-h31-副本-v1_uv.png",
+ "uvmap_bytes": 103226,
+ "uvmap_note": null,
+ "mat_note": "4.2M texel ≈ 17 MB 显存(RGBA8) · 1 材质（单图集 ✓）",
+ "verdict": "PASS_WITH_LIMITS（大面积会糊，须扩 UV 或写 known_limits）",
+ "verdict_code": "BLUR_MAJOR",
+ "check_method": {
+  "text": "岛数 2064 > 200：本地采样型取色（立绘投影/岛均值/反投烘）禁做（602 四条全灭）；结构型逐岛平涂与直接用生成端贴图不受限",
+  "code": "SAMPLE_FORBIDDEN"
+ },
+ "check_quality": {
+  "text": "大面积会糊：低密度岛合计占表面 100.0%、大岛最糊 37.7px/m（median 167.7） → 该部位扩 UV 或写 known_limits",
+  "code": "BLUR_MAJOR"
+ },
+ "check_cost": {
+  "text": "4.2M texel ≈ 17 MB 显存(RGBA8) · 1 材质（单图集 ✓）",
+  "code": "OK"
+ }
+}

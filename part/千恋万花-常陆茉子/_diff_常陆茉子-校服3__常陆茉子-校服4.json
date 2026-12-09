@@ -3,7 +3,9 @@
  "b": "常陆茉子-校服4.obj",
  "src_sha_a": "8db86d6ef76765df",
  "src_sha_b": "2d09aca5132ec3b9",
- "tool_rev": 1,
+ "tool_rev": 2,
+ "metric_rev": 2,
+ "mode": "variant",
  "metrics": [
   {
    "key": "verts",
@@ -57,7 +59,7 @@
    "b": 6377,
    "delta": 1016,
    "direction": -1,
-   "worse": true
+   "worse": false
   },
   {
    "key": "boundary_edges",
@@ -66,7 +68,7 @@
    "b": 15638,
    "delta": 2545,
    "direction": -1,
-   "worse": true
+   "worse": false
   },
   {
    "key": "weld_boundary_edges",
@@ -75,7 +77,7 @@
    "b": 2269,
    "delta": 296,
    "direction": -1,
-   "worse": true
+   "worse": false
   },
   {
    "key": "nonmanifold_edges",
@@ -84,7 +86,7 @@
    "b": 149,
    "delta": 37,
    "direction": -1,
-   "worse": true
+   "worse": false
   },
   {
    "key": "flip_edges",
@@ -93,14 +95,14 @@
    "b": 32,
    "delta": 12,
    "direction": -1,
-   "worse": true
+   "worse": false
   },
   {
    "key": "sheet_comps",
    "label": "薄片块",
-   "a": 2,
+   "a": 1,
    "b": 0,
-   "delta": -2,
+   "delta": -1,
    "direction": -1,
    "worse": false
   },

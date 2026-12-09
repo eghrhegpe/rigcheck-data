@@ -1,7 +1,7 @@
 {
- "file": "千恋万花-常陆茉子/休闲服/生成源（tripo3d-p2）/智能网格/常陆茉子-休闲服-v3.obj",
+ "file": "rigcheck-assets/千恋万花-常陆茉子/私服2/生成源（tripo3d-p2）/智能网格/常陆茉子-休闲服-v3.obj",
  "src_sha": "c927db183c9574d3",
- "tool_rev": 1,
+ "tool_rev": 2,
  "mb": 1.32,
  "verts": 25529,
  "faces": 26489,
@@ -16,9 +16,11 @@
    "verts": 5979,
    "faces": 6214,
    "boundary_edges": 539,
-   "nonmanifold_edges": 33,
-   "flip_edges": 4,
+   "nonmanifold_edges": 11,
+   "flip_edges": 2,
    "sheet": 0,
+   "thickness_m": 0.117919,
+   "sheet_vol0": 0,
    "neg_vol": 0,
    "vol_na": 1,
    "boundary_loops": 19,
@@ -37,18 +39,23 @@
    "topo": "multi",
    "topo_odd": 1,
    "hole_ratio": 0.09,
-   "nm_ratio": 0.006,
+   "nm_ratio": 0.002,
    "suspect": "",
-   "y_band": 0.7
+   "y_band": 0.7,
+   "severity": "WARN",
+   "severity_reason": "非流形11条/顶点5",
+   "severity_tag": "STRUCTURAL"
   },
   {
    "root": 24148,
    "verts": 4253,
    "faces": 4332,
    "boundary_edges": 220,
-   "nonmanifold_edges": 4,
+   "nonmanifold_edges": 1,
    "flip_edges": 0,
    "sheet": 0,
+   "thickness_m": 0.097031,
+   "sheet_vol0": 0,
    "neg_vol": 0,
    "vol_na": 1,
    "boundary_loops": 4,
@@ -67,18 +74,23 @@
    "topo": "multi",
    "topo_odd": 1,
    "hole_ratio": 0.05,
-   "nm_ratio": 0.001,
+   "nm_ratio": 0.0,
    "suspect": "",
-   "y_band": 0.33
+   "y_band": 0.33,
+   "severity": "INFO",
+   "severity_reason": "非流形1条（接缝读数）",
+   "severity_tag": ""
   },
   {
    "root": 25104,
    "verts": 4114,
    "faces": 4356,
    "boundary_edges": 338,
-   "nonmanifold_edges": 179,
-   "flip_edges": 10,
+   "nonmanifold_edges": 52,
+   "flip_edges": 5,
    "sheet": 0,
+   "thickness_m": 0.121865,
+   "sheet_vol0": 0,
    "neg_vol": 0,
    "vol_na": 1,
    "boundary_loops": 15,
@@ -97,18 +109,23 @@
    "topo": "multi",
    "topo_odd": 0,
    "hole_ratio": 0.08,
-   "nm_ratio": 0.044,
-   "suspect": "非流形4%",
-   "y_band": 0.85
+   "nm_ratio": 0.013,
+   "suspect": "",
+   "y_band": 0.85,
+   "severity": "WARN",
+   "severity_reason": "非流形52条/顶点3",
+   "severity_tag": "STRUCTURAL"
   },
   {
    "root": 24372,
    "verts": 2126,
    "faces": 2102,
    "boundary_edges": 281,
-   "nonmanifold_edges": 9,
-   "flip_edges": 4,
+   "nonmanifold_edges": 3,
+   "flip_edges": 2,
    "sheet": 0,
+   "thickness_m": 0.18203,
+   "sheet_vol0": 0,
    "neg_vol": 0,
    "vol_na": 1,
    "boundary_loops": 4,
@@ -127,9 +144,12 @@
    "topo": "multi",
    "topo_odd": 1,
    "hole_ratio": 0.13,
-   "nm_ratio": 0.004,
+   "nm_ratio": 0.001,
    "suspect": "",
-   "y_band": 0.55
+   "y_band": 0.55,
+   "severity": "INFO",
+   "severity_reason": "非流形3条（接缝读数）",
+   "severity_tag": ""
   },
   {
    "root": 23190,
@@ -139,6 +159,8 @@
    "nonmanifold_edges": 0,
    "flip_edges": 0,
    "sheet": 0,
+   "thickness_m": 0.039457,
+   "sheet_vol0": 0,
    "neg_vol": 0,
    "vol_na": 1,
    "boundary_loops": 3,
@@ -159,16 +181,21 @@
    "hole_ratio": 0.05,
    "nm_ratio": 0.0,
    "suspect": "",
-   "y_band": 0.03
+   "y_band": 0.03,
+   "severity": "OK",
+   "severity_reason": "",
+   "severity_tag": ""
   },
   {
    "root": 13020,
    "verts": 1169,
    "faces": 1196,
    "boundary_edges": 58,
-   "nonmanifold_edges": 3,
+   "nonmanifold_edges": 1,
    "flip_edges": 0,
    "sheet": 0,
+   "thickness_m": 0.039441,
+   "sheet_vol0": 0,
    "neg_vol": 0,
    "vol_na": 1,
    "boundary_loops": 3,
@@ -187,18 +214,23 @@
    "topo": "multi",
    "topo_odd": 0,
    "hole_ratio": 0.05,
-   "nm_ratio": 0.003,
+   "nm_ratio": 0.001,
    "suspect": "",
-   "y_band": 0.03
+   "y_band": 0.03,
+   "severity": "INFO",
+   "severity_reason": "非流形1条（接缝读数）",
+   "severity_tag": ""
   },
   {
    "root": 17565,
    "verts": 1113,
    "faces": 1293,
    "boundary_edges": 94,
-   "nonmanifold_edges": 93,
-   "flip_edges": 4,
+   "nonmanifold_edges": 29,
+   "flip_edges": 2,
    "sheet": 0,
+   "thickness_m": 0.019251,
+   "sheet_vol0": 0,
    "neg_vol": 0,
    "vol_na": 1,
    "boundary_loops": 11,
@@ -217,18 +249,23 @@
    "topo": "multi",
    "topo_odd": 0,
    "hole_ratio": 0.07,
-   "nm_ratio": 0.084,
-   "suspect": "非流形8%",
-   "y_band": 0.9
+   "nm_ratio": 0.026,
+   "suspect": "非流形3%",
+   "y_band": 0.9,
+   "severity": "WARN",
+   "severity_reason": "非流形29条/顶点10",
+   "severity_tag": "STRUCTURAL"
   },
   {
    "root": 17606,
    "verts": 1025,
    "faces": 1124,
    "boundary_edges": 73,
-   "nonmanifold_edges": 15,
-   "flip_edges": 18,
+   "nonmanifold_edges": 5,
+   "flip_edges": 9,
    "sheet": 0,
+   "thickness_m": 0.012714,
+   "sheet_vol0": 0,
    "neg_vol": 0,
    "vol_na": 1,
    "boundary_loops": 7,
@@ -247,9 +284,12 @@
    "topo": "multi",
    "topo_odd": 1,
    "hole_ratio": 0.06,
-   "nm_ratio": 0.015,
+   "nm_ratio": 0.005,
    "suspect": "",
-   "y_band": 0.88
+   "y_band": 0.88,
+   "severity": "WARN",
+   "severity_reason": "非流形5条/顶点11 翻转9条",
+   "severity_tag": "TOPOLOGY"
   },
   {
    "root": 14008,
@@ -259,6 +299,8 @@
    "nonmanifold_edges": 0,
    "flip_edges": 0,
    "sheet": 0,
+   "thickness_m": 0.02321,
+   "sheet_vol0": 0,
    "neg_vol": 0,
    "vol_na": 1,
    "boundary_loops": 1,
@@ -279,7 +321,10 @@
    "hole_ratio": 0.02,
    "nm_ratio": 0.0,
    "suspect": "",
-   "y_band": 0.71
+   "y_band": 0.71,
+   "severity": "INFO",
+   "severity_reason": "开放薄面",
+   "severity_tag": ""
   },
   {
    "root": 25529,
@@ -289,6 +334,8 @@
    "nonmanifold_edges": 0,
    "flip_edges": 0,
    "sheet": 0,
+   "thickness_m": 0.022727,
+   "sheet_vol0": 0,
    "neg_vol": 0,
    "vol_na": 1,
    "boundary_loops": 1,
@@ -309,7 +356,10 @@
    "hole_ratio": 0.02,
    "nm_ratio": 0.0,
    "suspect": "",
-   "y_band": 0.71
+   "y_band": 0.71,
+   "severity": "INFO",
+   "severity_reason": "开放薄面",
+   "severity_tag": ""
   },
   {
    "root": 13332,
@@ -319,6 +369,8 @@
    "nonmanifold_edges": 0,
    "flip_edges": 0,
    "sheet": 0,
+   "thickness_m": 0.004805,
+   "sheet_vol0": 0,
    "neg_vol": 0,
    "vol_na": 1,
    "boundary_loops": 1,
@@ -339,7 +391,10 @@
    "hole_ratio": 0.06,
    "nm_ratio": 0.0,
    "suspect": "",
-   "y_band": 0.4
+   "y_band": 0.4,
+   "severity": "INFO",
+   "severity_reason": "开放薄面",
+   "severity_tag": ""
   },
   {
    "root": 24218,
@@ -349,6 +404,8 @@
    "nonmanifold_edges": 0,
    "flip_edges": 0,
    "sheet": 0,
+   "thickness_m": 0.007014,
+   "sheet_vol0": 0,
    "neg_vol": 0,
    "vol_na": 1,
    "boundary_loops": 1,
@@ -369,7 +426,10 @@
    "hole_ratio": 0.05,
    "nm_ratio": 0.0,
    "suspect": "",
-   "y_band": 0.66
+   "y_band": 0.66,
+   "severity": "INFO",
+   "severity_reason": "开放薄面",
+   "severity_tag": ""
   },
   {
    "root": 21045,
@@ -379,6 +439,8 @@
    "nonmanifold_edges": 0,
    "flip_edges": 0,
    "sheet": 0,
+   "thickness_m": 0.011675,
+   "sheet_vol0": 0,
    "neg_vol": 0,
    "vol_na": 0,
    "boundary_loops": 0,
@@ -399,7 +461,10 @@
    "hole_ratio": 0.0,
    "nm_ratio": 0.0,
    "suspect": "",
-   "y_band": 0.76
+   "y_band": 0.76,
+   "severity": "OK",
+   "severity_reason": "",
+   "severity_tag": ""
   },
   {
    "root": 24882,
@@ -409,6 +474,8 @@
    "nonmanifold_edges": 0,
    "flip_edges": 0,
    "sheet": 0,
+   "thickness_m": 0.010003,
+   "sheet_vol0": 0,
    "neg_vol": 0,
    "vol_na": 1,
    "boundary_loops": 1,
@@ -429,7 +496,10 @@
    "hole_ratio": 0.24,
    "nm_ratio": 0.0,
    "suspect": "",
-   "y_band": 0.76
+   "y_band": 0.76,
+   "severity": "INFO",
+   "severity_reason": "开放薄面",
+   "severity_tag": ""
   },
   {
    "root": 17363,
@@ -439,6 +509,8 @@
    "nonmanifold_edges": 0,
    "flip_edges": 0,
    "sheet": 0,
+   "thickness_m": 0.003684,
+   "sheet_vol0": 0,
    "neg_vol": 0,
    "vol_na": 1,
    "boundary_loops": 1,
@@ -459,7 +531,10 @@
    "hole_ratio": 0.06,
    "nm_ratio": 0.0,
    "suspect": "",
-   "y_band": 0.92
+   "y_band": 0.92,
+   "severity": "INFO",
+   "severity_reason": "开放薄面",
+   "severity_tag": ""
   },
   {
    "root": 17679,
@@ -469,6 +544,8 @@
    "nonmanifold_edges": 0,
    "flip_edges": 0,
    "sheet": 0,
+   "thickness_m": 0.003034,
+   "sheet_vol0": 0,
    "neg_vol": 0,
    "vol_na": 1,
    "boundary_loops": 1,
@@ -489,7 +566,10 @@
    "hole_ratio": 0.06,
    "nm_ratio": 0.0,
    "suspect": "",
-   "y_band": 0.92
+   "y_band": 0.92,
+   "severity": "INFO",
+   "severity_reason": "开放薄面",
+   "severity_tag": ""
   },
   {
    "root": 6745,
@@ -499,6 +579,8 @@
    "nonmanifold_edges": 0,
    "flip_edges": 0,
    "sheet": 0,
+   "thickness_m": 0.002873,
+   "sheet_vol0": 0,
    "neg_vol": 0,
    "vol_na": 1,
    "boundary_loops": 1,
@@ -519,7 +601,10 @@
    "hole_ratio": 0.17,
    "nm_ratio": 0.0,
    "suspect": "",
-   "y_band": 0.03
+   "y_band": 0.03,
+   "severity": "INFO",
+   "severity_reason": "开放薄面",
+   "severity_tag": ""
   },
   {
    "root": 18655,
@@ -529,6 +614,8 @@
    "nonmanifold_edges": 0,
    "flip_edges": 0,
    "sheet": 0,
+   "thickness_m": 0.002872,
+   "sheet_vol0": 0,
    "neg_vol": 0,
    "vol_na": 1,
    "boundary_loops": 1,
@@ -549,16 +636,21 @@
    "hole_ratio": 0.17,
    "nm_ratio": 0.0,
    "suspect": "",
-   "y_band": 0.03
+   "y_band": 0.03,
+   "severity": "INFO",
+   "severity_reason": "开放薄面",
+   "severity_tag": ""
   },
   {
    "root": 16920,
    "verts": 112,
    "faces": 110,
    "boundary_edges": 12,
-   "nonmanifold_edges": 3,
+   "nonmanifold_edges": 1,
    "flip_edges": 0,
    "sheet": 0,
+   "thickness_m": 0.004238,
+   "sheet_vol0": 0,
    "neg_vol": 0,
    "vol_na": 1,
    "boundary_loops": 2,
@@ -577,9 +669,12 @@
    "topo": "multi",
    "topo_odd": 1,
    "hole_ratio": 0.11,
-   "nm_ratio": 0.027,
-   "suspect": "非流形3%",
-   "y_band": 0.91
+   "nm_ratio": 0.009,
+   "suspect": "",
+   "y_band": 0.91,
+   "severity": "INFO",
+   "severity_reason": "非流形1条（接缝读数）",
+   "severity_tag": ""
   },
   {
    "root": 21470,
@@ -589,6 +684,8 @@
    "nonmanifold_edges": 0,
    "flip_edges": 0,
    "sheet": 0,
+   "thickness_m": 0.00784,
+   "sheet_vol0": 0,
    "neg_vol": 0,
    "vol_na": 0,
    "boundary_loops": 0,
@@ -609,7 +706,10 @@
    "hole_ratio": 0.0,
    "nm_ratio": 0.0,
    "suspect": "",
-   "y_band": 0.84
+   "y_band": 0.84,
+   "severity": "OK",
+   "severity_reason": "",
+   "severity_tag": ""
   },
   {
    "root": 21451,
@@ -619,6 +719,8 @@
    "nonmanifold_edges": 0,
    "flip_edges": 0,
    "sheet": 0,
+   "thickness_m": 0.006475,
+   "sheet_vol0": 0,
    "neg_vol": 0,
    "vol_na": 1,
    "boundary_loops": 1,
@@ -639,7 +741,10 @@
    "hole_ratio": 0.33,
    "nm_ratio": 0.0,
    "suspect": "",
-   "y_band": 0.84
+   "y_band": 0.84,
+   "severity": "INFO",
+   "severity_reason": "开放薄面",
+   "severity_tag": ""
   },
   {
    "root": 21457,
@@ -649,6 +754,8 @@
    "nonmanifold_edges": 0,
    "flip_edges": 0,
    "sheet": 0,
+   "thickness_m": 0.006848,
+   "sheet_vol0": 0,
    "neg_vol": 0,
    "vol_na": 1,
    "boundary_loops": 1,
@@ -669,7 +776,10 @@
    "hole_ratio": 0.35,
    "nm_ratio": 0.0,
    "suspect": "",
-   "y_band": 0.84
+   "y_band": 0.84,
+   "severity": "INFO",
+   "severity_reason": "开放薄面",
+   "severity_tag": ""
   },
   {
    "root": 12690,
@@ -679,6 +789,8 @@
    "nonmanifold_edges": 0,
    "flip_edges": 0,
    "sheet": 0,
+   "thickness_m": 0.006198,
+   "sheet_vol0": 0,
    "neg_vol": 0,
    "vol_na": 1,
    "boundary_loops": 1,
@@ -699,7 +811,10 @@
    "hole_ratio": 0.06,
    "nm_ratio": 0.0,
    "suspect": "",
-   "y_band": 0.98
+   "y_band": 0.98,
+   "severity": "INFO",
+   "severity_reason": "开放薄面",
+   "severity_tag": ""
   },
   {
    "root": 20293,
@@ -709,6 +824,8 @@
    "nonmanifold_edges": 0,
    "flip_edges": 0,
    "sheet": 0,
+   "thickness_m": 0.018133,
+   "sheet_vol0": 0,
    "neg_vol": 0,
    "vol_na": 1,
    "boundary_loops": 1,
@@ -729,7 +846,10 @@
    "hole_ratio": 0.07,
    "nm_ratio": 0.0,
    "suspect": "",
-   "y_band": 0.7
+   "y_band": 0.7,
+   "severity": "INFO",
+   "severity_reason": "开放薄面",
+   "severity_tag": ""
   },
   {
    "root": 10113,
@@ -739,6 +859,8 @@
    "nonmanifold_edges": 0,
    "flip_edges": 0,
    "sheet": 0,
+   "thickness_m": 0.003526,
+   "sheet_vol0": 0,
    "neg_vol": 0,
    "vol_na": 0,
    "boundary_loops": 0,
@@ -759,7 +881,10 @@
    "hole_ratio": 0.0,
    "nm_ratio": 0.0,
    "suspect": "",
-   "y_band": 0.63
+   "y_band": 0.63,
+   "severity": "OK",
+   "severity_reason": "",
+   "severity_tag": ""
   },
   {
    "root": 10161,
@@ -769,6 +894,8 @@
    "nonmanifold_edges": 0,
    "flip_edges": 0,
    "sheet": 0,
+   "thickness_m": 0.003524,
+   "sheet_vol0": 0,
    "neg_vol": 0,
    "vol_na": 0,
    "boundary_loops": 0,
@@ -789,7 +916,10 @@
    "hole_ratio": 0.0,
    "nm_ratio": 0.0,
    "suspect": "",
-   "y_band": 0.67
+   "y_band": 0.67,
+   "severity": "OK",
+   "severity_reason": "",
+   "severity_tag": ""
   },
   {
    "root": 20577,
@@ -799,6 +929,8 @@
    "nonmanifold_edges": 0,
    "flip_edges": 0,
    "sheet": 0,
+   "thickness_m": 0.003505,
+   "sheet_vol0": 0,
    "neg_vol": 0,
    "vol_na": 0,
    "boundary_loops": 0,
@@ -819,7 +951,10 @@
    "hole_ratio": 0.0,
    "nm_ratio": 0.0,
    "suspect": "",
-   "y_band": 0.63
+   "y_band": 0.63,
+   "severity": "OK",
+   "severity_reason": "",
+   "severity_tag": ""
   },
   {
    "root": 20617,
@@ -829,6 +964,8 @@
    "nonmanifold_edges": 0,
    "flip_edges": 0,
    "sheet": 0,
+   "thickness_m": 0.003524,
+   "sheet_vol0": 0,
    "neg_vol": 0,
    "vol_na": 0,
    "boundary_loops": 0,
@@ -849,7 +986,10 @@
    "hole_ratio": 0.0,
    "nm_ratio": 0.0,
    "suspect": "",
-   "y_band": 0.67
+   "y_band": 0.67,
+   "severity": "OK",
+   "severity_reason": "",
+   "severity_tag": ""
   },
   {
    "root": 24216,
@@ -859,6 +999,8 @@
    "nonmanifold_edges": 0,
    "flip_edges": 0,
    "sheet": 0,
+   "thickness_m": 0.003393,
+   "sheet_vol0": 0,
    "neg_vol": 0,
    "vol_na": 0,
    "boundary_loops": 0,
@@ -879,7 +1021,10 @@
    "hole_ratio": 0.0,
    "nm_ratio": 0.0,
    "suspect": "",
-   "y_band": 0.66
+   "y_band": 0.66,
+   "severity": "OK",
+   "severity_reason": "",
+   "severity_tag": ""
   },
   {
    "root": 12266,
@@ -889,6 +1034,8 @@
    "nonmanifold_edges": 0,
    "flip_edges": 0,
    "sheet": 0,
+   "thickness_m": 0.00134,
+   "sheet_vol0": 0,
    "neg_vol": 0,
    "vol_na": 1,
    "boundary_loops": 1,
@@ -909,7 +1056,10 @@
    "hole_ratio": 0.97,
    "nm_ratio": 0.0,
    "suspect": "",
-   "y_band": 0.89
+   "y_band": 0.89,
+   "severity": "INFO",
+   "severity_reason": "开放薄面",
+   "severity_tag": ""
   },
   {
    "root": 22225,
@@ -919,6 +1069,8 @@
    "nonmanifold_edges": 0,
    "flip_edges": 0,
    "sheet": 0,
+   "thickness_m": 0.001357,
+   "sheet_vol0": 0,
    "neg_vol": 0,
    "vol_na": 1,
    "boundary_loops": 1,
@@ -939,7 +1091,10 @@
    "hole_ratio": 0.97,
    "nm_ratio": 0.0,
    "suspect": "",
-   "y_band": 0.89
+   "y_band": 0.89,
+   "severity": "INFO",
+   "severity_reason": "开放薄面",
+   "severity_tag": ""
   },
   {
    "root": 3437,
@@ -949,6 +1104,8 @@
    "nonmanifold_edges": 0,
    "flip_edges": 0,
    "sheet": 0,
+   "thickness_m": 0.0012,
+   "sheet_vol0": 0,
    "neg_vol": 0,
    "vol_na": 1,
    "boundary_loops": 1,
@@ -969,7 +1126,10 @@
    "hole_ratio": 0.5,
    "nm_ratio": 0.0,
    "suspect": "",
-   "y_band": 0.91
+   "y_band": 0.91,
+   "severity": "INFO",
+   "severity_reason": "开放薄面",
+   "severity_tag": ""
   },
   {
    "root": 16809,
@@ -979,6 +1139,8 @@
    "nonmanifold_edges": 0,
    "flip_edges": 0,
    "sheet": 0,
+   "thickness_m": 0.000855,
+   "sheet_vol0": 0,
    "neg_vol": 0,
    "vol_na": 1,
    "boundary_loops": 1,
@@ -999,7 +1161,10 @@
    "hole_ratio": 0.49,
    "nm_ratio": 0.0,
    "suspect": "",
-   "y_band": 0.91
+   "y_band": 0.91,
+   "severity": "INFO",
+   "severity_reason": "开放薄面",
+   "severity_tag": ""
   },
   {
    "root": 3858,
@@ -1009,6 +1174,8 @@
    "nonmanifold_edges": 0,
    "flip_edges": 0,
    "sheet": 0,
+   "thickness_m": 0.000868,
+   "sheet_vol0": 0,
    "neg_vol": 0,
    "vol_na": 1,
    "boundary_loops": 1,
@@ -1029,7 +1196,10 @@
    "hole_ratio": 0.49,
    "nm_ratio": 0.0,
    "suspect": "",
-   "y_band": 0.92
+   "y_band": 0.92,
+   "severity": "INFO",
+   "severity_reason": "开放薄面",
+   "severity_tag": ""
   },
   {
    "root": 12607,
@@ -1039,6 +1209,8 @@
    "nonmanifold_edges": 0,
    "flip_edges": 0,
    "sheet": 0,
+   "thickness_m": 0.000724,
+   "sheet_vol0": 0,
    "neg_vol": 0,
    "vol_na": 1,
    "boundary_loops": 1,
@@ -1059,7 +1231,10 @@
    "hole_ratio": 0.98,
    "nm_ratio": 0.0,
    "suspect": "",
-   "y_band": 0.88
+   "y_band": 0.88,
+   "severity": "INFO",
+   "severity_reason": "开放薄面",
+   "severity_tag": ""
   },
   {
    "root": 22189,
@@ -1069,6 +1244,8 @@
    "nonmanifold_edges": 0,
    "flip_edges": 0,
    "sheet": 0,
+   "thickness_m": 0.000694,
+   "sheet_vol0": 0,
    "neg_vol": 0,
    "vol_na": 1,
    "boundary_loops": 1,
@@ -1089,7 +1266,10 @@
    "hole_ratio": 0.98,
    "nm_ratio": 0.0,
    "suspect": "",
-   "y_band": 0.88
+   "y_band": 0.88,
+   "severity": "INFO",
+   "severity_reason": "开放薄面",
+   "severity_tag": ""
   },
   {
    "root": 3647,
@@ -1098,7 +1278,9 @@
    "boundary_edges": 0,
    "nonmanifold_edges": 0,
    "flip_edges": 0,
-   "sheet": 1,
+   "sheet": 0,
+   "thickness_m": 0.000995,
+   "sheet_vol0": 1,
    "neg_vol": 0,
    "vol_na": 1,
    "boundary_loops": 0,
@@ -1118,8 +1300,11 @@
    "topo_odd": 0,
    "hole_ratio": 0.0,
    "nm_ratio": 0.0,
-   "suspect": "薄壳",
-   "y_band": 0.93
+   "suspect": "",
+   "y_band": 0.93,
+   "severity": "OK",
+   "severity_reason": "",
+   "severity_tag": ""
   },
   {
    "root": 17254,
@@ -1127,8 +1312,10 @@
    "faces": 42,
    "boundary_edges": 18,
    "nonmanifold_edges": 0,
-   "flip_edges": 8,
+   "flip_edges": 4,
    "sheet": 0,
+   "thickness_m": 0.000703,
+   "sheet_vol0": 0,
    "neg_vol": 0,
    "vol_na": 1,
    "boundary_loops": 1,
@@ -1149,7 +1336,10 @@
    "hole_ratio": 0.43,
    "nm_ratio": 0.0,
    "suspect": "",
-   "y_band": 0.92
+   "y_band": 0.92,
+   "severity": "INFO",
+   "severity_reason": "开放薄面",
+   "severity_tag": ""
   },
   {
    "root": 17511,
@@ -1159,6 +1349,8 @@
    "nonmanifold_edges": 0,
    "flip_edges": 0,
    "sheet": 0,
+   "thickness_m": 0.008059,
+   "sheet_vol0": 0,
    "neg_vol": 0,
    "vol_na": 1,
    "boundary_loops": 2,
@@ -1179,16 +1371,21 @@
    "hole_ratio": 0.97,
    "nm_ratio": 0.0,
    "suspect": "碎97%",
-   "y_band": 0.92
+   "y_band": 0.92,
+   "severity": "WARN",
+   "severity_reason": "碎件（multi 且洞占比>50%）",
+   "severity_tag": "STRUCTURAL"
   },
   {
    "root": 3443,
    "verts": 40,
    "faces": 54,
    "boundary_edges": 4,
-   "nonmanifold_edges": 6,
+   "nonmanifold_edges": 2,
    "flip_edges": 0,
    "sheet": 0,
+   "thickness_m": 0.000986,
+   "sheet_vol0": 0,
    "neg_vol": 0,
    "vol_na": 1,
    "boundary_loops": 1,
@@ -1207,9 +1404,12 @@
    "topo": "disc",
    "topo_odd": 0,
    "hole_ratio": 0.07,
-   "nm_ratio": 0.15,
-   "suspect": "非流形15%",
-   "y_band": 0.91
+   "nm_ratio": 0.05,
+   "suspect": "非流形5%",
+   "y_band": 0.91,
+   "severity": "INFO",
+   "severity_reason": "非流形2条（接缝读数）",
+   "severity_tag": ""
   },
   {
    "root": 1686,
@@ -1219,6 +1419,8 @@
    "nonmanifold_edges": 0,
    "flip_edges": 0,
    "sheet": 0,
+   "thickness_m": 0.001056,
+   "sheet_vol0": 0,
    "neg_vol": 0,
    "vol_na": 1,
    "boundary_loops": 1,
@@ -1239,7 +1441,10 @@
    "hole_ratio": 0.96,
    "nm_ratio": 0.0,
    "suspect": "",
-   "y_band": 0.87
+   "y_band": 0.87,
+   "severity": "INFO",
+   "severity_reason": "开放薄面",
+   "severity_tag": ""
   },
   {
    "root": 5022,
@@ -1249,6 +1454,8 @@
    "nonmanifold_edges": 0,
    "flip_edges": 0,
    "sheet": 0,
+   "thickness_m": 0.001045,
+   "sheet_vol0": 0,
    "neg_vol": 0,
    "vol_na": 1,
    "boundary_loops": 1,
@@ -1269,7 +1476,10 @@
    "hole_ratio": 0.96,
    "nm_ratio": 0.0,
    "suspect": "",
-   "y_band": 0.87
+   "y_band": 0.87,
+   "severity": "INFO",
+   "severity_reason": "开放薄面",
+   "severity_tag": ""
   }
  ]
 }

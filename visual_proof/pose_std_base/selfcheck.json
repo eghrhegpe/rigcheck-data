@@ -1,0 +1,282 @@
+{
+ "ok": false,
+ "verdict": "FAIL",
+ "views": {
+  "back": {
+   "size": [
+    1024,
+    1024
+   ],
+   "bbox": [
+    192,
+    66,
+    831,
+    957
+   ],
+   "fg_px": 169769,
+   "fg_frac": 0.1619,
+   "ncomp": 4,
+   "components": [
+    {
+     "px": 152431,
+     "bbox": [
+      192,
+      239,
+      831,
+      957
+     ]
+    },
+    {
+     "px": 14695,
+     "bbox": [
+      383,
+      66,
+      580,
+      249
+     ]
+    },
+    {
+     "px": 594,
+     "bbox": [
+      500,
+      122,
+      564,
+      156
+     ]
+    },
+    {
+     "px": 547,
+     "bbox": [
+      503,
+      116,
+      564,
+      141
+     ]
+    }
+   ]
+  },
+  "front": {
+   "size": [
+    1024,
+    1024
+   ],
+   "bbox": [
+    192,
+    66,
+    832,
+    957
+   ],
+   "fg_px": 171588,
+   "fg_frac": 0.1636,
+   "ncomp": 3,
+   "components": [
+    {
+     "px": 169965,
+     "bbox": [
+      192,
+      66,
+      832,
+      957
+     ]
+    },
+    {
+     "px": 539,
+     "bbox": [
+      448,
+      145,
+      468,
+      214
+     ]
+    },
+    {
+     "px": 530,
+     "bbox": [
+      442,
+      115,
+      463,
+      167
+     ]
+    }
+   ]
+  },
+  "right": {
+   "size": [
+    1024,
+    1024
+   ],
+   "bbox": [
+    378,
+    66,
+    645,
+    957
+   ],
+   "fg_px": 84064,
+   "fg_frac": 0.0802,
+   "ncomp": 7,
+   "components": [
+    {
+     "px": 64465,
+     "bbox": [
+      378,
+      240,
+      575,
+      957
+     ]
+    },
+    {
+     "px": 14594,
+     "bbox": [
+      437,
+      66,
+      597,
+      295
+     ]
+    },
+    {
+     "px": 1788,
+     "bbox": [
+      403,
+      131,
+      447,
+      234
+     ]
+    },
+    {
+     "px": 1342,
+     "bbox": [
+      585,
+      335,
+      632,
+      438
+     ]
+    }
+   ]
+  }
+ },
+ "checks": [
+  {
+   "id": "C0",
+   "level": "pass",
+   "msg": "视图 3 张",
+   "values": {
+    "views": [
+     "back",
+     "front",
+     "right"
+    ]
+   },
+   "escalate_under_strict": true
+  },
+  {
+   "id": "C1",
+   "level": "pass",
+   "msg": "正交组顶差 0px / 底差 0px（容差 2px）",
+   "values": {
+    "dbot": 0,
+    "dtop": 0,
+    "tol": 2
+   },
+   "escalate_under_strict": true
+  },
+  {
+   "id": "C2",
+   "level": "pass",
+   "msg": "front/back 逐行宽度相关 0.997（下限 0.9）；局部最大偏差 73px @row 6（11.4% 体宽，仅记录）",
+   "values": {
+    "corr": 0.9968,
+    "profile_dev_frac": 0.1139,
+    "profile_dev_max_px": 73,
+    "profile_dev_max_row": 6,
+    "profile_dev_p95_px": 24.8
+   },
+   "escalate_under_strict": true
+  },
+  {
+   "id": "C3",
+   "level": "na",
+   "msg": "左右只给一侧：镜像判据不适用（不是缺检）",
+   "values": {
+    "views": [
+     "back",
+     "front",
+     "right"
+    ]
+   },
+   "escalate_under_strict": true
+  },
+  {
+   "id": "C4",
+   "level": "fail",
+   "msg": "远端碎屑 {'back': 1141} px（离主体 ≥20px，且 ≤1% 主体）",
+   "values": {
+    "body_px": {
+     "back": 152431
+    },
+    "counts": {
+     "back": 4,
+     "front": 3,
+     "right": 7
+    },
+    "far_px": {
+     "back": 1141
+    },
+    "frac": {
+     "back": 0.0075
+    }
+   },
+   "escalate_under_strict": true
+  },
+  {
+   "id": "C5",
+   "level": "pass",
+   "msg": "最像的一对 back/front 轮廓 IoU 0.819（上限 0.97），像素均差 15.4（> 6.0，非同图）",
+   "values": {
+    "iou": 0.8185,
+    "mad": 15.42,
+    "pair": "back/front"
+   },
+   "escalate_under_strict": true
+  },
+  {
+   "id": "C6",
+   "level": "pass",
+   "msg": "配色 ΔE2000 max 0.27（warn≥3.0 / fail≥6.0，暂定）；量化色 Jaccard 0.62（仅记录；均值色门控 关，阈值 0.45），均值色 ΔE2000 max 6.27",
+   "values": {
+    "deltae_fail": 6.0,
+    "deltae_max": 0.27,
+    "deltae_mean": 0.17,
+    "deltae_side": null,
+    "deltae_views": {
+     "back": 0.2,
+     "front": 0.03,
+     "right": 0.27
+    },
+    "deltae_warn": 3.0,
+    "gate_jaccard": 0.45,
+    "jaccard": 0.618,
+    "mean_color_deltae_max": 6.27,
+    "mean_color_deltae_views": {
+     "back": 6.27,
+     "front": 5.33,
+     "right": 6.27
+    }
+   },
+   "escalate_under_strict": false
+  }
+ ],
+ "n_fail": 1,
+ "n_untested": 0,
+ "n_na": 1,
+ "images": {
+  "back": "e19e4d9313182cd7",
+  "front": "0a025102f48acd31",
+  "right": "c7a85010304c4461"
+ },
+ "schema": 1,
+ "status": "complete",
+ "digest": "35a3e85f4e62e74b",
+ "overall": "fail",
+ "gate": "hard",
+ "generated": "2026-12-08T08:59:29",
+ "tool_rev": "view_selfcheck"
+}

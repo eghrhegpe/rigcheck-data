@@ -1,0 +1,22 @@
+{
+ "trial": "weight_rebind --rebuild on single-body mesh",
+ "with_roles": {
+  "bones_weighted": 23,
+  "arm_mass": 0,
+  "parts": 1,
+  "max_inf": 4
+ },
+ "without_roles": {
+  "bones_weighted": 23,
+  "arm_mass": 0,
+  "no_zone": [
+   "Matsuri_Tripo_Body"
+  ]
+ },
+ "original": {
+  "bones_weighted": 45,
+  "upper_arm_L": 721.0,
+  "forearm_L": 313.0
+ },
+ "verdict": "单件全身网格不适用：臂骨被白名单排除；需先拆件或改成分区白名单"
+}

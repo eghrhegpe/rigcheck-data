@@ -1,0 +1,286 @@
+{
+ "schema": "shot_manifest/v2",
+ "evidence_schema": "view_evidence/v2",
+ "asset": "朝武芳乃-居家服-v4-4k_rigged",
+ "asset_stem": "朝武芳乃-居家服-v4-4k_rigged",
+ "generated": "2026-12-08T20:44:35",
+ "size": 1024,
+ "views": {
+  "front": "/home/user/dev/AI-3d-model-library/_rigcheck/reports/shots/朝武芳乃-居家服-v4-4k_rigged/朝武芳乃-居家服-v4-4k_rigged_front.png",
+  "left": "/home/user/dev/AI-3d-model-library/_rigcheck/reports/shots/朝武芳乃-居家服-v4-4k_rigged/朝武芳乃-居家服-v4-4k_rigged_left.png",
+  "right": "/home/user/dev/AI-3d-model-library/_rigcheck/reports/shots/朝武芳乃-居家服-v4-4k_rigged/朝武芳乃-居家服-v4-4k_rigged_right.png",
+  "back": "/home/user/dev/AI-3d-model-library/_rigcheck/reports/shots/朝武芳乃-居家服-v4-4k_rigged/朝武芳乃-居家服-v4-4k_rigged_back.png"
+ },
+ "view_order": [
+  "front",
+  "left",
+  "right",
+  "back"
+ ],
+ "pose": {
+  "pose_hash": "175d4cfe1ea3c438",
+  "pose_error": null,
+  "blender_version": "5.2.5 LTS",
+  "engine": "BLENDER_WORKBENCH",
+  "resolution": [
+   1024,
+   1024
+  ],
+  "seed": 0,
+  "frame": 1,
+  "film_transparent": false,
+  "cams": {
+   "front": [
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "left": [
+    -1.0,
+    -0.0,
+    -0.0,
+    0.0,
+    -0.0,
+    0.0,
+    1.0,
+    2.998537,
+    -0.0,
+    1.0,
+    -0.0,
+    0.499756,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "right": [
+    0.0,
+    -0.0,
+    1.0,
+    2.998537,
+    1.0,
+    0.0,
+    -0.0,
+    -0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.499756,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "back": [
+    0.0,
+    0.0,
+    -1.0,
+    -2.998537,
+    -1.0,
+    0.0,
+    -0.0,
+    -0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.499756,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  },
+  "source": "rigcheck-dist/千恋万花-朝武芳乃/寝衣装/绑定工作区（tripo-p2.0）/朝武芳乃-居家服-v4-4k_rigged.blend",
+  "front_dir": [
+   0.0,
+   1.0,
+   0.0
+  ],
+  "front_source": "rig(+Y via ORG-toe.L)",
+  "manual_override": false,
+  "view_signature": "4e1955ac931c2f05",
+  "front_source_kind": "rig"
+ },
+ "selfcheck": {
+  "schema": 1,
+  "asset": "朝武芳乃-居家服-v4-4k_rigged",
+  "view_order": [
+   "front",
+   "left",
+   "right",
+   "back"
+  ],
+  "generated": "2026-12-08T20:44:35",
+  "status": "complete",
+  "verdict": "PASS",
+  "qa_verdict": "pass",
+  "overall": "pass",
+  "gate": "pass",
+  "n_fail": 0,
+  "n_untested": 0,
+  "n_na": 0,
+  "digest": "01f71c7486cd81a8",
+  "tool_rev": "view_selfcheck"
+ },
+ "selfcheck_path": "/home/user/dev/AI-3d-model-library/_rigcheck/reports/shots/朝武芳乃-居家服-v4-4k_rigged/selfcheck.json",
+ "render_manifest": {},
+ "contact_sheet": "/home/user/dev/AI-3d-model-library/_rigcheck/reports/shots/朝武芳乃-居家服-v4-4k_rigged/contact_sheet.png",
+ "color_report": null,
+ "vrt": "/home/user/dev/AI-3d-model-library/_rigcheck/reports/shots/朝武芳乃-居家服-v4-4k_rigged/vrt/e8991452979e959c",
+ "vrt_index": "/home/user/dev/AI-3d-model-library/_rigcheck/reports/shots/朝武芳乃-居家服-v4-4k_rigged/vrt/e8991452979e959c/vrt_index.json",
+ "view_evidence": {
+  "front": {
+   "view": "front",
+   "path": "/home/user/dev/AI-3d-model-library/_rigcheck/reports/shots/朝武芳乃-居家服-v4-4k_rigged/朝武芳乃-居家服-v4-4k_rigged_front.png",
+   "size": [
+    1024,
+    1024
+   ],
+   "bbox": [
+    160,
+    67,
+    862,
+    957
+   ],
+   "fg_px": 222824,
+   "fg_frac": 0.2125,
+   "ncomp": 1,
+   "vrt": {
+    "view": "front",
+    "verdict": "PASS",
+    "max_edge_dev_px": 0
+   }
+  },
+  "left": {
+   "view": "left",
+   "path": "/home/user/dev/AI-3d-model-library/_rigcheck/reports/shots/朝武芳乃-居家服-v4-4k_rigged/朝武芳乃-居家服-v4-4k_rigged_left.png",
+   "size": [
+    1024,
+    1024
+   ],
+   "bbox": [
+    366,
+    67,
+    658,
+    957
+   ],
+   "fg_px": 133831,
+   "fg_frac": 0.1276,
+   "ncomp": 1,
+   "vrt": {
+    "view": "left",
+    "verdict": "PASS",
+    "max_edge_dev_px": 0
+   }
+  },
+  "right": {
+   "view": "right",
+   "path": "/home/user/dev/AI-3d-model-library/_rigcheck/reports/shots/朝武芳乃-居家服-v4-4k_rigged/朝武芳乃-居家服-v4-4k_rigged_right.png",
+   "size": [
+    1024,
+    1024
+   ],
+   "bbox": [
+    365,
+    67,
+    658,
+    957
+   ],
+   "fg_px": 132611,
+   "fg_frac": 0.1265,
+   "ncomp": 1,
+   "vrt": {
+    "view": "right",
+    "verdict": "PASS",
+    "max_edge_dev_px": 0
+   }
+  },
+  "back": {
+   "view": "back",
+   "path": "/home/user/dev/AI-3d-model-library/_rigcheck/reports/shots/朝武芳乃-居家服-v4-4k_rigged/朝武芳乃-居家服-v4-4k_rigged_back.png",
+   "size": [
+    1024,
+    1024
+   ],
+   "bbox": [
+    160,
+    67,
+    862,
+    956
+   ],
+   "fg_px": 228363,
+   "fg_frac": 0.2178,
+   "ncomp": 1,
+   "vrt": {
+    "view": "back",
+    "verdict": "PASS",
+    "max_edge_dev_px": 0
+   }
+  }
+ },
+ "check_meta": {
+  "C0": {
+   "level": "pass"
+  },
+  "C1": {
+   "level": "pass",
+   "cause": "ok",
+   "summary": "正交高度差 顶0/底0px"
+  },
+  "C2": {
+   "level": "pass",
+   "cause": "ok",
+   "summary": "边缘聚合 PASS（ok）",
+   "edge_verdict": "PASS",
+   "edge_reason": "ok",
+   "edge_flagged_views": []
+  },
+  "C3": {
+   "level": "pass",
+   "cause": "ok",
+   "summary": "身体镜像 IoU 0.992"
+  },
+  "C4": {
+   "level": "pass",
+   "cause": "ok",
+   "summary": "无断体、无远端碎屑"
+  },
+  "C5": {
+   "level": "pass",
+   "cause": "ok",
+   "summary": "最像一对 back/front IoU 0.909"
+  },
+  "C6": {
+   "level": "pass",
+   "cause": "ok",
+   "summary": "配色一致"
+  }
+ },
+ "check_verdict": "PASS",
+ "qa_verdict": "pass",
+ "status": "verified",
+ "legacy": false,
+ "source": "run.py shots",
+ "checks": {
+  "C0": "pass",
+  "C1": "pass",
+  "C2": "pass",
+  "C3": "pass",
+  "C4": "pass",
+  "C5": "pass",
+  "C6": "pass"
+ }
+}

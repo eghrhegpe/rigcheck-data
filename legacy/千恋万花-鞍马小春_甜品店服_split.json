@@ -1,0 +1,56 @@
+{
+  "ok": true,
+  "verdict": "SPLIT_PASS",
+  "regen": [],
+  "codes": [
+    {
+      "code": "G3m",
+      "level": "INFO",
+      "msg": "材质数 1（单图集只记账，不拦）：换皮靠 UV 岛分离"
+    },
+    {
+      "code": "G4",
+      "level": "WARN",
+      "msg": "EYE_PAINTED_NO_ISLAND：没有独立眼件（眼睛画在脸贴图上）；本闸不拦交付形态，开合/表情另由 `run.py eyeprobe` + S5 观感判"
+    },
+    {
+      "code": "G9",
+      "level": "INFO",
+      "msg": "边界边 2499/111708（2.2%）：开放壳常态，不判破洞"
+    },
+    {
+      "code": "G10",
+      "level": "INFO",
+      "msg": "非流形边 292/111708（0.3%）：低于 5%，记数不拦"
+    }
+  ],
+  "stats": {
+    "parts": 62,
+    "topo": {
+      "edges": 111708,
+      "faces": 73714,
+      "nonmanifold": 292,
+      "degenerate": 0,
+      "nonmanifold_pct": 0.26,
+      "degenerate_pct": 0.0,
+      "watertight": false
+    },
+    "materials": 1,
+    "uv": {
+      "cells": 50870,
+      "overlap_cells": 0,
+      "parts_with_uv": 51,
+      "pairs_total": 0
+    },
+    "max_vert_share": 0.358,
+    "max_tri_share": 0.365,
+    "unbound": 0,
+    "eyes": [],
+    "eye_mode": "painted",
+    "errors": 0,
+    "implied": 0
+  },
+  "file": "rigcheck-dist/千恋万花-鞍马小春/甜品店服/绑定工作区（tripo-p2.0）/koharu_dessert_2k_refit_bind.blend",
+  "src_sha": "b5b43a53f3719e1f",
+  "format": "blend"
+}

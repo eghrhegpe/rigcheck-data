@@ -1,0 +1,241 @@
+{
+ "schema_rev": 1,
+ "entries": [
+  {
+   "tool": "vrt_report",
+   "tool_rev": 1,
+   "blend": null,
+   "cam": null,
+   "view": "contact",
+   "pose": null,
+   "res": [
+    1518,
+    1178
+   ],
+   "acceptance": true,
+   "extra": {
+    "derived_from": [
+     "_rigcheck/reports/shots/lian_tri_atlas_animated/lian_tri_atlas_animated_front.png",
+     "_rigcheck/reports/shots/lian_tri_atlas_animated/lian_tri_atlas_animated_left.png",
+     "_rigcheck/reports/shots/lian_tri_atlas_animated/lian_tri_atlas_animated_right.png",
+     "_rigcheck/reports/shots/lian_tri_atlas_animated/lian_tri_atlas_animated_back.png"
+    ]
+   },
+   "file": "contact_sheet.png",
+   "sha": "d104d48821c54267",
+   "pix": null,
+   "bytes": 757810
+  },
+  {
+   "tool": "shot_turnaround",
+   "tool_rev": 4,
+   "blend": {
+    "path": "rigcheck-dist/永不枯萎的世界与终焉之花-莲/常服/绑定工作区（tripo-p2.0）/lian_tri_atlas_animated.blend",
+    "sha": "41a8d2a47748"
+   },
+   "cam": {
+    "ortho_scale": 1.14944,
+    "loc": [
+     -0.0,
+     -2.9985,
+     0.4998
+    ],
+    "rot": [
+     1.5708,
+     -0.0,
+     0.0
+    ]
+   },
+   "view": "back",
+   "pose": "rest",
+   "res": [
+    1024,
+    1024
+   ],
+   "acceptance": true,
+   "extra": {
+    "source": "rigcheck-dist/永不枯萎的世界与终焉之花-莲/常服/绑定工作区（tripo-p2.0）/lian_tri_atlas_animated.blend",
+    "front_dir": [
+     0.0,
+     1.0,
+     0.0
+    ],
+    "mode": "fast"
+   },
+   "source": {
+    "path": "rigcheck-dist/永不枯萎的世界与终焉之花-莲/常服/绑定工作区（tripo-p2.0）/lian_tri_atlas_animated.blend",
+    "sha": "41a8d2a47748"
+   },
+   "file": "lian_tri_atlas_animated_back.png",
+   "sha": "ac90e2d3d38eb698",
+   "pix": "d6ee94feae247e59",
+   "bytes": 1109884
+  },
+  {
+   "tool": "shot_turnaround",
+   "tool_rev": 4,
+   "blend": {
+    "path": "rigcheck-dist/永不枯萎的世界与终焉之花-莲/常服/绑定工作区（tripo-p2.0）/lian_tri_atlas_animated.blend",
+    "sha": "41a8d2a47748"
+   },
+   "cam": {
+    "ortho_scale": 1.14944,
+    "loc": [
+     -0.0,
+     2.9985,
+     0.4998
+    ],
+    "rot": [
+     1.5708,
+     0.0,
+     -3.1416
+    ]
+   },
+   "view": "front",
+   "pose": "rest",
+   "res": [
+    1024,
+    1024
+   ],
+   "acceptance": true,
+   "extra": {
+    "source": "rigcheck-dist/永不枯萎的世界与终焉之花-莲/常服/绑定工作区（tripo-p2.0）/lian_tri_atlas_animated.blend",
+    "front_dir": [
+     0.0,
+     1.0,
+     0.0
+    ],
+    "mode": "fast"
+   },
+   "source": {
+    "path": "rigcheck-dist/永不枯萎的世界与终焉之花-莲/常服/绑定工作区（tripo-p2.0）/lian_tri_atlas_animated.blend",
+    "sha": "41a8d2a47748"
+   },
+   "file": "lian_tri_atlas_animated_front.png",
+   "sha": "654b1dc5381526bf",
+   "pix": "e55ac07ddc169db4",
+   "bytes": 1125352
+  },
+  {
+   "tool": "shot_turnaround",
+   "tool_rev": 4,
+   "blend": {
+    "path": "rigcheck-dist/永不枯萎的世界与终焉之花-莲/常服/绑定工作区（tripo-p2.0）/lian_tri_atlas_animated.blend",
+    "sha": "41a8d2a47748"
+   },
+   "cam": null,
+   "view": "grid(front|right|back)",
+   "pose": "rest",
+   "res": [
+    1024,
+    1024
+   ],
+   "acceptance": true,
+   "extra": {
+    "grid": true,
+    "derived_from": [
+     "_rigcheck/reports/shots/lian_tri_atlas_animated/lian_tri_atlas_animated_front.png",
+     "_rigcheck/reports/shots/lian_tri_atlas_animated/lian_tri_atlas_animated_left.png",
+     "_rigcheck/reports/shots/lian_tri_atlas_animated/lian_tri_atlas_animated_right.png",
+     "_rigcheck/reports/shots/lian_tri_atlas_animated/lian_tri_atlas_animated_back.png"
+    ],
+    "mode": "fast"
+   },
+   "file": "lian_tri_atlas_animated_grid.png",
+   "sha": "4d2daa8caa67da71",
+   "pix": null,
+   "bytes": 1460277
+  },
+  {
+   "tool": "shot_turnaround",
+   "tool_rev": 4,
+   "blend": {
+    "path": "rigcheck-dist/永不枯萎的世界与终焉之花-莲/常服/绑定工作区（tripo-p2.0）/lian_tri_atlas_animated.blend",
+    "sha": "41a8d2a47748"
+   },
+   "cam": {
+    "ortho_scale": 1.14944,
+    "loc": [
+     2.9985,
+     -0.0,
+     0.4998
+    ],
+    "rot": [
+     1.5708,
+     -0.0,
+     1.5708
+    ]
+   },
+   "view": "left",
+   "pose": "rest",
+   "res": [
+    1024,
+    1024
+   ],
+   "acceptance": true,
+   "extra": {
+    "source": "rigcheck-dist/永不枯萎的世界与终焉之花-莲/常服/绑定工作区（tripo-p2.0）/lian_tri_atlas_animated.blend",
+    "front_dir": [
+     0.0,
+     1.0,
+     0.0
+    ],
+    "mode": "fast"
+   },
+   "source": {
+    "path": "rigcheck-dist/永不枯萎的世界与终焉之花-莲/常服/绑定工作区（tripo-p2.0）/lian_tri_atlas_animated.blend",
+    "sha": "41a8d2a47748"
+   },
+   "file": "lian_tri_atlas_animated_left.png",
+   "sha": "a45eda3250df87f2",
+   "pix": "7a16b5afd34b9504",
+   "bytes": 1119733
+  },
+  {
+   "tool": "shot_turnaround",
+   "tool_rev": 4,
+   "blend": {
+    "path": "rigcheck-dist/永不枯萎的世界与终焉之花-莲/常服/绑定工作区（tripo-p2.0）/lian_tri_atlas_animated.blend",
+    "sha": "41a8d2a47748"
+   },
+   "cam": {
+    "ortho_scale": 1.14944,
+    "loc": [
+     -2.9985,
+     -0.0,
+     0.4998
+    ],
+    "rot": [
+     1.5708,
+     -0.0,
+     -1.5708
+    ]
+   },
+   "view": "right",
+   "pose": "rest",
+   "res": [
+    1024,
+    1024
+   ],
+   "acceptance": true,
+   "extra": {
+    "source": "rigcheck-dist/永不枯萎的世界与终焉之花-莲/常服/绑定工作区（tripo-p2.0）/lian_tri_atlas_animated.blend",
+    "front_dir": [
+     0.0,
+     1.0,
+     0.0
+    ],
+    "mode": "fast"
+   },
+   "source": {
+    "path": "rigcheck-dist/永不枯萎的世界与终焉之花-莲/常服/绑定工作区（tripo-p2.0）/lian_tri_atlas_animated.blend",
+    "sha": "41a8d2a47748"
+   },
+   "file": "lian_tri_atlas_animated_right.png",
+   "sha": "02b3cc6b684da6a3",
+   "pix": "63dcb797c8f5602b",
+   "bytes": 1110789
+  }
+ ],
+ "acceptance": true
+}

@@ -1,0 +1,81 @@
+{
+  "ok": false,
+  "verdict": "SPLIT_FAIL_REGEN",
+  "regen": [
+    "拆不开（整模或件数不足）"
+  ],
+  "codes": [
+    {
+      "code": "G1",
+      "level": "ERROR",
+      "msg": "件数 1 < 8：这不是部件拆分形态"
+    },
+    {
+      "code": "G2",
+      "level": "INFO",
+      "msg": "最大件顶点占比 1.00 > 0.45：留了一块大头，拆了等于没拆（G1 的连带：件数不足时这条不独立成立）",
+      "cause": "G1"
+    },
+    {
+      "code": "G3",
+      "level": "INFO",
+      "msg": "UV 分离 SKIP：1 件有有效 UV（<2 件无从谈分离），重叠判定无意义"
+    },
+    {
+      "code": "G3m",
+      "level": "INFO",
+      "msg": "材质数 1（单图集只记账，不拦）：换皮靠 UV 岛分离"
+    },
+    {
+      "code": "G6",
+      "level": "INFO",
+      "msg": "单件面数占比 1.00 > 0.6：存在整模级大件（G1 的连带：件数不足时这条不独立成立）",
+      "cause": "G1"
+    },
+    {
+      "code": "G4",
+      "level": "INFO",
+      "msg": "EYE_PAINTED_NO_ISLAND：没有独立眼件（眼睛画在脸贴图上）；本闸不拦交付形态，开合/表情另由 `run.py eyeprobe` + S5 观感判（G1 的连带：件数不足时这条不独立成立）",
+      "cause": "G1"
+    },
+    {
+      "code": "G9",
+      "level": "INFO",
+      "msg": "边界边 2484/75802（3.3%）：开放壳常态，不判破洞"
+    },
+    {
+      "code": "G10",
+      "level": "INFO",
+      "msg": "非流形边 135/75802（0.2%）：低于 5%，记数不拦"
+    }
+  ],
+  "stats": {
+    "parts": 1,
+    "topo": {
+      "edges": 75802,
+      "faces": 49777,
+      "nonmanifold": 135,
+      "degenerate": 0,
+      "nonmanifold_pct": 0.18,
+      "degenerate_pct": 0.0,
+      "watertight": false
+    },
+    "materials": 1,
+    "uv": {
+      "cells": 47697,
+      "overlap_cells": 0,
+      "parts_with_uv": 1,
+      "pairs_total": 0
+    },
+    "max_vert_share": 1.0,
+    "max_tri_share": 1.0,
+    "unbound": 0,
+    "eyes": [],
+    "eye_mode": "painted",
+    "errors": 1,
+    "implied": 3
+  },
+  "file": "rigcheck-dist/千恋万花-丛雨/私服/绑定工作区（tripo-p2.0）/congyu_sym_animated.blend",
+  "src_sha": "a8165270e725ad11",
+  "format": "blend"
+}

@@ -1,0 +1,44 @@
+{
+ "asset": "matsuri",
+ "mode": "chain",
+ "joints": 6,
+ "rows": [
+  {
+   "p999": 1.089,
+   "els": 0.0006,
+   "abs_p999_mm": 0.2,
+   "abs_max_mm": 1.1,
+   "max_disp_mm": 17.7,
+   "n": 14274,
+   "total_deg": 45.0,
+   "joints": 6,
+   "deg_each": 7.5,
+   "verdict": "PASS"
+  },
+  {
+   "p999": 1.121,
+   "els": 0.0009,
+   "abs_p999_mm": 0.3,
+   "abs_max_mm": 1.6,
+   "max_disp_mm": 23.2,
+   "n": 14274,
+   "total_deg": 60.0,
+   "joints": 6,
+   "deg_each": 10.0,
+   "verdict": "PASS"
+  },
+  {
+   "p999": 1.142,
+   "els": 0.001,
+   "abs_p999_mm": 0.3,
+   "abs_max_mm": 1.8,
+   "max_disp_mm": 26.9,
+   "n": 14274,
+   "total_deg": 70.0,
+   "joints": 6,
+   "deg_each": 11.7,
+   "verdict": "PASS"
+  }
+ ],
+ "limit": 2.0
+}

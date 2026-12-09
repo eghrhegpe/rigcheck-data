@@ -1,0 +1,182 @@
+{
+ "schema": "shot_manifest/v1",
+ "asset": "shots_labeled_私服2",
+ "asset_stem": "matsuri_私服2_tex",
+ "generated": "2026-12-07T18:07:20",
+ "size": 1024,
+ "views": {
+  "back": "/home/user/dev/AI-3d-model-library/_rigcheck/reports/shots/shots_labeled_私服2/matsuri_私服2_tex_back.png",
+  "front": "/home/user/dev/AI-3d-model-library/_rigcheck/reports/shots/shots_labeled_私服2/matsuri_私服2_tex_front.png",
+  "right": "/home/user/dev/AI-3d-model-library/_rigcheck/reports/shots/shots_labeled_私服2/matsuri_私服2_tex_side.png"
+ },
+ "view_order": [
+  "front",
+  "right",
+  "back"
+ ],
+ "pose": {},
+ "selfcheck": {},
+ "selfcheck_path": null,
+ "render_manifest": {
+  "schema_rev": 1,
+  "entries": [
+   {
+    "tool": "shot_turnaround",
+    "tool_rev": 3,
+    "blend": {
+     "path": "_rigcheck/.work/trials/matsuri_私服2_tex.blend",
+     "sha": "d6970e662ed3"
+    },
+    "cam": {
+     "ortho_scale": 1.14944,
+     "loc": [
+      -0.0,
+      -2.9985,
+      0.4998
+     ],
+     "rot": [
+      1.5708,
+      -0.0,
+      0.0
+     ]
+    },
+    "view": "back",
+    "pose": "as-saved",
+    "res": [
+     1024,
+     1024
+    ],
+    "extra": {
+     "source": "_rigcheck/.work/trials/matsuri_私服2_tex.blend",
+     "front_dir": [
+      0.0,
+      1.0,
+      0.0
+     ]
+    },
+    "source": {
+     "path": "_rigcheck/.work/trials/matsuri_私服2_tex.blend",
+     "sha": "d6970e662ed3"
+    },
+    "file": "matsuri_私服2_tex_back.png",
+    "sha": "6f80b7e7d6f76e2e",
+    "pix": "a5ecd7c4e205cc03",
+    "bytes": 698454
+   },
+   {
+    "tool": "shot_turnaround",
+    "tool_rev": 3,
+    "blend": {
+     "path": "_rigcheck/.work/trials/matsuri_私服2_tex.blend",
+     "sha": "d6970e662ed3"
+    },
+    "cam": {
+     "ortho_scale": 1.14944,
+     "loc": [
+      -0.0,
+      2.9985,
+      0.4998
+     ],
+     "rot": [
+      1.5708,
+      0.0,
+      -3.1416
+     ]
+    },
+    "view": "front",
+    "pose": "as-saved",
+    "res": [
+     1024,
+     1024
+    ],
+    "extra": {
+     "source": "_rigcheck/.work/trials/matsuri_私服2_tex.blend",
+     "front_dir": [
+      0.0,
+      1.0,
+      0.0
+     ]
+    },
+    "source": {
+     "path": "_rigcheck/.work/trials/matsuri_私服2_tex.blend",
+     "sha": "d6970e662ed3"
+    },
+    "file": "matsuri_私服2_tex_front.png",
+    "sha": "02e856c42476fada",
+    "pix": "dce90e569f809840",
+    "bytes": 709782
+   },
+   {
+    "tool": "shot_turnaround",
+    "tool_rev": 3,
+    "blend": {
+     "path": "_rigcheck/.work/trials/matsuri_私服2_tex.blend",
+     "sha": "d6970e662ed3"
+    },
+    "cam": null,
+    "view": "grid(front|side|back)",
+    "pose": "as-saved",
+    "res": [
+     1024,
+     1024
+    ],
+    "extra": {
+     "grid": true
+    },
+    "file": "matsuri_私服2_tex_grid.png",
+    "sha": "b53ca5f847b41da6",
+    "pix": null,
+    "bytes": 1326437
+   },
+   {
+    "tool": "shot_turnaround",
+    "tool_rev": 3,
+    "blend": {
+     "path": "_rigcheck/.work/trials/matsuri_私服2_tex.blend",
+     "sha": "d6970e662ed3"
+    },
+    "cam": {
+     "ortho_scale": 1.14944,
+     "loc": [
+      -2.9985,
+      -0.0,
+      0.4998
+     ],
+     "rot": [
+      1.5708,
+      -0.0,
+      -1.5708
+     ]
+    },
+    "view": "side",
+    "pose": "as-saved",
+    "res": [
+     1024,
+     1024
+    ],
+    "extra": {
+     "source": "_rigcheck/.work/trials/matsuri_私服2_tex.blend",
+     "front_dir": [
+      0.0,
+      1.0,
+      0.0
+     ]
+    },
+    "source": {
+     "path": "_rigcheck/.work/trials/matsuri_私服2_tex.blend",
+     "sha": "d6970e662ed3"
+    },
+    "file": "matsuri_私服2_tex_side.png",
+    "sha": "6a7e0ca4b4706548",
+    "pix": "dd2a52edfc7c014c",
+    "bytes": 651544
+   }
+  ]
+ },
+ "contact_sheet": null,
+ "color_report": null,
+ "vrt": null,
+ "status": "partial",
+ "legacy": true,
+ "source": "backfill_shot_manifest"
+}

@@ -1,18 +1,54 @@
 {
- "ts": "2026-12-06T20:00:58",
- "verdict": "GUARD_OK",
- "head": "9f274e0",
- "blocked": 0,
+ "ts": "2026-12-09T19:37:05",
+ "verdict": "GUARD_BLOCKED",
+ "head": "c5e7e62",
+ "blocked": 3,
  "warned": 0,
  "rows": [
   {
    "key": "entry",
    "level": "block",
    "what": "AGENTS ≤70 行 / skill 单一事实源",
+   "rc": 1,
+   "ok": false,
+   "secs": 8.9,
+   "summary": "判词: ENTRY_DRIFT"
+  },
+  {
+   "key": "spec",
+   "level": "warn",
+   "what": "非权威文档复述阈值",
    "rc": 0,
    "ok": true,
-   "secs": 35.7,
-   "summary": "判词: ENTRY_OK"
+   "secs": 12.7,
+   "summary": "[计数] split_gate     .agents/skills/rig-binding/references/u1-pre"
+  },
+  {
+   "key": "retire",
+   "level": "info",
+   "what": "归档候选（只报不红，拍板后 run.py archive <stem>）",
+   "rc": 0,
+   "ok": true,
+   "secs": 22.1,
+   "summary": "共 0 个候选（要看全用 --list；要退就点名 stem）"
+  },
+  {
+   "key": "docs",
+   "level": "block",
+   "what": "文档编号/字段/索引收录",
+   "rc": 1,
+   "ok": false,
+   "secs": 23.6,
+   "summary": "docs-lint：39 个问题 / 3 条提醒"
+  },
+  {
+   "key": "tools",
+   "level": "block",
+   "what": "硬编码资产名/工具规约",
+   "rc": 1,
+   "ok": false,
+   "secs": 42.0,
+   "summary": "toollint：FAIL"
   }
  ]
 }

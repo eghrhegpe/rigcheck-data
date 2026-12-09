@@ -1,0 +1,463 @@
+{
+ "schema": "shot_manifest/v1",
+ "asset": "healthy_pose_arm10",
+ "asset_stem": "healthy_pose_arm10",
+ "generated": "2026-12-08T08:35:20",
+ "size": 1024,
+ "views": {
+  "back": "/home/user/dev/AI-3d-model-library/_rigcheck/reports/shots/healthy_pose_arm10/healthy_pose_arm10_back.png",
+  "front": "/home/user/dev/AI-3d-model-library/_rigcheck/reports/shots/healthy_pose_arm10/healthy_pose_arm10_front.png",
+  "right": "/home/user/dev/AI-3d-model-library/_rigcheck/reports/shots/healthy_pose_arm10/healthy_pose_arm10_side.png"
+ },
+ "view_order": [
+  "front",
+  "right",
+  "back"
+ ],
+ "pose": {},
+ "selfcheck": {
+  "ok": false,
+  "verdict": "FAIL",
+  "views": {
+   "back": {
+    "size": [
+     1024,
+     1024
+    ],
+    "bbox": [
+     205,
+     66,
+     818,
+     957
+    ],
+    "fg_px": 165371,
+    "fg_frac": 0.1577,
+    "ncomp": 6,
+    "components": [
+     {
+      "px": 147822,
+      "bbox": [
+       205,
+       239,
+       818,
+       957
+      ]
+     },
+     {
+      "px": 13656,
+      "bbox": [
+       413,
+       66,
+       580,
+       246
+      ]
+     },
+     {
+      "px": 673,
+      "bbox": [
+       495,
+       138,
+       541,
+       169
+      ]
+     },
+     {
+      "px": 595,
+      "bbox": [
+       500,
+       122,
+       564,
+       156
+      ]
+     }
+    ]
+   },
+   "front": {
+    "size": [
+     1024,
+     1024
+    ],
+    "bbox": [
+     205,
+     66,
+     818,
+     957
+    ],
+    "fg_px": 167135,
+    "fg_frac": 0.1594,
+    "ncomp": 3,
+    "components": [
+     {
+      "px": 165483,
+      "bbox": [
+       205,
+       66,
+       818,
+       957
+      ]
+     },
+     {
+      "px": 556,
+      "bbox": [
+       448,
+       145,
+       471,
+       218
+      ]
+     },
+     {
+      "px": 524,
+      "bbox": [
+       442,
+       115,
+       463,
+       167
+      ]
+     }
+    ]
+   },
+   "right": {
+    "size": [
+     1024,
+     1024
+    ],
+    "bbox": [
+     378,
+     66,
+     645,
+     957
+    ],
+    "fg_px": 84186,
+    "fg_frac": 0.0803,
+    "ncomp": 8,
+    "components": [
+     {
+      "px": 64380,
+      "bbox": [
+       378,
+       244,
+       575,
+       957
+      ]
+     },
+     {
+      "px": 14638,
+      "bbox": [
+       437,
+       66,
+       597,
+       299
+      ]
+     },
+     {
+      "px": 1785,
+      "bbox": [
+       403,
+       131,
+       447,
+       234
+      ]
+     },
+     {
+      "px": 1126,
+      "bbox": [
+       584,
+       344,
+       624,
+       442
+      ]
+     }
+    ]
+   }
+  },
+  "checks": [
+   {
+    "id": "C0",
+    "level": "pass",
+    "msg": "视图 3 张",
+    "values": {
+     "views": [
+      "back",
+      "front",
+      "right"
+     ]
+    },
+    "escalate_under_strict": true
+   },
+   {
+    "id": "C1",
+    "level": "pass",
+    "msg": "正交组顶差 0px / 底差 0px（容差 2px）",
+    "values": {
+     "dbot": 0,
+     "dtop": 0,
+     "tol": 2
+    },
+    "escalate_under_strict": true
+   },
+   {
+    "id": "C2",
+    "level": "pass",
+    "msg": "front/back 逐行宽度相关 0.996（下限 0.9）；局部最大偏差 73px @row 6（11.9% 体宽，仅记录）",
+    "values": {
+     "corr": 0.9955,
+     "profile_dev_frac": 0.1195,
+     "profile_dev_max_px": 73,
+     "profile_dev_max_row": 6,
+     "profile_dev_p95_px": 39.4
+    },
+    "escalate_under_strict": true
+   },
+   {
+    "id": "C3",
+    "level": "na",
+    "msg": "左右只给一侧：镜像判据不适用（不是缺检）",
+    "values": {
+     "views": [
+      "back",
+      "front",
+      "right"
+     ]
+    },
+    "escalate_under_strict": true
+   },
+   {
+    "id": "C4",
+    "level": "fail",
+    "msg": "远端碎屑 {'back': 1268} px（离主体 ≥20px，且 ≤1% 主体）",
+    "values": {
+     "body_px": {
+      "back": 147822
+     },
+     "counts": {
+      "back": 6,
+      "front": 3,
+      "right": 8
+     },
+     "far_px": {
+      "back": 1268
+     },
+     "frac": {
+      "back": 0.0086
+     }
+    },
+    "escalate_under_strict": true
+   },
+   {
+    "id": "C5",
+    "level": "pass",
+    "msg": "最像的一对 back/front 轮廓 IoU 0.815（上限 0.97），像素均差 17.0（> 6.0，非同图）",
+    "values": {
+     "iou": 0.8145,
+     "mad": 16.97,
+     "pair": "back/front"
+    },
+    "escalate_under_strict": true
+   },
+   {
+    "id": "C6",
+    "level": "pass",
+    "msg": "配色 ΔE2000 max 0.26（warn≥3.0 / fail≥6.0，暂定）；量化色 Jaccard 0.62（仅记录；均值色门控 关，阈值 0.45），均值色 ΔE2000 max 6.45",
+    "values": {
+     "deltae_fail": 6.0,
+     "deltae_max": 0.26,
+     "deltae_mean": 0.16,
+     "deltae_side": null,
+     "deltae_views": {
+      "back": 0.18,
+      "front": 0.03,
+      "right": 0.26
+     },
+     "deltae_warn": 3.0,
+     "gate_jaccard": 0.45,
+     "jaccard": 0.618,
+     "mean_color_deltae_max": 6.45,
+     "mean_color_deltae_views": {
+      "back": 6.45,
+      "front": 4.77,
+      "right": 6.45
+     }
+    },
+    "escalate_under_strict": false
+   }
+  ],
+  "n_fail": 1,
+  "n_untested": 0,
+  "n_na": 1,
+  "images": {
+   "back": "a49641528e73609f",
+   "front": "f6809e27226694f2",
+   "right": "7df6388594820733"
+  },
+  "schema": 1,
+  "status": "complete",
+  "digest": "e73abd87672b90e2",
+  "overall": "fail",
+  "gate": "hard",
+  "generated": "2026-12-08T08:35:20",
+  "tool_rev": "view_selfcheck"
+ },
+ "selfcheck_path": "/home/user/dev/AI-3d-model-library/_rigcheck/reports/shots/healthy_pose_arm10/selfcheck.json",
+ "render_manifest": {
+  "schema_rev": 1,
+  "entries": [
+   {
+    "tool": "shot_turnaround",
+    "tool_rev": 3,
+    "blend": {
+     "path": ".work/c2_variants/healthy_pose_arm10.blend",
+     "sha": "8f3fb5e4b7d1"
+    },
+    "cam": {
+     "ortho_scale": 1.14944,
+     "loc": [
+      0.0002,
+      -2.9985,
+      0.4998
+     ],
+     "rot": [
+      1.5708,
+      -0.0,
+      0.0
+     ]
+    },
+    "view": "back",
+    "pose": "as-saved",
+    "res": [
+     1024,
+     1024
+    ],
+    "extra": {
+     "source": "../.work/c2_variants/healthy_pose_arm10.blend",
+     "front_dir": [
+      0.0,
+      1.0,
+      0.0
+     ]
+    },
+    "source": {
+     "path": ".work/c2_variants/healthy_pose_arm10.blend",
+     "sha": "8f3fb5e4b7d1"
+    },
+    "file": "healthy_pose_arm10_back.png",
+    "sha": "a49641528e73609f",
+    "pix": "d7170917e7526807",
+    "bytes": 783414
+   },
+   {
+    "tool": "shot_turnaround",
+    "tool_rev": 3,
+    "blend": {
+     "path": ".work/c2_variants/healthy_pose_arm10.blend",
+     "sha": "8f3fb5e4b7d1"
+    },
+    "cam": {
+     "ortho_scale": 1.14944,
+     "loc": [
+      0.0002,
+      2.9985,
+      0.4998
+     ],
+     "rot": [
+      1.5708,
+      0.0,
+      -3.1416
+     ]
+    },
+    "view": "front",
+    "pose": "as-saved",
+    "res": [
+     1024,
+     1024
+    ],
+    "extra": {
+     "source": "../.work/c2_variants/healthy_pose_arm10.blend",
+     "front_dir": [
+      0.0,
+      1.0,
+      0.0
+     ]
+    },
+    "source": {
+     "path": ".work/c2_variants/healthy_pose_arm10.blend",
+     "sha": "8f3fb5e4b7d1"
+    },
+    "file": "healthy_pose_arm10_front.png",
+    "sha": "f6809e27226694f2",
+    "pix": "c1087801d9152394",
+    "bytes": 784340
+   },
+   {
+    "tool": "shot_turnaround",
+    "tool_rev": 3,
+    "blend": {
+     "path": ".work/c2_variants/healthy_pose_arm10.blend",
+     "sha": "8f3fb5e4b7d1"
+    },
+    "cam": null,
+    "view": "grid(front|side|back)",
+    "pose": "as-saved",
+    "res": [
+     1024,
+     1024
+    ],
+    "extra": {
+     "grid": true
+    },
+    "file": "healthy_pose_arm10_grid.png",
+    "sha": "e32369e203954540",
+    "pix": null,
+    "bytes": 1494786
+   },
+   {
+    "tool": "shot_turnaround",
+    "tool_rev": 3,
+    "blend": {
+     "path": ".work/c2_variants/healthy_pose_arm10.blend",
+     "sha": "8f3fb5e4b7d1"
+    },
+    "cam": {
+     "ortho_scale": 1.14944,
+     "loc": [
+      -2.9984,
+      -0.0,
+      0.4998
+     ],
+     "rot": [
+      1.5708,
+      -0.0,
+      -1.5708
+     ]
+    },
+    "view": "side",
+    "pose": "as-saved",
+    "res": [
+     1024,
+     1024
+    ],
+    "extra": {
+     "source": "../.work/c2_variants/healthy_pose_arm10.blend",
+     "front_dir": [
+      0.0,
+      1.0,
+      0.0
+     ]
+    },
+    "source": {
+     "path": ".work/c2_variants/healthy_pose_arm10.blend",
+     "sha": "8f3fb5e4b7d1"
+    },
+    "file": "healthy_pose_arm10_side.png",
+    "sha": "7df6388594820733",
+    "pix": "ce8e4a59f2047966",
+    "bytes": 699462
+   }
+  ]
+ },
+ "contact_sheet": null,
+ "color_report": null,
+ "vrt": null,
+ "status": "partial",
+ "legacy": true,
+ "source": "backfill_shot_manifest"
+}

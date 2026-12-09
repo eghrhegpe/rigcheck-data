@@ -1,0 +1,32 @@
+{
+  "title": "pose_std_left1024",
+  "verdict": "PASS",
+  "columns": [
+    "c0",
+    "c1"
+  ],
+  "rows": [
+    {
+      "state": "",
+      "tiles": {
+        "c0": "reports/visual_proof/pose_std_left1024/pose_std_base_front.png",
+        "c1": "reports/visual_proof/pose_std_left1024/pose_std_base_left.png"
+      },
+      "labels": {
+        "c0": "front · pass",
+        "c1": "left · pass"
+      }
+    },
+    {
+      "state": "",
+      "tiles": {
+        "c0": "reports/visual_proof/pose_std_left1024/pose_std_base_side.png",
+        "c1": "reports/visual_proof/pose_std_left1024/pose_std_base_back.png"
+      },
+      "labels": {
+        "c0": "right · pass",
+        "c1": "back · pass"
+      }
+    }
+  ]
+}

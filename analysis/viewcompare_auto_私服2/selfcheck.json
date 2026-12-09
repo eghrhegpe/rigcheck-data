@@ -1,0 +1,295 @@
+{
+  "ok": true,
+  "verdict": "PASS",
+  "views": {
+    "back": {
+      "size": [
+        1024,
+        1024
+      ],
+      "bbox": [
+        175,
+        66,
+        848,
+        957
+      ],
+      "fg_px": 103568,
+      "fg_frac": 0.0988,
+      "ncomp": 4,
+      "components": [
+        {
+          "px": 97589,
+          "bbox": [
+            175,
+            66,
+            848,
+            957
+          ]
+        },
+        {
+          "px": 2264,
+          "bbox": [
+            592,
+            260,
+            741,
+            306
+          ]
+        },
+        {
+          "px": 1639,
+          "bbox": [
+            283,
+            276,
+            413,
+            303
+          ]
+        },
+        {
+          "px": 1076,
+          "bbox": [
+            551,
+            750,
+            578,
+            914
+          ]
+        }
+      ]
+    },
+    "front": {
+      "size": [
+        1024,
+        1024
+      ],
+      "bbox": [
+        175,
+        66,
+        848,
+        957
+      ],
+      "fg_px": 97186,
+      "fg_frac": 0.0927,
+      "ncomp": 2,
+      "components": [
+        {
+          "px": 95231,
+          "bbox": [
+            175,
+            66,
+            848,
+            957
+          ]
+        },
+        {
+          "px": 1273,
+          "bbox": [
+            457,
+            895,
+            502,
+            957
+          ]
+        }
+      ]
+    },
+    "right": {
+      "size": [
+        1024,
+        1024
+      ],
+      "bbox": [
+        419,
+        66,
+        604,
+        957
+      ],
+      "fg_px": 68673,
+      "fg_frac": 0.0655,
+      "ncomp": 1,
+      "components": [
+        {
+          "px": 68606,
+          "bbox": [
+            419,
+            66,
+            604,
+            957
+          ]
+        }
+      ]
+    }
+  },
+  "checks": [
+    {
+      "id": "C0",
+      "level": "pass",
+      "msg": "视图 3 张",
+      "values": {
+        "views": [
+          "back",
+          "front",
+          "right"
+        ]
+      },
+      "escalate_under_strict": true
+    },
+    {
+      "id": "C1",
+      "level": "pass",
+      "msg": "正交组顶差 0px / 底差 0px（容差 2px）",
+      "values": {
+        "dbot": 0,
+        "dtop": 0,
+        "tol": 2
+      },
+      "escalate_under_strict": true,
+      "cause": "ok",
+      "summary": "正交高度差 顶0/底0px",
+      "evidence": [
+        {
+          "view": "back",
+          "metric": "top_y",
+          "value": 66
+        },
+        {
+          "view": "back",
+          "metric": "bottom_y",
+          "value": 957
+        }
+      ]
+    },
+    {
+      "id": "C2",
+      "level": "pass",
+      "msg": "profile corr 0.992 / 局部 129px @row 31（record-only）",
+      "values": {
+        "edge_band_delta_max": null,
+        "edge_centroid_shift": null,
+        "edge_detail": {},
+        "edge_flagged_views": null,
+        "edge_max_px": null,
+        "edge_max_run": null,
+        "edge_reason": null,
+        "edge_record_only": true,
+        "edge_shrink_frac": null,
+        "edge_verdict": null,
+        "edge_views": 0,
+        "legacy_metrics": {
+          "corr": 0.9916,
+          "profile_dev_frac": 0.1934,
+          "profile_dev_max_px": 129,
+          "profile_dev_max_row": 31,
+          "profile_dev_p95_px": 31.65
+        }
+      },
+      "escalate_under_strict": false,
+      "cause": "ok",
+      "summary": "无基线，仅记录"
+    },
+    {
+      "id": "C3",
+      "level": "na",
+      "msg": "左右只给一侧：镜像判据不适用（不是缺检）",
+      "values": {
+        "views": [
+          "back",
+          "front",
+          "right"
+        ]
+      },
+      "escalate_under_strict": true
+    },
+    {
+      "id": "C4",
+      "level": "pass",
+      "msg": "无断体、无远端碎屑；各视图块数 {'back': 4, 'front': 2, 'right': 1}（仅记录，不判一致）",
+      "values": {
+        "counts": {
+          "back": 4,
+          "front": 2,
+          "right": 1
+        }
+      },
+      "escalate_under_strict": true,
+      "cause": "ok",
+      "summary": "无断体、无远端碎屑"
+    },
+    {
+      "id": "C5",
+      "level": "pass",
+      "msg": "最像的一对 back/front 轮廓 IoU 0.661（上限 0.97），像素均差 23.4（> 6.0，非同图）",
+      "values": {
+        "iou": 0.6615,
+        "mad": 23.43,
+        "pair": "back/front"
+      },
+      "escalate_under_strict": true,
+      "cause": "ok",
+      "summary": "最像一对 back/front IoU 0.661",
+      "evidence": [
+        {
+          "views": [
+            "back",
+            "front"
+          ],
+          "metric": "iou",
+          "value": 0.6615
+        }
+      ]
+    },
+    {
+      "id": "C6",
+      "level": "pass",
+      "msg": "配色 ΔE2000 max 0.39（warn≥3.0 / fail≥6.0，暂定）；量化色 Jaccard 0.63（仅记录；均值色门控 关，阈值 0.45），均值色 ΔE2000 max 3.2",
+      "values": {
+        "deltae_fail": 6.0,
+        "deltae_max": 0.39,
+        "deltae_mean": 0.17,
+        "deltae_side": null,
+        "deltae_views": {
+          "back": 0.39,
+          "front": 0.08,
+          "right": 0.05
+        },
+        "deltae_warn": 3.0,
+        "gate_jaccard": 0.45,
+        "jaccard": 0.627,
+        "mean_color_deltae_max": 3.2,
+        "mean_color_deltae_views": {
+          "back": 2.18,
+          "front": 3.2,
+          "right": 3.2
+        }
+      },
+      "escalate_under_strict": false,
+      "cause": "ok",
+      "summary": "配色一致",
+      "evidence": [
+        {
+          "view": "back",
+          "metric": "palette_deltae",
+          "value": 0.3866518338292787
+        },
+        {
+          "view": "front",
+          "metric": "mean_color_deltae",
+          "value": 3.2025450274788736
+        },
+        {
+          "metric": "jaccard",
+          "value": 0.627
+        }
+      ]
+    }
+  ],
+  "n_fail": 0,
+  "n_untested": 0,
+  "n_na": 1,
+  "images": {
+    "back": "828fcd5dab8b3bb3",
+    "front": "25279439263610a7",
+    "right": "56bb47ee513e0ab6"
+  },
+  "schema": 1,
+  "status": "complete",
+  "digest": "3751e361d7121ba8",
+  "qa_verdict": "pass"
+}

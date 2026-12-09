@@ -3,7 +3,9 @@
  "b": "常陆茉子-忍者服-v4-4k.obj",
  "src_sha_a": "6b1c6ebef32388ed",
  "src_sha_b": "725477baf0b4aea8",
- "tool_rev": 1,
+ "tool_rev": 2,
+ "metric_rev": 2,
+ "mode": "variant",
  "metrics": [
   {
    "key": "verts",
@@ -30,7 +32,7 @@
    "b": 47806,
    "delta": 3457,
    "direction": -1,
-   "worse": true
+   "worse": false
   },
   {
    "key": "components",
@@ -39,7 +41,7 @@
    "b": 1726,
    "delta": 1651,
    "direction": -1,
-   "worse": true
+   "worse": false
   },
   {
    "key": "weld_components",
@@ -57,7 +59,7 @@
    "b": 12083,
    "delta": 12083,
    "direction": -1,
-   "worse": true
+   "worse": false
   },
   {
    "key": "boundary_edges",
@@ -66,7 +68,7 @@
    "b": 23926,
    "delta": 19101,
    "direction": -1,
-   "worse": true
+   "worse": false
   },
   {
    "key": "weld_boundary_edges",
@@ -93,16 +95,16 @@
    "b": 36,
    "delta": 16,
    "direction": -1,
-   "worse": true
+   "worse": false
   },
   {
    "key": "sheet_comps",
    "label": "薄片块",
    "a": 0,
-   "b": 2,
-   "delta": 2,
+   "b": 0,
+   "delta": 0,
    "direction": -1,
-   "worse": true
+   "worse": false
   },
   {
    "key": "uv",

@@ -1,0 +1,445 @@
+{
+ "schema": "shot_manifest/v1",
+ "asset": "test_arm10_fk",
+ "asset_stem": "test_arm10_fk",
+ "generated": "2026-12-08T08:33:37",
+ "size": 512,
+ "views": {
+  "back": "/home/user/dev/AI-3d-model-library/_rigcheck/reports/shots/test_arm10_fk/test_arm10_fk_back.png",
+  "front": "/home/user/dev/AI-3d-model-library/_rigcheck/reports/shots/test_arm10_fk/test_arm10_fk_front.png",
+  "right": "/home/user/dev/AI-3d-model-library/_rigcheck/reports/shots/test_arm10_fk/test_arm10_fk_side.png"
+ },
+ "view_order": [
+  "front",
+  "right",
+  "back"
+ ],
+ "pose": {},
+ "selfcheck": {
+  "ok": false,
+  "verdict": "FAIL",
+  "views": {
+   "back": {
+    "size": [
+     512,
+     512
+    ],
+    "bbox": [
+     103,
+     33,
+     408,
+     478
+    ],
+    "fg_px": 41587,
+    "fg_frac": 0.1586,
+    "ncomp": 4,
+    "components": [
+     {
+      "px": 37343,
+      "bbox": [
+       103,
+       120,
+       408,
+       478
+      ]
+     },
+     {
+      "px": 3580,
+      "bbox": [
+       202,
+       33,
+       289,
+       125
+      ]
+     },
+     {
+      "px": 262,
+      "bbox": [
+       253,
+       58,
+       281,
+       77
+      ]
+     },
+     {
+      "px": 163,
+      "bbox": [
+       248,
+       69,
+       269,
+       83
+      ]
+     }
+    ]
+   },
+   "front": {
+    "size": [
+     512,
+     512
+    ],
+    "bbox": [
+     102,
+     33,
+     409,
+     478
+    ],
+    "fg_px": 42373,
+    "fg_frac": 0.1616,
+    "ncomp": 2,
+    "components": [
+     {
+      "px": 41885,
+      "bbox": [
+       102,
+       33,
+       409,
+       478
+      ]
+     },
+     {
+      "px": 298,
+      "bbox": [
+       221,
+       58,
+       234,
+       107
+      ]
+     }
+    ]
+   },
+   "right": {
+    "size": [
+     512,
+     512
+    ],
+    "bbox": [
+     189,
+     33,
+     322,
+     478
+    ],
+    "fg_px": 21419,
+    "fg_frac": 0.0817,
+    "ncomp": 3,
+    "components": [
+     {
+      "px": 20610,
+      "bbox": [
+       189,
+       33,
+       297,
+       478
+      ]
+     },
+     {
+      "px": 499,
+      "bbox": [
+       292,
+       150,
+       322,
+       220
+      ]
+     },
+     {
+      "px": 69,
+      "bbox": [
+       290,
+       148,
+       298,
+       165
+      ]
+     }
+    ]
+   }
+  },
+  "checks": [
+   {
+    "id": "C0",
+    "level": "pass",
+    "msg": "视图 3 张",
+    "values": {
+     "views": [
+      "back",
+      "front",
+      "right"
+     ]
+    },
+    "escalate_under_strict": true
+   },
+   {
+    "id": "C1",
+    "level": "pass",
+    "msg": "正交组顶差 0px / 底差 0px（容差 2px）",
+    "values": {
+     "dbot": 0,
+     "dtop": 0,
+     "tol": 2
+    },
+    "escalate_under_strict": true
+   },
+   {
+    "id": "C2",
+    "level": "pass",
+    "msg": "front/back 逐行宽度相关 0.995（下限 0.9）；局部最大偏差 36px @row 6（11.8% 体宽，仅记录）",
+    "values": {
+     "corr": 0.9948,
+     "profile_dev_frac": 0.1176,
+     "profile_dev_max_px": 36,
+     "profile_dev_max_row": 6,
+     "profile_dev_p95_px": 22.65
+    },
+    "escalate_under_strict": true
+   },
+   {
+    "id": "C3",
+    "level": "na",
+    "msg": "左右只给一侧：镜像判据不适用（不是缺检）",
+    "values": {
+     "views": [
+      "back",
+      "front",
+      "right"
+     ]
+    },
+    "escalate_under_strict": true
+   },
+   {
+    "id": "C4",
+    "level": "fail",
+    "msg": "远端碎屑 {'back': 425} px（离主体 ≥20px，且 ≤1% 主体）",
+    "values": {
+     "body_px": {
+      "back": 37343
+     },
+     "counts": {
+      "back": 4,
+      "front": 2,
+      "right": 3
+     },
+     "far_px": {
+      "back": 425
+     },
+     "frac": {
+      "back": 0.0114
+     }
+    },
+    "escalate_under_strict": true
+   },
+   {
+    "id": "C5",
+    "level": "pass",
+    "msg": "最像的一对 back/front 轮廓 IoU 0.820（上限 0.97），像素均差 17.1（> 6.0，非同图）",
+    "values": {
+     "iou": 0.8196,
+     "mad": 17.09,
+     "pair": "back/front"
+    },
+    "escalate_under_strict": true
+   },
+   {
+    "id": "C6",
+    "level": "pass",
+    "msg": "配色 ΔE2000 max 0.32（warn≥3.0 / fail≥6.0，暂定）；量化色 Jaccard 0.59（仅记录；均值色门控 关，阈值 0.45），均值色 ΔE2000 max 6.04",
+    "values": {
+     "deltae_fail": 6.0,
+     "deltae_max": 0.32,
+     "deltae_mean": 0.2,
+     "deltae_side": null,
+     "deltae_views": {
+      "back": 0.17,
+      "front": 0.11,
+      "right": 0.32
+     },
+     "deltae_warn": 3.0,
+     "gate_jaccard": 0.45,
+     "jaccard": 0.592,
+     "mean_color_deltae_max": 6.04,
+     "mean_color_deltae_views": {
+      "back": 6.04,
+      "front": 4.57,
+      "right": 6.04
+     }
+    },
+    "escalate_under_strict": false
+   }
+  ],
+  "n_fail": 1,
+  "n_untested": 0,
+  "n_na": 1,
+  "images": {
+   "back": "dcb39aea3bab4e41",
+   "front": "b620cd2d569bb362",
+   "right": "4801b22d00e22cb1"
+  },
+  "schema": 1,
+  "status": "complete",
+  "digest": "93bbac4303bbe2bb",
+  "overall": "fail",
+  "gate": "hard",
+  "generated": "2026-12-08T08:33:37",
+  "tool_rev": "view_selfcheck"
+ },
+ "selfcheck_path": "/home/user/dev/AI-3d-model-library/_rigcheck/reports/shots/test_arm10_fk/selfcheck.json",
+ "render_manifest": {
+  "schema_rev": 1,
+  "entries": [
+   {
+    "tool": "shot_turnaround",
+    "tool_rev": 3,
+    "blend": {
+     "path": ".work/c2_variants/test_arm10_fk.blend",
+     "sha": "0de4da39137b"
+    },
+    "cam": {
+     "ortho_scale": 1.14944,
+     "loc": [
+      0.0002,
+      -2.9985,
+      0.4998
+     ],
+     "rot": [
+      1.5708,
+      -0.0,
+      0.0
+     ]
+    },
+    "view": "back",
+    "pose": "as-saved",
+    "res": [
+     512,
+     512
+    ],
+    "extra": {
+     "source": "../.work/c2_variants/test_arm10_fk.blend",
+     "front_dir": [
+      0.0,
+      1.0,
+      0.0
+     ]
+    },
+    "source": {
+     "path": ".work/c2_variants/test_arm10_fk.blend",
+     "sha": "0de4da39137b"
+    },
+    "file": "test_arm10_fk_back.png",
+    "sha": "dcb39aea3bab4e41",
+    "pix": "6541e2074c02272d",
+    "bytes": 212151
+   },
+   {
+    "tool": "shot_turnaround",
+    "tool_rev": 3,
+    "blend": {
+     "path": ".work/c2_variants/test_arm10_fk.blend",
+     "sha": "0de4da39137b"
+    },
+    "cam": {
+     "ortho_scale": 1.14944,
+     "loc": [
+      0.0002,
+      2.9985,
+      0.4998
+     ],
+     "rot": [
+      1.5708,
+      0.0,
+      -3.1416
+     ]
+    },
+    "view": "front",
+    "pose": "as-saved",
+    "res": [
+     512,
+     512
+    ],
+    "extra": {
+     "source": "../.work/c2_variants/test_arm10_fk.blend",
+     "front_dir": [
+      0.0,
+      1.0,
+      0.0
+     ]
+    },
+    "source": {
+     "path": ".work/c2_variants/test_arm10_fk.blend",
+     "sha": "0de4da39137b"
+    },
+    "file": "test_arm10_fk_front.png",
+    "sha": "b620cd2d569bb362",
+    "pix": "3d19314c11f36f5b",
+    "bytes": 212806
+   },
+   {
+    "tool": "shot_turnaround",
+    "tool_rev": 3,
+    "blend": {
+     "path": ".work/c2_variants/test_arm10_fk.blend",
+     "sha": "0de4da39137b"
+    },
+    "cam": null,
+    "view": "grid(front|side|back)",
+    "pose": "as-saved",
+    "res": [
+     512,
+     512
+    ],
+    "extra": {
+     "grid": true
+    },
+    "file": "test_arm10_fk_grid.png",
+    "sha": "114c2fd50963a380",
+    "pix": null,
+    "bytes": 320609
+   },
+   {
+    "tool": "shot_turnaround",
+    "tool_rev": 3,
+    "blend": {
+     "path": ".work/c2_variants/test_arm10_fk.blend",
+     "sha": "0de4da39137b"
+    },
+    "cam": {
+     "ortho_scale": 1.14944,
+     "loc": [
+      -2.9984,
+      -0.0,
+      0.4998
+     ],
+     "rot": [
+      1.5708,
+      -0.0,
+      -1.5708
+     ]
+    },
+    "view": "side",
+    "pose": "as-saved",
+    "res": [
+     512,
+     512
+    ],
+    "extra": {
+     "source": "../.work/c2_variants/test_arm10_fk.blend",
+     "front_dir": [
+      0.0,
+      1.0,
+      0.0
+     ]
+    },
+    "source": {
+     "path": ".work/c2_variants/test_arm10_fk.blend",
+     "sha": "0de4da39137b"
+    },
+    "file": "test_arm10_fk_side.png",
+    "sha": "4801b22d00e22cb1",
+    "pix": "5f0b40c06b14cbfb",
+    "bytes": 187196
+   }
+  ]
+ },
+ "contact_sheet": null,
+ "color_report": null,
+ "vrt": null,
+ "status": "partial",
+ "legacy": true,
+ "source": "backfill_shot_manifest"
+}

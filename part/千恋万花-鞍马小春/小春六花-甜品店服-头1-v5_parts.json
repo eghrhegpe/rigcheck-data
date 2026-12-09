@@ -1,5 +1,5 @@
 {
- "file": "rigcheck-assets/千恋万花-鞍马小春/甜品店服/生成源（tripo3d-p2）/智能网格/小春六花-甜品店服-头1-v5.obj",
+ "file": "rigcheck-assets/千恋万花-鞍马小春/甜品店服/生成源（tripo3d-p2）/智能网格/头/小春六花-甜品店服-头1-v5.obj",
  "src_sha": "f17110504ecdc188",
  "tool_rev": 2,
  "mb": 1.25,
@@ -41,7 +41,10 @@
    "hole_ratio": 0.07,
    "nm_ratio": 0.005,
    "suspect": "",
-   "y_band": 0.7
+   "y_band": 0.7,
+   "severity": "WARN",
+   "severity_reason": "非流形42条/顶点10 翻转10条",
+   "severity_tag": "STRUCTURAL"
   },
   {
    "root": 21600,
@@ -73,7 +76,10 @@
    "hole_ratio": 0.02,
    "nm_ratio": 0.007,
    "suspect": "",
-   "y_band": 0.79
+   "y_band": 0.79,
+   "severity": "WARN",
+   "severity_reason": "非流形42条/顶点5",
+   "severity_tag": "STRUCTURAL"
   },
   {
    "root": 21140,
@@ -105,7 +111,10 @@
    "hole_ratio": 0.06,
    "nm_ratio": 0.052,
    "suspect": "非流形5%",
-   "y_band": 0.84
+   "y_band": 0.84,
+   "severity": "WARN",
+   "severity_reason": "非流形73条/顶点10 翻转9条",
+   "severity_tag": "STRUCTURAL"
   },
   {
    "root": 17823,
@@ -137,7 +146,10 @@
    "hole_ratio": 0.01,
    "nm_ratio": 0.002,
    "suspect": "",
-   "y_band": 0.27
+   "y_band": 0.27,
+   "severity": "INFO",
+   "severity_reason": "非流形2条（接缝读数）",
+   "severity_tag": ""
   },
   {
    "root": 17698,
@@ -169,7 +181,10 @@
    "hole_ratio": 0.02,
    "nm_ratio": 0.0,
    "suspect": "",
-   "y_band": 0.26
+   "y_band": 0.26,
+   "severity": "INFO",
+   "severity_reason": "开放薄面",
+   "severity_tag": ""
   },
   {
    "root": 17385,
@@ -201,7 +216,10 @@
    "hole_ratio": 0.27,
    "nm_ratio": 0.004,
    "suspect": "",
-   "y_band": 0.69
+   "y_band": 0.69,
+   "severity": "INFO",
+   "severity_reason": "非流形2条（接缝读数） 开放薄面",
+   "severity_tag": ""
   },
   {
    "root": 7966,
@@ -233,7 +251,10 @@
    "hole_ratio": 0.26,
    "nm_ratio": 0.0,
    "suspect": "",
-   "y_band": 0.69
+   "y_band": 0.69,
+   "severity": "INFO",
+   "severity_reason": "开放薄面",
+   "severity_tag": ""
   },
   {
    "root": 22119,
@@ -265,7 +286,10 @@
    "hole_ratio": 0.14,
    "nm_ratio": 0.0,
    "suspect": "",
-   "y_band": 0.51
+   "y_band": 0.51,
+   "severity": "OK",
+   "severity_reason": "",
+   "severity_tag": ""
   },
   {
    "root": 22208,
@@ -297,7 +321,10 @@
    "hole_ratio": 0.1,
    "nm_ratio": 0.002,
    "suspect": "",
-   "y_band": 0.47
+   "y_band": 0.47,
+   "severity": "INFO",
+   "severity_reason": "非流形1条（接缝读数）",
+   "severity_tag": ""
   },
   {
    "root": 11542,
@@ -329,7 +356,10 @@
    "hole_ratio": 0.0,
    "nm_ratio": 0.0,
    "suspect": "",
-   "y_band": 0.81
+   "y_band": 0.81,
+   "severity": "OK",
+   "severity_reason": "",
+   "severity_tag": ""
   },
   {
    "root": 21518,
@@ -361,7 +391,10 @@
    "hole_ratio": 0.02,
    "nm_ratio": 0.014,
    "suspect": "",
-   "y_band": 0.82
+   "y_band": 0.82,
+   "severity": "INFO",
+   "severity_reason": "非流形5条（接缝读数）",
+   "severity_tag": ""
   },
   {
    "root": 17692,
@@ -393,7 +426,10 @@
    "hole_ratio": 0.09,
    "nm_ratio": 0.0,
    "suspect": "",
-   "y_band": 0.27
+   "y_band": 0.27,
+   "severity": "OK",
+   "severity_reason": "",
+   "severity_tag": ""
   },
   {
    "root": 23508,
@@ -425,7 +461,10 @@
    "hole_ratio": 0.53,
    "nm_ratio": 0.0,
    "suspect": "",
-   "y_band": 0.69
+   "y_band": 0.69,
+   "severity": "INFO",
+   "severity_reason": "开放薄面",
+   "severity_tag": ""
   },
   {
    "root": 4812,
@@ -457,7 +496,10 @@
    "hole_ratio": 0.55,
    "nm_ratio": 0.0,
    "suspect": "",
-   "y_band": 0.7
+   "y_band": 0.7,
+   "severity": "INFO",
+   "severity_reason": "开放薄面",
+   "severity_tag": ""
   },
   {
    "root": 23407,
@@ -489,7 +531,10 @@
    "hole_ratio": 0.11,
    "nm_ratio": 0.0,
    "suspect": "",
-   "y_band": 0.65
+   "y_band": 0.65,
+   "severity": "INFO",
+   "severity_reason": "开放薄面",
+   "severity_tag": ""
   },
   {
    "root": 17684,
@@ -521,7 +566,10 @@
    "hole_ratio": 0.03,
    "nm_ratio": 0.004,
    "suspect": "",
-   "y_band": 0.34
+   "y_band": 0.34,
+   "severity": "INFO",
+   "severity_reason": "非流形1条（接缝读数）",
+   "severity_tag": ""
   },
   {
    "root": 15224,
@@ -553,7 +601,10 @@
    "hole_ratio": 0.24,
    "nm_ratio": 0.0,
    "suspect": "",
-   "y_band": 0.55
+   "y_band": 0.55,
+   "severity": "INFO",
+   "severity_reason": "开放薄面",
+   "severity_tag": ""
   },
   {
    "root": 15229,
@@ -585,7 +636,10 @@
    "hole_ratio": 0.14,
    "nm_ratio": 0.0,
    "suspect": "",
-   "y_band": 0.56
+   "y_band": 0.56,
+   "severity": "INFO",
+   "severity_reason": "开放薄面",
+   "severity_tag": ""
   },
   {
    "root": 22234,
@@ -617,7 +671,10 @@
    "hole_ratio": 0.08,
    "nm_ratio": 0.0,
    "suspect": "",
-   "y_band": 0.49
+   "y_band": 0.49,
+   "severity": "INFO",
+   "severity_reason": "开放薄面",
+   "severity_tag": ""
   },
   {
    "root": 22095,
@@ -649,7 +706,10 @@
    "hole_ratio": 0.98,
    "nm_ratio": 0.0,
    "suspect": "",
-   "y_band": 0.59
+   "y_band": 0.59,
+   "severity": "INFO",
+   "severity_reason": "开放薄面",
+   "severity_tag": ""
   },
   {
    "root": 14534,
@@ -681,7 +741,10 @@
    "hole_ratio": 0.06,
    "nm_ratio": 0.071,
    "suspect": "非流形7%",
-   "y_band": 0.37
+   "y_band": 0.37,
+   "severity": "INFO",
+   "severity_reason": "非流形10条（接缝读数）",
+   "severity_tag": ""
   },
   {
    "root": 15439,
@@ -713,7 +776,10 @@
    "hole_ratio": 0.03,
    "nm_ratio": 0.0,
    "suspect": "",
-   "y_band": 0.82
+   "y_band": 0.82,
+   "severity": "INFO",
+   "severity_reason": "开放薄面",
+   "severity_tag": ""
   },
   {
    "root": 2835,
@@ -745,7 +811,10 @@
    "hole_ratio": 0.05,
    "nm_ratio": 0.009,
    "suspect": "",
-   "y_band": 0.77
+   "y_band": 0.77,
+   "severity": "INFO",
+   "severity_reason": "非流形1条（接缝读数）",
+   "severity_tag": ""
   },
   {
    "root": 5045,
@@ -777,7 +846,10 @@
    "hole_ratio": 0.99,
    "nm_ratio": 0.0,
    "suspect": "",
-   "y_band": 0.64
+   "y_band": 0.64,
+   "severity": "INFO",
+   "severity_reason": "开放薄面",
+   "severity_tag": ""
   },
   {
    "root": 23640,
@@ -809,7 +881,10 @@
    "hole_ratio": 0.99,
    "nm_ratio": 0.0,
    "suspect": "",
-   "y_band": 0.54
+   "y_band": 0.54,
+   "severity": "INFO",
+   "severity_reason": "开放薄面",
+   "severity_tag": ""
   },
   {
    "root": 16005,
@@ -841,7 +916,10 @@
    "hole_ratio": 0.2,
    "nm_ratio": 0.277,
    "suspect": "非流形28%",
-   "y_band": 0.64
+   "y_band": 0.64,
+   "severity": "INFO",
+   "severity_reason": "非流形26条（接缝读数）",
+   "severity_tag": ""
   },
   {
    "root": 18195,
@@ -873,7 +951,10 @@
    "hole_ratio": 0.98,
    "nm_ratio": 0.0,
    "suspect": "",
-   "y_band": 0.51
+   "y_band": 0.51,
+   "severity": "INFO",
+   "severity_reason": "开放薄面",
+   "severity_tag": ""
   },
   {
    "root": 9071,
@@ -905,7 +986,10 @@
    "hole_ratio": 0.09,
    "nm_ratio": 0.022,
    "suspect": "非流形2%",
-   "y_band": 0.79
+   "y_band": 0.79,
+   "severity": "INFO",
+   "severity_reason": "非流形2条（接缝读数）",
+   "severity_tag": ""
   },
   {
    "root": 7913,
@@ -937,7 +1021,10 @@
    "hole_ratio": 0.25,
    "nm_ratio": 0.0,
    "suspect": "",
-   "y_band": 0.67
+   "y_band": 0.67,
+   "severity": "INFO",
+   "severity_reason": "开放薄面",
+   "severity_tag": ""
   },
   {
    "root": 2311,
@@ -969,7 +1056,10 @@
    "hole_ratio": 0.24,
    "nm_ratio": 0.0,
    "suspect": "",
-   "y_band": 0.67
+   "y_band": 0.67,
+   "severity": "WARN",
+   "severity_reason": "翻转12条",
+   "severity_tag": "TOPOLOGY"
   },
   {
    "root": 24277,
@@ -1001,7 +1091,10 @@
    "hole_ratio": 0.88,
    "nm_ratio": 0.046,
    "suspect": "非流形5%",
-   "y_band": 0.71
+   "y_band": 0.71,
+   "severity": "INFO",
+   "severity_reason": "非流形4条（接缝读数）",
+   "severity_tag": ""
   },
   {
    "root": 5164,
@@ -1033,7 +1126,10 @@
    "hole_ratio": 0.98,
    "nm_ratio": 0.0,
    "suspect": "",
-   "y_band": 0.67
+   "y_band": 0.67,
+   "severity": "INFO",
+   "severity_reason": "开放薄面",
+   "severity_tag": ""
   },
   {
    "root": 10943,
@@ -1065,7 +1161,10 @@
    "hole_ratio": 0.98,
    "nm_ratio": 0.0,
    "suspect": "",
-   "y_band": 0.6
+   "y_band": 0.6,
+   "severity": "INFO",
+   "severity_reason": "开放薄面",
+   "severity_tag": ""
   },
   {
    "root": 20730,
@@ -1097,7 +1196,10 @@
    "hole_ratio": 0.0,
    "nm_ratio": 0.0,
    "suspect": "",
-   "y_band": 0.86
+   "y_band": 0.86,
+   "severity": "OK",
+   "severity_reason": "",
+   "severity_tag": ""
   },
   {
    "root": 20860,
@@ -1129,7 +1231,10 @@
    "hole_ratio": 0.0,
    "nm_ratio": 0.0,
    "suspect": "",
-   "y_band": 0.85
+   "y_band": 0.85,
+   "severity": "OK",
+   "severity_reason": "",
+   "severity_tag": ""
   },
   {
    "root": 20634,
@@ -1161,7 +1266,10 @@
    "hole_ratio": 0.0,
    "nm_ratio": 0.0,
    "suspect": "",
-   "y_band": 0.85
+   "y_band": 0.85,
+   "severity": "OK",
+   "severity_reason": "",
+   "severity_tag": ""
   },
   {
    "root": 20518,
@@ -1193,7 +1301,10 @@
    "hole_ratio": 0.03,
    "nm_ratio": 0.0,
    "suspect": "",
-   "y_band": 0.84
+   "y_band": 0.84,
+   "severity": "INFO",
+   "severity_reason": "开放薄面",
+   "severity_tag": ""
   },
   {
    "root": 8120,
@@ -1225,7 +1336,10 @@
    "hole_ratio": 0.98,
    "nm_ratio": 0.0,
    "suspect": "",
-   "y_band": 0.6
+   "y_band": 0.6,
+   "severity": "INFO",
+   "severity_reason": "开放薄面",
+   "severity_tag": ""
   },
   {
    "root": 20570,
@@ -1257,7 +1371,10 @@
    "hole_ratio": 0.04,
    "nm_ratio": 0.041,
    "suspect": "非流形4%",
-   "y_band": 0.84
+   "y_band": 0.84,
+   "severity": "INFO",
+   "severity_reason": "非流形3条（接缝读数）",
+   "severity_tag": ""
   },
   {
    "root": 9125,
@@ -1289,7 +1406,10 @@
    "hole_ratio": 0.99,
    "nm_ratio": 0.0,
    "suspect": "",
-   "y_band": 0.75
+   "y_band": 0.75,
+   "severity": "INFO",
+   "severity_reason": "开放薄面",
+   "severity_tag": ""
   },
   {
    "root": 19499,
@@ -1321,7 +1441,10 @@
    "hole_ratio": 0.99,
    "nm_ratio": 0.0,
    "suspect": "",
-   "y_band": 0.75
+   "y_band": 0.75,
+   "severity": "INFO",
+   "severity_reason": "开放薄面",
+   "severity_tag": ""
   },
   {
    "root": 20826,
@@ -1353,7 +1476,10 @@
    "hole_ratio": 0.04,
    "nm_ratio": 0.016,
    "suspect": "",
-   "y_band": 0.85
+   "y_band": 0.85,
+   "severity": "INFO",
+   "severity_reason": "非流形1条（接缝读数） 开放薄面",
+   "severity_tag": ""
   },
   {
    "root": 20667,
@@ -1385,7 +1511,10 @@
    "hole_ratio": 0.04,
    "nm_ratio": 0.016,
    "suspect": "",
-   "y_band": 0.85
+   "y_band": 0.85,
+   "severity": "INFO",
+   "severity_reason": "非流形1条（接缝读数） 开放薄面",
+   "severity_tag": ""
   },
   {
    "root": 20743,
@@ -1417,7 +1546,10 @@
    "hole_ratio": 0.05,
    "nm_ratio": 0.05,
    "suspect": "非流形5%",
-   "y_band": 0.84
+   "y_band": 0.84,
+   "severity": "INFO",
+   "severity_reason": "非流形3条（接缝读数）",
+   "severity_tag": ""
   },
   {
    "root": 7773,
@@ -1449,7 +1581,10 @@
    "hole_ratio": 0.5,
    "nm_ratio": 0.0,
    "suspect": "",
-   "y_band": 0.67
+   "y_band": 0.67,
+   "severity": "INFO",
+   "severity_reason": "开放薄面",
+   "severity_tag": ""
   },
   {
    "root": 16219,
@@ -1481,7 +1616,10 @@
    "hole_ratio": 0.5,
    "nm_ratio": 0.0,
    "suspect": "",
-   "y_band": 0.67
+   "y_band": 0.67,
+   "severity": "INFO",
+   "severity_reason": "开放薄面",
+   "severity_tag": ""
   },
   {
    "root": 4282,
@@ -1513,7 +1651,10 @@
    "hole_ratio": 0.0,
    "nm_ratio": 0.0,
    "suspect": "",
-   "y_band": 0.85
+   "y_band": 0.85,
+   "severity": "OK",
+   "severity_reason": "",
+   "severity_tag": ""
   },
   {
    "root": 7967,
@@ -1545,7 +1686,10 @@
    "hole_ratio": 0.98,
    "nm_ratio": 0.0,
    "suspect": "",
-   "y_band": 0.71
+   "y_band": 0.71,
+   "severity": "INFO",
+   "severity_reason": "开放薄面",
+   "severity_tag": ""
   },
   {
    "root": 2321,
@@ -1577,7 +1721,10 @@
    "hole_ratio": 0.98,
    "nm_ratio": 0.0,
    "suspect": "",
-   "y_band": 0.71
+   "y_band": 0.71,
+   "severity": "INFO",
+   "severity_reason": "开放薄面",
+   "severity_tag": ""
   },
   {
    "root": 695,
@@ -1609,7 +1756,10 @@
    "hole_ratio": 0.95,
    "nm_ratio": 0.0,
    "suspect": "",
-   "y_band": 0.68
+   "y_band": 0.68,
+   "severity": "INFO",
+   "severity_reason": "开放薄面",
+   "severity_tag": ""
   },
   {
    "root": 844,
@@ -1641,7 +1791,10 @@
    "hole_ratio": 0.95,
    "nm_ratio": 0.0,
    "suspect": "",
-   "y_band": 0.67
+   "y_band": 0.67,
+   "severity": "INFO",
+   "severity_reason": "开放薄面",
+   "severity_tag": ""
   },
   {
    "root": 886,
@@ -1673,7 +1826,10 @@
    "hole_ratio": 0.95,
    "nm_ratio": 0.0,
    "suspect": "",
-   "y_band": 0.69
+   "y_band": 0.69,
+   "severity": "INFO",
+   "severity_reason": "开放薄面",
+   "severity_tag": ""
   },
   {
    "root": 2235,
@@ -1705,7 +1861,10 @@
    "hole_ratio": 0.95,
    "nm_ratio": 0.0,
    "suspect": "",
-   "y_band": 0.68
+   "y_band": 0.68,
+   "severity": "INFO",
+   "severity_reason": "开放薄面",
+   "severity_tag": ""
   },
   {
    "root": 2256,
@@ -1737,7 +1896,10 @@
    "hole_ratio": 0.95,
    "nm_ratio": 0.0,
    "suspect": "",
-   "y_band": 0.67
+   "y_band": 0.67,
+   "severity": "INFO",
+   "severity_reason": "开放薄面",
+   "severity_tag": ""
   },
   {
    "root": 2212,
@@ -1769,7 +1931,10 @@
    "hole_ratio": 0.95,
    "nm_ratio": 0.0,
    "suspect": "",
-   "y_band": 0.65
+   "y_band": 0.65,
+   "severity": "INFO",
+   "severity_reason": "开放薄面",
+   "severity_tag": ""
   },
   {
    "root": 2299,
@@ -1801,7 +1966,10 @@
    "hole_ratio": 0.95,
    "nm_ratio": 0.0,
    "suspect": "",
-   "y_band": 0.69
+   "y_band": 0.69,
+   "severity": "INFO",
+   "severity_reason": "开放薄面",
+   "severity_tag": ""
   },
   {
    "root": 756,
@@ -1833,7 +2001,10 @@
    "hole_ratio": 0.95,
    "nm_ratio": 0.0,
    "suspect": "",
-   "y_band": 0.65
+   "y_band": 0.65,
+   "severity": "INFO",
+   "severity_reason": "开放薄面",
+   "severity_tag": ""
   }
  ]
 }

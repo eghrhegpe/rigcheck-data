@@ -1,0 +1,471 @@
+{
+ "asset": "koharu",
+ "blend_hygiene": {
+  "verts": 29936,
+  "influence_hist": {
+   "1": 2512,
+   "2": 8659,
+   "3": 3756,
+   "4": 11934,
+   "5": 360,
+   "6": 673,
+   "7": 1121,
+   "8": 694,
+   "9": 227
+  },
+  "max_influences": 9,
+  "wsum_median": 0.9702,
+  "wsum_min": 0.7132,
+  "wsum_max": 2.117,
+  "wsum_bad": 24526,
+  "top1_median": 0.636,
+  "top1_lt_0.5": 0.2892,
+  "top1_lt_0.3": 0.0632
+ },
+ "glb_hygiene": {
+  "verts": 171526,
+  "influence_hist": {
+   "1": 15111,
+   "2": 50952,
+   "3": 21440,
+   "4": 66751,
+   "5": 2087,
+   "6": 3763,
+   "7": 6425,
+   "8": 3799,
+   "9": 1198
+  },
+  "max_influences": 9,
+  "wsum_median": 1.0,
+  "wsum_bad": 0
+ },
+ "min_edge_mm": 2.0,
+ "poses": [
+  {
+   "bone": "DEF-spine.002",
+   "deg": 0.0,
+   "pairs": [
+    {
+     "pair": "DEF-spine.006",
+     "n": 24088,
+     "p999": 3.078,
+     "abs_p999_mm": 65.1,
+     "abs_max_mm": 99.5,
+     "l1_med": 0.009,
+     "stretch_share": 0.0291
+    },
+    {
+     "pair": "DEF-breast.R",
+     "n": 5432,
+     "p999": 3.429,
+     "abs_p999_mm": 34.7,
+     "abs_max_mm": 39.7,
+     "l1_med": 0.016,
+     "stretch_share": 0.0125
+    },
+    {
+     "pair": "DEF-spine.005",
+     "n": 4374,
+     "p999": 3.413,
+     "abs_p999_mm": 27.9,
+     "abs_max_mm": 38.2,
+     "l1_med": 0.062,
+     "stretch_share": 0.0464
+    },
+    {
+     "pair": "DEF-breast.L",
+     "n": 5614,
+     "p999": 2.457,
+     "abs_p999_mm": 26.7,
+     "abs_max_mm": 30.0,
+     "l1_med": 0.013,
+     "stretch_share": 0.0021
+    },
+    {
+     "pair": "DEF-shoulder.R",
+     "n": 2966,
+     "p999": 4.516,
+     "abs_p999_mm": 22.6,
+     "abs_max_mm": 22.9,
+     "l1_med": 0.054,
+     "stretch_share": 0.0607
+    },
+    {
+     "pair": "DEF-shoulder.L",
+     "n": 2921,
+     "p999": 3.741,
+     "abs_p999_mm": 14.9,
+     "abs_max_mm": 22.0,
+     "l1_med": 0.062,
+     "stretch_share": 0.0633
+    },
+    {
+     "pair": "DEF-upper_arm.L",
+     "n": 6789,
+     "p999": 2.211,
+     "abs_p999_mm": 9.4,
+     "abs_max_mm": 9.9,
+     "l1_med": 0.038,
+     "stretch_share": 0.0021
+    },
+    {
+     "pair": "DEF-spine.001|DEF-spine.002",
+     "n": 222,
+     "p999": 1.781,
+     "abs_p999_mm": 6.9,
+     "abs_max_mm": 6.9,
+     "l1_med": 0.143,
+     "stretch_share": 0.0
+    },
+    {
+     "pair": "DEF-spine.001",
+     "n": 5877,
+     "p999": 1.727,
+     "abs_p999_mm": 6.4,
+     "abs_max_mm": 8.3,
+     "l1_med": 0.058,
+     "stretch_share": 0.0003
+    },
+    {
+     "pair": "DEF-spine.003",
+     "n": 827,
+     "p999": 2.858,
+     "abs_p999_mm": 6.3,
+     "abs_max_mm": 6.3,
+     "l1_med": 0.061,
+     "stretch_share": 0.0024
+    },
+    {
+     "pair": "DEF-thigh.R",
+     "n": 20675,
+     "p999": 1.472,
+     "abs_p999_mm": 6.0,
+     "abs_max_mm": 6.9,
+     "l1_med": 0.019,
+     "stretch_share": 0.0001
+    },
+    {
+     "pair": "DEF-thigh.L",
+     "n": 19502,
+     "p999": 1.488,
+     "abs_p999_mm": 5.9,
+     "abs_max_mm": 8.2,
+     "l1_med": 0.021,
+     "stretch_share": 0.0001
+    },
+    {
+     "pair": "DEF-upper_arm.R",
+     "n": 6913,
+     "p999": 1.795,
+     "abs_p999_mm": 3.4,
+     "abs_max_mm": 4.1,
+     "l1_med": 0.035,
+     "stretch_share": 0.0003
+    },
+    {
+     "pair": "DEF-spine.002",
+     "n": 13476,
+     "p999": 1.814,
+     "abs_p999_mm": 3.0,
+     "abs_max_mm": 6.0,
+     "l1_med": 0.033,
+     "stretch_share": 0.0004
+    }
+   ],
+   "l1_bins": [
+    {
+     "l1": "0-0.02",
+     "n": 67110,
+     "p999": 1.53,
+     "abs_p999_mm": 2.2,
+     "abs_max_mm": 3.2,
+     "stretch_share": 0.0001
+    },
+    {
+     "l1": "0.02-0.05",
+     "n": 38553,
+     "p999": 2.137,
+     "abs_p999_mm": 5.7,
+     "abs_max_mm": 7.5,
+     "stretch_share": 0.0018
+    },
+    {
+     "l1": "0.05-0.1",
+     "n": 28871,
+     "p999": 3.157,
+     "abs_p999_mm": 12.1,
+     "abs_max_mm": 18.9,
+     "stretch_share": 0.0124
+    },
+    {
+     "l1": "0.1-9",
+     "n": 32388,
+     "p999": 3.346,
+     "abs_p999_mm": 66.8,
+     "abs_max_mm": 99.5,
+     "stretch_share": 0.0359
+    }
+   ],
+   "worst_edges": [
+    {
+     "abs_mm": 99.46582794189453,
+     "ratio": 2.1507344245910645,
+     "l1": 0.7728930041193962,
+     "l0_mm": 86.44,
+     "a": "DEF-spine.006",
+     "b": "DEF-spine.006",
+     "part": "head"
+    },
+    {
+     "abs_mm": 99.46582794189453,
+     "ratio": 2.1507344245910645,
+     "l1": 0.7728930041193962,
+     "l0_mm": 86.44,
+     "a": "DEF-spine.006",
+     "b": "DEF-spine.006",
+     "part": "head"
+    },
+    {
+     "abs_mm": 94.82579040527344,
+     "ratio": 2.013434886932373,
+     "l1": 1.074106402695179,
+     "l0_mm": 93.57,
+     "a": "DEF-breast.L",
+     "b": "DEF-spine.006",
+     "part": "body"
+    },
+    {
+     "abs_mm": 94.82579040527344,
+     "ratio": 2.013434886932373,
+     "l1": 1.074106402695179,
+     "l0_mm": 93.57,
+     "a": "DEF-breast.L",
+     "b": "DEF-spine.006",
+     "part": "head"
+    },
+    {
+     "abs_mm": 89.9237289428711,
+     "ratio": 2.106060028076172,
+     "l1": 0.7666722312569618,
+     "l0_mm": 81.3,
+     "a": "DEF-spine.006",
+     "b": "DEF-spine.006",
+     "part": "head"
+    }
+   ]
+  },
+  {
+   "bone": "DEF-spine.002",
+   "deg": 0.0,
+   "pairs": [
+    {
+     "pair": "DEF-spine.006",
+     "n": 24088,
+     "p999": 3.091,
+     "abs_p999_mm": 52.0,
+     "abs_max_mm": 74.2,
+     "l1_med": 0.009,
+     "stretch_share": 0.0155
+    },
+    {
+     "pair": "DEF-shoulder.L",
+     "n": 2921,
+     "p999": 3.592,
+     "abs_p999_mm": 20.3,
+     "abs_max_mm": 23.8,
+     "l1_med": 0.062,
+     "stretch_share": 0.0548
+    },
+    {
+     "pair": "DEF-spine.001|DEF-spine.002",
+     "n": 222,
+     "p999": 2.1,
+     "abs_p999_mm": 19.9,
+     "abs_max_mm": 19.9,
+     "l1_med": 0.143,
+     "stretch_share": 0.018
+    },
+    {
+     "pair": "DEF-breast.R",
+     "n": 5432,
+     "p999": 3.037,
+     "abs_p999_mm": 19.2,
+     "abs_max_mm": 21.8,
+     "l1_med": 0.016,
+     "stretch_share": 0.0037
+    },
+    {
+     "pair": "DEF-shoulder.R",
+     "n": 2966,
+     "p999": 4.765,
+     "abs_p999_mm": 16.1,
+     "abs_max_mm": 20.9,
+     "l1_med": 0.054,
+     "stretch_share": 0.0418
+    },
+    {
+     "pair": "DEF-spine.005|DEF-spine.006",
+     "n": 460,
+     "p999": 1.647,
+     "abs_p999_mm": 14.8,
+     "abs_max_mm": 15.2,
+     "l1_med": 0.198,
+     "stretch_share": 0.0
+    },
+    {
+     "pair": "DEF-spine.001",
+     "n": 5877,
+     "p999": 1.991,
+     "abs_p999_mm": 14.7,
+     "abs_max_mm": 18.6,
+     "l1_med": 0.058,
+     "stretch_share": 0.0007
+    },
+    {
+     "pair": "DEF-spine.005",
+     "n": 4374,
+     "p999": 3.832,
+     "abs_p999_mm": 11.9,
+     "abs_max_mm": 14.8,
+     "l1_med": 0.062,
+     "stretch_share": 0.0265
+    },
+    {
+     "pair": "DEF-thigh.L",
+     "n": 19502,
+     "p999": 1.729,
+     "abs_p999_mm": 9.3,
+     "abs_max_mm": 11.1,
+     "l1_med": 0.021,
+     "stretch_share": 0.0004
+    },
+    {
+     "pair": "DEF-thigh.R",
+     "n": 20675,
+     "p999": 1.591,
+     "abs_p999_mm": 8.3,
+     "abs_max_mm": 11.3,
+     "l1_med": 0.019,
+     "stretch_share": 0.0002
+    },
+    {
+     "pair": "DEF-upper_arm.L",
+     "n": 6789,
+     "p999": 1.946,
+     "abs_p999_mm": 8.2,
+     "abs_max_mm": 9.5,
+     "l1_med": 0.038,
+     "stretch_share": 0.0006
+    },
+    {
+     "pair": "DEF-breast.L",
+     "n": 5614,
+     "p999": 1.92,
+     "abs_p999_mm": 8.0,
+     "abs_max_mm": 9.5,
+     "l1_med": 0.013,
+     "stretch_share": 0.0007
+    },
+    {
+     "pair": "DEF-upper_arm.R",
+     "n": 6913,
+     "p999": 1.828,
+     "abs_p999_mm": 5.3,
+     "abs_max_mm": 7.6,
+     "l1_med": 0.035,
+     "stretch_share": 0.0003
+    },
+    {
+     "pair": "DEF-spine.002",
+     "n": 13476,
+     "p999": 2.333,
+     "abs_p999_mm": 5.3,
+     "abs_max_mm": 6.2,
+     "l1_med": 0.033,
+     "stretch_share": 0.0025
+    }
+   ],
+   "l1_bins": [
+    {
+     "l1": "0-0.02",
+     "n": 67110,
+     "p999": 1.354,
+     "abs_p999_mm": 1.5,
+     "abs_max_mm": 3.3,
+     "stretch_share": 0.0
+    },
+    {
+     "l1": "0.02-0.05",
+     "n": 38553,
+     "p999": 1.991,
+     "abs_p999_mm": 5.5,
+     "abs_max_mm": 7.0,
+     "stretch_share": 0.0009
+    },
+    {
+     "l1": "0.05-0.1",
+     "n": 28871,
+     "p999": 3.037,
+     "abs_p999_mm": 11.3,
+     "abs_max_mm": 15.0,
+     "stretch_share": 0.0096
+    },
+    {
+     "l1": "0.1-9",
+     "n": 32388,
+     "p999": 3.27,
+     "abs_p999_mm": 52.7,
+     "abs_max_mm": 74.2,
+     "stretch_share": 0.0199
+    }
+   ],
+   "worst_edges": [
+    {
+     "abs_mm": 74.1739501953125,
+     "ratio": 1.8581291437149048,
+     "l1": 0.7728930041193962,
+     "l0_mm": 86.44,
+     "a": "DEF-spine.006",
+     "b": "DEF-spine.006",
+     "part": "head"
+    },
+    {
+     "abs_mm": 74.1739501953125,
+     "ratio": 1.8581291437149048,
+     "l1": 0.7728930041193962,
+     "l0_mm": 86.44,
+     "a": "DEF-spine.006",
+     "b": "DEF-spine.006",
+     "part": "head"
+    },
+    {
+     "abs_mm": 70.70284271240234,
+     "ratio": 1.8696434497833252,
+     "l1": 0.7666722312569618,
+     "l0_mm": 81.3,
+     "a": "DEF-spine.006",
+     "b": "DEF-spine.006",
+     "part": "head"
+    },
+    {
+     "abs_mm": 70.70284271240234,
+     "ratio": 1.8696434497833252,
+     "l1": 0.7666722312569618,
+     "l0_mm": 81.3,
+     "a": "DEF-spine.006",
+     "b": "DEF-spine.006",
+     "part": "head"
+    },
+    {
+     "abs_mm": 67.78901672363281,
+     "ratio": 1.724483847618103,
+     "l1": 1.074106402695179,
+     "l0_mm": 93.57,
+     "a": "DEF-breast.L",
+     "b": "DEF-spine.006",
+     "part": "body"
+    }
+   ]
+  }
+ ]
+}

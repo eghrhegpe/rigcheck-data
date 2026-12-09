@@ -1,0 +1,437 @@
+{
+ "ok": true,
+ "verdict": "PASS",
+ "views": {
+  "back": {
+   "size": [
+    1024,
+    1024
+   ],
+   "bbox": [
+    379,
+    66,
+    644,
+    956
+   ],
+   "fg_px": 119743,
+   "fg_frac": 0.1142,
+   "ncomp": 1,
+   "components": [
+    {
+     "px": 119692,
+     "bbox": [
+      379,
+      66,
+      644,
+      956
+     ]
+    }
+   ]
+  },
+  "front": {
+   "size": [
+    1024,
+    1024
+   ],
+   "bbox": [
+    378,
+    66,
+    644,
+    956
+   ],
+   "fg_px": 119158,
+   "fg_frac": 0.1136,
+   "ncomp": 1,
+   "components": [
+    {
+     "px": 119091,
+     "bbox": [
+      378,
+      66,
+      644,
+      956
+     ]
+    }
+   ]
+  },
+  "left": {
+   "size": [
+    1024,
+    1024
+   ],
+   "bbox": [
+    392,
+    66,
+    631,
+    956
+   ],
+   "fg_px": 96986,
+   "fg_frac": 0.0925,
+   "ncomp": 1,
+   "components": [
+    {
+     "px": 96788,
+     "bbox": [
+      392,
+      66,
+      631,
+      956
+     ]
+    }
+   ]
+  },
+  "right": {
+   "size": [
+    1024,
+    1024
+   ],
+   "bbox": [
+    392,
+    66,
+    631,
+    956
+   ],
+   "fg_px": 96445,
+   "fg_frac": 0.092,
+   "ncomp": 1,
+   "components": [
+    {
+     "px": 96209,
+     "bbox": [
+      392,
+      66,
+      631,
+      956
+     ]
+    }
+   ]
+  }
+ },
+ "checks": [
+  {
+   "id": "C0",
+   "level": "pass",
+   "msg": "视图 4 张",
+   "values": {
+    "views": [
+     "back",
+     "front",
+     "left",
+     "right"
+    ]
+   },
+   "escalate_under_strict": true
+  },
+  {
+   "id": "C1",
+   "level": "pass",
+   "msg": "正交组顶差 0px / 底差 0px（容差 2px）",
+   "values": {
+    "dbot": 0,
+    "dtop": 0,
+    "tol": 2
+   },
+   "escalate_under_strict": true,
+   "cause": "ok",
+   "summary": "正交高度差 顶0/底0px",
+   "evidence": [
+    {
+     "view": "back",
+     "metric": "top_y",
+     "value": 66
+    },
+    {
+     "view": "back",
+     "metric": "bottom_y",
+     "value": 957
+    }
+   ]
+  },
+  {
+   "id": "C2",
+   "level": "pass",
+   "msg": "profile corr 1.000 / 局部 6px @row 27；同帧边缘 max 0px / 连续 0行 / 收缩 0.00% / shift [0.0, 0.0]；聚合 PASS（ok）",
+   "values": {
+    "edge_band_delta_max": 0.0,
+    "edge_centroid_shift": [
+     0.0,
+     0.0
+    ],
+    "edge_detail": {
+     "back": {
+      "band_fg_delta_bands": [],
+      "band_fg_delta_max_frac": 0.0,
+      "band_rows": 16,
+      "centroid_shift_px": [
+       0.0,
+       0.0
+      ],
+      "expand_area_frac": 0.0,
+      "expand_area_px": 0.0,
+      "floor_px": 2,
+      "frac_rows_over_floor": 0.0,
+      "height": 1024,
+      "max_dev_row": 0,
+      "max_dev_side": "right",
+      "max_edge_dev_px": 0,
+      "max_run_over_floor": 0,
+      "p95_edge_dev_px": 0.0,
+      "run_min": 4,
+      "shift_over_floor": false,
+      "shrink_area_frac": 0.0,
+      "shrink_area_px": 0.0,
+      "verdict": "PASS",
+      "view": "back"
+     },
+     "front": {
+      "band_fg_delta_bands": [],
+      "band_fg_delta_max_frac": 0.0,
+      "band_rows": 16,
+      "centroid_shift_px": [
+       0.0,
+       0.0
+      ],
+      "expand_area_frac": 0.0,
+      "expand_area_px": 0.0,
+      "floor_px": 2,
+      "frac_rows_over_floor": 0.0,
+      "height": 1024,
+      "max_dev_row": 0,
+      "max_dev_side": "right",
+      "max_edge_dev_px": 0,
+      "max_run_over_floor": 0,
+      "p95_edge_dev_px": 0.0,
+      "run_min": 4,
+      "shift_over_floor": false,
+      "shrink_area_frac": 0.0,
+      "shrink_area_px": 0.0,
+      "verdict": "PASS",
+      "view": "front"
+     },
+     "left": {
+      "band_fg_delta_bands": [],
+      "band_fg_delta_max_frac": 0.0,
+      "band_rows": 16,
+      "centroid_shift_px": [
+       0.0,
+       0.0
+      ],
+      "expand_area_frac": 0.0,
+      "expand_area_px": 0.0,
+      "floor_px": 2,
+      "frac_rows_over_floor": 0.0,
+      "height": 1024,
+      "max_dev_row": 0,
+      "max_dev_side": "right",
+      "max_edge_dev_px": 0,
+      "max_run_over_floor": 0,
+      "p95_edge_dev_px": 0.0,
+      "run_min": 4,
+      "shift_over_floor": false,
+      "shrink_area_frac": 0.0,
+      "shrink_area_px": 0.0,
+      "verdict": "PASS",
+      "view": "left"
+     },
+     "right": {
+      "band_fg_delta_bands": [],
+      "band_fg_delta_max_frac": 0.0,
+      "band_rows": 16,
+      "centroid_shift_px": [
+       0.0,
+       0.0
+      ],
+      "expand_area_frac": 0.0,
+      "expand_area_px": 0.0,
+      "floor_px": 2,
+      "frac_rows_over_floor": 0.0,
+      "height": 1024,
+      "max_dev_row": 0,
+      "max_dev_side": "right",
+      "max_edge_dev_px": 0,
+      "max_run_over_floor": 0,
+      "p95_edge_dev_px": 0.0,
+      "run_min": 4,
+      "shift_over_floor": false,
+      "shrink_area_frac": 0.0,
+      "shrink_area_px": 0.0,
+      "verdict": "PASS",
+      "view": "right"
+     }
+    },
+    "edge_flagged_views": [],
+    "edge_max_px": 0,
+    "edge_max_run": 0,
+    "edge_reason": "ok",
+    "edge_record_only": false,
+    "edge_shrink_frac": 0.0,
+    "edge_verdict": "PASS",
+    "edge_views": 4,
+    "legacy_metrics": {
+     "corr": 0.9997,
+     "profile_dev_frac": 0.0235,
+     "profile_dev_max_px": 6,
+     "profile_dev_max_row": 27,
+     "profile_dev_p95_px": 2.0
+    }
+   },
+   "escalate_under_strict": false,
+   "cause": "ok",
+   "summary": "边缘聚合 PASS（ok）",
+   "evidence": [
+    {
+     "view": "back",
+     "row": 0,
+     "side": "right",
+     "metric": "edge_dev_px",
+     "value": 0
+    },
+    {
+     "view": "back",
+     "metric": "run_over_floor",
+     "value": 0
+    },
+    {
+     "view": "back",
+     "bands": [],
+     "metric": "band_fg_delta_frac",
+     "value": 0.0
+    }
+   ]
+  },
+  {
+   "id": "C3",
+   "level": "pass",
+   "msg": "left vs flip(right) 身体 IoU 0.990（下限 0.9；全身 0.990，去头顶 20% 仅记录）",
+   "values": {
+    "head_frac_cropped": 0.2,
+    "iou": 0.9898,
+    "iou_full": 0.9903
+   },
+   "escalate_under_strict": true,
+   "cause": "ok",
+   "summary": "身体镜像 IoU 0.990",
+   "evidence": [
+    {
+     "views": [
+      "left",
+      "right"
+     ],
+     "metric": "body_iou",
+     "value": 0.9898
+    }
+   ]
+  },
+  {
+   "id": "C4",
+   "level": "pass",
+   "msg": "无断体、无远端碎屑；各视图块数 {'back': 1, 'front': 1, 'left': 1, 'right': 1}（仅记录，不判一致）",
+   "values": {
+    "counts": {
+     "back": 1,
+     "front": 1,
+     "left": 1,
+     "right": 1
+    }
+   },
+   "escalate_under_strict": true,
+   "cause": "ok",
+   "summary": "无断体、无远端碎屑"
+  },
+  {
+   "id": "C5",
+   "level": "pass",
+   "msg": "最像的一对 back/front 轮廓 IoU 0.669（上限 0.97），像素均差 28.8（> 6.0，非同图）",
+   "values": {
+    "iou": 0.6691,
+    "mad": 28.79,
+    "pair": "back/front"
+   },
+   "escalate_under_strict": true,
+   "cause": "ok",
+   "summary": "最像一对 back/front IoU 0.669",
+   "evidence": [
+    {
+     "views": [
+      "back",
+      "front"
+     ],
+     "metric": "iou",
+     "value": 0.6691
+    }
+   ]
+  },
+  {
+   "id": "C6",
+   "level": "pass",
+   "msg": "配色 ΔE2000 max 0.02（warn≥3.0 / fail≥6.0，暂定）；量化色 Jaccard 0.92（仅记录；均值色门控 关，阈值 0.45），均值色 ΔE2000 max 1.84",
+   "values": {
+    "deltae_fail": 6.0,
+    "deltae_max": 0.02,
+    "deltae_mean": 0.0,
+    "deltae_side": null,
+    "deltae_views": {
+     "back": 0.0,
+     "front": 0.0,
+     "left": 0.0,
+     "right": 0.02
+    },
+    "deltae_warn": 3.0,
+    "gate_jaccard": 0.45,
+    "jaccard": 0.923,
+    "mean_color_deltae_max": 1.84,
+    "mean_color_deltae_views": {
+     "back": 1.84,
+     "front": 1.28,
+     "left": 1.39,
+     "right": 1.84
+    }
+   },
+   "escalate_under_strict": false,
+   "cause": "ok",
+   "summary": "配色一致",
+   "evidence": [
+    {
+     "view": "right",
+     "metric": "palette_deltae",
+     "value": 0.016321566666595733
+    },
+    {
+     "view": "back",
+     "metric": "mean_color_deltae",
+     "value": 1.837824597493771
+    },
+    {
+     "metric": "jaccard",
+     "value": 0.923
+    }
+   ]
+  }
+ ],
+ "n_fail": 0,
+ "n_untested": 0,
+ "n_na": 0,
+ "images": {
+  "back": "7bf9bdfe213e6b55",
+  "front": "9a0bc12c6779a226",
+  "left": "b90b8e3c052fd010",
+  "right": "581fb99b81a82bd4"
+ },
+ "asset": "matsuri_tripo_animated",
+ "view_order": [
+  "front",
+  "left",
+  "right",
+  "back"
+ ],
+ "generated": "2026-12-08T21:13:37",
+ "schema": 1,
+ "status": "complete",
+ "digest": "d59eae1558f7f766",
+ "qa_verdict": "pass",
+ "overall": "pass",
+ "gate": "pass",
+ "tool_rev": "view_selfcheck",
+ "contact_sheet_path": "/home/user/dev/AI-3d-model-library/_rigcheck/reports/shots/matsuri_tripo_animated/contact_sheet.png",
+ "vrt_report_path": "/home/user/dev/AI-3d-model-library/_rigcheck/reports/shots/matsuri_tripo_animated/vrt/4ab205baad64742f"
+}

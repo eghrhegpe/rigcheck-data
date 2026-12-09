@@ -1,0 +1,81 @@
+{
+ "files": 77,
+ "prod": 13438,
+ "test": 2903,
+ "total": 16341,
+ "baseline": {
+  "prod": 12730,
+  "test": 2648,
+  "total": 15378
+ },
+ "deleted": [
+  "contact_sheet.py",
+  "preview_sheet.py",
+  "shot_util.py",
+  "test_preview_sheet.py",
+  "legend_render.py"
+ ],
+ "new": [],
+ "changed": [
+  {
+   "name": "anim_render.py",
+   "from": 202,
+   "to": 207
+  },
+  {
+   "name": "pose_shot.py",
+   "from": 462,
+   "to": 457
+  },
+  {
+   "name": "preview_parts.py",
+   "from": 281,
+   "to": 280
+  },
+  {
+   "name": "ref_overlay_render.py",
+   "from": 260,
+   "to": 257
+  },
+  {
+   "name": "shotlib.py",
+   "from": 577,
+   "to": 788
+  },
+  {
+   "name": "smart_render.py",
+   "from": 134,
+   "to": 132
+  },
+  {
+   "name": "test_view_selfcheck.py",
+   "from": 366,
+   "to": 402
+  },
+  {
+   "name": "turntable_render.py",
+   "from": 132,
+   "to": 130
+  },
+  {
+   "name": "view_selfcheck.py",
+   "from": 886,
+   "to": 628
+  },
+  {
+   "name": "sheet.py",
+   "from": 116,
+   "to": 470
+  }
+ ],
+ "budget": {
+  "prod": 2400,
+  "test": 700,
+  "fixtures_max": 350
+ },
+ "fixtures": 0,
+ "over": [
+  "prod 13438>2400",
+  "test 2903>700"
+ ]
+}

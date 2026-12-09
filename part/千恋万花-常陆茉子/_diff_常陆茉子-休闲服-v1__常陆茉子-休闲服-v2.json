@@ -3,7 +3,9 @@
  "b": "常陆茉子-休闲服-v2.obj",
  "src_sha_a": "5abc554b8269cf1b",
  "src_sha_b": "f7c0c71c42c9211c",
- "tool_rev": 1,
+ "tool_rev": 2,
+ "metric_rev": 2,
+ "mode": "rev",
  "metrics": [
   {
    "key": "verts",
@@ -99,10 +101,10 @@
    "key": "sheet_comps",
    "label": "薄片块",
    "a": 0,
-   "b": 1,
-   "delta": 1,
+   "b": 0,
+   "delta": 0,
    "direction": -1,
-   "worse": true
+   "worse": false
   },
   {
    "key": "uv",

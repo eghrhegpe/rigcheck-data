@@ -1,0 +1,73 @@
+{
+  "family": "inject",
+  "members": [
+    {
+      "name": "inject_c1",
+      "verdict": "FAIL",
+      "checks": {
+        "C0": "pass",
+        "C1": "fail",
+        "C2": "pass",
+        "C3": "na",
+        "C4": "pass",
+        "C5": "pass",
+        "C6": "pass"
+      }
+    },
+    {
+      "name": "inject_c2",
+      "verdict": "PASS",
+      "checks": {
+        "C0": "pass",
+        "C1": "pass",
+        "C2": "pass",
+        "C3": "na",
+        "C4": "pass",
+        "C5": "pass",
+        "C6": "pass"
+      }
+    },
+    {
+      "name": "inject_c4",
+      "verdict": "FAIL",
+      "checks": {
+        "C0": "pass",
+        "C1": "pass",
+        "C2": "pass",
+        "C3": "na",
+        "C4": "fail",
+        "C5": "pass",
+        "C6": "pass"
+      }
+    },
+    {
+      "name": "inject_c5",
+      "verdict": "FAIL",
+      "checks": {
+        "C0": "pass",
+        "C1": "pass",
+        "C2": "pass",
+        "C3": "na",
+        "C4": "pass",
+        "C5": "fail",
+        "C6": "pass"
+      }
+    },
+    {
+      "name": "inject_c6",
+      "verdict": "FAIL",
+      "checks": {
+        "C0": "pass",
+        "C1": "pass",
+        "C2": "pass",
+        "C3": "na",
+        "C4": "pass",
+        "C5": "pass",
+        "C6": "fail"
+      }
+    }
+  ],
+  "pages": [
+    "reports/fixtures/families/inject/contact_sheet.png"
+  ]
+}

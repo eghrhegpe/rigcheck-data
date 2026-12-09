@@ -1,0 +1,32 @@
+{
+  "title": "contact_right",
+  "verdict": "FAIL",
+  "columns": [
+    "c0",
+    "c1"
+  ],
+  "rows": [
+    {
+      "state": "",
+      "tiles": {
+        "c0": "reports/visual_proof/contact_right/pose_std_base_front.png",
+        "c1": "reports/visual_proof/contact_right/pose_std_base_left.png"
+      },
+      "labels": {
+        "c0": "front · pass",
+        "c1": "left · C3 fail mirror_asym"
+      }
+    },
+    {
+      "state": "",
+      "tiles": {
+        "c0": "reports/visual_proof/contact_right/pose_std_base_right.png",
+        "c1": "reports/visual_proof/contact_right/pose_std_base_back.png"
+      },
+      "labels": {
+        "c0": "right · C3 fail mirror_asym",
+        "c1": "back · pass"
+      }
+    }
+  ]
+}

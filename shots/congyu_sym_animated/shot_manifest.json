@@ -1,0 +1,289 @@
+{
+ "schema": "shot_manifest/v2",
+ "evidence_schema": "view_evidence/v2",
+ "asset": "congyu_sym_animated",
+ "asset_stem": "congyu_sym_animated",
+ "generated": "2026-12-08T21:09:53",
+ "size": 1024,
+ "views": {
+  "front": "/home/user/dev/AI-3d-model-library/_rigcheck/reports/shots/congyu_sym_animated/congyu_sym_animated_front.png",
+  "left": "/home/user/dev/AI-3d-model-library/_rigcheck/reports/shots/congyu_sym_animated/congyu_sym_animated_left.png",
+  "right": "/home/user/dev/AI-3d-model-library/_rigcheck/reports/shots/congyu_sym_animated/congyu_sym_animated_right.png",
+  "back": "/home/user/dev/AI-3d-model-library/_rigcheck/reports/shots/congyu_sym_animated/congyu_sym_animated_back.png"
+ },
+ "view_order": [
+  "front",
+  "left",
+  "right",
+  "back"
+ ],
+ "pose": {
+  "pose_hash": "8d0f57a240fb2a4c",
+  "pose_error": null,
+  "blender_version": "5.2.5 LTS",
+  "engine": "BLENDER_WORKBENCH",
+  "resolution": [
+   1024,
+   1024
+  ],
+  "seed": 0,
+  "frame": 1,
+  "pose_mode": "rest",
+  "film_transparent": false,
+  "cams": {
+   "front": [
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "left": [
+    -1.0,
+    -0.0,
+    -0.0,
+    0.008418,
+    -0.0,
+    0.0,
+    1.0,
+    3.066741,
+    -0.0,
+    1.0,
+    -0.0,
+    0.510003,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "right": [
+    0.0,
+    -0.0,
+    1.0,
+    3.045246,
+    1.0,
+    0.0,
+    -0.0,
+    0.029913,
+    0.0,
+    1.0,
+    0.0,
+    0.510003,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "back": [
+    0.0,
+    0.0,
+    -1.0,
+    -3.028411,
+    -1.0,
+    0.0,
+    -0.0,
+    0.029913,
+    0.0,
+    1.0,
+    0.0,
+    0.510003,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  },
+  "source": "rigcheck-dist/千恋万花-丛雨/私服/绑定工作区（tripo-p2.0）/congyu_sym_animated.blend",
+  "front_dir": [
+   0.0,
+   1.0,
+   0.0
+  ],
+  "front_source": "rig(+Y via ORG-toe.L)",
+  "manual_override": false,
+  "view_signature": "3824d9a5aebc7c1a",
+  "front_source_kind": "rig"
+ },
+ "selfcheck": {
+  "schema": 1,
+  "asset": "congyu_sym_animated",
+  "view_order": [
+   "front",
+   "left",
+   "right",
+   "back"
+  ],
+  "generated": "2026-12-08T21:09:53",
+  "status": "complete",
+  "verdict": "PASS",
+  "qa_verdict": "pass",
+  "overall": "pass",
+  "gate": "pass",
+  "n_fail": 0,
+  "n_untested": 0,
+  "n_na": 0,
+  "digest": "d6f7685e53d9360b",
+  "tool_rev": "view_selfcheck"
+ },
+ "selfcheck_path": "/home/user/dev/AI-3d-model-library/_rigcheck/reports/shots/congyu_sym_animated/selfcheck.json",
+ "render_manifest": {},
+ "contact_sheet": "/home/user/dev/AI-3d-model-library/_rigcheck/reports/shots/congyu_sym_animated/contact_sheet.png",
+ "color_report": null,
+ "vrt": "/home/user/dev/AI-3d-model-library/_rigcheck/reports/shots/congyu_sym_animated/vrt/6fe8b422eab634e3",
+ "vrt_index": "/home/user/dev/AI-3d-model-library/_rigcheck/reports/shots/congyu_sym_animated/vrt/6fe8b422eab634e3/vrt_index.json",
+ "view_evidence": {
+  "front": {
+   "view": "front",
+   "path": "/home/user/dev/AI-3d-model-library/_rigcheck/reports/shots/congyu_sym_animated/congyu_sym_animated_front.png",
+   "size": [
+    1024,
+    1024
+   ],
+   "bbox": [
+    324,
+    66,
+    699,
+    957
+   ],
+   "fg_px": 140671,
+   "fg_frac": 0.1342,
+   "ncomp": 1,
+   "vrt": {
+    "view": "front",
+    "verdict": "PASS",
+    "max_edge_dev_px": 0
+   }
+  },
+  "left": {
+   "view": "left",
+   "path": "/home/user/dev/AI-3d-model-library/_rigcheck/reports/shots/congyu_sym_animated/congyu_sym_animated_left.png",
+   "size": [
+    1024,
+    1024
+   ],
+   "bbox": [
+    336,
+    67,
+    687,
+    956
+   ],
+   "fg_px": 140980,
+   "fg_frac": 0.1344,
+   "ncomp": 1,
+   "vrt": {
+    "view": "left",
+    "verdict": "PASS",
+    "max_edge_dev_px": 0
+   }
+  },
+  "right": {
+   "view": "right",
+   "path": "/home/user/dev/AI-3d-model-library/_rigcheck/reports/shots/congyu_sym_animated/congyu_sym_animated_right.png",
+   "size": [
+    1024,
+    1024
+   ],
+   "bbox": [
+    336,
+    71,
+    687,
+    956
+   ],
+   "fg_px": 138636,
+   "fg_frac": 0.1322,
+   "ncomp": 1,
+   "vrt": {
+    "view": "right",
+    "verdict": "PASS",
+    "max_edge_dev_px": 0
+   }
+  },
+  "back": {
+   "view": "back",
+   "path": "/home/user/dev/AI-3d-model-library/_rigcheck/reports/shots/congyu_sym_animated/congyu_sym_animated_back.png",
+   "size": [
+    1024,
+    1024
+   ],
+   "bbox": [
+    324,
+    67,
+    699,
+    956
+   ],
+   "fg_px": 142139,
+   "fg_frac": 0.1356,
+   "ncomp": 1,
+   "vrt": {
+    "view": "back",
+    "verdict": "PASS",
+    "max_edge_dev_px": 0
+   }
+  }
+ },
+ "check_meta": {
+  "C0": {
+   "level": "pass"
+  },
+  "C1": {
+   "level": "pass",
+   "cause": "ok",
+   "summary": "正交高度差 顶1/底0px"
+  },
+  "C2": {
+   "level": "pass",
+   "cause": "ok",
+   "summary": "边缘聚合 PASS（ok）",
+   "edge_verdict": "PASS",
+   "edge_reason": "ok",
+   "edge_flagged_views": []
+  },
+  "C3": {
+   "level": "pass",
+   "cause": "ok",
+   "summary": "身体镜像 IoU 0.990"
+  },
+  "C4": {
+   "level": "pass",
+   "cause": "ok",
+   "summary": "无断体、无远端碎屑"
+  },
+  "C5": {
+   "level": "pass",
+   "cause": "ok",
+   "summary": "最像一对 front/left IoU 0.567"
+  },
+  "C6": {
+   "level": "pass",
+   "cause": "ok",
+   "summary": "配色一致"
+  }
+ },
+ "check_verdict": "PASS",
+ "qa_verdict": "pass",
+ "status": "verified",
+ "legacy": false,
+ "source": "run.py shots",
+ "checks": {
+  "C0": "pass",
+  "C1": "pass",
+  "C2": "pass",
+  "C3": "pass",
+  "C4": "pass",
+  "C5": "pass",
+  "C6": "pass"
+ },
+ "evidence_status": "verified",
+ "status_scope": "evidence"
+}

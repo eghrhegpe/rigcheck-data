@@ -1,0 +1,286 @@
+{
+ "schema": "shot_manifest/v2",
+ "evidence_schema": "view_evidence/v2",
+ "asset": "朝武芳乃-私服-v4-4k_rigged",
+ "asset_stem": "朝武芳乃-私服-v4-4k_rigged",
+ "generated": "2026-12-08T20:45:10",
+ "size": 1024,
+ "views": {
+  "front": "/home/user/dev/AI-3d-model-library/_rigcheck/reports/shots/朝武芳乃-私服-v4-4k_rigged/朝武芳乃-私服-v4-4k_rigged_front.png",
+  "left": "/home/user/dev/AI-3d-model-library/_rigcheck/reports/shots/朝武芳乃-私服-v4-4k_rigged/朝武芳乃-私服-v4-4k_rigged_left.png",
+  "right": "/home/user/dev/AI-3d-model-library/_rigcheck/reports/shots/朝武芳乃-私服-v4-4k_rigged/朝武芳乃-私服-v4-4k_rigged_right.png",
+  "back": "/home/user/dev/AI-3d-model-library/_rigcheck/reports/shots/朝武芳乃-私服-v4-4k_rigged/朝武芳乃-私服-v4-4k_rigged_back.png"
+ },
+ "view_order": [
+  "front",
+  "left",
+  "right",
+  "back"
+ ],
+ "pose": {
+  "pose_hash": "af1199ff156fc2fa",
+  "pose_error": null,
+  "blender_version": "5.2.5 LTS",
+  "engine": "BLENDER_WORKBENCH",
+  "resolution": [
+   1024,
+   1024
+  ],
+  "seed": 0,
+  "frame": 1,
+  "film_transparent": false,
+  "cams": {
+   "front": [
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "left": [
+    -1.0,
+    -0.0,
+    -0.0,
+    -0.0,
+    -0.0,
+    0.0,
+    1.0,
+    2.998536,
+    -0.0,
+    1.0,
+    -0.0,
+    0.499756,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "right": [
+    0.0,
+    -0.0,
+    1.0,
+    2.998535,
+    1.0,
+    0.0,
+    -0.0,
+    -0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.499756,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "back": [
+    0.0,
+    0.0,
+    -1.0,
+    -2.998536,
+    -1.0,
+    0.0,
+    -0.0,
+    -0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.499756,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  },
+  "source": "rigcheck-dist/千恋万花-朝武芳乃/私服/绑定工作区（tripo-p2.0）/朝武芳乃-私服-v4-4k_rigged.glb",
+  "front_dir": [
+   0.0,
+   1.0,
+   0.0
+  ],
+  "front_source": "rig(+Y via DEF-toe.L)",
+  "manual_override": false,
+  "view_signature": "b8c84d9cd36316a7",
+  "front_source_kind": "rig"
+ },
+ "selfcheck": {
+  "schema": 1,
+  "asset": "朝武芳乃-私服-v4-4k_rigged",
+  "view_order": [
+   "front",
+   "left",
+   "right",
+   "back"
+  ],
+  "generated": "2026-12-08T20:45:10",
+  "status": "complete",
+  "verdict": "PASS",
+  "qa_verdict": "pass",
+  "overall": "pass",
+  "gate": "pass",
+  "n_fail": 0,
+  "n_untested": 0,
+  "n_na": 0,
+  "digest": "6b21ba40dc49851d",
+  "tool_rev": "view_selfcheck"
+ },
+ "selfcheck_path": "/home/user/dev/AI-3d-model-library/_rigcheck/reports/shots/朝武芳乃-私服-v4-4k_rigged/selfcheck.json",
+ "render_manifest": {},
+ "contact_sheet": "/home/user/dev/AI-3d-model-library/_rigcheck/reports/shots/朝武芳乃-私服-v4-4k_rigged/contact_sheet.png",
+ "color_report": null,
+ "vrt": "/home/user/dev/AI-3d-model-library/_rigcheck/reports/shots/朝武芳乃-私服-v4-4k_rigged/vrt/2331e05adfc8167d",
+ "vrt_index": "/home/user/dev/AI-3d-model-library/_rigcheck/reports/shots/朝武芳乃-私服-v4-4k_rigged/vrt/2331e05adfc8167d/vrt_index.json",
+ "view_evidence": {
+  "front": {
+   "view": "front",
+   "path": "/home/user/dev/AI-3d-model-library/_rigcheck/reports/shots/朝武芳乃-私服-v4-4k_rigged/朝武芳乃-私服-v4-4k_rigged_front.png",
+   "size": [
+    1024,
+    1024
+   ],
+   "bbox": [
+    180,
+    66,
+    842,
+    956
+   ],
+   "fg_px": 178197,
+   "fg_frac": 0.1699,
+   "ncomp": 1,
+   "vrt": {
+    "view": "front",
+    "verdict": "PASS",
+    "max_edge_dev_px": 0
+   }
+  },
+  "left": {
+   "view": "left",
+   "path": "/home/user/dev/AI-3d-model-library/_rigcheck/reports/shots/朝武芳乃-私服-v4-4k_rigged/朝武芳乃-私服-v4-4k_rigged_left.png",
+   "size": [
+    1024,
+    1024
+   ],
+   "bbox": [
+    378,
+    66,
+    645,
+    956
+   ],
+   "fg_px": 90664,
+   "fg_frac": 0.0865,
+   "ncomp": 2,
+   "vrt": {
+    "view": "left",
+    "verdict": "PASS",
+    "max_edge_dev_px": 0
+   }
+  },
+  "right": {
+   "view": "right",
+   "path": "/home/user/dev/AI-3d-model-library/_rigcheck/reports/shots/朝武芳乃-私服-v4-4k_rigged/朝武芳乃-私服-v4-4k_rigged_right.png",
+   "size": [
+    1024,
+    1024
+   ],
+   "bbox": [
+    378,
+    66,
+    645,
+    956
+   ],
+   "fg_px": 91658,
+   "fg_frac": 0.0874,
+   "ncomp": 1,
+   "vrt": {
+    "view": "right",
+    "verdict": "PASS",
+    "max_edge_dev_px": 0
+   }
+  },
+  "back": {
+   "view": "back",
+   "path": "/home/user/dev/AI-3d-model-library/_rigcheck/reports/shots/朝武芳乃-私服-v4-4k_rigged/朝武芳乃-私服-v4-4k_rigged_back.png",
+   "size": [
+    1024,
+    1024
+   ],
+   "bbox": [
+    180,
+    66,
+    842,
+    957
+   ],
+   "fg_px": 178567,
+   "fg_frac": 0.1703,
+   "ncomp": 1,
+   "vrt": {
+    "view": "back",
+    "verdict": "PASS",
+    "max_edge_dev_px": 0
+   }
+  }
+ },
+ "check_meta": {
+  "C0": {
+   "level": "pass"
+  },
+  "C1": {
+   "level": "pass",
+   "cause": "ok",
+   "summary": "正交高度差 顶0/底0px"
+  },
+  "C2": {
+   "level": "pass",
+   "cause": "ok",
+   "summary": "边缘聚合 PASS（ok）",
+   "edge_verdict": "PASS",
+   "edge_reason": "ok",
+   "edge_flagged_views": []
+  },
+  "C3": {
+   "level": "pass",
+   "cause": "ok",
+   "summary": "身体镜像 IoU 0.988"
+  },
+  "C4": {
+   "level": "pass",
+   "cause": "ok",
+   "summary": "无断体、无远端碎屑"
+  },
+  "C5": {
+   "level": "pass",
+   "cause": "ok",
+   "summary": "最像一对 back/front IoU 0.821"
+  },
+  "C6": {
+   "level": "pass",
+   "cause": "ok",
+   "summary": "配色一致"
+  }
+ },
+ "check_verdict": "PASS",
+ "qa_verdict": "pass",
+ "status": "verified",
+ "legacy": false,
+ "source": "run.py shots",
+ "checks": {
+  "C0": "pass",
+  "C1": "pass",
+  "C2": "pass",
+  "C3": "pass",
+  "C4": "pass",
+  "C5": "pass",
+  "C6": "pass"
+ }
+}

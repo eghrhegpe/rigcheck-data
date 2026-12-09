@@ -1,0 +1,119 @@
+{
+ "schema": "shot_manifest/v1",
+ "asset": "viewcompare_茉子",
+ "asset_stem": "matsuri_tripo_animated",
+ "generated": "2026-12-07T17:13:59",
+ "size": 800,
+ "views": {
+  "front": "/home/user/dev/AI-3d-model-library/_rigcheck/reports/shots/viewcompare_茉子/matsuri_casual_tripo_front.png"
+ },
+ "view_order": [
+  "front"
+ ],
+ "pose": {},
+ "selfcheck": {},
+ "selfcheck_path": null,
+ "render_manifest": {
+  "schema_rev": 1,
+  "entries": [
+   {
+    "tool": "view_compare",
+    "tool_rev": 2,
+    "blend": null,
+    "cam": {
+     "ortho_scale": 1.14944,
+     "loc": [
+      0.0,
+      -2.9985,
+      0.4998
+     ],
+     "rot": [
+      1.5708,
+      -0.0,
+      0.0
+     ]
+    },
+    "view": "front",
+    "pose": "as-is",
+    "res": [
+     800,
+     800
+    ],
+    "extra": {
+     "source": "rigcheck-dist/千恋万花-常陆茉子/私服2/绑定工作区（tripo-p2.0）/matsuri_casual_tripo.glb",
+     "mode": "tex"
+    },
+    "source": {
+     "path": "rigcheck-dist/千恋万花-常陆茉子/私服2/绑定工作区（tripo-p2.0）/matsuri_casual_tripo.glb",
+     "sha": "37b918de8d0c"
+    },
+    "file": "matsuri_casual_tripo_front.png",
+    "sha": "9e50dd0f3c332bf6",
+    "pix": "b2157120d66d0758",
+    "bytes": 435142
+   },
+   {
+    "tool": "view_compare",
+    "tool_rev": 2,
+    "blend": null,
+    "cam": {
+     "ortho_scale": 1.13924,
+     "loc": [
+      0.0091,
+      -2.972,
+      0.4954
+     ],
+     "rot": [
+      1.5708,
+      -0.0,
+      0.0
+     ]
+    },
+    "view": "front",
+    "pose": "as-is",
+    "res": [
+     800,
+     800
+    ],
+    "extra": {
+     "source": "rigcheck-dist/千恋万花-常陆茉子/制服/绑定工作区（tripo-p2.0）/matsuri_tripo_animated.glb",
+     "mode": "tex"
+    },
+    "source": {
+     "path": "rigcheck-dist/千恋万花-常陆茉子/制服/绑定工作区（tripo-p2.0）/matsuri_tripo_animated.glb",
+     "sha": "0fa05c125001"
+    },
+    "file": "matsuri_tripo_animated_front.png",
+    "sha": "02dc983d5f300c63",
+    "pix": "4f40520b5db0d3f9",
+    "bytes": 447764
+   },
+   {
+    "tool": "view_compare",
+    "tool_rev": 2,
+    "blend": null,
+    "cam": null,
+    "view": "grid",
+    "pose": "as-is",
+    "res": null,
+    "extra": {
+     "grid": true,
+     "derived_from": [
+      "reports/shots/viewcompare_茉子/matsuri_tripo_animated_front.png",
+      "reports/shots/viewcompare_茉子/matsuri_casual_tripo_front.png"
+     ]
+    },
+    "file": "view_compare_grid.png",
+    "sha": "401a4cb75dc71334",
+    "pix": "3d455c8d6b5c2161",
+    "bytes": 2285739
+   }
+  ]
+ },
+ "contact_sheet": null,
+ "color_report": null,
+ "vrt": null,
+ "status": "partial",
+ "legacy": true,
+ "source": "backfill_shot_manifest"
+}

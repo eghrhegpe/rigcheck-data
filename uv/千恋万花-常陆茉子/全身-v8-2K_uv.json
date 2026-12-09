@@ -1,0 +1,101 @@
+{
+ "rev": "2026-12-01b",
+ "glb_sha256": "e7d81e0615a7997f",
+ "tool_rev": "2026-12-01b",
+ "file": "常陆茉子-制服-全身-v8_2K.glb",
+ "vt": 32025,
+ "uv_tri": 50425,
+ "uv_islands": 426,
+ "texel_density_px_per_m": {
+  "median": 10025.1,
+  "p10": 2732.7,
+  "p90": 25242.9,
+  "spread_x": 9.2
+ },
+ "island_density": {
+  "n": 389,
+  "median": 13313.2,
+  "worst": 1663.7,
+  "blurred_lt500": 0,
+  "blur_area_pct": 0.0,
+  "worst_major": 2936.5,
+  "blur_px_per_m": 500,
+  "major_island_area_pct": 0.5,
+  "ample_px_per_m": 2000,
+  "over_px_per_m": 10000
+ },
+ "worst_islands_world": [
+  {
+   "px_per_m": 1663.7,
+   "center_xyz_m": [
+    0.075,
+    0.766,
+    0.023
+   ],
+   "area_pct": 0.0
+  },
+  {
+   "px_per_m": 1663.7,
+   "center_xyz_m": [
+    0.022,
+    0.927,
+    -0.06
+   ],
+   "area_pct": 0.003
+  },
+  {
+   "px_per_m": 1663.7,
+   "center_xyz_m": [
+    -0.009,
+    0.875,
+    -0.06
+   ],
+   "area_pct": 0.005
+  },
+  {
+   "px_per_m": 1663.7,
+   "center_xyz_m": [
+    0.036,
+    0.815,
+    -0.071
+   ],
+   "area_pct": 0.0
+  },
+  {
+   "px_per_m": 1663.7,
+   "center_xyz_m": [
+    0.011,
+    0.896,
+    -0.068
+   ],
+   "area_pct": 0.0
+  }
+ ],
+ "uv_area_sum": 30.6727,
+ "degenerate_tri": 188,
+ "materials": 1,
+ "textures": 1,
+ "tex_desc": "2048x2048",
+ "total_texels": 4194304,
+ "images": 1,
+ "pot_ok": true,
+ "vram_mb": 16.8,
+ "uvmap": null,
+ "uvmap_bytes": null,
+ "uvmap_note": null,
+ "mat_note": "4.2M texel ≈ 17 MB 显存(RGBA8) · 1 材质（单图集 ✓）",
+ "verdict": "PASS（观感与成本无红线；取色方法见「①方法」）",
+ "verdict_code": "PASS",
+ "check_method": {
+  "text": "岛数 426 > 200：本地采样型取色（立绘投影/岛均值/反投烘）禁做（602 四条全灭）；结构型逐岛平涂与直接用生成端贴图不受限",
+  "code": "SAMPLE_FORBIDDEN"
+ },
+ "check_quality": {
+  "text": "无 <500px/m 岛（岛级 median 13313.2、最糊 1663.7）→ 观感过；极差 9.2× >3.0 → 局部糊/过密并存，反投不可",
+  "code": "OK"
+ },
+ "check_cost": {
+  "text": "4.2M texel ≈ 17 MB 显存(RGBA8) · 1 材质（单图集 ✓）",
+  "code": "OK"
+ }
+}

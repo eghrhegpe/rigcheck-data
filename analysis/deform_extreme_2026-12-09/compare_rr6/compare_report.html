@@ -1,0 +1,21 @@
+<!doctype html><meta charset='utf-8'><title>对比报告</title>
+<style>body{font:14px/1.5 -apple-system,Segoe UI,sans-serif;margin:24px;color:#222}table{border-collapse:collapse;margin:12px 0}td,th{border:1px solid #ccc;padding:6px 10px}img{width:360px;border:1px solid #ddd;margin:4px}.row{display:flex;gap:8px;margin:14px 0}</style>
+<h1>原版 1影响 vs region_rebind rings5</h1>
+<p>固定相机预设渲染；差异=逐像素平均绝对差（%）与超过 5% 灰阶的像素占比。相机/光照参数写死在 shot_compare.py PRESETS。</p>
+<table><tr><th>预设</th><th>姿态</th><th>平均差 %</th><th>可见差像素 %</th></tr>
+<tr><td>front</td><td>none</td><td>0.297</td><td>1.21</td></tr>
+<tr><td>shoulder_L_arm45</td><td>arm45</td><td>0.999</td><td>3.83</td></tr>
+<tr><td>knee_L_shin60</td><td>shin60</td><td>0.0</td><td>0.0</td></tr>
+</table>
+<h2>front</h2><div class='row'>
+<img src='front_a.png' alt='front_a.png'>
+<img src='front_b.png' alt='front_b.png'>
+</div><p>原版 1影响（左） / region_rebind rings5（右）</p>
+<h2>shoulder_L_arm45</h2><div class='row'>
+<img src='shoulder_L_arm45_a.png' alt='shoulder_L_arm45_a.png'>
+<img src='shoulder_L_arm45_b.png' alt='shoulder_L_arm45_b.png'>
+</div><p>原版 1影响（左） / region_rebind rings5（右）</p>
+<h2>knee_L_shin60</h2><div class='row'>
+<img src='knee_L_shin60_a.png' alt='knee_L_shin60_a.png'>
+<img src='knee_L_shin60_b.png' alt='knee_L_shin60_b.png'>
+</div><p>原版 1影响（左） / region_rebind rings5（右）</p>

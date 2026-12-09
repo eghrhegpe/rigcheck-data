@@ -1,0 +1,156 @@
+{
+ "schema_rev": 1,
+ "entries": [
+  {
+   "tool": "shot_turnaround",
+   "tool_rev": 3,
+   "blend": {
+    "path": ".work/c2_variants/test_arm10_fk.blend",
+    "sha": "0de4da39137b"
+   },
+   "cam": {
+    "ortho_scale": 1.14944,
+    "loc": [
+     0.0002,
+     -2.9985,
+     0.4998
+    ],
+    "rot": [
+     1.5708,
+     -0.0,
+     0.0
+    ]
+   },
+   "view": "back",
+   "pose": "as-saved",
+   "res": [
+    512,
+    512
+   ],
+   "extra": {
+    "source": "../.work/c2_variants/test_arm10_fk.blend",
+    "front_dir": [
+     0.0,
+     1.0,
+     0.0
+    ]
+   },
+   "source": {
+    "path": ".work/c2_variants/test_arm10_fk.blend",
+    "sha": "0de4da39137b"
+   },
+   "file": "test_arm10_fk_back.png",
+   "sha": "dcb39aea3bab4e41",
+   "pix": "6541e2074c02272d",
+   "bytes": 212151
+  },
+  {
+   "tool": "shot_turnaround",
+   "tool_rev": 3,
+   "blend": {
+    "path": ".work/c2_variants/test_arm10_fk.blend",
+    "sha": "0de4da39137b"
+   },
+   "cam": {
+    "ortho_scale": 1.14944,
+    "loc": [
+     0.0002,
+     2.9985,
+     0.4998
+    ],
+    "rot": [
+     1.5708,
+     0.0,
+     -3.1416
+    ]
+   },
+   "view": "front",
+   "pose": "as-saved",
+   "res": [
+    512,
+    512
+   ],
+   "extra": {
+    "source": "../.work/c2_variants/test_arm10_fk.blend",
+    "front_dir": [
+     0.0,
+     1.0,
+     0.0
+    ]
+   },
+   "source": {
+    "path": ".work/c2_variants/test_arm10_fk.blend",
+    "sha": "0de4da39137b"
+   },
+   "file": "test_arm10_fk_front.png",
+   "sha": "b620cd2d569bb362",
+   "pix": "3d19314c11f36f5b",
+   "bytes": 212806
+  },
+  {
+   "tool": "shot_turnaround",
+   "tool_rev": 3,
+   "blend": {
+    "path": ".work/c2_variants/test_arm10_fk.blend",
+    "sha": "0de4da39137b"
+   },
+   "cam": null,
+   "view": "grid(front|side|back)",
+   "pose": "as-saved",
+   "res": [
+    512,
+    512
+   ],
+   "extra": {
+    "grid": true
+   },
+   "file": "test_arm10_fk_grid.png",
+   "sha": "114c2fd50963a380",
+   "pix": null,
+   "bytes": 320609
+  },
+  {
+   "tool": "shot_turnaround",
+   "tool_rev": 3,
+   "blend": {
+    "path": ".work/c2_variants/test_arm10_fk.blend",
+    "sha": "0de4da39137b"
+   },
+   "cam": {
+    "ortho_scale": 1.14944,
+    "loc": [
+     -2.9984,
+     -0.0,
+     0.4998
+    ],
+    "rot": [
+     1.5708,
+     -0.0,
+     -1.5708
+    ]
+   },
+   "view": "side",
+   "pose": "as-saved",
+   "res": [
+    512,
+    512
+   ],
+   "extra": {
+    "source": "../.work/c2_variants/test_arm10_fk.blend",
+    "front_dir": [
+     0.0,
+     1.0,
+     0.0
+    ]
+   },
+   "source": {
+    "path": ".work/c2_variants/test_arm10_fk.blend",
+    "sha": "0de4da39137b"
+   },
+   "file": "test_arm10_fk_side.png",
+   "sha": "4801b22d00e22cb1",
+   "pix": "5f0b40c06b14cbfb",
+   "bytes": 187196
+  }
+ ]
+}

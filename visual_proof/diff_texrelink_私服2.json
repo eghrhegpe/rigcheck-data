@@ -1,0 +1,51 @@
+{
+ "schema": "imgdiff/1",
+ "a": "_rigcheck/reports/visual_proof/shots_私服2/matsuri_casual_tripo_front.png",
+ "b": "_rigcheck/reports/visual_proof/shots_私服2_tex/matsuri_私服2_tex_front.png",
+ "size": [
+  1024,
+  1024
+ ],
+ "same_frame": true,
+ "frame_check": "bbox",
+ "same_frame_px": 1,
+ "bbox": {
+  "a": [
+   175,
+   66,
+   848,
+   957
+  ],
+  "b": [
+   175,
+   66,
+   848,
+   957
+  ],
+  "dmax": 0
+ },
+ "fg_px": [
+  126016,
+  104555
+ ],
+ "fg_ratio": [
+  0.1202,
+  0.0997
+ ],
+ "metrics": {
+  "global_mean_abs_diff": 7.186,
+  "p95_abs_diff": 122.0,
+  "over_ratio": 0.11785,
+  "over_threshold": 32,
+  "silhouette_iou": 0.8287,
+  "max_abs_diff": 194.0,
+  "hot_px": 123573,
+  "hot_bbox": [
+   175,
+   67,
+   847,
+   956
+  ]
+ },
+ "verdict": "REPORT"
+}

@@ -1,0 +1,167 @@
+{
+ "file": "rigcheck-assets/千恋万花-常陆茉子/制服/生成源（tripo3d-p2）/智能网格/常陆茉子-制服-全身-v6.obj",
+ "src_sha": "2753721739f0ec4b",
+ "s3gate_rev": 2,
+ "ext": ".obj",
+ "readouts": {
+  "verts": 25667,
+  "faces": 26212,
+  "tri_equiv": 47273,
+  "components": 52,
+  "weld_components": 52,
+  "dup_verts": 0,
+  "boundary_edges": 4487,
+  "nonmanifold_edges": 237,
+  "flip_edges": 34,
+  "uv_vt": 0,
+  "uv_islands": null,
+  "parts_total": 52,
+  "shells": 52,
+  "shell_merges": 0,
+  "suspect": 4,
+  "lineage_guess": "tripo_split",
+  "strata": {
+   "lineage": "tripo_split",
+   "n_files": 115,
+   "n_parts": 8156,
+   "small_n": false,
+   "metrics": {
+    "shells_per_1k": {
+     "value": 1.1,
+     "p50": 1.77,
+     "p95": 3.54,
+     "p99": 10.41,
+     "max": 11.21
+    },
+    "bnd_per_1k": {
+     "value": 94.92,
+     "p50": 83.42,
+     "p95": 199.07,
+     "p99": 365.62,
+     "max": 458.87
+    },
+    "nm_per_1k": {
+     "value": 5.01,
+     "p50": 25.61,
+     "p95": 73.47,
+     "p99": 110.72,
+     "max": 246.23
+    }
+   }
+  }
+ },
+ "topk": [
+  {
+   "part": 13,
+   "score": 0.917,
+   "nm_pct": 0.92,
+   "hole_pct": 0.38,
+   "faces": 319,
+   "verts": 281,
+   "nm_edges": 18,
+   "hole_ratio": 0.13,
+   "suspect": "非流形6%",
+   "bbox": [
+    0.008,
+    0.031,
+    0.892,
+    0.909,
+    0.06,
+    0.074
+   ],
+   "y_band": 0.9
+  },
+  {
+   "part": 33,
+   "score": 0.821,
+   "nm_pct": 0.82,
+   "hole_pct": 0.0,
+   "faces": 33,
+   "verts": 49,
+   "nm_edges": 1,
+   "hole_ratio": 0.95,
+   "suspect": "非流形2%",
+   "bbox": [
+    0.054,
+    0.065,
+    0.893,
+    0.895,
+    -0.039,
+    -0.01
+   ],
+   "y_band": 0.89
+  },
+  {
+   "part": 0,
+   "score": 0.811,
+   "nm_pct": 0.81,
+   "hole_pct": 0.35,
+   "faces": 12078,
+   "verts": 11905,
+   "nm_edges": 197,
+   "hole_ratio": 0.12,
+   "suspect": "",
+   "bbox": [
+    -0.122,
+    0.093,
+    0.569,
+    0.98,
+    -0.333,
+    0.332
+   ],
+   "y_band": 0.77
+  }
+ ],
+ "verdict": "PASS_WITH_LIMITS",
+ "rc": 0,
+ "checks": [
+  {
+   "code": "WELD_OK",
+   "level": "PASS",
+   "detail": "连通块 52（焊后 52）、重合顶点 0、边界边 4,487",
+   "action": ""
+  },
+  {
+   "code": "PART_SUSPECT",
+   "level": "PASS_WITH_LIMITS",
+   "detail": "可疑件 4/52（碎1 非流形2 薄壳1）",
+   "action": "碎/开壳件先 mesh_render/变体页目检定夺，确认缺面才送生成端局部重建（docs/704 §八：非流形/边界边多不是重生成理由）"
+  },
+  {
+   "code": "UV_ABSENT",
+   "level": "PASS_WITH_LIMITS",
+   "detail": "零 vt（当前件未带 UV）",
+   "action": "单网格走 S4a 网页 Smart UV（Save 后导出 UV-only 件），拆分件直接 S5a（s4a-smart-uv/docs/730）"
+  },
+  {
+   "code": "TRI_BUDGET",
+   "level": "PASS",
+   "detail": "三角≈47,273（面 26,212 = 三角 5,151 + 四边 21,061）｜pc 80,000 过 / mobile 35,000 超",
+   "action": ""
+  },
+  {
+   "code": "FACE_BONE_RATIO",
+   "level": "PASS",
+   "detail": "预测 @150骨=315（顺）｜@60骨=788（可做）",
+   "action": ""
+  },
+  {
+   "code": "FLIP_SHEET",
+   "level": "PASS_WITH_LIMITS",
+   "detail": "绕向冲突边 34、负体积块 23、零体积薄片块 1（裙片/发片：单面无厚度，摆动露背面）",
+   "action": "焊后仍非流形/翻面的话用 mesh_render --weld 目检"
+  },
+  {
+   "code": "FACING",
+   "level": "PASS_WITH_LIMITS",
+   "detail": "面朝 +X（轴 HIGH·符号 MEDIUM，矢状面 θ=89.8° IoU 0.776 对比度 3.68，up=Y 身高 1.0m）",
+   "action": "候选 ['+X'] → run.py objface \"rigcheck-assets/千恋万花-常陆茉子/制服/生成源（tripo3d-p2）/智能网格/常陆茉子-制服-全身-v6.obj\" --render 出两图，或绑骨后 facing.py 复核"
+  },
+  {
+   "code": "JOINT_LOOPS",
+   "level": "PASS",
+   "detail": "全局四边面 80.3%，最差档 OK｜膝 L quad 96%/密度 16.5｜肘 L quad 87%/密度 58.8｜肩 L quad 87%/密度 489.2",
+   "action": "『≥3 圈循环边』的圈数需边环游走才能数，本行只判连通性与密度"
+  }
+ ]
+}

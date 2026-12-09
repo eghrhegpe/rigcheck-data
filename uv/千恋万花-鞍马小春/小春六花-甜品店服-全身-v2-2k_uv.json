@@ -1,0 +1,101 @@
+{
+ "rev": "2026-12-01b",
+ "glb_sha256": "4cea66a61947af35",
+ "tool_rev": "2026-12-01b",
+ "file": "小春六花-甜品店服-全身-v2-2k.glb",
+ "vt": 31819,
+ "uv_tri": 51272,
+ "uv_islands": 416,
+ "texel_density_px_per_m": {
+  "median": 10224.2,
+  "p10": 2648.1,
+  "p90": 25072.7,
+  "spread_x": 9.5
+ },
+ "island_density": {
+  "n": 410,
+  "median": 14006.3,
+  "worst": 977.3,
+  "blurred_lt500": 0,
+  "blur_area_pct": 0.0,
+  "worst_major": 3047.6,
+  "blur_px_per_m": 500,
+  "major_island_area_pct": 0.5,
+  "ample_px_per_m": 2000,
+  "over_px_per_m": 10000
+ },
+ "worst_islands_world": [
+  {
+   "px_per_m": 977.3,
+   "center_xyz_m": [
+    0.038,
+    0.768,
+    -0.056
+   ],
+   "area_pct": 0.002
+  },
+  {
+   "px_per_m": 1485.1,
+   "center_xyz_m": [
+    0.036,
+    0.896,
+    0.044
+   ],
+   "area_pct": 0.001
+  },
+  {
+   "px_per_m": 1485.2,
+   "center_xyz_m": [
+    -0.028,
+    0.662,
+    0.001
+   ],
+   "area_pct": 0.0
+  },
+  {
+   "px_per_m": 1485.2,
+   "center_xyz_m": [
+    -0.025,
+    0.66,
+    0.002
+   ],
+   "area_pct": 0.0
+  },
+  {
+   "px_per_m": 1485.3,
+   "center_xyz_m": [
+    -0.027,
+    0.659,
+    0.002
+   ],
+   "area_pct": 0.0
+  }
+ ],
+ "uv_area_sum": 28.6126,
+ "degenerate_tri": 6,
+ "materials": 1,
+ "textures": 1,
+ "tex_desc": "2048x2048",
+ "total_texels": 4194304,
+ "images": 1,
+ "pot_ok": true,
+ "vram_mb": 16.8,
+ "uvmap": "_rigcheck/reports/uv/千恋万花-鞍马小春/小春六花-甜品店服-全身-v2-2k_uv.png",
+ "uvmap_bytes": 42848,
+ "uvmap_note": null,
+ "mat_note": "4.2M texel ≈ 17 MB 显存(RGBA8) · 1 材质（单图集 ✓）",
+ "verdict": "PASS（观感与成本无红线；取色方法见「①方法」）",
+ "verdict_code": "PASS",
+ "check_method": {
+  "text": "岛数 416 > 200：本地采样型取色（立绘投影/岛均值/反投烘）禁做（602 四条全灭）；结构型逐岛平涂与直接用生成端贴图不受限",
+  "code": "SAMPLE_FORBIDDEN"
+ },
+ "check_quality": {
+  "text": "无 <500px/m 岛（岛级 median 14006.3、最糊 977.3）→ 观感过；极差 9.5× >3.0 → 局部糊/过密并存，反投不可",
+  "code": "OK"
+ },
+ "check_cost": {
+  "text": "4.2M texel ≈ 17 MB 显存(RGBA8) · 1 材质（单图集 ✓）",
+  "code": "OK"
+ }
+}

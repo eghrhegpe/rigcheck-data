@@ -1,0 +1,60 @@
+{
+  "ok": true,
+  "verdict": "SPLIT_PASS",
+  "regen": [],
+  "codes": [
+    {
+      "code": "G9",
+      "level": "INFO",
+      "msg": "边界边 2075/77793（2.7%）：开放壳常态，不判破洞"
+    },
+    {
+      "code": "G10",
+      "level": "INFO",
+      "msg": "非流形边 170/77793（0.2%）：低于 5%，记数不拦"
+    },
+    {
+      "code": "G11",
+      "level": "INFO",
+      "msg": "零面积面 4/51157（0.0%）：低于 2%，记数不拦"
+    }
+  ],
+  "stats": {
+    "parts": 58,
+    "topo": {
+      "edges": 77793,
+      "faces": 51157,
+      "nonmanifold": 170,
+      "degenerate": 4,
+      "nonmanifold_pct": 0.22,
+      "degenerate_pct": 0.01,
+      "watertight": false
+    },
+    "materials": 4,
+    "uv": {
+      "cells": 30914,
+      "overlap_cells": 0,
+      "parts_with_uv": 48,
+      "pairs_total": 0
+    },
+    "max_vert_share": 0.15,
+    "max_tri_share": 0.154,
+    "unbound": 0,
+    "eyes": [
+      "brow_L",
+      "brow_R",
+      "brow_tail_R",
+      "eyelid_L",
+      "eyelid_R",
+      "iris_L",
+      "iris_R",
+      "lash_L"
+    ],
+    "eye_mode": "parts",
+    "errors": 0,
+    "implied": 0
+  },
+  "file": "rigcheck-dist/千恋万花-鞍马小春/私服/绑定工作区（obj-8K 重绑）/bind_koharu_obj8k_split.blend",
+  "src_sha": "d9acff9f87751430",
+  "format": "blend"
+}

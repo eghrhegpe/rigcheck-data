@@ -1,0 +1,193 @@
+{
+ "views": {
+  "front": {
+   "image": "koharu_tripo_refit_final_anim_front.png",
+   "framing_rev": "v1-ortho-1.15",
+   "camera": "ortho",
+   "framing": {
+    "canvas": [
+     1024,
+     1024
+    ],
+    "bbox": [
+     704,
+     890
+    ],
+    "bbox_xy": [
+     160,
+     67
+    ],
+    "fill_height_pct": 86.9,
+    "fill_width_pct": 68.8,
+    "clipped": false
+   },
+   "gray": {
+    "mean": 153.4,
+    "std": 37.0,
+    "blown": 0.0,
+    "detail_energy": 11.28
+   },
+   "silhouette": {
+    "area_px": 141849,
+    "area_pct": 13.5,
+    "aspect": 0.791,
+    "components": 31,
+    "mirror_iou": 0.843,
+    "compactness": 0.002,
+    "holes": 13,
+    "hole_area_pct": 0.87
+   }
+  },
+  "side": {
+   "image": "koharu_tripo_refit_final_anim_left.png",
+   "framing_rev": "v1-ortho-1.15",
+   "camera": "ortho",
+   "framing": {
+    "canvas": [
+     1024,
+     1024
+    ],
+    "bbox": [
+     202,
+     891
+    ],
+    "bbox_xy": [
+     411,
+     67
+    ],
+    "fill_height_pct": 87.0,
+    "fill_width_pct": 19.7,
+    "clipped": false
+   },
+   "gray": {
+    "mean": 149.1,
+    "std": 39.0,
+    "blown": 0.0,
+    "detail_energy": 11.2
+   },
+   "silhouette": {
+    "area_px": 89333,
+    "area_pct": 8.5,
+    "aspect": 0.227,
+    "components": 15,
+    "mirror_iou": 0.634,
+    "compactness": 0.002,
+    "holes": 9,
+    "hole_area_pct": 0.21
+   }
+  },
+  "back": {
+   "image": "koharu_tripo_refit_final_anim_back.png",
+   "framing_rev": "v1-ortho-1.15",
+   "camera": "ortho",
+   "framing": {
+    "canvas": [
+     1024,
+     1024
+    ],
+    "bbox": [
+     705,
+     890
+    ],
+    "bbox_xy": [
+     159,
+     67
+    ],
+    "fill_height_pct": 86.9,
+    "fill_width_pct": 68.8,
+    "clipped": false
+   },
+   "gray": {
+    "mean": 152.7,
+    "std": 37.7,
+    "blown": 0.0,
+    "detail_energy": 9.86
+   },
+   "silhouette": {
+    "area_px": 142192,
+    "area_pct": 13.6,
+    "aspect": 0.792,
+    "components": 34,
+    "mirror_iou": 0.852,
+    "compactness": 0.002,
+    "holes": 18,
+    "hole_area_pct": 1.05
+   }
+  }
+ },
+ "checks": [
+  "剪影 31 个连通块（aux，未校准）：图上破洞/碎块多，只描述图像，不据此推断网格碎不碎"
+ ],
+ "columns": {
+  "gray.mean": {
+   "group": "gray",
+   "measures": "主体内平均亮度（白模该是中灰）",
+   "cannot": "不判形体正确性",
+   "rev": "v1-ortho-1.15",
+   "aux": false
+  },
+  "gray.blown": {
+   "group": "gray",
+   "measures": "贴近 255 的像素占比（过曝会压平明暗）",
+   "cannot": "不判是否过亮到丢失结构",
+   "rev": "v1-ortho-1.15",
+   "aux": false
+  },
+  "gray.detail_energy": {
+   "group": "gray",
+   "measures": "主体内灰度梯度均值（形体细节量）",
+   "cannot": "不判细节好坏；贴图噪声也会抬高该值",
+   "rev": "v1-ortho-1.15",
+   "aux": false
+  },
+  "silhouette.area_px": {
+   "group": "silhouette",
+   "measures": "剪影像素面积",
+   "cannot": "不判主体大小（人体本来就是窄条）",
+   "rev": "v1-ortho-1.15",
+   "aux": false
+  },
+  "silhouette.fill_height_pct": {
+   "group": "silhouette",
+   "measures": "画高占比 = 剪影高/画幅高",
+   "cannot": "不判宽度是否合适",
+   "rev": "v1-ortho-1.15",
+   "aux": false
+  },
+  "silhouette.area_pct": {
+   "group": "silhouette",
+   "measures": "剪影面积/画幅面积（旧口径，人体天然偏低）",
+   "cannot": "不能当「主体太小」的判据，判大小用 fill_height_pct",
+   "rev": "v1-ortho-1.15",
+   "aux": false
+  },
+  "silhouette.components": {
+   "group": "silhouette",
+   "measures": "剪影连通块数（图上有几个分离块）",
+   "cannot": "不判网格碎不碎——碎壳归 defect_inv.fragmentation",
+   "rev": "v1-ortho-1.15",
+   "aux": true
+  },
+  "silhouette.holes": {
+   "group": "silhouette",
+   "measures": "剪影内部被背景包围的透光洞数（+洞面积占比）",
+   "cannot": "分不清是网格破洞还是两层壳之间的缝——只能证明「这里透光」",
+   "rev": "v1-ortho-1.15",
+   "aux": false
+  },
+  "silhouette.mirror_iou.calibration": {
+   "group": "silhouette",
+   "measures": "版本回归量：同件两版之间应稳定（Δ<0.02）",
+   "cannot": "没有可用于校准的对称基准件（AI 角色几乎都有单侧辫/饰物），不得当质量阈值",
+   "rev": "v1-ortho-1.15",
+   "aux": true
+  },
+  "silhouette.mirror_iou": {
+   "group": "silhouette",
+   "measures": "正面左右镜像重叠率",
+   "cannot": "未校准：不对称姿势/单侧道具/碎发都会压低，只做同件对比",
+   "rev": "v1-ortho-1.15",
+   "aux": true
+  }
+ }
+}

@@ -1,0 +1,135 @@
+{
+ "a": "小春六花-甜品店服-全身-v2.obj",
+ "b": "小春六花-甜品店服-全身-v3.obj",
+ "src_sha_a": "ba5e73818f7312c3",
+ "src_sha_b": "755ad456c5daf123",
+ "tool_rev": 2,
+ "metric_rev": 2,
+ "mode": "rev",
+ "metrics": [
+  {
+   "key": "verts",
+   "label": "顶点",
+   "a": 26580,
+   "b": 27576,
+   "delta": 996,
+   "direction": 0,
+   "worse": false
+  },
+  {
+   "key": "faces",
+   "label": "面数",
+   "a": 29121,
+   "b": 29534,
+   "delta": 413,
+   "direction": 0,
+   "worse": false
+  },
+  {
+   "key": "tri_equiv",
+   "label": "三角≈",
+   "a": 51272,
+   "b": 53024,
+   "delta": 1752,
+   "direction": -1,
+   "worse": true
+  },
+  {
+   "key": "components",
+   "label": "连通块",
+   "a": 62,
+   "b": 74,
+   "delta": 12,
+   "direction": -1,
+   "worse": true
+  },
+  {
+   "key": "weld_components",
+   "label": "焊后块数",
+   "a": 62,
+   "b": 74,
+   "delta": 12,
+   "direction": -1,
+   "worse": true
+  },
+  {
+   "key": "dup_verts",
+   "label": "重合顶点",
+   "a": 0,
+   "b": 0,
+   "delta": 0,
+   "direction": -1,
+   "worse": false
+  },
+  {
+   "key": "boundary_edges",
+   "label": "边界边",
+   "a": 2382,
+   "b": 3356,
+   "delta": 974,
+   "direction": -1,
+   "worse": true
+  },
+  {
+   "key": "weld_boundary_edges",
+   "label": "焊后边界边",
+   "a": 2382,
+   "b": 3356,
+   "delta": 974,
+   "direction": -1,
+   "worse": true
+  },
+  {
+   "key": "nonmanifold_edges",
+   "label": "非流形边",
+   "a": 298,
+   "b": 1074,
+   "delta": 776,
+   "direction": -1,
+   "worse": true
+  },
+  {
+   "key": "flip_edges",
+   "label": "绕向冲突边",
+   "a": 47,
+   "b": 162,
+   "delta": 115,
+   "direction": -1,
+   "worse": true
+  },
+  {
+   "key": "sheet_comps",
+   "label": "薄片块",
+   "a": 0,
+   "b": 0,
+   "delta": 0,
+   "direction": -1,
+   "worse": false
+  },
+  {
+   "key": "uv",
+   "label": "vt 条数",
+   "a": 0,
+   "b": 0,
+   "delta": 0,
+   "direction": 1,
+   "worse": false
+  }
+ ],
+ "size_m_a": [
+  0.312,
+  1.0,
+  0.858
+ ],
+ "size_m_b": [
+  0.297,
+  1.0,
+  0.85
+ ],
+ "axes_swapped": false,
+ "mb_a": 1.39,
+ "mb_b": 1.44,
+ "mtllib_a": false,
+ "mtllib_b": false,
+ "same_topology": false
+}

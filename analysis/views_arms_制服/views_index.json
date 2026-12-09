@@ -1,0 +1,104 @@
+{
+ "title": "matsuri_制服_view.blend · arms",
+ "columns": [
+  "front",
+  "side"
+ ],
+ "rows": [
+  {
+   "state": "rest",
+   "bone": null,
+   "deg": null,
+   "az": null,
+   "read": null,
+   "tiles": {
+    "front": "_rigcheck/reports/visual_proof/views_arms_制服/tiles/views_rest_front.png",
+    "side": "_rigcheck/reports/visual_proof/views_arms_制服/tiles/views_rest_side.png"
+   }
+  },
+  {
+   "state": "L_up90",
+   "bone": "DEF-upper_arm.L",
+   "deg": 90,
+   "az": 0,
+   "read": "max 160.6mm / 25640v",
+   "tiles": {
+    "front": "_rigcheck/reports/visual_proof/views_arms_制服/tiles/views_L_up90_front.png",
+    "side": "_rigcheck/reports/visual_proof/views_arms_制服/tiles/views_L_up90_side.png"
+   }
+  },
+  {
+   "state": "L_dn90",
+   "bone": "DEF-upper_arm.L",
+   "deg": -90,
+   "az": 0,
+   "read": "max 160.6mm / 25640v",
+   "tiles": {
+    "front": "_rigcheck/reports/visual_proof/views_arms_制服/tiles/views_L_dn90_front.png",
+    "side": "_rigcheck/reports/visual_proof/views_arms_制服/tiles/views_L_dn90_side.png"
+   }
+  },
+  {
+   "state": "L_back60",
+   "bone": "DEF-upper_arm.L",
+   "deg": 0,
+   "az": 60,
+   "read": "max 160.6mm / 25640v",
+   "tiles": {
+    "front": "_rigcheck/reports/visual_proof/views_arms_制服/tiles/views_L_back60_front.png",
+    "side": "_rigcheck/reports/visual_proof/views_arms_制服/tiles/views_L_back60_side.png"
+   }
+  },
+  {
+   "state": "L_front60",
+   "bone": "DEF-upper_arm.L",
+   "deg": 0,
+   "az": -60,
+   "read": "max 160.6mm / 25640v",
+   "tiles": {
+    "front": "_rigcheck/reports/visual_proof/views_arms_制服/tiles/views_L_front60_front.png",
+    "side": "_rigcheck/reports/visual_proof/views_arms_制服/tiles/views_L_front60_side.png"
+   }
+  },
+  {
+   "state": "R_up90",
+   "bone": "DEF-upper_arm.R",
+   "deg": 90,
+   "az": 0,
+   "read": "max 160.6mm / 25640v",
+   "tiles": {
+    "front": "_rigcheck/reports/visual_proof/views_arms_制服/tiles/views_R_up90_front.png",
+    "side": "_rigcheck/reports/visual_proof/views_arms_制服/tiles/views_R_up90_side.png"
+   }
+  },
+  {
+   "state": "R_dn90",
+   "bone": "DEF-upper_arm.R",
+   "deg": -90,
+   "az": 0,
+   "read": "max 160.6mm / 25640v",
+   "tiles": {
+    "front": "_rigcheck/reports/visual_proof/views_arms_制服/tiles/views_R_dn90_front.png",
+    "side": "_rigcheck/reports/visual_proof/views_arms_制服/tiles/views_R_dn90_side.png"
+   }
+  },
+  {
+   "state": "LR_up90",
+   "bone": "DEF-upper_arm.L+DEF-upper_arm.R",
+   "deg": 90,
+   "az": 0,
+   "read": "max 160.6mm / 25640v",
+   "tiles": {
+    "front": "_rigcheck/reports/visual_proof/views_arms_制服/tiles/views_LR_up90_front.png",
+    "side": "_rigcheck/reports/visual_proof/views_arms_制服/tiles/views_LR_up90_side.png"
+   }
+  }
+ ],
+ "heat": true,
+ "res": [
+  380,
+  540
+ ],
+ "verts": 25817,
+ "parts": 1
+}

@@ -1,0 +1,86 @@
+{
+  "family": "bound_c6",
+  "members": [
+    {
+      "name": "bound_c6_25",
+      "verdict": "PASS",
+      "checks": {
+        "C0": "pass",
+        "C1": "pass",
+        "C2": "pass",
+        "C3": "na",
+        "C4": "pass",
+        "C5": "pass",
+        "C6": "pass"
+      }
+    },
+    {
+      "name": "bound_c6_50",
+      "verdict": "FAIL",
+      "checks": {
+        "C0": "pass",
+        "C1": "pass",
+        "C2": "pass",
+        "C3": "na",
+        "C4": "pass",
+        "C5": "pass",
+        "C6": "fail"
+      }
+    },
+    {
+      "name": "bound_c6_de30",
+      "verdict": "PASS",
+      "checks": {
+        "C0": "pass",
+        "C1": "pass",
+        "C2": "pass",
+        "C3": "na",
+        "C4": "pass",
+        "C5": "pass",
+        "C6": "warn"
+      }
+    },
+    {
+      "name": "bound_c6_de45",
+      "verdict": "FAIL",
+      "checks": {
+        "C0": "pass",
+        "C1": "pass",
+        "C2": "pass",
+        "C3": "na",
+        "C4": "pass",
+        "C5": "pass",
+        "C6": "fail"
+      }
+    },
+    {
+      "name": "bound_c6_de60",
+      "verdict": "FAIL",
+      "checks": {
+        "C0": "pass",
+        "C1": "pass",
+        "C2": "pass",
+        "C3": "na",
+        "C4": "pass",
+        "C5": "pass",
+        "C6": "fail"
+      }
+    },
+    {
+      "name": "bound_c6_de80",
+      "verdict": "FAIL",
+      "checks": {
+        "C0": "pass",
+        "C1": "pass",
+        "C2": "pass",
+        "C3": "na",
+        "C4": "pass",
+        "C5": "pass",
+        "C6": "fail"
+      }
+    }
+  ],
+  "pages": [
+    "reports/fixtures/families/bound_c6/contact_sheet.png"
+  ]
+}

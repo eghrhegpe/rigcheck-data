@@ -1,0 +1,47 @@
+{
+  "family": "bound_c1",
+  "members": [
+    {
+      "name": "bound_c1_1px",
+      "verdict": "PASS",
+      "checks": {
+        "C0": "pass",
+        "C1": "pass",
+        "C2": "pass",
+        "C3": "na",
+        "C4": "pass",
+        "C5": "pass",
+        "C6": "pass"
+      }
+    },
+    {
+      "name": "bound_c1_2px",
+      "verdict": "PASS",
+      "checks": {
+        "C0": "pass",
+        "C1": "pass",
+        "C2": "pass",
+        "C3": "na",
+        "C4": "pass",
+        "C5": "pass",
+        "C6": "pass"
+      }
+    },
+    {
+      "name": "bound_c1_3px",
+      "verdict": "FAIL",
+      "checks": {
+        "C0": "pass",
+        "C1": "fail",
+        "C2": "pass",
+        "C3": "na",
+        "C4": "pass",
+        "C5": "pass",
+        "C6": "pass"
+      }
+    }
+  ],
+  "pages": [
+    "reports/fixtures/families/bound_c1/contact_sheet.png"
+  ]
+}

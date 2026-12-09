@@ -1,0 +1,133 @@
+{
+ "file": "/home/user/dev/AI-3d-model-library/rigcheck-dist/千恋万花-丛雨/刀服/绑定工作区（tripo-p2.0）/congyu_jindoufu_v4.glb",
+ "verts": 32197,
+ "faces": 51169,
+ "topology": {
+  "boundary_edges": 12461,
+  "nonmanifold_edges": 0,
+  "flip_edges": 29,
+  "degenerate_faces": 5,
+  "shells": 421,
+  "watertight": false,
+  "euler": 382
+ },
+ "thickness": {
+  "samples": 300,
+  "hits": 289,
+  "med_mm": 11.16,
+  "p5_mm": 0.5,
+  "min_mm": 0.02,
+  "thin_pct": 2.8
+ },
+ "units": {
+  "height": 0.3394,
+  "note": "网格未声明单位；本库资产高度≈1.0（按身高归一），mm 字段只是 unit×1000"
+ },
+ "selfint": {
+  "file": "rigcheck-dist/千恋万花-丛雨/刀服/绑定工作区（tripo-p2.0）/congyu_jindoufu_v4.glb",
+  "edge_margin": 0.0001,
+  "verts": 32269,
+  "tris": 51169,
+  "parts": 87,
+  "bbox_span": [
+   0.751,
+   1.0,
+   0.339
+  ],
+  "candidate_pairs": 468369,
+  "candidate_pairs_cap": 4000,
+  "truncated_tris": 0,
+  "readout_truncated": false,
+  "selfint_pairs": 6076,
+  "depth_ge_0p5mm": 5764,
+  "depth_ge_2mm": 3238,
+  "depth_ge_10mm": 527,
+  "depth_max_mm": 92.1,
+  "angle_median_deg": 39.8,
+  "same_part": 2216,
+  "cross_part": 3860,
+  "same_dep_ge_0p5mm": 2078,
+  "same_dep_ge_2mm": 952,
+  "cross_dep_ge_0p5mm": 3686,
+  "rate_per_1k_tris": 118.74,
+  "worst_parts": [
+   {
+    "part": 3,
+    "verts": 1593,
+    "same_part_of": 1,
+    "topo": "multi",
+    "hits": 1930
+   },
+   {
+    "part": 0,
+    "verts": 6743,
+    "same_part_of": 1,
+    "topo": "multi",
+    "hits": 1352
+   },
+   {
+    "part": 1,
+    "verts": 4883,
+    "same_part_of": 1,
+    "topo": "multi",
+    "hits": 1129
+   },
+   {
+    "part": 2,
+    "verts": 4232,
+    "same_part_of": 1,
+    "topo": "multi",
+    "hits": 1066
+   },
+   {
+    "part": 5,
+    "verts": 821,
+    "same_part_of": 1,
+    "topo": "multi",
+    "hits": 572
+   }
+  ],
+  "solver": "batch",
+  "sec": 2.7,
+  "audit_rows": [],
+  "depth_max_pct_height": 27.14
+ },
+ "verdict": {
+  "render": "FAIL",
+  "print": "FAIL",
+  "basis": "3MF Core Spec §mesh / X3D printability / Autodesk Netfabb；自交按穿出深度分档"
+ },
+ "issues": [
+  {
+   "issue": "open_shell",
+   "severity": "major",
+   "detail": "边界边 12,461，焊后 421 壳；渲染不受影响，切片器会填错"
+  },
+  {
+   "issue": "winding",
+   "severity": "major",
+   "detail": "29 条边两半边同向 → 法线不一致，背面/光照会花"
+  },
+  {
+   "issue": "degenerate",
+   "severity": "minor",
+   "detail": "5 个零面积三角"
+  },
+  {
+   "issue": "selfint_same_obvious",
+   "severity": "critical",
+   "detail": "同件内 952 对穿出 ≥2mm（肉眼级插穿），最深 92.1mm"
+  },
+  {
+   "issue": "selfint_same_visible",
+   "severity": "info",
+   "detail": "同件内 1126 对穿出 0.5–2mm"
+  },
+  {
+   "issue": "layering_cross_part",
+   "severity": "info",
+   "detail": "跨件 3686 对穿出 ≥0.5mm（衣层/发束层叠，分层资产常态）"
+  }
+ ],
+ "sec": 4.7
+}

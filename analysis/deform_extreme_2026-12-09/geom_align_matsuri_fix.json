@@ -1,0 +1,508 @@
+{
+ "asset": "matsuri_armfix.blend",
+ "rows": {
+  "DEF-spine": {
+   "dist_mean_mm": 12.5,
+   "dist_max_mm": 17.4,
+   "inside_ratio": 0.0,
+   "len_mm": 52.7
+  },
+  "DEF-spine.001": {
+   "dist_mean_mm": 6.1,
+   "dist_max_mm": 12.2,
+   "inside_ratio": 0.57,
+   "len_mm": 52.7
+  },
+  "DEF-spine.002": {
+   "dist_mean_mm": 7.8,
+   "dist_max_mm": 12.0,
+   "inside_ratio": 0.43,
+   "len_mm": 52.7
+  },
+  "DEF-spine.003": {
+   "dist_mean_mm": 18.7,
+   "dist_max_mm": 26.2,
+   "inside_ratio": 1.0,
+   "len_mm": 52.7
+  },
+  "DEF-spine.004": {
+   "dist_mean_mm": 23.8,
+   "dist_max_mm": 28.9,
+   "inside_ratio": 0.29,
+   "len_mm": 21.0
+  },
+  "DEF-spine.005": {
+   "dist_mean_mm": 12.2,
+   "dist_max_mm": 15.6,
+   "inside_ratio": 0.29,
+   "len_mm": 81.2
+  },
+  "DEF-spine.006": {
+   "dist_mean_mm": 27.1,
+   "dist_max_mm": 46.0,
+   "inside_ratio": 0.29,
+   "len_mm": 99.3
+  },
+  "DEF-pelvis.L": {
+   "dist_mean_mm": 28.0,
+   "dist_max_mm": 34.9,
+   "inside_ratio": 0.14,
+   "len_mm": 63.0
+  },
+  "DEF-pelvis.R": {
+   "dist_mean_mm": 20.8,
+   "dist_max_mm": 23.0,
+   "inside_ratio": 0.0,
+   "len_mm": 54.7
+  },
+  "DEF-thigh.L": {
+   "dist_mean_mm": 23.6,
+   "dist_max_mm": 27.1,
+   "inside_ratio": 0.14,
+   "len_mm": 121.7
+  },
+  "DEF-thigh.L.001": {
+   "dist_mean_mm": 23.2,
+   "dist_max_mm": 27.1,
+   "inside_ratio": 0.0,
+   "len_mm": 121.7
+  },
+  "DEF-shin.L": {
+   "dist_mean_mm": 19.9,
+   "dist_max_mm": 24.3,
+   "inside_ratio": 0.14,
+   "len_mm": 122.1
+  },
+  "DEF-shin.L.001": {
+   "dist_mean_mm": 13.2,
+   "dist_max_mm": 18.1,
+   "inside_ratio": 0.0,
+   "len_mm": 122.1
+  },
+  "DEF-foot.L": {
+   "dist_mean_mm": 9.7,
+   "dist_max_mm": 17.1,
+   "inside_ratio": 0.43,
+   "len_mm": 92.3
+  },
+  "DEF-toe.L": {
+   "dist_mean_mm": 21.0,
+   "dist_max_mm": 31.1,
+   "inside_ratio": 1.0,
+   "len_mm": 34.6
+  },
+  "DEF-thigh.R": {
+   "dist_mean_mm": 21.9,
+   "dist_max_mm": 30.9,
+   "inside_ratio": 0.0,
+   "len_mm": 121.8
+  },
+  "DEF-thigh.R.001": {
+   "dist_mean_mm": 23.5,
+   "dist_max_mm": 25.9,
+   "inside_ratio": 0.0,
+   "len_mm": 121.8
+  },
+  "DEF-shin.R": {
+   "dist_mean_mm": 21.9,
+   "dist_max_mm": 23.9,
+   "inside_ratio": 0.0,
+   "len_mm": 122.5
+  },
+  "DEF-shin.R.001": {
+   "dist_mean_mm": 12.8,
+   "dist_max_mm": 20.5,
+   "inside_ratio": 0.29,
+   "len_mm": 122.5
+  },
+  "DEF-foot.R": {
+   "dist_mean_mm": 12.8,
+   "dist_max_mm": 16.0,
+   "inside_ratio": 0.14,
+   "len_mm": 91.7
+  },
+  "DEF-toe.R": {
+   "dist_mean_mm": 18.3,
+   "dist_max_mm": 19.5,
+   "inside_ratio": 0.71,
+   "len_mm": 34.6
+  },
+  "DEF-shoulder.L": {
+   "dist_mean_mm": 27.6,
+   "dist_max_mm": 28.8,
+   "inside_ratio": 0.86,
+   "len_mm": 30.3
+  },
+  "DEF-upper_arm.L": {
+   "dist_mean_mm": 15.0,
+   "dist_max_mm": 25.0,
+   "inside_ratio": 0.43,
+   "len_mm": 59.8
+  },
+  "DEF-upper_arm.L.001": {
+   "dist_mean_mm": 12.1,
+   "dist_max_mm": 13.8,
+   "inside_ratio": 0.14,
+   "len_mm": 59.8
+  },
+  "DEF-forearm.L": {
+   "dist_mean_mm": 9.3,
+   "dist_max_mm": 12.5,
+   "inside_ratio": 0.29,
+   "len_mm": 84.4
+  },
+  "DEF-forearm.L.001": {
+   "dist_mean_mm": 10.8,
+   "dist_max_mm": 19.2,
+   "inside_ratio": 0.57,
+   "len_mm": 84.4
+  },
+  "DEF-hand.L": {
+   "dist_mean_mm": 8.2,
+   "dist_max_mm": 13.6,
+   "inside_ratio": 0.29,
+   "len_mm": 33.7
+  },
+  "DEF-f_index.01.L": {
+   "dist_mean_mm": 33.9,
+   "dist_max_mm": 41.9,
+   "inside_ratio": 0.0,
+   "len_mm": 20.3
+  },
+  "DEF-f_index.02.L": {
+   "dist_mean_mm": 45.7,
+   "dist_max_mm": 49.8,
+   "inside_ratio": 0.0,
+   "len_mm": 12.7
+  },
+  "DEF-f_index.03.L": {
+   "dist_mean_mm": 52.9,
+   "dist_max_mm": 56.1,
+   "inside_ratio": 0.0,
+   "len_mm": 10.3
+  },
+  "DEF-thumb.01.L": {
+   "dist_mean_mm": 7.0,
+   "dist_max_mm": 8.4,
+   "inside_ratio": 0.0,
+   "len_mm": 18.8
+  },
+  "DEF-thumb.02.L": {
+   "dist_mean_mm": 9.6,
+   "dist_max_mm": 12.7,
+   "inside_ratio": 0.0,
+   "len_mm": 15.1
+  },
+  "DEF-thumb.03.L": {
+   "dist_mean_mm": 16.5,
+   "dist_max_mm": 20.6,
+   "inside_ratio": 0.0,
+   "len_mm": 9.4
+  },
+  "DEF-palm.01.L": {
+   "dist_mean_mm": 12.2,
+   "dist_max_mm": 25.0,
+   "inside_ratio": 0.29,
+   "len_mm": 31.3
+  },
+  "DEF-f_middle.01.L": {
+   "dist_mean_mm": 36.9,
+   "dist_max_mm": 46.8,
+   "inside_ratio": 0.0,
+   "len_mm": 22.3
+  },
+  "DEF-f_middle.02.L": {
+   "dist_mean_mm": 50.5,
+   "dist_max_mm": 54.5,
+   "inside_ratio": 0.0,
+   "len_mm": 14.5
+  },
+  "DEF-f_middle.03.L": {
+   "dist_mean_mm": 57.4,
+   "dist_max_mm": 60.5,
+   "inside_ratio": 0.0,
+   "len_mm": 10.2
+  },
+  "DEF-palm.02.L": {
+   "dist_mean_mm": 17.0,
+   "dist_max_mm": 27.5,
+   "inside_ratio": 0.0,
+   "len_mm": 30.7
+  },
+  "DEF-f_ring.01.L": {
+   "dist_mean_mm": 35.3,
+   "dist_max_mm": 44.0,
+   "inside_ratio": 1.0,
+   "len_mm": 20.2
+  },
+  "DEF-f_ring.02.L": {
+   "dist_mean_mm": 48.7,
+   "dist_max_mm": 53.2,
+   "inside_ratio": 0.29,
+   "len_mm": 14.3
+  },
+  "DEF-f_ring.03.L": {
+   "dist_mean_mm": 55.0,
+   "dist_max_mm": 56.9,
+   "inside_ratio": 0.0,
+   "len_mm": 8.3
+  },
+  "DEF-palm.03.L": {
+   "dist_mean_mm": 13.9,
+   "dist_max_mm": 27.1,
+   "inside_ratio": 0.29,
+   "len_mm": 31.4
+  },
+  "DEF-f_pinky.01.L": {
+   "dist_mean_mm": 32.8,
+   "dist_max_mm": 36.5,
+   "inside_ratio": 1.0,
+   "len_mm": 12.5
+  },
+  "DEF-f_pinky.02.L": {
+   "dist_mean_mm": 38.5,
+   "dist_max_mm": 40.8,
+   "inside_ratio": 0.29,
+   "len_mm": 10.2
+  },
+  "DEF-f_pinky.03.L": {
+   "dist_mean_mm": 42.2,
+   "dist_max_mm": 43.7,
+   "inside_ratio": 0.0,
+   "len_mm": 6.8
+  },
+  "DEF-palm.04.L": {
+   "dist_mean_mm": 14.4,
+   "dist_max_mm": 28.6,
+   "inside_ratio": 0.86,
+   "len_mm": 33.7
+  },
+  "DEF-shoulder.R": {
+   "dist_mean_mm": 22.1,
+   "dist_max_mm": 24.4,
+   "inside_ratio": 0.71,
+   "len_mm": 30.3
+  },
+  "DEF-upper_arm.R": {
+   "dist_mean_mm": 9.5,
+   "dist_max_mm": 16.5,
+   "inside_ratio": 0.29,
+   "len_mm": 59.8
+  },
+  "DEF-upper_arm.R.001": {
+   "dist_mean_mm": 9.2,
+   "dist_max_mm": 15.3,
+   "inside_ratio": 0.86,
+   "len_mm": 59.8
+  },
+  "DEF-forearm.R": {
+   "dist_mean_mm": 18.7,
+   "dist_max_mm": 27.3,
+   "inside_ratio": 1.0,
+   "len_mm": 84.4
+  },
+  "DEF-forearm.R.001": {
+   "dist_mean_mm": 14.3,
+   "dist_max_mm": 23.6,
+   "inside_ratio": 0.86,
+   "len_mm": 84.4
+  },
+  "DEF-hand.R": {
+   "dist_mean_mm": 28.0,
+   "dist_max_mm": 42.6,
+   "inside_ratio": 0.14,
+   "len_mm": 33.7
+  },
+  "DEF-f_index.01.R": {
+   "dist_mean_mm": 38.5,
+   "dist_max_mm": 44.4,
+   "inside_ratio": 0.71,
+   "len_mm": 20.3
+  },
+  "DEF-f_index.02.R": {
+   "dist_mean_mm": 48.2,
+   "dist_max_mm": 52.4,
+   "inside_ratio": 1.0,
+   "len_mm": 12.7
+  },
+  "DEF-f_index.03.R": {
+   "dist_mean_mm": 55.3,
+   "dist_max_mm": 58.5,
+   "inside_ratio": 1.0,
+   "len_mm": 10.3
+  },
+  "DEF-thumb.01.R": {
+   "dist_mean_mm": 8.1,
+   "dist_max_mm": 9.5,
+   "inside_ratio": 0.43,
+   "len_mm": 18.8
+  },
+  "DEF-thumb.02.R": {
+   "dist_mean_mm": 10.8,
+   "dist_max_mm": 15.0,
+   "inside_ratio": 0.86,
+   "len_mm": 15.1
+  },
+  "DEF-thumb.03.R": {
+   "dist_mean_mm": 19.3,
+   "dist_max_mm": 23.6,
+   "inside_ratio": 1.0,
+   "len_mm": 9.4
+  },
+  "DEF-palm.01.R": {
+   "dist_mean_mm": 23.3,
+   "dist_max_mm": 32.4,
+   "inside_ratio": 0.14,
+   "len_mm": 31.3
+  },
+  "DEF-f_middle.01.R": {
+   "dist_mean_mm": 42.6,
+   "dist_max_mm": 47.9,
+   "inside_ratio": 0.86,
+   "len_mm": 22.3
+  },
+  "DEF-f_middle.02.R": {
+   "dist_mean_mm": 51.5,
+   "dist_max_mm": 55.5,
+   "inside_ratio": 1.0,
+   "len_mm": 14.5
+  },
+  "DEF-f_middle.03.R": {
+   "dist_mean_mm": 58.5,
+   "dist_max_mm": 61.6,
+   "inside_ratio": 1.0,
+   "len_mm": 10.2
+  },
+  "DEF-palm.02.R": {
+   "dist_mean_mm": 28.7,
+   "dist_max_mm": 38.1,
+   "inside_ratio": 0.43,
+   "len_mm": 30.7
+  },
+  "DEF-f_ring.01.R": {
+   "dist_mean_mm": 46.5,
+   "dist_max_mm": 49.9,
+   "inside_ratio": 1.0,
+   "len_mm": 20.2
+  },
+  "DEF-f_ring.02.R": {
+   "dist_mean_mm": 53.0,
+   "dist_max_mm": 56.6,
+   "inside_ratio": 1.0,
+   "len_mm": 14.3
+  },
+  "DEF-f_ring.03.R": {
+   "dist_mean_mm": 57.6,
+   "dist_max_mm": 58.6,
+   "inside_ratio": 0.29,
+   "len_mm": 8.3
+  },
+  "DEF-palm.03.R": {
+   "dist_mean_mm": 32.5,
+   "dist_max_mm": 44.4,
+   "inside_ratio": 0.86,
+   "len_mm": 31.4
+  },
+  "DEF-f_pinky.01.R": {
+   "dist_mean_mm": 49.8,
+   "dist_max_mm": 50.2,
+   "inside_ratio": 1.0,
+   "len_mm": 12.5
+  },
+  "DEF-f_pinky.02.R": {
+   "dist_mean_mm": 50.6,
+   "dist_max_mm": 51.3,
+   "inside_ratio": 1.0,
+   "len_mm": 10.2
+  },
+  "DEF-f_pinky.03.R": {
+   "dist_mean_mm": 51.6,
+   "dist_max_mm": 52.0,
+   "inside_ratio": 0.29,
+   "len_mm": 6.8
+  },
+  "DEF-palm.04.R": {
+   "dist_mean_mm": 35.8,
+   "dist_max_mm": 48.6,
+   "inside_ratio": 0.71,
+   "len_mm": 33.7
+  },
+  "DEF-breast.L": {
+   "dist_mean_mm": 14.6,
+   "dist_max_mm": 18.1,
+   "inside_ratio": 0.0,
+   "len_mm": 42.7
+  },
+  "DEF-breast.R": {
+   "dist_mean_mm": 6.1,
+   "dist_max_mm": 8.0,
+   "inside_ratio": 0.14,
+   "len_mm": 42.7
+  }
+ },
+ "bad": [
+  "DEF-spine",
+  "DEF-spine.001",
+  "DEF-spine.002",
+  "DEF-spine.004",
+  "DEF-spine.005",
+  "DEF-spine.006",
+  "DEF-pelvis.L",
+  "DEF-pelvis.R",
+  "DEF-thigh.L",
+  "DEF-thigh.L.001",
+  "DEF-shin.L",
+  "DEF-shin.L.001",
+  "DEF-foot.L",
+  "DEF-thigh.R",
+  "DEF-thigh.R.001",
+  "DEF-shin.R",
+  "DEF-shin.R.001",
+  "DEF-foot.R",
+  "DEF-shoulder.L",
+  "DEF-upper_arm.L",
+  "DEF-upper_arm.L.001",
+  "DEF-forearm.L",
+  "DEF-forearm.L.001",
+  "DEF-hand.L",
+  "DEF-f_index.01.L",
+  "DEF-f_index.02.L",
+  "DEF-f_index.03.L",
+  "DEF-thumb.01.L",
+  "DEF-thumb.02.L",
+  "DEF-thumb.03.L",
+  "DEF-palm.01.L",
+  "DEF-f_middle.01.L",
+  "DEF-f_middle.02.L",
+  "DEF-f_middle.03.L",
+  "DEF-palm.02.L",
+  "DEF-f_ring.01.L",
+  "DEF-f_ring.02.L",
+  "DEF-f_ring.03.L",
+  "DEF-palm.03.L",
+  "DEF-f_pinky.01.L",
+  "DEF-f_pinky.02.L",
+  "DEF-f_pinky.03.L",
+  "DEF-upper_arm.R",
+  "DEF-hand.R",
+  "DEF-f_index.01.R",
+  "DEF-f_index.02.R",
+  "DEF-f_index.03.R",
+  "DEF-thumb.01.R",
+  "DEF-palm.01.R",
+  "DEF-f_middle.01.R",
+  "DEF-f_middle.02.R",
+  "DEF-f_middle.03.R",
+  "DEF-palm.02.R",
+  "DEF-f_ring.01.R",
+  "DEF-f_ring.02.R",
+  "DEF-f_ring.03.R",
+  "DEF-palm.03.R",
+  "DEF-f_pinky.01.R",
+  "DEF-f_pinky.02.R",
+  "DEF-f_pinky.03.R",
+  "DEF-palm.04.R",
+  "DEF-breast.L",
+  "DEF-breast.R"
+ ]
+}

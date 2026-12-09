@@ -1,0 +1,44 @@
+{
+ "asset": "koharu",
+ "mode": "chain",
+ "joints": 6,
+ "rows": [
+  {
+   "p999": 1.228,
+   "els": 0.0066,
+   "abs_p999_mm": 4.2,
+   "abs_max_mm": 8.9,
+   "max_disp_mm": 259.6,
+   "n": 166922,
+   "total_deg": 45.0,
+   "joints": 6,
+   "deg_each": 7.5,
+   "verdict": "PASS"
+  },
+  {
+   "p999": 1.306,
+   "els": 0.009,
+   "abs_p999_mm": 5.6,
+   "abs_max_mm": 12.5,
+   "max_disp_mm": 341.4,
+   "n": 166922,
+   "total_deg": 60.0,
+   "joints": 6,
+   "deg_each": 10.0,
+   "verdict": "PASS"
+  },
+  {
+   "p999": 1.364,
+   "els": 0.0107,
+   "abs_p999_mm": 6.6,
+   "abs_max_mm": 15.0,
+   "max_disp_mm": 393.5,
+   "n": 166922,
+   "total_deg": 70.0,
+   "joints": 6,
+   "deg_each": 11.7,
+   "verdict": "PASS"
+  }
+ ],
+ "limit": 2.0
+}

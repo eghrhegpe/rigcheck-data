@@ -1,0 +1,140 @@
+{
+ "file": "/home/user/dev/AI-3d-model-library/rigcheck-dist/千恋万花-鞍马小春/甜品店服/绑定工作区（tripo-p2.0）/koharu_dessert_2k_refit_bind.glb",
+ "verts": 31715,
+ "faces": 51258,
+ "topology": {
+  "boundary_edges": 11417,
+  "nonmanifold_edges": 1,
+  "flip_edges": 19,
+  "degenerate_faces": 0,
+  "shells": 411,
+  "watertight": false,
+  "euler": 378
+ },
+ "fragmentation": {
+  "shells": 411,
+  "median_faces_per_shell": 34,
+  "max_shell_faces": 2287,
+  "p10_faces_per_shell": 1
+ },
+ "thickness": {
+  "samples": 300,
+  "hits": 299,
+  "med_mm": 6.65,
+  "p5_mm": 0.65,
+  "min_mm": 0.08,
+  "thin_pct": 2.3
+ },
+ "units": {
+  "height": 1.1634,
+  "note": "网格未声明单位；本库资产高度≈1.0（按身高归一，取最长边），mm 字段只是 unit×1000"
+ },
+ "selfint": {
+  "file": "rigcheck-dist/千恋万花-鞍马小春/甜品店服/绑定工作区（tripo-p2.0）/koharu_dessert_2k_refit_bind.glb",
+  "edge_margin": 0.0001,
+  "verts": 31778,
+  "tris": 51258,
+  "parts": 62,
+  "bbox_span": [
+   0.999,
+   1.163,
+   0.363
+  ],
+  "candidate_pairs": 522518,
+  "candidate_pairs_cap": 4000,
+  "truncated_tris": 0,
+  "readout_truncated": false,
+  "selfint_pairs": 6673,
+  "depth_ge_0p5mm": 6315,
+  "depth_ge_2mm": 3426,
+  "depth_ge_10mm": 721,
+  "depth_max_mm": 44.6,
+  "angle_median_deg": 38.1,
+  "same_part": 2401,
+  "cross_part": 4272,
+  "same_dep_ge_0p5mm": 2242,
+  "same_dep_ge_2mm": 959,
+  "cross_dep_ge_0p5mm": 4073,
+  "rate_per_1k_tris": 130.18,
+  "worst_parts": [
+   {
+    "part": 0,
+    "verts": 7432,
+    "same_part_of": 1,
+    "topo": "multi",
+    "hits": 2238
+   },
+   {
+    "part": 8,
+    "verts": 842,
+    "same_part_of": 1,
+    "topo": "multi",
+    "hits": 952
+   },
+   {
+    "part": 1,
+    "verts": 3012,
+    "same_part_of": 1,
+    "topo": "multi",
+    "hits": 912
+   },
+   {
+    "part": 14,
+    "verts": 378,
+    "same_part_of": 1,
+    "topo": "multi",
+    "hits": 689
+   },
+   {
+    "part": 10,
+    "verts": 566,
+    "same_part_of": 1,
+    "topo": "tube",
+    "hits": 648
+   }
+  ],
+  "solver": "batch",
+  "sec": 3.6,
+  "audit_rows": [],
+  "depth_max_pct_height": 3.83
+ },
+ "verdict": {
+  "render": "FAIL",
+  "print": "FAIL",
+  "continuity": "PASS",
+  "basis": "3MF Core Spec §mesh / X3D printability / Autodesk Netfabb；自交按穿出深度分档"
+ },
+ "issues": [
+  {
+   "issue": "open_shell",
+   "severity": "major",
+   "detail": "边界边 11,417，焊后 411 壳；渲染不受影响，切片器会填错"
+  },
+  {
+   "issue": "winding",
+   "severity": "major",
+   "detail": "19 条边两半边同向 → 法线不一致，背面/光照会花"
+  },
+  {
+   "issue": "nonmanifold",
+   "severity": "minor",
+   "detail": "1 条边 >2 面"
+  },
+  {
+   "issue": "selfint_same_obvious",
+   "severity": "critical",
+   "detail": "同件内 959 对穿出 ≥2mm（肉眼级插穿），最深 44.6mm"
+  },
+  {
+   "issue": "selfint_same_visible",
+   "severity": "info",
+   "detail": "同件内 1283 对穿出 0.5–2mm"
+  },
+  {
+   "issue": "layering_cross_part",
+   "severity": "info",
+   "detail": "跨件 4073 对穿出 ≥0.5mm（衣层/发束层叠，分层资产常态）"
+  }
+ ],
+ "sec": 9.1
+}

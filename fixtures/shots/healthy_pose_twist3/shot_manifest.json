@@ -1,0 +1,454 @@
+{
+ "schema": "shot_manifest/v1",
+ "asset": "healthy_pose_twist3",
+ "asset_stem": "healthy_pose_twist3",
+ "generated": "2026-12-08T08:35:59",
+ "size": 1024,
+ "views": {
+  "back": "/home/user/dev/AI-3d-model-library/_rigcheck/reports/shots/healthy_pose_twist3/healthy_pose_twist3_back.png",
+  "front": "/home/user/dev/AI-3d-model-library/_rigcheck/reports/shots/healthy_pose_twist3/healthy_pose_twist3_front.png",
+  "right": "/home/user/dev/AI-3d-model-library/_rigcheck/reports/shots/healthy_pose_twist3/healthy_pose_twist3_side.png"
+ },
+ "view_order": [
+  "front",
+  "right",
+  "back"
+ ],
+ "pose": {},
+ "selfcheck": {
+  "ok": false,
+  "verdict": "FAIL",
+  "views": {
+   "back": {
+    "size": [
+     1024,
+     1024
+    ],
+    "bbox": [
+     181,
+     66,
+     842,
+     957
+    ],
+    "fg_px": 169357,
+    "fg_frac": 0.1615,
+    "ncomp": 6,
+    "components": [
+     {
+      "px": 152756,
+      "bbox": [
+       181,
+       239,
+       842,
+       957
+      ]
+     },
+     {
+      "px": 13265,
+      "bbox": [
+       411,
+       66,
+       582,
+       248
+      ]
+     },
+     {
+      "px": 666,
+      "bbox": [
+       500,
+       138,
+       545,
+       169
+      ]
+     },
+     {
+      "px": 587,
+      "bbox": [
+       503,
+       122,
+       567,
+       156
+      ]
+     }
+    ]
+   },
+   "front": {
+    "size": [
+     1024,
+     1024
+    ],
+    "bbox": [
+     181,
+     66,
+     843,
+     957
+    ],
+    "fg_px": 171238,
+    "fg_frac": 0.1633,
+    "ncomp": 2,
+    "components": [
+     {
+      "px": 169513,
+      "bbox": [
+       181,
+       66,
+       843,
+       957
+      ]
+     },
+     {
+      "px": 1236,
+      "bbox": [
+       441,
+       115,
+       472,
+       219
+      ]
+     }
+    ]
+   },
+   "right": {
+    "size": [
+     1024,
+     1024
+    ],
+    "bbox": [
+     377,
+     66,
+     646,
+     957
+    ],
+    "fg_px": 84781,
+    "fg_frac": 0.0809,
+    "ncomp": 5,
+    "components": [
+     {
+      "px": 79596,
+      "bbox": [
+       377,
+       66,
+       601,
+       957
+      ]
+     },
+     {
+      "px": 1960,
+      "bbox": [
+       403,
+       131,
+       450,
+       234
+      ]
+     },
+     {
+      "px": 1834,
+      "bbox": [
+       572,
+       289,
+       643,
+       433
+      ]
+     },
+     {
+      "px": 297,
+      "bbox": [
+       587,
+       131,
+       613,
+       237
+      ]
+     }
+    ]
+   }
+  },
+  "checks": [
+   {
+    "id": "C0",
+    "level": "pass",
+    "msg": "视图 3 张",
+    "values": {
+     "views": [
+      "back",
+      "front",
+      "right"
+     ]
+    },
+    "escalate_under_strict": true
+   },
+   {
+    "id": "C1",
+    "level": "pass",
+    "msg": "正交组顶差 0px / 底差 0px（容差 2px）",
+    "values": {
+     "dbot": 0,
+     "dtop": 0,
+     "tol": 2
+    },
+    "escalate_under_strict": true
+   },
+   {
+    "id": "C2",
+    "level": "pass",
+    "msg": "front/back 逐行宽度相关 0.997（下限 0.9）；局部最大偏差 69px @row 6（10.5% 体宽，仅记录）",
+    "values": {
+     "corr": 0.9973,
+     "profile_dev_frac": 0.1045,
+     "profile_dev_max_px": 69,
+     "profile_dev_max_row": 6,
+     "profile_dev_p95_px": 22.55
+    },
+    "escalate_under_strict": true
+   },
+   {
+    "id": "C3",
+    "level": "na",
+    "msg": "左右只给一侧：镜像判据不适用（不是缺检）",
+    "values": {
+     "views": [
+      "back",
+      "front",
+      "right"
+     ]
+    },
+    "escalate_under_strict": true
+   },
+   {
+    "id": "C4",
+    "level": "fail",
+    "msg": "远端碎屑 {'back': 1253} px（离主体 ≥20px，且 ≤1% 主体）",
+    "values": {
+     "body_px": {
+      "back": 152756
+     },
+     "counts": {
+      "back": 6,
+      "front": 2,
+      "right": 5
+     },
+     "far_px": {
+      "back": 1253
+     },
+     "frac": {
+      "back": 0.0082
+     }
+    },
+    "escalate_under_strict": true
+   },
+   {
+    "id": "C5",
+    "level": "pass",
+    "msg": "最像的一对 back/front 轮廓 IoU 0.823（上限 0.97），像素均差 15.5（> 6.0，非同图）",
+    "values": {
+     "iou": 0.8227,
+     "mad": 15.53,
+     "pair": "back/front"
+    },
+    "escalate_under_strict": true
+   },
+   {
+    "id": "C6",
+    "level": "pass",
+    "msg": "配色 ΔE2000 max 0.37（warn≥3.0 / fail≥6.0，暂定）；量化色 Jaccard 0.59（仅记录；均值色门控 关，阈值 0.45），均值色 ΔE2000 max 6.34",
+    "values": {
+     "deltae_fail": 6.0,
+     "deltae_max": 0.37,
+     "deltae_mean": 0.24,
+     "deltae_side": null,
+     "deltae_views": {
+      "back": 0.37,
+      "front": 0.08,
+      "right": 0.28
+     },
+     "deltae_warn": 3.0,
+     "gate_jaccard": 0.45,
+     "jaccard": 0.588,
+     "mean_color_deltae_max": 6.34,
+     "mean_color_deltae_views": {
+      "back": 6.34,
+      "front": 5.47,
+      "right": 6.34
+     }
+    },
+    "escalate_under_strict": false
+   }
+  ],
+  "n_fail": 1,
+  "n_untested": 0,
+  "n_na": 1,
+  "images": {
+   "back": "3036fe6cb7245429",
+   "front": "d25a70750f56052d",
+   "right": "f2e225713cb4855c"
+  },
+  "schema": 1,
+  "status": "complete",
+  "digest": "a7beda77808e75b1",
+  "overall": "fail",
+  "gate": "hard",
+  "generated": "2026-12-08T08:35:59",
+  "tool_rev": "view_selfcheck"
+ },
+ "selfcheck_path": "/home/user/dev/AI-3d-model-library/_rigcheck/reports/shots/healthy_pose_twist3/selfcheck.json",
+ "render_manifest": {
+  "schema_rev": 1,
+  "entries": [
+   {
+    "tool": "shot_turnaround",
+    "tool_rev": 3,
+    "blend": {
+     "path": ".work/c2_variants/healthy_pose_twist3.blend",
+     "sha": "c1aa38cc7f28"
+    },
+    "cam": {
+     "ortho_scale": 1.14947,
+     "loc": [
+      0.0,
+      -2.9979,
+      0.4997
+     ],
+     "rot": [
+      1.5708,
+      -0.0,
+      0.0
+     ]
+    },
+    "view": "back",
+    "pose": "as-saved",
+    "res": [
+     1024,
+     1024
+    ],
+    "extra": {
+     "source": "../.work/c2_variants/healthy_pose_twist3.blend",
+     "front_dir": [
+      0.0,
+      1.0,
+      0.0
+     ]
+    },
+    "source": {
+     "path": ".work/c2_variants/healthy_pose_twist3.blend",
+     "sha": "c1aa38cc7f28"
+    },
+    "file": "healthy_pose_twist3_back.png",
+    "sha": "3036fe6cb7245429",
+    "pix": "a9cd1c9be977dd56",
+    "bytes": 790297
+   },
+   {
+    "tool": "shot_turnaround",
+    "tool_rev": 3,
+    "blend": {
+     "path": ".work/c2_variants/healthy_pose_twist3.blend",
+     "sha": "c1aa38cc7f28"
+    },
+    "cam": {
+     "ortho_scale": 1.14947,
+     "loc": [
+      0.0,
+      2.9994,
+      0.4997
+     ],
+     "rot": [
+      1.5708,
+      0.0,
+      -3.1416
+     ]
+    },
+    "view": "front",
+    "pose": "as-saved",
+    "res": [
+     1024,
+     1024
+    ],
+    "extra": {
+     "source": "../.work/c2_variants/healthy_pose_twist3.blend",
+     "front_dir": [
+      0.0,
+      1.0,
+      0.0
+     ]
+    },
+    "source": {
+     "path": ".work/c2_variants/healthy_pose_twist3.blend",
+     "sha": "c1aa38cc7f28"
+    },
+    "file": "healthy_pose_twist3_front.png",
+    "sha": "d25a70750f56052d",
+    "pix": "4c84b8f5bb99bc9b",
+    "bytes": 790258
+   },
+   {
+    "tool": "shot_turnaround",
+    "tool_rev": 3,
+    "blend": {
+     "path": ".work/c2_variants/healthy_pose_twist3.blend",
+     "sha": "c1aa38cc7f28"
+    },
+    "cam": null,
+    "view": "grid(front|side|back)",
+    "pose": "as-saved",
+    "res": [
+     1024,
+     1024
+    ],
+    "extra": {
+     "grid": true
+    },
+    "file": "healthy_pose_twist3_grid.png",
+    "sha": "74482ae874628345",
+    "pix": null,
+    "bytes": 1506329
+   },
+   {
+    "tool": "shot_turnaround",
+    "tool_rev": 3,
+    "blend": {
+     "path": ".work/c2_variants/healthy_pose_twist3.blend",
+     "sha": "c1aa38cc7f28"
+    },
+    "cam": {
+     "ortho_scale": 1.14947,
+     "loc": [
+      -2.9986,
+      0.0007,
+      0.4997
+     ],
+     "rot": [
+      1.5708,
+      -0.0,
+      -1.5708
+     ]
+    },
+    "view": "side",
+    "pose": "as-saved",
+    "res": [
+     1024,
+     1024
+    ],
+    "extra": {
+     "source": "../.work/c2_variants/healthy_pose_twist3.blend",
+     "front_dir": [
+      0.0,
+      1.0,
+      0.0
+     ]
+    },
+    "source": {
+     "path": ".work/c2_variants/healthy_pose_twist3.blend",
+     "sha": "c1aa38cc7f28"
+    },
+    "file": "healthy_pose_twist3_side.png",
+    "sha": "f2e225713cb4855c",
+    "pix": "8cfdd4dc8be94380",
+    "bytes": 699629
+   }
+  ]
+ },
+ "contact_sheet": null,
+ "color_report": null,
+ "vrt": null,
+ "status": "partial",
+ "legacy": true,
+ "source": "backfill_shot_manifest"
+}

@@ -1,0 +1,121 @@
+{
+ "schema": "shot_manifest/v1",
+ "asset": "viewcompare_unified_制服",
+ "asset_stem": "matsuri_tripo_animated",
+ "generated": "2026-12-07T17:35:54",
+ "size": 1024,
+ "views": {
+  "front": "/home/user/dev/AI-3d-model-library/_rigcheck/reports/shots/viewcompare_unified_制服/matsuri_tripo_animated_front.png",
+  "right": "/home/user/dev/AI-3d-model-library/_rigcheck/reports/shots/viewcompare_unified_制服/matsuri_tripo_animated_side.png"
+ },
+ "view_order": [
+  "front",
+  "right"
+ ],
+ "pose": {},
+ "selfcheck": {},
+ "selfcheck_path": null,
+ "render_manifest": {
+  "schema_rev": 1,
+  "entries": [
+   {
+    "tool": "view_compare",
+    "tool_rev": 2,
+    "blend": null,
+    "cam": {
+     "ortho_scale": 1.13924,
+     "loc": [
+      0.0091,
+      -2.972,
+      0.4954
+     ],
+     "rot": [
+      1.5708,
+      -0.0,
+      0.0
+     ]
+    },
+    "view": "front",
+    "pose": "as-is",
+    "res": [
+     1024,
+     1024
+    ],
+    "extra": {
+     "source": "rigcheck-dist/千恋万花-常陆茉子/制服/绑定工作区（tripo-p2.0）/matsuri_tripo_animated.glb",
+     "mode": "tex"
+    },
+    "source": {
+     "path": "rigcheck-dist/千恋万花-常陆茉子/制服/绑定工作区（tripo-p2.0）/matsuri_tripo_animated.glb",
+     "sha": "0fa05c125001"
+    },
+    "file": "matsuri_tripo_animated_front.png",
+    "sha": "2d0953ae19d9a4f9",
+    "pix": "1287dd5d32a99c10",
+    "bytes": 717205
+   },
+   {
+    "tool": "view_compare",
+    "tool_rev": 2,
+    "blend": null,
+    "cam": {
+     "ortho_scale": 1.13924,
+     "loc": [
+      2.9811,
+      -0.0001,
+      0.4954
+     ],
+     "rot": [
+      1.5708,
+      -0.0,
+      1.5708
+     ]
+    },
+    "view": "side",
+    "pose": "as-is",
+    "res": [
+     1024,
+     1024
+    ],
+    "extra": {
+     "source": "rigcheck-dist/千恋万花-常陆茉子/制服/绑定工作区（tripo-p2.0）/matsuri_tripo_animated.glb",
+     "mode": "tex"
+    },
+    "source": {
+     "path": "rigcheck-dist/千恋万花-常陆茉子/制服/绑定工作区（tripo-p2.0）/matsuri_tripo_animated.glb",
+     "sha": "0fa05c125001"
+    },
+    "file": "matsuri_tripo_animated_side.png",
+    "sha": "8b78499c29155948",
+    "pix": "284465bb4dacd386",
+    "bytes": 711159
+   },
+   {
+    "tool": "view_compare",
+    "tool_rev": 2,
+    "blend": null,
+    "cam": null,
+    "view": "grid",
+    "pose": "as-is",
+    "res": null,
+    "extra": {
+     "grid": true,
+     "derived_from": [
+      "reports/shots/viewcompare_unified_制服/matsuri_tripo_animated_front.png",
+      "reports/shots/viewcompare_unified_制服/matsuri_tripo_animated_side.png"
+     ]
+    },
+    "file": "view_compare_grid.png",
+    "sha": "f511430ec0a15913",
+    "pix": "37165efca5ca5be2",
+    "bytes": 3422391
+   }
+  ]
+ },
+ "contact_sheet": null,
+ "color_report": null,
+ "vrt": null,
+ "status": "partial",
+ "legacy": true,
+ "source": "backfill_shot_manifest"
+}

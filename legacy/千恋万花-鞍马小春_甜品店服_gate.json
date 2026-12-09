@@ -1,0 +1,178 @@
+{
+ "generated": "2026-12-09T07:45:00+08:00",
+ "root": "rigcheck-dist/千恋万花-鞍马小春/甜品店服/绑定工作区（tripo-p2.0）/koharu_dessert_2k_refit_bind.glb",
+ "tool_rev": 1,
+ "rule_deps": {
+  "rig_families": "2026-12-04"
+ },
+ "src_sha256": "73982ee704582da8",
+ "counts": {
+  "PASS": 0,
+  "WARN": 1,
+  "FAIL": 0
+ },
+ "counts_source": {
+  "PASS": 0,
+  "WARN": 0,
+  "FAIL": 0
+ },
+ "records": [
+  {
+   "file": "rigcheck-dist/千恋万花-鞍马小春/甜品店服/绑定工作区（tripo-p2.0）/koharu_dessert_2k_refit_bind.glb",
+   "src_sha256": "73982ee704582da8",
+   "findings": [
+    {
+     "level": "WARN",
+     "code": "EMPTY_CHAIN",
+     "msg": "toe 整族 0 权重：这条链在引擎里不会动"
+    }
+   ],
+   "bytes": 3737720,
+   "meshes": 62,
+   "primitives": 62,
+   "materials": 1,
+   "images": 1,
+   "skins": 1,
+   "joints": 36,
+   "animations": [
+    "idle",
+    "walk_cycle"
+   ],
+   "extensionsUsed": [],
+   "vertices": 43253,
+   "triangles": 73852,
+   "morph_targets": 0,
+   "has_JOINTS_0": true,
+   "has_WEIGHTS_0": true,
+   "has_JOINTS_1": false,
+   "primitives_j_no_w": 0,
+   "primitives_w_no_j": 0,
+   "max_influences": 4,
+   "joint_index_max": 35,
+   "weight_sum_range": [
+    1.0,
+    1.0
+   ],
+   "weight_sum_bad_rows": 0,
+   "unweighted_vertices": 0,
+   "bbox": {
+    "min": [
+     -0.4775,
+     0.003,
+     -0.1732
+    ],
+    "max": [
+     0.5211,
+     1.1664,
+     0.19
+    ]
+   },
+   "height": 1.1634,
+   "up_extent": [
+    0.9986,
+    1.1634,
+    0.3632
+   ],
+   "anim_keys": [
+    {
+     "name": "idle",
+     "channels": 108,
+     "max_keys": 121
+    },
+    {
+     "name": "walk_cycle",
+     "channels": 108,
+     "max_keys": 61
+    }
+   ],
+   "anatomy": {
+    "verdict": "OK",
+    "flags": [
+     "EMPTY_CHAIN:toe（整族 0 权重）"
+    ],
+    "bones_weighted": 35,
+    "families": [
+     {
+      "family": "hip",
+      "own_pct": 6.18,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "spine",
+      "own_pct": 17.13,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "neck",
+      "own_pct": 7.31,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "head",
+      "own_pct": 14.77,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "clavicle",
+      "own_pct": 1.89,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "upperarm",
+      "own_pct": 7.77,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "forearm",
+      "own_pct": 3.1,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "hand",
+      "own_pct": 1.48,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "thigh",
+      "own_pct": 17.26,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "calf",
+      "own_pct": 9.3,
+      "helper_pct": 0.0
+     },
+     {
+      "family": "foot",
+      "own_pct": 1.67,
+      "helper_pct": 0.0
+     }
+    ],
+    "top_bones": [
+     {
+      "bone": "DEF-spine.006",
+      "pct": 14.77
+     },
+     {
+      "bone": "DEF-thigh.L",
+      "pct": 7.35
+     },
+     {
+      "bone": "DEF-spine.005",
+      "pct": 7.31
+     },
+     {
+      "bone": "DEF-spine",
+      "pct": 6.29
+     },
+     {
+      "bone": "DEF-spine.001",
+      "pct": 5.84
+     }
+    ]
+   },
+   "verdict": "WARN",
+   "counted": true
+  }
+ ]
+}

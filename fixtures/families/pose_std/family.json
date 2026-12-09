@@ -1,0 +1,60 @@
+{
+  "family": "pose_std",
+  "members": [
+    {
+      "name": "pose_std_auto",
+      "verdict": "PASS",
+      "checks": {
+        "C0": "pass",
+        "C1": "pass",
+        "C2": "pass",
+        "C3": "na",
+        "C4": "pass",
+        "C5": "pass",
+        "C6": "pass"
+      }
+    },
+    {
+      "name": "pose_std_auto_w90",
+      "verdict": "PASS",
+      "checks": {
+        "C0": "pass",
+        "C1": "pass",
+        "C2": "pass",
+        "C3": "na",
+        "C4": "pass",
+        "C5": "pass",
+        "C6": "pass"
+      }
+    },
+    {
+      "name": "pose_std_congyu_uniform",
+      "verdict": "PASS",
+      "checks": {
+        "C0": "pass",
+        "C1": "pass",
+        "C2": "pass",
+        "C3": "na",
+        "C4": "pass",
+        "C5": "pass",
+        "C6": "warn"
+      }
+    },
+    {
+      "name": "pose_std_fangnai_uniform",
+      "verdict": "PASS",
+      "checks": {
+        "C0": "pass",
+        "C1": "pass",
+        "C2": "pass",
+        "C3": "na",
+        "C4": "pass",
+        "C5": "pass",
+        "C6": "pass"
+      }
+    }
+  ],
+  "pages": [
+    "reports/fixtures/families/pose_std/contact_sheet.png"
+  ]
+}

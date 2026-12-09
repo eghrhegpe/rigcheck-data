@@ -1,0 +1,646 @@
+{
+ "schema": "shot_manifest/v1",
+ "asset": "shoulder45_2048_broken",
+ "asset_stem": "shoulder45_broken2",
+ "generated": "2026-12-08T10:18:20",
+ "size": 2048,
+ "views": {
+  "back": "/home/user/dev/AI-3d-model-library/_rigcheck/reports/shots/shoulder45_2048_broken/shoulder45_broken2_back.png",
+  "front": "/home/user/dev/AI-3d-model-library/_rigcheck/reports/shots/shoulder45_2048_broken/shoulder45_broken2_front.png",
+  "right": "/home/user/dev/AI-3d-model-library/_rigcheck/reports/shots/shoulder45_2048_broken/shoulder45_broken2_side.png"
+ },
+ "view_order": [
+  "front",
+  "right",
+  "back"
+ ],
+ "pose": {
+  "pose_hash": "f4c96bdbec8681b2",
+  "pose_error": null,
+  "blender_version": "5.2.5 LTS",
+  "engine": "BLENDER_EEVEE",
+  "resolution": [
+   2048,
+   2048
+  ],
+  "seed": 0,
+  "frame": 1,
+  "film_transparent": false,
+  "cams": {
+   "front": [
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "side": [
+    -1.0,
+    -0.0,
+    -0.0,
+    0.000341,
+    -0.0,
+    0.0,
+    1.0,
+    3.018369,
+    -0.0,
+    1.0,
+    -0.0,
+    0.499756,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "back": [
+    0.0,
+    0.0,
+    -1.0,
+    -2.998195,
+    -1.0,
+    0.0,
+    -0.0,
+    0.019832,
+    0.0,
+    1.0,
+    0.0,
+    0.499756,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  },
+  "source": "../.work/c2_variants/shoulder45_broken2.blend"
+ },
+ "selfcheck": {
+  "ok": true,
+  "verdict": "PASS",
+  "views": {
+   "back": {
+    "size": [
+     2048,
+     2048
+    ],
+    "bbox": [
+     383,
+     133,
+     1664,
+     1914
+    ],
+    "fg_px": 644962,
+    "fg_frac": 0.1538,
+    "ncomp": 5,
+    "components": [
+     {
+      "px": 621731,
+      "bbox": [
+       383,
+       133,
+       1662,
+       1914
+      ]
+     },
+     {
+      "px": 6639,
+      "bbox": [
+       910,
+       478,
+       1025,
+       562
+      ]
+     },
+     {
+      "px": 2741,
+      "bbox": [
+       991,
+       276,
+       1086,
+       339
+      ]
+     },
+     {
+      "px": 2504,
+      "bbox": [
+       998,
+       243,
+       1129,
+       314
+      ]
+     }
+    ]
+   },
+   "front": {
+    "size": [
+     2048,
+     2048
+    ],
+    "bbox": [
+     383,
+     133,
+     1664,
+     1914
+    ],
+    "fg_px": 655058,
+    "fg_frac": 0.1562,
+    "ncomp": 3,
+    "components": [
+     {
+      "px": 648924,
+      "bbox": [
+       383,
+       133,
+       1664,
+       1914
+      ]
+     },
+     {
+      "px": 2123,
+      "bbox": [
+       897,
+       288,
+       943,
+       438
+      ]
+     },
+     {
+      "px": 2000,
+      "bbox": [
+       885,
+       229,
+       927,
+       334
+      ]
+     }
+    ]
+   },
+   "right": {
+    "size": [
+     2048,
+     2048
+    ],
+    "bbox": [
+     769,
+     133,
+     1275,
+     1914
+    ],
+    "fg_px": 334007,
+    "fg_frac": 0.0796,
+    "ncomp": 6,
+    "components": [
+     {
+      "px": 258648,
+      "bbox": [
+       769,
+       477,
+       1221,
+       1914
+      ]
+     },
+     {
+      "px": 60476,
+      "bbox": [
+       907,
+       133,
+       1233,
+       681
+      ]
+     },
+     {
+      "px": 6978,
+      "bbox": [
+       842,
+       260,
+       930,
+       470
+      ]
+     },
+     {
+      "px": 3193,
+      "bbox": [
+       1113,
+       657,
+       1214,
+       876
+      ]
+     }
+    ]
+   }
+  },
+  "checks": [
+   {
+    "id": "C0",
+    "level": "pass",
+    "msg": "视图 3 张",
+    "values": {
+     "views": [
+      "back",
+      "front",
+      "right"
+     ]
+    },
+    "escalate_under_strict": true
+   },
+   {
+    "id": "C1",
+    "level": "pass",
+    "msg": "正交组顶差 0px / 底差 0px（容差 4px）",
+    "values": {
+     "dbot": 0,
+     "dtop": 0,
+     "tol": 4
+    },
+    "escalate_under_strict": true
+   },
+   {
+    "id": "C2",
+    "level": "pass",
+    "msg": "profile corr 0.998 / 局部 128px @row 5（record-only）；同帧边缘 max 179px / 连续 201行 / 收缩 0.01% / shift [5.11, -2.53]；聚合 FAIL（back_veto）",
+    "values": {
+     "corr": 0.9983,
+     "edge_band_delta_max": 0.1365,
+     "edge_centroid_shift": [
+      5.11,
+      -2.53
+     ],
+     "edge_detail": {
+      "back": {
+       "band_fg_delta_bands": [
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        71
+       ],
+       "band_fg_delta_max_frac": 0.1365,
+       "band_rows": 16,
+       "centroid_shift_px": [
+        5.11,
+        -2.53
+       ],
+       "expand_area_frac": 0.0139,
+       "expand_area_px": 11151.0,
+       "floor_px": 4,
+       "frac_rows_over_floor": 0.1089,
+       "height": 2048,
+       "max_edge_dev_px": 179,
+       "max_run_over_floor": 201,
+       "p95_edge_dev_px": 47.65,
+       "run_min": 8,
+       "shift_over_floor": true,
+       "shrink_area_frac": 0.0001,
+       "shrink_area_px": 63.0,
+       "verdict": "FAIL"
+      },
+      "front": {
+       "band_fg_delta_bands": [
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        71
+       ],
+       "band_fg_delta_max_frac": 0.1323,
+       "band_rows": 16,
+       "centroid_shift_px": [
+        -5.07,
+        -2.46
+       ],
+       "expand_area_frac": 0.0139,
+       "expand_area_px": 11231.0,
+       "floor_px": 4,
+       "frac_rows_over_floor": 0.1084,
+       "height": 2048,
+       "max_edge_dev_px": 179,
+       "max_run_over_floor": 201,
+       "p95_edge_dev_px": 48.0,
+       "run_min": 8,
+       "shift_over_floor": true,
+       "shrink_area_frac": 0.0001,
+       "shrink_area_px": 59.0,
+       "verdict": "FAIL"
+      },
+      "right": {
+       "band_fg_delta_bands": [
+        65,
+        66
+       ],
+       "band_fg_delta_max_frac": 0.0323,
+       "band_rows": 16,
+       "centroid_shift_px": [
+        0.29,
+        -0.34
+       ],
+       "expand_area_frac": 0.0,
+       "expand_area_px": 22.0,
+       "floor_px": 4,
+       "frac_rows_over_floor": 0.0278,
+       "height": 2048,
+       "max_edge_dev_px": 17,
+       "max_run_over_floor": 56,
+       "p95_edge_dev_px": 0.0,
+       "run_min": 8,
+       "shift_over_floor": false,
+       "shrink_area_frac": 0.0014,
+       "shrink_area_px": 636.0,
+       "verdict": "FAIL"
+      }
+     },
+     "edge_flagged_views": [
+      "back"
+     ],
+     "edge_max_px": 179,
+     "edge_max_run": 201,
+     "edge_reason": "back_veto",
+     "edge_record_only": true,
+     "edge_shrink_frac": 0.0001,
+     "edge_verdict": "FAIL",
+     "edge_views": 3,
+     "profile_dev_frac": 0.1009,
+     "profile_dev_max_px": 128,
+     "profile_dev_max_row": 5,
+     "profile_dev_p95_px": 19.2
+    },
+    "escalate_under_strict": true
+   },
+   {
+    "id": "C3",
+    "level": "na",
+    "msg": "左右只给一侧：镜像判据不适用（不是缺检）",
+    "values": {
+     "views": [
+      "back",
+      "front",
+      "right"
+     ]
+    },
+    "escalate_under_strict": true
+   },
+   {
+    "id": "C4",
+    "level": "pass",
+    "msg": "无断体、无远端碎屑；各视图块数 {'back': 5, 'front': 3, 'right': 6}（仅记录，不判一致）",
+    "values": {
+     "counts": {
+      "back": 5,
+      "front": 3,
+      "right": 6
+     }
+    },
+    "escalate_under_strict": true
+   },
+   {
+    "id": "C5",
+    "level": "pass",
+    "msg": "最像的一对 back/front 轮廓 IoU 0.767（上限 0.97），像素均差 15.3（> 6.0，非同图）",
+    "values": {
+     "iou": 0.7672,
+     "mad": 15.32,
+     "pair": "back/front"
+    },
+    "escalate_under_strict": true
+   },
+   {
+    "id": "C6",
+    "level": "pass",
+    "msg": "配色 ΔE2000 max 0.20（warn≥3.0 / fail≥6.0，暂定）；量化色 Jaccard 0.60（仅记录；均值色门控 关，阈值 0.45），均值色 ΔE2000 max 2.73",
+    "values": {
+     "deltae_fail": 6.0,
+     "deltae_max": 0.2,
+     "deltae_mean": 0.15,
+     "deltae_side": null,
+     "deltae_views": {
+      "back": 0.2,
+      "front": 0.09,
+      "right": 0.16
+     },
+     "deltae_warn": 3.0,
+     "gate_jaccard": 0.45,
+     "jaccard": 0.603,
+     "mean_color_deltae_max": 2.73,
+     "mean_color_deltae_views": {
+      "back": 2.73,
+      "front": 2.05,
+      "right": 2.73
+     }
+    },
+    "escalate_under_strict": false
+   }
+  ],
+  "n_fail": 0,
+  "n_untested": 0,
+  "n_na": 1,
+  "images": {
+   "back": "3b6c3efcb668739d",
+   "front": "08f1c18afcd16f4b",
+   "right": "a51fcddfe25be324"
+  },
+  "schema": 1,
+  "status": "complete",
+  "digest": "2ccaa00a10836acb",
+  "overall": "pass",
+  "gate": "pass",
+  "generated": "2026-12-08T10:18:20",
+  "tool_rev": "view_selfcheck"
+ },
+ "selfcheck_path": "/home/user/dev/AI-3d-model-library/_rigcheck/reports/shots/shoulder45_2048_broken/selfcheck.json",
+ "render_manifest": {
+  "schema_rev": 1,
+  "entries": [
+   {
+    "tool": "shot_turnaround",
+    "tool_rev": 4,
+    "blend": {
+     "path": ".work/c2_variants/shoulder45_broken2.blend",
+     "sha": "9f7130c9dfb9"
+    },
+    "cam": {
+     "ortho_scale": 1.14944,
+     "loc": [
+      0.0003,
+      -2.9787,
+      0.4998
+     ],
+     "rot": [
+      1.5708,
+      -0.0,
+      0.0
+     ]
+    },
+    "view": "back",
+    "pose": "as-saved",
+    "res": [
+     2048,
+     2048
+    ],
+    "acceptance": true,
+    "extra": {
+     "source": "../.work/c2_variants/shoulder45_broken2.blend",
+     "front_dir": [
+      0.0,
+      1.0,
+      0.0
+     ],
+     "mode": "eevee"
+    },
+    "source": {
+     "path": ".work/c2_variants/shoulder45_broken2.blend",
+     "sha": "9f7130c9dfb9"
+    },
+    "file": "shoulder45_broken2_back.png",
+    "sha": "3b6c3efcb668739d",
+    "pix": "5c380c793b544113",
+    "bytes": 2923077
+   },
+   {
+    "tool": "shot_turnaround",
+    "tool_rev": 4,
+    "blend": {
+     "path": ".work/c2_variants/shoulder45_broken2.blend",
+     "sha": "9f7130c9dfb9"
+    },
+    "cam": {
+     "ortho_scale": 1.14944,
+     "loc": [
+      0.0003,
+      3.0184,
+      0.4998
+     ],
+     "rot": [
+      1.5708,
+      0.0,
+      -3.1416
+     ]
+    },
+    "view": "front",
+    "pose": "as-saved",
+    "res": [
+     2048,
+     2048
+    ],
+    "acceptance": true,
+    "extra": {
+     "source": "../.work/c2_variants/shoulder45_broken2.blend",
+     "front_dir": [
+      0.0,
+      1.0,
+      0.0
+     ],
+     "mode": "eevee"
+    },
+    "source": {
+     "path": ".work/c2_variants/shoulder45_broken2.blend",
+     "sha": "9f7130c9dfb9"
+    },
+    "file": "shoulder45_broken2_front.png",
+    "sha": "08f1c18afcd16f4b",
+    "pix": "5bf8b9b2ef7077df",
+    "bytes": 2932347
+   },
+   {
+    "tool": "shot_turnaround",
+    "tool_rev": 4,
+    "blend": {
+     "path": ".work/c2_variants/shoulder45_broken2.blend",
+     "sha": "9f7130c9dfb9"
+    },
+    "cam": null,
+    "view": "grid(front|side|back)",
+    "pose": "as-saved",
+    "res": [
+     2048,
+     2048
+    ],
+    "acceptance": true,
+    "extra": {
+     "grid": true,
+     "mode": "eevee"
+    },
+    "file": "shoulder45_broken2_grid.png",
+    "sha": "8151f4a89b3cc582",
+    "pix": null,
+    "bytes": 5693262
+   },
+   {
+    "tool": "shot_turnaround",
+    "tool_rev": 4,
+    "blend": {
+     "path": ".work/c2_variants/shoulder45_broken2.blend",
+     "sha": "9f7130c9dfb9"
+    },
+    "cam": {
+     "ortho_scale": 1.14944,
+     "loc": [
+      -2.9982,
+      0.0198,
+      0.4998
+     ],
+     "rot": [
+      1.5708,
+      -0.0,
+      -1.5708
+     ]
+    },
+    "view": "side",
+    "pose": "as-saved",
+    "res": [
+     2048,
+     2048
+    ],
+    "acceptance": true,
+    "extra": {
+     "source": "../.work/c2_variants/shoulder45_broken2.blend",
+     "front_dir": [
+      0.0,
+      1.0,
+      0.0
+     ],
+     "mode": "eevee"
+    },
+    "source": {
+     "path": ".work/c2_variants/shoulder45_broken2.blend",
+     "sha": "9f7130c9dfb9"
+    },
+    "file": "shoulder45_broken2_side.png",
+    "sha": "a51fcddfe25be324",
+    "pix": "4948a45b90fb3f59",
+    "bytes": 2651311
+   }
+  ],
+  "acceptance": true
+ },
+ "contact_sheet": null,
+ "color_report": null,
+ "vrt": null,
+ "status": "partial",
+ "legacy": true,
+ "source": "backfill_shot_manifest"
+}

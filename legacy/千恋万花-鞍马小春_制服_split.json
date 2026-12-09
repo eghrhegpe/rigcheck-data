@@ -1,0 +1,60 @@
+{
+  "ok": true,
+  "verdict": "SPLIT_PASS",
+  "regen": [],
+  "codes": [
+    {
+      "code": "G3m",
+      "level": "INFO",
+      "msg": "材质数 1（单图集只记账，不拦）：换皮靠 UV 岛分离"
+    },
+    {
+      "code": "G9",
+      "level": "INFO",
+      "msg": "边界边 9275/80407（11.5%）：开放壳常态，不判破洞"
+    },
+    {
+      "code": "G11",
+      "level": "INFO",
+      "msg": "零面积面 31/50513（0.1%）：低于 2%，记数不拦"
+    }
+  ],
+  "stats": {
+    "parts": 148,
+    "topo": {
+      "edges": 80407,
+      "faces": 50513,
+      "nonmanifold": 0,
+      "degenerate": 31,
+      "nonmanifold_pct": 0.0,
+      "degenerate_pct": 0.06,
+      "watertight": false
+    },
+    "materials": 1,
+    "uv": {
+      "cells": 50493,
+      "overlap_cells": 0,
+      "parts_with_uv": 125,
+      "pairs_total": 0
+    },
+    "max_vert_share": 0.053,
+    "max_tri_share": 0.057,
+    "unbound": 0,
+    "eyes": [
+      "eye_L",
+      "eye_L_02",
+      "eye_L_03",
+      "eye_L_04",
+      "eye_L_05",
+      "eye_L_06",
+      "eye_L_07",
+      "eye_L_08"
+    ],
+    "eye_mode": "parts",
+    "errors": 0,
+    "implied": 0
+  },
+  "file": "rigcheck-assets/千恋万花-鞍马小春/制服/.work/noWeld/final14_walk.blend",
+  "src_sha": "8c5fcae1374ab73b",
+  "format": "blend"
+}

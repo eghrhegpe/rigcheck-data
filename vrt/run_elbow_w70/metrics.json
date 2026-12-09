@@ -1,0 +1,25 @@
+{
+  "height": 1024,
+  "floor_px": 2,
+  "run_min": 4,
+  "max_edge_dev_px": 193,
+  "p95_edge_dev_px": 2.0,
+  "frac_rows_over_floor": 0.0283,
+  "max_run_over_floor": 4,
+  "shrink_area_px": 602.0,
+  "expand_area_px": 744.0,
+  "shrink_area_frac": 0.004,
+  "expand_area_frac": 0.005,
+  "centroid_shift_px": [
+    -1.21,
+    0.14
+  ],
+  "shift_over_floor": false,
+  "band_fg_delta_max_frac": 0.014,
+  "band_fg_delta_bands": [],
+  "band_rows": 16,
+  "verdict": "FAIL",
+  "view": "front",
+  "baseline": "reports/visual_proof/stress_elbow90_clean",
+  "current": "reports/visual_proof/stress_elbow90_w70"
+}
