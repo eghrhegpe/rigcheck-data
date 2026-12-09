@@ -1,1 +1,68 @@
-{"rev":"2026-12-01a","file":"koharu_tripo_refit_final_anim.glb","n_materials":1,"n_textures":1,"n_images":1,"external_images":0,"slot_missing":{"baseColor":0,"metalRough":1,"normal":1,"emissive":1,"occlusion":1},"slot_external":{"baseColor":0,"metalRough":0,"normal":0,"emissive":0,"occlusion":0},"materials":[{"mat_index":0,"name":"Material.001","slots":{"baseColor":{"present":true,"desc":"必选·颜色/底色","w":4096,"h":4096,"pot":true,"external":false,"mime":"image/jpeg"},"metalRough":{"present":false,"desc":"必选·B=metallic G=roughness"},"normal":{"present":false,"desc":"可选·凹凸（缺=引擎无凹凸）"},"emissive":{"present":false,"desc":"可选·自发光（缺=引擎无自发光）"},"occlusion":{"present":false,"desc":"可选·环境光遮蔽"}}}],"unique_sizes":[{"w":4096,"h":4096,"pot":true}],"total_texels":16777216,"vram_mb":64.0,"pot_ok":true,"verdict":"PBR_INCOMPLETE"}
+{
+  "rev": "2026-12-01a",
+  "file": "koharu_tripo_refit_final_anim.glb",
+  "n_materials": 1,
+  "n_textures": 1,
+  "n_images": 1,
+  "external_images": 0,
+  "slot_missing": {
+    "baseColor": 0,
+    "metalRough": 1,
+    "normal": 1,
+    "emissive": 1,
+    "occlusion": 1
+  },
+  "slot_external": {
+    "baseColor": 0,
+    "metalRough": 0,
+    "normal": 0,
+    "emissive": 0,
+    "occlusion": 0
+  },
+  "materials": [
+    {
+      "mat_index": 0,
+      "name": "Material.001",
+      "slots": {
+        "baseColor": {
+          "present": true,
+          "desc": "必选·颜色/底色",
+          "w": 4096,
+          "h": 4096,
+          "pot": true,
+          "external": false,
+          "mime": "image/jpeg"
+        },
+        "metalRough": {
+          "present": false,
+          "desc": "必选·B=metallic G=roughness"
+        },
+        "normal": {
+          "present": false,
+          "desc": "可选·凹凸（缺=引擎无凹凸）"
+        },
+        "emissive": {
+          "present": false,
+          "desc": "可选·自发光（缺=引擎无自发光）"
+        },
+        "occlusion": {
+          "present": false,
+          "desc": "可选·环境光遮蔽"
+        }
+      }
+    }
+  ],
+  "unique_sizes": [
+    {
+      "w": 4096,
+      "h": 4096,
+      "pot": true
+    }
+  ],
+  "total_texels": 16777216,
+  "vram_mb": 64.0,
+  "pot_ok": true,
+  "verdict": "PBR_INCOMPLETE",
+  "src_sha": "8f95c9c79071",
+  "tool_rev": "2026-12-01a"
+}
