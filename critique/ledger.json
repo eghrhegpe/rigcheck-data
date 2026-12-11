@@ -9786,6 +9786,1496 @@
           ]
         }
       ]
+    },
+    {
+      "id": "R46-2026-12-10-uv-dualview",
+      "date": "2026-12-10",
+      "scope": "锐评 GUI UV 显示界面：布局是否乱、排版是否好。审 defect_viewer UV 检查页双视图卡（2D UV + 3D 角色并排）的 CSS 高度控制、3D 取景数学、线框可读性与头部排版。只读分析 + 浏览器实测截图复核，数字可复跑。",
+      "agents": "ZCode 主代理（git 溯源 + 浏览器自动化实测 1600/1280/1100px 三视口 + CSS 特异度分析）",
+      "declared_categories": [
+        "工具"
+      ],
+      "findings": [
+        {
+          "id": "R46-F1",
+          "category": "工具",
+          "tier": "已复核",
+          "claim": "UV 双视图卡高度失控：.uv-read-split .uv-3d-card .uv-3d-wrap{height:auto;flex:1 1 auto}（特异度 0,3,0）压过 .uv-3d-pair{height:360px}（0,1,0），align-items:stretch 把画布拉到与右列等高——1600px 视口下 766×900 竖条（pane 382×900）。2D 侧 uv2dBox 按正方形算但画布是竖条，左右各浪费 ~260px；3D 侧 camera.aspect=w/h≈0.42，水平 FOV ~18° < 模型角宽 ~37°，模型被横向裁切，3D 半边近乎全黑只剩顶点/三角 note。根因 aac010c 引入 pair 时未同步改 wrap 的 height:auto。",
+          "status": "采纳",
+          "evidence": [
+            "defect_viewer/js/uv.js"
+          ],
+          "landed": "uv3d.js:12 改 height:min(360px,44vh); flex:0 1 auto（pair 恢复定高，3D aspect 回 ~1.06 取景正常）；uv3d.js:184 camera.aspect 改按 fitDist 归一（fit 距离按画布宽高比自适应，竖画布不再裁模型）；uv.js:584 线框 lineWidth 0.7→0.9 提可读性",
+          "status_at": "2026-12-10",
+          "status_history": [
+            {
+              "status": "采纳",
+              "at": "2026-12-10",
+              "by": "cli"
+            }
+          ]
+        },
+        {
+          "id": "R46-F2",
+          "category": "工具",
+          "tier": "已复核",
+          "claim": "UV 3D 视图渲染崩溃（比 R46-F1 布局更严重）：uv3d.js applyMeshData 用 geo.setIndex(d.indices) 传 Uint32Array，但 three r187 的 setIndex 只对 Array.isArray 自动包 BufferAttribute，TypedArray 被原样赋给 this.index——渲染器读 index.array 得 undefined，createBuffer 抛「Cannot read properties of undefined (reading 'byteLength')」，每帧 render 都崩，3D 半边永远全黑（只剩顶点/三角 note）。脏标记渲染循环把崩溃藏住了：前 3 帧空场景渲染成功，mesh 到达后每帧崩但 rAF 链不断，表面看像「没渲染」实为「渲染即崩」。根因 vendor/three.module.js 升到 r187（12-07）后 setIndex 语义收紧，uv3d.js 未跟进。",
+          "status": "采纳",
+          "evidence": [
+            "defect_viewer/vendor/three.module.js"
+          ],
+          "landed": "uv3d.js:385 改 geo.setIndex(new THREE.BufferAttribute(d.indices, 1)) 显式包索引；app.js 其余 setIndex 均传 .flat() 普通数组不受影响。浏览器实测 1600px：3D 角色完整出图（头到脚+岛标记），pair 766×360 横版，aspect 1.06 取景正常。",
+          "status_at": "2026-12-10",
+          "status_history": [
+            {
+              "status": "采纳",
+              "at": "2026-12-10",
+              "by": "cli"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "R47-2026-12-10-viewer-tool-drift",
+      "date": "2026-12-10",
+      "scope": "锐评 GUI 资产控制台：阶段轴词表（S0-S6/S3.5/U 车道）、工具页分类（文档热度 vs 工具台账）、首页闸门判词、GUI 契约闸门的可靠性。只读分析 + 浏览器实测 + 代码/API 复核；随后按 P0/P1 修复并回归。",
+      "agents": "ZCode 主代理（代码/API 复核 + Playwright 浏览器实测 1280×720 + viewer 五闸门回归）",
+      "declared_categories": [
+        "工具",
+        "流程"
+      ],
+      "findings": [
+        {
+          "id": "R47-F1",
+          "category": "工具",
+          "tier": "已复核",
+          "claim": "阶段轴把生成侧与绑定侧压成单条 S0–S6 七格（app.js Array(7)），左栏写死生成侧 S0–S3.5 / 绑定侧 S4–S6；ADR-007 已分生成 G0–G4 与绑定 U1–U5，2026-12-06 又补 S4a/S4b/S5a/S5b，旧词表让 U2/S5a 资产无格可落。",
+          "status": "采纳",
+          "evidence": [
+            "_rigcheck/defect_viewer/app.js",
+            "_rigcheck/defect_viewer/index.html",
+            "_rigcheck/defect_viewer/js/configs.js",
+            "docs/003-PIPELINE.md"
+          ],
+          "landed": "579afc6 + 5d308e2 + 4dcea35：stepper 改 stageLanes 双车道、rail 改 S1-S5b/U1-U5/S4a·S5a、U 页门控 U1/U2/U3；test_viewer_stage_labels 13 条防回归",
+          "status_at": "2026-12-10",
+          "status_history": [
+            {
+              "status": "采纳",
+              "at": "2026-12-10",
+              "by": "cli"
+            }
+          ]
+        },
+        {
+          "id": "R47-F2",
+          "category": "工具",
+          "tier": "已复核",
+          "claim": "工具页把「在用/备用/新件」按 docs 提及篇数分档（docgen.py ≥4 篇=在用），并以硬编码「427 个脚本」为标题；实际 docs/016 解析 725 行、头部 722、工具仓 678，gate_rc（退出码唯一事实源）被归「备用(1)」。新工具刚推广时在页面上反而像没用。",
+          "status": "采纳",
+          "evidence": [
+            "_rigcheck/defect_viewer/js/tools.js",
+            "_rigcheck/viewer_serve.py",
+            "_rigcheck/docgen.py",
+            "docs/016-tool_index_2026-11-29.md"
+          ],
+          "landed": "579afc6 + 5d308e2 + 2b5e99f：删 427；KPI/列改文档热度并加口径横幅；/api/tools 并 rigcheck_tools TOOLS（186/186 registered+entry）；计数行修 id=toolsCount，浏览器实测 725/725 · 头部 722 · 台账 186/186",
+          "status_at": "2026-12-10",
+          "status_history": [
+            {
+              "status": "采纳",
+              "at": "2026-12-10",
+              "by": "cli"
+            }
+          ]
+        },
+        {
+          "id": "R47-F3",
+          "category": "工具",
+          "tier": "已复核",
+          "claim": "首页「结构/绑定」行以 files.glb.exists 显示绿色「指针件存在」，不读 gate 判词；bind_gate/gate_rc/splitgate 等新闸门在前端无渲染入口，12 件 asset.json 0 件有 bind_gate/gate_rc。",
+          "status": "采纳",
+          "evidence": [
+            "_rigcheck/defect_viewer/js/home.js",
+            "_rigcheck/defect_viewer/js/util.js",
+            "_rigcheck/status_scan.py"
+          ],
+          "landed": "579afc6 + cfaa20e：首页改 gate_verdict + gate_checks 全闸门摘要，FAIL/BLOCKED 红判词；status_scan 新增 gate_checks（glb_gate/bind_gate/s3gate…）",
+          "status_at": "2026-12-10",
+          "status_history": [
+            {
+              "status": "采纳",
+              "at": "2026-12-10",
+              "by": "cli"
+            }
+          ]
+        },
+        {
+          "id": "R47-F4",
+          "category": "工具",
+          "tier": "已复核",
+          "claim": "GUI 自有闸门只验元素/端点存在：viewer_contract 核对前端 fetch 的 /api/* 有实现、AI contract 核对 testid/字面量、a11y 核对 CSS 底座；没有任何断言 stepper/rail 文案等于 skill 阶段表，也没有断言首页绿条等于 gate 判词——上面三类错可全绿。",
+          "status": "采纳",
+          "evidence": [
+            "_rigcheck/run.py",
+            "_rigcheck/test_viewer_stage_labels.py",
+            "_rigcheck/defect_viewer/js/stage_lanes.js"
+          ],
+          "landed": "4dcea35 新增 test_viewer_stage_labels.py 13 条静态断言；5d308e2 新增 stage_lanes.js + stage_lanes.test.mjs 22 例；viewer 五闸门仍全绿",
+          "status_at": "2026-12-10",
+          "status_history": [
+            {
+              "status": "采纳",
+              "at": "2026-12-10",
+              "by": "cli"
+            }
+          ]
+        },
+        {
+          "id": "R47-F5",
+          "category": "流程",
+          "tier": "已复核",
+          "claim": "控制台没有 U1/U2/S6 的页面（PANESET 8 页只有形变/动作），绑定侧只有质检视角；U2 的 postbind_suite/bind_gate/gate_rc 只能靠文本提示和复制命令，ACTIVE 主线正在 U2，覆盖反而缩小。",
+          "status": "挂起",
+          "evidence": [
+            "_rigcheck/defect_viewer/js/configs.js",
+            "_rigcheck/defect_viewer/index.html"
+          ],
+          "plan": "后续单独开绑定侧页（U1/U2/S6）：先把 postbind_suite/suite.json 接成只读面板，再决定是否拆页",
+          "status_at": "2026-12-10",
+          "status_history": [
+            {
+              "status": "挂起",
+              "at": "2026-12-10",
+              "by": "cli"
+            }
+          ]
+        },
+        {
+          "id": "R47-F6",
+          "category": "工具",
+          "tier": "已复核",
+          "claim": "工具页计数行取不到节点：$ 按 id 查、span 只有 data-testid=vw-tools-count，导致 725/725 与源时刻从未显示；属前三条同源的手写前端缺测。",
+          "status": "采纳",
+          "evidence": [
+            "_rigcheck/defect_viewer/js/tools.js"
+          ],
+          "landed": "2b5e99f 补 id=toolsCount 并按 id 取；浏览器实测计数行显示 725/725 · 头部 722 · 台账 186/186 · 源 12-09 23:51",
+          "status_at": "2026-12-10",
+          "status_history": [
+            {
+              "status": "采纳",
+              "at": "2026-12-10",
+              "by": "cli"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "R48-2026-12-11-viewer-visual-design",
+      "date": "2026-12-11",
+      "scope": "锐评资产控制台查看器的美工设计：设计 token 落地率、字阶/圆角/间距刻度、色彩对比度、主按钮一致性、素材页缩略图加载体验、空态视觉。浏览器实测截图 7 页 + CSS 机算复核",
+      "agents": "ZCode 主代理（IAB 浏览器 1280×720 逐页截图 + node 复算 WCAG 对比度 + grep 统计 CSS）",
+      "declared_categories": [
+        "工具"
+      ],
+      "findings": [
+        {
+          "id": "R48-F1",
+          "category": "工具",
+          "tier": "已复核",
+          "claim": "设计 token 形同虚设：:root 定义 23 个变量，但 viewer.css 仍有 608 处裸色值（var() 仅 420 处）；--radius/--radius-sm 定义了却只被用 1 次，裸 border-radius 160 处、12 档取值（3/4/5/6/7/8/9/10/11/12px/50%/999px）并存。改主题色或统一圆角要逐处 grep 替换。",
+          "status": "采纳",
+          "evidence": [
+            "_rigcheck/defect_viewer/viewer.css"
+          ],
+          "status_at": "2026-12-11",
+          "status_history": [
+            {
+              "status": "挂起",
+              "at": "2026-12-11",
+              "by": "cli"
+            },
+            {
+              "status": "采纳",
+              "at": "2026-12-11",
+              "by": "cli"
+            }
+          ],
+          "landed": "viewer.css：--radius-xs/sm/md/pill 五档收编 148 处裸圆角（12档→5档）；#ffb347×18 归一 var(--amber)"
+        },
+        {
+          "id": "R48-F2",
+          "category": "工具",
+          "tier": "已复核",
+          "claim": "字阶无刻度且小字对比度不达 WCAG AA：font-size 实测 10 档（9px×20、10px×117、11px×84 为主力）；rail 页码 .nav-stage 9px #526178 压 #151c26 对比 2.72:1，--dim #607086 压面板 3.13:1，均低于小字 4.5:1 红线。信息密度高的工具 UI 可以小字，但灰到读不出。",
+          "status": "采纳",
+          "evidence": [
+            "_rigcheck/defect_viewer/viewer.css"
+          ],
+          "status_at": "2026-12-11",
+          "status_history": [
+            {
+              "status": "挂起",
+              "at": "2026-12-11",
+              "by": "cli"
+            },
+            {
+              "status": "采纳",
+              "at": "2026-12-11",
+              "by": "cli"
+            }
+          ],
+          "landed": "viewer.css：--dim #607086→#7a8ba3（面板上 4.56-5.45:1）；.nav-stage 9px #526178→10px var(--dim)；stepper 未命中格、.tg-group、ref-empty 同批提亮（node 复算全 ≥4.5）"
+        },
+        {
+          "id": "R48-F3",
+          "category": "工具",
+          "tier": "已复核",
+          "claim": "主按钮两套配方且同屏双 primary：.top-button.primary 用青→靛渐变（#155e75→#4f46e5），.primary-button 用另一套（深字 #031117 + #38bdf866 边）；概览页「资产库」与「查看形变定位」同屏都是渐变实心，视觉权重相同，用户分不清哪个才是本页主行动。",
+          "status": "采纳",
+          "evidence": [
+            "_rigcheck/defect_viewer/viewer.css"
+          ],
+          "status_at": "2026-12-11",
+          "status_history": [
+            {
+              "status": "挂起",
+              "at": "2026-12-11",
+              "by": "cli"
+            },
+            {
+              "status": "采纳",
+              "at": "2026-12-11",
+              "by": "cli"
+            }
+          ],
+          "landed": "viewer.css：--grad-primary token 统一三处主按钮配方（.primary-button 死样式一并归一）；index.html btnDrawer 降级描边；概览页只剩「查看形变定位」一个渐变 primary"
+        },
+        {
+          "id": "R48-F4",
+          "category": "工具",
+          "tier": "已复核",
+          "claim": "素材页缩略图先塌后弹：卡片 img 用 loading=lazy 且 pane 初始 hidden，切到素材页瞬间图区塌成 ~2px（实测 naturalWidth=0、cssH=2），图到位后整屏卡片高度跳变（CLS）；首屏看到的一屏空卡+文件名，观感像坏页。",
+          "status": "采纳",
+          "evidence": [
+            "_rigcheck/defect_viewer/js/refimg.js"
+          ],
+          "status_at": "2026-12-11",
+          "status_history": [
+            {
+              "status": "挂起",
+              "at": "2026-12-11",
+              "by": "cli"
+            },
+            {
+              "status": "采纳",
+              "at": "2026-12-11",
+              "by": "cli"
+            }
+          ],
+          "landed": "js/refimg.js 去 loading=lazy（~10KB×9 直载）+ .ref-figure img aspect-ratio:3/4 占位；实测切页 5 图全出、无塌陷跳变"
+        },
+        {
+          "id": "R48-F5",
+          "category": "工具",
+          "tier": "已复核",
+          "claim": "黄色语义过载 + 双黄并存：口径说明（形变/工具页）、缺数据警告（动作页整块大黄框）、徽标（vb-warn）都用黄底框，读不出轻重；且 --amber #fbbf24 与手写 #ffb347（18 处）两种黄同屏。空态页（动作页无读数）除一个黄框外整屏留白，无占位结构。",
+          "status": "采纳",
+          "evidence": [
+            "_rigcheck/defect_viewer/viewer.css"
+          ],
+          "status_at": "2026-12-11",
+          "status_history": [
+            {
+              "status": "挂起",
+              "at": "2026-12-11",
+              "by": "cli"
+            },
+            {
+              "status": "采纳",
+              "at": "2026-12-11",
+              "by": "cli"
+            }
+          ],
+          "landed": "viewer.css .guide.info/.dstep-note 中性化（tools/home/anim 三处口径框换 info 变体，缺数据类保留琥珀）；js/anim.js 空态加 .anim-skeleton 骨架 + 出卡说明"
+        }
+      ]
+    },
+    {
+      "id": "R49-2026-12-11-viewer-white-model-layout",
+      "date": "2026-12-11",
+      "scope": "锐评资产控制台「白模变体（S2）」页的信息布局：五个 tab 的信息层级与选版结论可发现性、默认 3D 状态的读图说明、4模同框浮层与单版读数归属、跨 tab 的当前版/口径连续性。浏览器实测 1440×900 与 1280×720，DOM 几何机算 + app.js/CSS/读数 JSON 复核；不重算几何。",
+      "agents": "ZCode 主代理（浏览器自动化实测两档视口 + DOM 几何机算 + 源码/读数 JSON 复核）",
+      "declared_categories": [
+        "工具"
+      ],
+      "findings": [
+        {
+          "id": "R49-F1",
+          "category": "工具",
+          "tier": "已复核",
+          "claim": "P0 · 假绿：variant_reads.js:64 的 sel-baseline 类只判断 base.registered_baseline && !base.pointer_matches，不读 base.freshness；当前 _selection.json 的 freshness_tally = {missing:17, fresh:0}，候选基准版「丛雨-和服4」freshness=missing，但卡片仍用绿底 #12301f / 绿字 #9ff0b8 渲染「🧭 候选基准版」，同卡内 5 条「本组无可信读数——重跑 variant_scan 后再选版」也继承绿色，下面 5 组指标柱图照常绘制。页面把「读数不可信」包装成了「推荐」，是布局级的 false-green。",
+          "status": "采纳",
+          "evidence": [
+            "_rigcheck/defect_viewer/js/variant_reads.js",
+            "_rigcheck/defect_viewer/viewer.css",
+            "_rigcheck/reports/part/千恋万花-丛雨/_selection.json"
+          ],
+          "status_at": "2026-12-11",
+          "status_history": [
+            {
+              "status": "挂起",
+              "at": "2026-12-11",
+              "by": "cli"
+            },
+            {
+              "status": "采纳",
+              "at": "2026-12-11",
+              "by": "cli"
+            }
+          ],
+          "landed": "_rigcheck/defect_viewer/js/variant_reads.js（baseUntrusted/noFresh 判 fresh 才绿，标题挂⏳标记+名次不可信）+ viewer.css（.sel-bar.dim 降噪）；浏览器回归：sel-baseline warn 黄底、25/25 bar dim"
+        },
+        {
+          "id": "R49-F2",
+          "category": "工具",
+          "tier": "已复核",
+          "claim": "P1 · 默认态无读图说明：app.js:498 白模 3D 默认 vMode='edge'（满屏画红/品红缺陷边），但 app.js:780 的 GUIDE 字典没有 'edge' 键 → 默认「诊断提示」框实测为空；颜色图例又折叠在 vDockBody（index.html:144 hidden，需点「图层 / 图例 ▾」才出）。用户进白模 3D 第一眼是红色边线，页面当场不解释红边是什么口径、短边<0.5mm 不画、下一步做什么——唯一解释藏在默认收起的按钮后面。",
+          "status": "采纳",
+          "evidence": [
+            "_rigcheck/defect_viewer/app.js",
+            "_rigcheck/defect_viewer/index.html"
+          ],
+          "status_at": "2026-12-11",
+          "status_history": [
+            {
+              "status": "挂起",
+              "at": "2026-12-11",
+              "by": "cli"
+            },
+            {
+              "status": "采纳",
+              "at": "2026-12-11",
+              "by": "cli"
+            }
+          ],
+          "landed": "_rigcheck/defect_viewer/app.js GUIDE.edge 补条目；回归：vGuide 文案含「红=非流形边·品红=绕向翻转·短边<0.5mm不画」"
+        },
+        {
+          "id": "R49-F3",
+          "category": "工具",
+          "tier": "已复核",
+          "claim": "P1 · 同屏两条互相矛盾的画布操作提示：#viewport 浮层提示写死「拖动旋转 · 滚轮缩放 · 点姿态自动对准最坏边」（index.html:243，形变页文案），白模 3D 复用同一 viewport 未换文案；而 vPanel 底部 .vhint 写「拖动旋转 · 滚轮缩放 · 点连通块看判据」。白模视图里左上说「点姿态」、左下说「点连通块」，同一块画布两套指令。",
+          "status": "采纳",
+          "evidence": [
+            "_rigcheck/defect_viewer/app.js",
+            "_rigcheck/defect_viewer/index.html"
+          ],
+          "status_at": "2026-12-11",
+          "status_history": [
+            {
+              "status": "挂起",
+              "at": "2026-12-11",
+              "by": "cli"
+            },
+            {
+              "status": "采纳",
+              "at": "2026-12-11",
+              "by": "cli"
+            }
+          ],
+          "landed": "_rigcheck/defect_viewer/js/viewport.js STAGE_HINT+setStageHint（borrow/release 随借用方切换）；回归：variant 舞台 hint=「点连通块看判据」 data-stage=variant"
+        },
+        {
+          "id": "R49-F4",
+          "category": "工具",
+          "tier": "已复核",
+          "claim": "P1 · 4模同框浮层遮挡 + 单版读数残留：1280×720 实测 vDock（250×144）压住右上象限 38% 面积（viewport 774×490 ÷ 2×2 象限 387×245）；toggleQuad（app.js:3613-3652）只重写 v3dSummary，不清 vResTag——左栏同时显示「四版对比」和上一单版的「自适应 · 细节 0.66% · 面数 49757」（和服1 读数），单版判词被当成四版对比的说明挂着。且 quad 取 playable.slice(0,4)：5 版登记时第 5 版静默出局；门控文案又叫「4模同框至少需 2 版」，名称与行为互相矛盾。",
+          "status": "采纳",
+          "evidence": [
+            "_rigcheck/defect_viewer/app.js",
+            "_rigcheck/defect_viewer/index.html"
+          ],
+          "status_at": "2026-12-11",
+          "status_history": [
+            {
+              "status": "挂起",
+              "at": "2026-12-11",
+              "by": "cli"
+            },
+            {
+              "status": "采纳",
+              "at": "2026-12-11",
+              "by": "cli"
+            }
+          ],
+          "landed": "_rigcheck/defect_viewer/viewer.css（.v3d-host.quad-dock dock 底部横条化）+ _rigcheck/defect_viewer/app.js（toggleQuad/exitQuad：进 quad 隐藏 vResTag、>4 版 toast 取前 4、退出恢复）+ _rigcheck/defect_viewer/js/configs.js（tab 改名「多模同框」）+ _rigcheck/vtabs_config_check.py + _rigcheck/viewer_serve.py + _rigcheck/defect_viewer/contract.json 同步；回归 1280×720：quad 开=dock 1020×46 贴底、vResTag 隐藏，退出恢复"
+        },
+        {
+          "id": "R49-F5",
+          "category": "工具",
+          "tier": "已复核",
+          "claim": "P2 · 数据表不标「当前在看哪版」：variant_reads.js:47 sel-row 的 top 类绑 v.is_baseline，与 _vFocus 无关。实测 3D 选中和服1 再切「数据表」，图仍高亮 #1 和服4，当前版和服1（#5）无任何标记——选版线索与当前查看对象脱钩，跨 tab 靠人肉对名字。",
+          "status": "采纳",
+          "evidence": [
+            "_rigcheck/defect_viewer/js/variant_reads.js",
+            "_rigcheck/defect_viewer/app.js"
+          ],
+          "status_at": "2026-12-11",
+          "status_history": [
+            {
+              "status": "挂起",
+              "at": "2026-12-11",
+              "by": "cli"
+            },
+            {
+              "status": "采纳",
+              "at": "2026-12-11",
+              "by": "cli"
+            }
+          ],
+          "landed": "_rigcheck/defect_viewer/js/variant_reads.js（sel-row/uv 行加 cur 类+role=button+点/回车切版接线）+ _rigcheck/defect_viewer/app.js（syncVariantFocus 同步 .cur、pickVariantFromData）；回归：#5 行 class=sel-row cur，title 尾「点：切到这一版看 3D」"
+        },
+        {
+          "id": "R49-F6",
+          "category": "工具",
+          "tier": "已复核",
+          "claim": "P2 · 「白模」页概览卡挂的是分色图：vcard img src 为 part_color 连通块分色渲染 *_p_front.png（app.js:1198-1206），alt 为空；docs/1192 定义白模=中灰剪影真相锚点（形体/取景/破洞层），但白模页没有任何 clay/剪影入口，clayqa 读数未接。页面名「白模变体」与首屏缩略图口径不符，分色图回答的是「碎成几块」，不是「形体读不读得出来」。",
+          "status": "挂起",
+          "evidence": [
+            "_rigcheck/defect_viewer/app.js",
+            "docs/1192-white_model_scope_and_reads_2026-12-08.md"
+          ],
+          "plan": "白模页概览卡缩略图换纯灰 clay 渲染（现挂分色图）：需 part_peek 侧出 clay 截图或前端灰底重绘，属新读数链路，留 S2 下一轮",
+          "status_at": "2026-12-11",
+          "status_history": [
+            {
+              "status": "挂起",
+              "at": "2026-12-11",
+              "by": "cli"
+            },
+            {
+              "status": "挂起",
+              "at": "2026-12-11",
+              "by": "cli"
+            }
+          ]
+        },
+        {
+          "id": "R49-F7",
+          "category": "工具",
+          "tier": "已复核",
+          "claim": "P2 · 同屏两个「面数」不同口径不标注：概览卡 bg 显示 f 27,400（part_peek 的 OBJ 多边形行数），切进 3D 后 vResTag 显示「面数 49757 不在顶带 57000–62000」（obj_three.py:89 三角化计数），同版同屏差近一倍且都叫「面数」；预算门禁口径是 tri（首页 49,777 tri），用户拿卡片 f 对顶带必然对不上。属 R28-F8 同族的口径并置问题。",
+          "status": "采纳",
+          "evidence": [
+            "_rigcheck/defect_viewer/app.js",
+            "_rigcheck/obj_three.py",
+            "_rigcheck/defect_viewer/js/resolution_tag.js"
+          ],
+          "status_at": "2026-12-11",
+          "status_history": [
+            {
+              "status": "挂起",
+              "at": "2026-12-11",
+              "by": "cli"
+            },
+            {
+              "status": "采纳",
+              "at": "2026-12-11",
+              "by": "cli"
+            }
+          ],
+          "landed": "_rigcheck/obj_three.py（rule 文案统一「三角面数 n（顶带 lo–hi）」）+ _rigcheck/defect_viewer/app.js（概览卡 f chip title 注明多边形行数与三角面数口径差）"
+        }
+      ]
+    },
+    {
+      "id": "R50-2026-12-11-viewer-crosspage-consistency",
+      "date": "2026-12-11",
+      "scope": "锐评资产控制台查看器（defect_viewer）跨页一致性与 3D 舞台统一性：8 页签的空态/标题层级/内联样式是否同一套语言；三处 3D 舞台（主形变/UV/四模同框）背景色·光照·上下文监控是否统一；quad 四格共用相机与渲染循环的显示口径。源码静态复核 + 读数 JSON 机算，不起服务不截图（实测类结论标待复核）。",
+      "agents": "ZCode 主代理（源码静态复核：app.js/stage3d.js/uv3d.js/viewer.css/index.html/configs.js + ledger.json 既有轮次比对）",
+      "declared_categories": [
+        "工具",
+        "流程"
+      ],
+      "findings": [
+        {
+          "id": "R50-F1",
+          "category": "工具",
+          "tier": "待复核",
+          "claim": "跨页空态语言不统一：八页签各写各的空态——概览用 ascii-sphere 呼吸球（home.js:38）、动作用 anim-skeleton 虚线骨架+说明（anim.js:36）、形变用 dempty 灰字（defect_tabs.js:120）、素材用 ref-empty 琥珀字（refimg.js:54）、工具用 .empty 无样式类（tools.js:53/65/82/122，viewer.css 里 .empty 零定义）、UV 用 s35-bridge.empty 蓝框（uv.js:33/49）。同一句「这里没数据」六种皮，用户跨页扫时读不出轻重。【B 浏览器实测钉死：高度 21.7→131.7px 差 6.1 倍、对比度 4.73→16.02 差 3.4 倍、文字色 4 系背景 4 系边框 4 系】",
+          "status": "采纳",
+          "evidence": [
+            "_rigcheck/defect_viewer/js/home.js",
+            "_rigcheck/defect_viewer/js/anim.js",
+            "_rigcheck/defect_viewer/js/defect_tabs.js",
+            "_rigcheck/defect_viewer/js/refimg.js",
+            "_rigcheck/defect_viewer/js/tools.js",
+            "_rigcheck/defect_viewer/js/uv.js",
+            "_rigcheck/defect_viewer/viewer.css"
+          ],
+          "status_at": "2026-12-11",
+          "status_history": [
+            {
+              "status": "挂起",
+              "at": "2026-12-11",
+              "by": "cli"
+            },
+            {
+              "status": "采纳",
+              "at": "2026-12-11",
+              "by": "cli",
+              "note": "抽公共空态 chrome：只收真共性（盒式 chrome+code+文字规范），页级特异保留；工具页零定义修复是最大收益；颜色留 R52-F5 token 占位不抢。"
+            },
+            {
+              "status": "采纳",
+              "at": "2026-12-11",
+              "by": "cli",
+              "note": "颜色占位事实修正：R52-F5 已结清但只收 warn 系未做 empty token，占位即当前最优。"
+            }
+          ],
+          "landed": "viewer.css 新增 .empty-state 公共 chrome（padding/border/radius/font-size:12px/line-height + code 命令样式 + .empty-cap 说明）+ .err 失败态变体（warn 色系区分『出错』与『真空』）+ .in-table 表格内变体（去整卡 chrome 贴合列宽）。tools.js 4 处 .empty 改 .empty-state（加载/无匹配走基础态；读不出/有毛病走 .err）——工具页 .empty 零定义是最大收益点，从 21.7px 裸字变 44.6px 有盒卡片、对比度 16.02→5.17（归一到 AA 区间）。defect_tabs.js .dempty 加 .empty-state.in-table（保留表格上下文 14px 2px、无边框无背景、11px，对比度 5.45 过 AA）。浏览器 CDP 复测两处真渲染出 chrome、对比度全过 AA。回归：a11y_check 全过、stage_labels 13/13、nogl 17/17、10 mjs 全过。范围收敛如实记：anim/ref/uv 三处不动——anim 的 .guide 琥珀卡+.anim-skeleton 骨架、ref 的 .ref-empty 槽位格、uv 的 .s35-bridge.empty 桥卡（带 publish/testid 状态副作用）都是页级特异且 chrome 自洽，强抽 .empty-state 反而破坏页级语义（A 源码审计 + B 浏览器量测双向印证）。【颜色占位事实修正】：原计划『待 R52-F5 落地 --empty-* token 后替换』——但 R52-F5 已结清（commit 5e2acb6）却只收了 --warn-*/--row-hover/--focus-ring，未做 --empty-tx/--empty-bg/--empty-line；故 .empty-state 颜色现用 --dim/--line/--warn-* 占位即当前最优，空态 token 尚未立项，留待后续单收。A 发现的 5 个碎片空态类（.pose-empty/.uv-hot-empty/.s35-art-empty/.s35-obs-empty/.cmd-empty）本轮未收，留单独轮。"
+        },
+        {
+          "id": "R50-F2",
+          "category": "工具",
+          "tier": "待复核",
+          "claim": "pane 内联样式破例：.pane 统一 padding:22px 26px 28px（viewer.css:143），但 pane-tools 内联 padding:14px 16px、pane-ledger 内联 padding:0 + flex-direction:column（index.html:346/350）。工具页与台账页的边距跟其余六页不一致，且内联样式盖过 class，改主题间距要逐处 grep。",
+          "status": "采纳",
+          "evidence": [
+            "_rigcheck/defect_viewer/index.html",
+            "_rigcheck/defect_viewer/viewer.css"
+          ],
+          "status_at": "2026-12-11",
+          "status_history": [
+            {
+              "status": "挂起",
+              "at": "2026-12-11",
+              "by": "cli"
+            },
+            {
+              "status": "采纳",
+              "at": "2026-12-11",
+              "by": "cli",
+              "note": "内联样式破例收进 class；工具页与台账页边距不再各自为政。"
+            }
+          ],
+          "landed": "index.html:346/350 删 pane-tools/pane-ledger 的内联 padding/flex-direction（只留 display:none 初始态）；viewer.css:145 新增 #pane-ledger{padding:0;flex-direction:column} 收编台账页意图（pane 当 flex 容器、边距由内部 .ltabs/.lsec 自管），工具页归一到 .pane 默认 padding:22px 26px 28px。showPane 内联 display:flex 与 class flex-direction:column 不冲突（不同属性）。回归：test_viewer_stage_labels 13/13、test_viewer_nogl 17/17、viewer_a11y_check 全过。"
+        },
+        {
+          "id": "R50-F3",
+          "category": "工具",
+          "tier": "待复核",
+          "claim": "三处 3D 舞台各自构造 scene，背景色与光照参数漂移：主形变舞台（stage3d.js:8）与四模同框（app.js:3565 makeQuadScene）背景 #0d1117、UV 3D（uv3d.js:118）背景 #0d141d；光照三套各写各的（主 Hemisphere 1.1/sun 1.4、UV Hemisphere 1.2/key 1.15、quad Hemisphere 1.1/sun 1.4）。同一块屏幕切到 UV 页背景微妙变亮、光照强度不一致；改一次主舞台灯光，另两处不跟着变。没有公共场景工厂。",
+          "status": "证伪",
+          "evidence": [
+            "_rigcheck/defect_viewer/js/stage3d.js",
+            "_rigcheck/defect_viewer/js/uv3d.js",
+            "_rigcheck/defect_viewer/app.js"
+          ],
+          "plan": "抽 createScenePreset() 公共工厂（背景/光照/网格一处声明），三处舞台改用；UV 页若确需不同背景，写明理由并收进 token。",
+          "status_at": "2026-12-11",
+          "status_history": [
+            {
+              "status": "挂起",
+              "at": "2026-12-11",
+              "by": "cli"
+            },
+            {
+              "status": "证伪",
+              "at": "2026-12-11",
+              "by": "cli"
+            }
+          ],
+          "falsified_by": "背景色各有出处非漂移：--bg:#0d1117 是 viewer.css:4 全局背景 token，主舞台/quad 与页面底色一致（stage3d.js:8、app.js:3565）；UV 页 #0d141d 是 UV 卡片区自有底色体系——uv3d.js CSS 三处（.uv-3d-card/.uv-2d-pane/.uv-3d-pane）+ uv.js:558 的 2D 画布填充全用此色，3D 背景与 2D UV 岛图同色是刻意视觉融合。光照差异（主 1.1/1.4 vs UV 1.2/1.15）是两处底色不同导致的亮度适配，非随手漂移。「抽公共工厂强制统一背景」会抹掉有意的 2D/3D 融合，不成立。剩余「灯光参数无单一声明处」属代码组织偏好，非美工缺陷，降为线索不立项。"
+        },
+        {
+          "id": "R50-F4",
+          "category": "工具",
+          "tier": "待复核",
+          "claim": "quad 四格共用主舞台同一渲染器与相机（app.js:1502 解构 stage，3839-3846 scissor 分区渲染四场景），旋转缩放同步是有意特性；但 makeQuadScene 每格独立建 Scene+HemisphereLight+DirectionalLight+GridHelper（3563-3569），与 stage3d.js 的 createStage 构造逐行重复——改一次主舞台光照，四模同框页不跟着变，三处光照参数各自漂移（主 1.1/1.4、UV 1.2/1.15、quad 1.1/1.4）。且 quad 场景没接 watchWebGLContext（只有 stage3d.js:31 与 uv3d.js:116 接了），上下文丢失时四模同框页黑屏无声、不弹「3D 暂时挂了」提示。",
+          "status": "拒绝",
+          "evidence": [
+            "_rigcheck/defect_viewer/app.js",
+            "_rigcheck/defect_viewer/js/stage3d.js",
+            "_rigcheck/defect_viewer/js/webgl_context_ui.js"
+          ],
+          "plan": "makeQuadScene 复用 stage3d 的灯光/背景工厂；quad 渲染器补 watchWebGLContext 或明确说明为何不需要。",
+          "status_at": "2026-12-11",
+          "status_history": [
+            {
+              "status": "挂起",
+              "at": "2026-12-11",
+              "by": "cli"
+            },
+            {
+              "status": "证伪",
+              "at": "2026-12-11",
+              "by": "cli"
+            },
+            {
+              "status": "拒绝",
+              "at": "2026-12-11",
+              "by": "cli",
+              "note": "原 F4 两条半句均已处置：①「quad 没接上下文监控」经复核证伪——quad 复用主舞台同一 canvas(#c) 与 renderer（app.js:1502 解构 stage，3839-3846 scissor 分四格），watchWebGLContext 在 stage3d.js:31 已挂同一 canvas，提示天然生效；②「makeQuadScene 灯光重复构造」与 R50-F3 同源，已并入 F3。本条整体拒绝去重。"
+            }
+          ],
+          "falsified_by": "app.js:1502 解构 stage 的 renderer/camera，quad 复用主舞台同一 canvas(#c) 与同一 renderer，仅用 scissor 分四格渲染（app.js:3839-3846）；watchWebGLContext 在 stage3d.js:31 已挂在这同一 canvas 上，上下文丢失提示对 quad 天然生效。原 claim 的「quad 没接监控」半句不成立——quad 不是独立渲染器。剩余「makeQuadScene 灯光重复构造」半句与 R50-F3 同源，并入 F3。"
+        },
+        {
+          "id": "R50-F5",
+          "category": "工具",
+          "tier": "待复核",
+          "claim": "quad 四格共用主舞台同一渲染器（app.js:1502 解构 stage，3839-3846 scissor 分区渲染），但 makeQuadScene 每格独立建 Scene + HemisphereLight + DirectionalLight + GridHelper（3563-3569），与 stage3d.js 的 createStage 构造逐行重复——改一次主舞台光照，四模同框页不会跟着变，三处光照参数各自漂移（主 1.1/1.4、UV 1.2/1.15、quad 1.1/1.4）。",
+          "status": "证伪",
+          "evidence": [
+            "_rigcheck/defect_viewer/app.js",
+            "_rigcheck/defect_viewer/js/stage3d.js"
+          ],
+          "plan": "makeQuadScene 的灯光/背景/网格收进 stage3d 导出的公共工厂，四格与主舞台同源。",
+          "status_at": "2026-12-11",
+          "status_history": [
+            {
+              "status": "挂起",
+              "at": "2026-12-11",
+              "by": "cli"
+            },
+            {
+              "status": "拒绝",
+              "at": "2026-12-11",
+              "by": "cli",
+              "note": "与 R50-F4 重复：F4 已合并讲 quad 舞台灯光重复构造与上下文监控缺失，F5 单列属同一条，拒绝去重。"
+            },
+            {
+              "status": "证伪",
+              "at": "2026-12-11",
+              "by": "cli"
+            }
+          ],
+          "falsified_by": "与 R50-F3 同源：makeQuadScene 灯光/背景/网格构造与主舞台一致（背景 #0d1117=全局 --bg token、光照 1.1/1.4 同 stage3d），quad 复用主舞台渲染器本就该同构造；「重复构造」是代码组织偏好非美工缺陷，且 F3 已证伪背景/光照差异属有意适配。本条随 F3 一并证伪。"
+        },
+        {
+          "id": "R50-F6",
+          "category": "工具",
+          "tier": "待复核",
+          "claim": "数据表全部缺表格语义：工具页/锐评队列/概览检查表/动作段表/贴图表/形变表六处 <table class=\"pt\"> 的 <th> 都没有 scope=\"col\"、没有 <caption>、没有 aria-sort（tools.js:129、crit_panel.js:106/158、home.js:131、anim.js:27、texture.js:105、util.js:117）。读屏器念到表头时不知道哪列是哪列，排序按钮（台账页有）也没 aria-sort 状态。viewer_a11y_check.py 只查焦点可达与标签，不查表格语义。",
+          "status": "采纳",
+          "evidence": [
+            "_rigcheck/defect_viewer/js/tools.js",
+            "_rigcheck/defect_viewer/js/crit_panel.js",
+            "_rigcheck/defect_viewer/js/home.js",
+            "_rigcheck/defect_viewer/js/anim.js",
+            "_rigcheck/defect_viewer/js/texture.js",
+            "_rigcheck/defect_viewer/js/util.js",
+            "_rigcheck/viewer_a11y_check.py"
+          ],
+          "status_at": "2026-12-11",
+          "status_history": [
+            {
+              "status": "挂起",
+              "at": "2026-12-11",
+              "by": "cli"
+            },
+            {
+              "status": "采纳",
+              "at": "2026-12-11",
+              "by": "cli",
+              "note": "表格语义补齐；无头表与下拉排序两处局限如实记账，不假装全修。"
+            }
+          ],
+          "landed": "13 处有表头的表补 scope：tools.js(7)/crit_panel.js(20，三张表)/home.js(3)/anim.js(5)/util.js(117 行 3)/uv.js(19，三张表)/variant_reads.js(12，含行首 th 用 scope=row)；viewer_a11y_check.py 加第 12 类断言「有表头的表每个 th 带 scope」，真浏览器 CDP 验过（台账 crit 页全过）。局限如实记：texture.js:105 与 util.js:150 两张是无头表（纯 tbody 数据行）不适用 scope；台账页排序是 select 下拉（index.html:362）非表头点击，无 aria-sort 可加——原 claim 的 aria-sort 半句对下拉排序不适用。回归：a11y_check 全过、stage_labels 13/13、nogl 17/17、10 个 mjs 单测全过。"
+        }
+      ]
+    },
+    {
+      "id": "R51-2026-12-11-viewer-info-flow",
+      "date": "2026-12-11",
+      "scope": "viewer 白模页信息流：数据表页「结论放最后」顺序倒挂、同批版本三处重复不互通、跨页当前版断锚",
+      "agents": "ZCode 主代理（浏览器自动化实测 1280×720 DOM 几何 + 源码定位）",
+      "declared_categories": [
+        "工具"
+      ],
+      "findings": [
+        {
+          "id": "R51-F1",
+          "category": "工具",
+          "tier": "已复核",
+          "claim": "P1 · 数据表页信息流顺序倒挂：过程读数压在结论前面。1280×720 实测 pane-variant scrollHeight=1804 / clientHeight=556，「📊 同批选版线索」(variantSelection) 独占 958px，「🧭 下一步建议」被挤到 y=1505——要滚过近 2.7 屏过程数据才看得到行动结论；而选版卡顶部 146px 的 sel-baseline 恰恰是该页最先要回答的问题。摆放由 js/variant_reads.js:120（advice 直接拼在矩阵后）写死。",
+          "status": "采纳",
+          "evidence": [
+            "_rigcheck/defect_viewer/app.js"
+          ],
+          "assets": [
+            "千恋万花-丛雨"
+          ],
+          "status_at": "2026-12-11",
+          "status_history": [
+            {
+              "status": "挂起",
+              "at": "2026-12-11",
+              "by": "cli"
+            },
+            {
+              "status": "采纳",
+              "at": "2026-12-11",
+              "by": "cli"
+            }
+          ],
+          "landed": "_rigcheck/defect_viewer/js/variant_reads.js（renderVariantDiff：adviceHtml 提到矩阵之前 .advice-first，矩阵/Δ 退作依据）；回归 1280×720：下一步建议 y 1505→704（回到首屏内），选版块 958→487px，总高 1804→1350"
+        },
+        {
+          "id": "R51-F2",
+          "category": "工具",
+          "tier": "已复核",
+          "claim": "P1 · 同批 5 版在数据表页重复三遍且互不联动：sel-chart 26 行 = 同一批 5 版（短名）在 6 个指标条各重复一遍（rank/stem/⏳ 标记全列）；.mx 体检矩阵再列一遍 5 版；下一步建议逐版复述第三遍。三块对「当前在看哪版」零共识——实测 .mx-scroll 内 cur/focus/active/on 高亮元素为 0，F5 轮点行切版后矩阵与卡片不同步。",
+          "status": "采纳",
+          "evidence": [
+            "_rigcheck/defect_viewer/viewer.css"
+          ],
+          "assets": [
+            "千恋万花-丛雨"
+          ],
+          "status_at": "2026-12-11",
+          "status_history": [
+            {
+              "status": "挂起",
+              "at": "2026-12-11",
+              "by": "cli"
+            },
+            {
+              "status": "采纳",
+              "at": "2026-12-11",
+              "by": "cli"
+            }
+          ],
+          "landed": "_rigcheck/defect_viewer/js/variant_reads.js（renderVariantSelection：6 指标块×5 行=26 行改「每版一行、指标为列」.sel-mx 表，UV 岛数并入末列，版名只占首列一次）+ _rigcheck/defect_viewer/viewer.css（.sel-mx 样式）+ _rigcheck/defect_viewer/contract.json（vw-variant-selection-row 描述更新）；回归：5 行×7 列、1003px<1027px 容器无溢出、点行仍切版"
+        },
+        {
+          "id": "R51-F3",
+          "category": "工具",
+          "tier": "已复核",
+          "claim": "P2 · 跨页当前版标记不齐 + 无文字锚：.vcard 有 .sel 青描边（viewer.css:302，实测 border rgb(14,116,144)+shadow）但纯色彩承载、无「正在查看」文字徽章（R50-F6 同族：状态无语义锚），且切 tab 不滚入视口；.mx 体检矩阵列头则完全没有 cur——同批 5 版在 sel-chart/矩阵/建议三块对「当前在看哪版」零共识（实测矩阵内高亮元素 0）。",
+          "status": "采纳",
+          "evidence": [
+            "_rigcheck/defect_viewer/app.js"
+          ],
+          "assets": [
+            "千恋万花-丛雨"
+          ],
+          "status_at": "2026-12-11",
+          "status_history": [
+            {
+              "status": "挂起",
+              "at": "2026-12-11",
+              "by": "cli"
+            },
+            {
+              "status": "挂起",
+              "at": "2026-12-11",
+              "by": "cli"
+            },
+            {
+              "status": "采纳",
+              "at": "2026-12-11",
+              "by": "cli"
+            }
+          ],
+          "landed": "_rigcheck/defect_viewer/app.js（syncVariantFocus 加 #variantDiff .mx-vh 的 .cur 同步）+ _rigcheck/defect_viewer/js/variant_reads.js（矩阵列头挂 data-v+mx-vh，点击 pickVariant 切版=第四入口；概览 vcard 加 .vnow「▶ 正在查看」文字锚）+ _rigcheck/defect_viewer/viewer.css（.mx-vh.cur 高亮、.vcard.sel .vnow 显隐）；回归：点 #2 行后表行/列头/概览卡三处同指一版，vnow display=block"
+        },
+        {
+          "id": "R51-F4",
+          "category": "工具",
+          "tier": "已复核",
+          "claim": "P2 · 坏读数占决策位：数据表页顶部常驻红框「局部重绘候选：候选 JSON 结构不符（缺 candidates 数组）」（variant_reads.js:139 vw-redraw-diag）。它是数据侧格式问题不是资产判据，却以告警色常驻在结论区上方，与下一步建议抢注意力；且该诊断没有任何修复指向（没给生成该 JSON 的命令）。",
+          "status": "采纳",
+          "evidence": [
+            "_rigcheck/defect_viewer/js/variant_reads.js"
+          ],
+          "assets": [
+            "千恋万花-丛雨"
+          ],
+          "status_at": "2026-12-11",
+          "status_history": [
+            {
+              "status": "挂起",
+              "at": "2026-12-11",
+              "by": "cli"
+            },
+            {
+              "status": "采纳",
+              "at": "2026-12-11",
+              "by": "cli"
+            }
+          ],
+          "landed": "_rigcheck/defect_viewer/js/variant_reads.js（renderRedrawCandidates：diag 从橙 #ffb347 降 var(--muted) 灰档，补「属登记数据问题不是资产判据」定性 + redraw_candidates.py --asset 修复命令）；回归：diagColor=rgb(139,154,173) 灰、诊断行含重跑命令"
+        },
+        {
+          "id": "R51-F5",
+          "category": "工具",
+          "tier": "已复核",
+          "claim": "P1 · 决策链起点无结论：白模页默认落地「概览」，但 5 张 vcard 只有原始数（连通块/可疑/v/f）——无 #名次、无 🧭候选基准标记、无 ⏳新鲜度（1280×720 实测 hasRank/hasBaseline/hasFresh 全 false），卡片按落盘序排、#1 候选和服4 沉底。'先看哪版' 这一眼问题在默认视图答不了，必须切数据表——选版结论没落到决策链第一步。",
+          "status": "采纳",
+          "evidence": [
+            "_rigcheck/defect_viewer/js/variant_reads.js"
+          ],
+          "assets": [
+            "千恋万花-丛雨"
+          ],
+          "status_at": "2026-12-11",
+          "status_history": [
+            {
+              "status": "挂起",
+              "at": "2026-12-11",
+              "by": "cli"
+            },
+            {
+              "status": "采纳",
+              "at": "2026-12-11",
+              "by": "cli"
+            }
+          ],
+          "landed": "_rigcheck/defect_viewer/app.js（renderVariant：selByStem 按 stemOf 匹配 pm.selection，vcard 挂 🧭候选/#名次/⏳新鲜度角标；排序保持落盘序不动同序锚点）+ _rigcheck/defect_viewer/viewer.css（.vsel-chip 右上定位，与 .vnow 左上互不遮）+ _rigcheck/defect_viewer/js/configs.js（FRESH_MARK 上收单一事实源，variant_reads.js 改 import）；回归 1280×720：5 卡全中，和服4=「🧭候选 #1 ⏳源件丢失」，#2–#5 名次与数据表一致"
+        }
+      ]
+    },
+    {
+      "id": "R52-2026-12-11-viewer-visual-polish",
+      "date": "2026-12-11",
+      "scope": "viewer 前端美化空间：渲染态量测（字号/截断/过渡一致性），两路子代理（源码 token 审计 + 浏览器几何量测）+ 主代理亲验合流",
+      "agents": "Explore 子代理（源码审计）+ general-purpose 子代理（渲染态量测）+ ZCode 主代理（独立标签页复测关键读数，读数与子代理不一致处以主代理为准）",
+      "declared_categories": [
+        "工具"
+      ],
+      "findings": [
+        {
+          "id": "R52-F1",
+          "category": "工具",
+          "tier": "已复核",
+          "claim": "P1 · 9px 微缩文字压可读下限：data 页实测 26 个叶子元素 9px——.vhint「拖动旋转·滚轮缩放·点连通块看判据」、体检矩阵 small 标签（非流形/健康/判词）都吃 9px；主代理复测坐实（fsDist 9px:26）。低于 10px 常规可读线。",
+          "status": "采纳",
+          "evidence": [
+            "_rigcheck/defect_viewer/viewer.css"
+          ],
+          "assets": [
+            "千恋万花-丛雨"
+          ],
+          "status_at": "2026-12-11",
+          "status_history": [
+            {
+              "status": "挂起",
+              "at": "2026-12-11",
+              "by": "cli"
+            },
+            {
+              "status": "采纳",
+              "at": "2026-12-11",
+              "by": "cli"
+            }
+          ],
+          "landed": "_rigcheck/defect_viewer/viewer.css：font-size:9px 全部→10px（20 处，.vhint/.mx-cell small/.brand small/.hero-basis…）+ _rigcheck/defect_viewer/js/home.js 两处内联 9px；回归：data/defect 页叶子元素 computed 9px 实测=0，.sel-mx 表无溢出"
+        },
+        {
+          "id": "R52-F2",
+          "category": "工具",
+          "tier": "已复核",
+          "claim": "P1 · defect 页统计行 ellipsis 拦腰砍真值：.s 行容器 225px + white-space:nowrap，实测 4 条中 2 条 sw>cw 被裁——「最坏姿态下（真值）·本读数合计 9,975·叠加层只…」sw=272、「当前 defect json·身高 1.0123m×0.9%…」sw=287，合计/归因数字恰是被裁的决策信息。",
+          "status": "采纳",
+          "evidence": [
+            "_rigcheck/defect_viewer/js/defect_tabs.js"
+          ],
+          "assets": [
+            "千恋万花-丛雨"
+          ],
+          "status_at": "2026-12-11",
+          "status_history": [
+            {
+              "status": "挂起",
+              "at": "2026-12-11",
+              "by": "cli"
+            },
+            {
+              "status": "采纳",
+              "at": "2026-12-11",
+              "by": "cli"
+            }
+          ],
+          "landed": "_rigcheck/defect_viewer/viewer.css：.dmetric .s 改 white-space:normal+overflow-wrap:anywhere；回归：defect 页 4 条 .s 行被裁数 2→0"
+        },
+        {
+          "id": "R52-F3",
+          "category": "工具",
+          "tier": "已复核",
+          "claim": "线索 · 过渡写法不成体系：初测 all×1072/2023 系误计（computed transition-property 默认 'all'，duration 0s 即无动效）；主代理按 transitionDuration≠0s 重测，真有过渡的元素仅 41（all@0.15s×38、all@0.2s×1、top/transform 各 1）。真实问题缩窄为 CSS 十条 transition:.15s 全用 property=all——量级 P3，观感影响：hover 卡片时 transform+border+background 同插值尚可，但 all 会让未来加的布局属性也动画化。13px×8 孤档属实（源码计数）。",
+          "status": "采纳",
+          "evidence": [
+            "_rigcheck/defect_viewer/viewer.css"
+          ],
+          "assets": [
+            "千恋万花-丛雨"
+          ],
+          "status_at": "2026-12-11",
+          "status_history": [
+            {
+              "status": "挂起",
+              "at": "2026-12-11",
+              "by": "cli"
+            },
+            {
+              "status": "采纳",
+              "at": "2026-12-11",
+              "by": "cli"
+            }
+          ],
+          "landed": "_rigcheck\\defect_viewer\\viewer.css：十条 transition;.15s 显式化为 color\\background-color\\border-color\\transform\\box-shadow；量级按重测修正（all@0.15s×38 为真数，初测 2023 误计 computed 默认值）"
+        },
+        {
+          "id": "R52-F4",
+          "category": "工具",
+          "tier": "线索",
+          "claim": "线索 · 子代理报「.dempty 指引 0×0 藏在 display:none 面板，用户永远看不到」，主代理复测 .dempty 在 defect 页 DOM 中不存在、36 个 irep 全部只活在未激活 tabpanel（display:none 属懒显非丑点）——现象与解释均存疑；若真实问题存在，更可能是激活 tab 内空态缺位。",
+          "status": "挂起",
+          "evidence": [
+            "_rigcheck/defect_viewer/js/defect_tabs.js"
+          ],
+          "plan": "激活 defect 页 + 无 GLB 资产复现，确认 dPoseTable 空态是否真不可见，再定采纳/证伪",
+          "status_at": "2026-12-11",
+          "status_history": [
+            {
+              "status": "挂起",
+              "at": "2026-12-11",
+              "by": "cli"
+            }
+          ]
+        },
+        {
+          "id": "R52-F5",
+          "category": "工具",
+          "tier": "已复核",
+          "claim": "P1 · 同语义多套方言（源码线核心丑点，主代理亲验）：①「警告」一个语义 11 个 hex 变体（#ffb347×15 #ff8c42×8 #ffd166×4 #fbbf24×4 #f0c674×4 …），:root 有 --amber 却只 4 处引用——警告刺眼/发灰不一；②行 hover 背景 4 种（#1a2431/#0f1620/#18212d/#152232）；③focus 环 2 色（:focus-visible #7dd3fc vs uv-tbl #38bdf8）；④空态 7 套类各写各的（.ref-empty #a98f55 棕 vs .cmd-empty var(--dim)，viewer.css:274/1184）；⑤chip/badge 11 组 padding 四五种写法。",
+          "status": "采纳",
+          "evidence": [
+            "_rigcheck/defect_viewer/app.js"
+          ],
+          "status_at": "2026-12-11",
+          "status_history": [
+            {
+              "status": "挂起",
+              "at": "2026-12-11",
+              "by": "cli"
+            },
+            {
+              "status": "采纳",
+              "at": "2026-12-11",
+              "by": "cli"
+            }
+          ],
+          "landed": "_rigcheck/defect_viewer/viewer.css：:root 补 --warn-tx/--warn-bg/--warn-line/--row-hover/--focus-ring；组件 warn 色（mx-cell/sel-baseline/untrust/job-st）与全局 .warn!important 统一走 --warn-tx（实测病根：.warn!important 曾把组件 warn 全吞成 --amber）；行 hover 4 种→--row-hover；focus 环 2 色→--focus-ring；回归：白模页 warn 系渲染色集合收敛为单值 rgb(255,179,71)"
+        },
+        {
+          "id": "R52-F6",
+          "category": "工具",
+          "tier": "已复核",
+          "claim": "P2 · 字号阶梯无刻度：源码侧实测 10 档（9/10/11/12/13/14/15/17/20/22），孤档 14px×1、15px×5、20/22px×2——同屏 15px 标题与 17px 标题肉眼分不出层级却各写各的；9px×20 处与 F1 同源（R48 只修了 --dim 对比度没修 9px 本身）。",
+          "status": "挂起",
+          "evidence": [
+            "_rigcheck/defect_viewer/viewer.css"
+          ],
+          "plan": "塌缩 6 档（10/11/12/14/17/20）：13→12、15→14、22→20、删 14 单例并入 15→14 链；与 F1 一并做需一轮视觉回归",
+          "status_at": "2026-12-11",
+          "status_history": [
+            {
+              "status": "挂起",
+              "at": "2026-12-11",
+              "by": "cli"
+            }
+          ]
+        },
+        {
+          "id": "R52-F7",
+          "category": "工具",
+          "tier": "已复核",
+          "claim": "P2 · 内联 style 208 处绕 token（源码审计计数，viewer.css 另有 255 唯一 hex/29 渐变硬编码）：app.js 99 + js/variant_reads.js 47 + index.html 21——R51 的 .advice-first/.sel-mx 新块自己也沿用了内联；index.html:92 #8b949e 是 token 表外第 15 种灰（--muted 是 #8b9aad，近而不等），:119 border-radius:8px 不在 5 档圆角内。改主题/修对比度时这些点全在射程外。",
+          "status": "采纳",
+          "evidence": [
+            "_rigcheck/defect_viewer/app.js"
+          ],
+          "status_at": "2026-12-11",
+          "status_history": [
+            {
+              "status": "挂起",
+              "at": "2026-12-11",
+              "by": "cli"
+            },
+            {
+              "status": "采纳",
+              "at": "2026-12-11",
+              "by": "cli"
+            }
+          ],
+          "landed": "本车只收 warn/ok 语义色：_rigcheck/defect_viewer/viewer.css 加 .warn-tx/.ok-tx 工具类，app.js/js/variant_reads.js/js/stats_rows.js/js/multipart_join.js 15 处内联换 class（含修 3 处 sed 双 class 事故）；回归：四文件 grep color:#ffb347|7bd88f 清零、node 38/38。208 处内联的全量迁移按页分批未做，发现继续挂起的部分=剩余内联；index.html #8b949e/8px 圆角两处本轮顺手收"
+        },
+        {
+          "id": "R52-F8",
+          "category": "工具",
+          "tier": "线索",
+          "claim": "线索 · viewer.css:1106–1186（.nogl-note/.job-list/.tools-*/.pw-*/.cmd-palette）零缩进裸 append，与全文 2 空格缩进断裂（cat -A 证实行首无空格）；后续加规则的人会继续 append 出第二套风格。属维护性非用户可感知，价值在顺手收。",
+          "status": "挂起",
+          "evidence": [
+            "_rigcheck/defect_viewer/viewer.css"
+          ],
+          "plan": "尾段补缩进+分节注释，顺带把段内裸 hex 换 token；可与 F5 同车",
+          "status_at": "2026-12-11",
+          "status_history": [
+            {
+              "status": "挂起",
+              "at": "2026-12-11",
+              "by": "cli"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "R53-2026-12-11-viewer-inspect-views",
+      "date": "2026-12-11",
+      "scope": "viewer 检查视图：白模/变体检查器 + UV 检查 + 形变定位 + 动作验收（共用 3D 视口/读数链）；源码审计 + 真机复现 + 读数反查",
+      "agents": "Explore 子代理（源码审计：白模/变体、UV/形变/动作）+ ZCode 主代理（浏览器实测与证据复核）",
+      "declared_categories": [
+        "工具",
+        "流程",
+        "贴图",
+        "动作",
+        "形变"
+      ],
+      "findings": [
+        {
+          "id": "R53-F1",
+          "category": "贴图",
+          "tier": "已复核",
+          "claim": "P1 · UV 双视图把 120k 顶点截断静默当全件：小春 koharu_tripo_refit_final_anim.glb 读数 179,874 UV 顶点 / 1,322 岛，/api/uvmesh 只回 120,000 顶点（40,008 tri）且 truncated:true；页面 2D 标「UV 岛 10246」，3D 标「120,000 顶点 · 40,008 三角」，无任何截断提示，顶部仍是绿色「通过 清晰度和成本都没问题」——读者会把截断子集的碎岛数当整件读数，2D 图也只画了角色一部分。",
+          "status": "采纳",
+          "evidence": [
+            "_rigcheck/viewer_serve.py",
+            "_rigcheck/defect_viewer/js/uv.js",
+            "_rigcheck/defect_viewer/js/uv_islands.js",
+            "_rigcheck/reports/uv/千恋万花-鞍马小春/koharu_tripo_refit_final_anim_uv.json",
+            "rigcheck-dist/千恋万花-鞍马小春/和服/绑定工作区（tripo-p2.0）/koharu_tripo_refit_final_anim.glb"
+          ],
+          "assets": [
+            "千恋万花-鞍马小春"
+          ],
+          "status_at": "2026-12-11",
+          "status_history": [
+            {
+              "status": "挂起",
+              "at": "2026-12-11",
+              "by": "cli"
+            },
+            {
+              "status": "采纳",
+              "at": "2026-12-11",
+              "by": "cli"
+            }
+          ],
+          "landed": "_rigcheck/defect_viewer/js/uv.js：读 /api/uvmesh 的 truncated，3D 卡新增「几何截断」黄条（120,000/179,874，67%），2D 注记改「2D 连通块 N（截断子集）· 读数岛 1,322」；回归：小春 UV 页实测两条提示可见，读数岛以 1,322 为准。"
+        },
+        {
+          "id": "R53-F2",
+          "category": "贴图",
+          "tier": "已复核",
+          "claim": "P2 · 同一「UV 岛」在页面上三套口径并存：读数 517（glb_uv_peek 共享顶点并查集）、2D 视图 549（uv_islands.js 按 position+UV 边并查集，2026-12-11 复现脚本实测）、小春截断 10,246 vs 1,322；页面不标口径，docs/1197 又引用 517 作 UV 岛——交接/评审时无法判断哪个数该进闸门。与 R11-F1/R38-F43 同根，本轮新增的是「同页同时显示且不标注」的界面证据。",
+          "status": "挂起",
+          "evidence": [
+            "_rigcheck/glb_uv_peek.py",
+            "_rigcheck/defect_viewer/js/uv_islands.js",
+            "_rigcheck/reports/uv/千恋万花-丛雨/congyu_sym_animated_uv.json",
+            "docs/1197-white_model_vs_uv_relationship_2026-12-09.md"
+          ],
+          "plan": "页面已把 2D 数改标「2D 连通块」并并列「读数岛」，但并集定义未统一（丛雨 549 vs 517、小春截断 10,246 vs 1,322）；下一步定闸门口径（建议 glb_uv_peek 共享顶点并查集为唯一判据）或复用同一实现，与 R11-F1/R38-F43 合并结清。",
+          "assets": [
+            "千恋万花-丛雨"
+          ],
+          "status_at": "2026-12-11",
+          "status_history": [
+            {
+              "status": "挂起",
+              "at": "2026-12-11",
+              "by": "cli"
+            },
+            {
+              "status": "挂起",
+              "at": "2026-12-11",
+              "by": "cli"
+            }
+          ]
+        },
+        {
+          "id": "R53-F3",
+          "category": "动作",
+          "tier": "已复核",
+          "claim": "P1 · 动作表「帧」列实为采样帧数，却与「最坏帧」原片帧号并排：小春 walk_cycle 显示「帧 13 / 最坏帧 36」，芳乃 agree_retarget 39/73、angry_01_retarget 34/53——13 帧的表不可能有第 36 帧。status/manifest 的 frames 是 frames_sampled 的别名（manifest.py 明确注释自引 docs/180「25% 采样冒充全片」），页面既没写采样率也没写原片总帧。",
+          "status": "采纳",
+          "evidence": [
+            "_rigcheck/defect_viewer/js/anim.js",
+            "_rigcheck/manifest.py",
+            "rigcheck-dist/千恋万花-鞍马小春/asset.json",
+            "rigcheck-dist/千恋万花-朝武芳乃/asset.json"
+          ],
+          "assets": [
+            "千恋万花-鞍马小春",
+            "千恋万花-朝武芳乃"
+          ],
+          "status_at": "2026-12-11",
+          "status_history": [
+            {
+              "status": "挂起",
+              "at": "2026-12-11",
+              "by": "cli"
+            },
+            {
+              "status": "采纳",
+              "at": "2026-12-11",
+              "by": "cli"
+            }
+          ],
+          "landed": "_rigcheck/defect_viewer/js/anim.js：表头「帧」→「采样帧」并加原片帧号 tooltip；表下补「采样帧约 25%，最坏帧为原片帧号，两者序号不可直接比较」；回归：小春 walk_cycle 显示 13/36 且说明可见，芳乃 39/73、34/53 同口径。"
+        },
+        {
+          "id": "R53-F4",
+          "category": "动作",
+          "tier": "已复核",
+          "claim": "P1 · 动作页头部在服装不符时先 early-return、后赋值 #animAsset：小春页显示「归属 未登记｜本资产无动作逐帧读数」，下面却有 idle/walk 两行动作摘要；芳乃私服页 body 说已隐藏制服，头部却保留上一件的 gate/归属。根因 anim.js 的 return 在头部赋值之前，且归属只取 hit.meta.outfit、不取 anim_summary 的资产级归属。",
+          "status": "采纳",
+          "evidence": [
+            "_rigcheck/defect_viewer/js/anim.js",
+            "_rigcheck/reports/status.json",
+            "rigcheck-dist/千恋万花-朝武芳乃/asset.json"
+          ],
+          "assets": [
+            "千恋万花-鞍马小春",
+            "千恋万花-朝武芳乃"
+          ],
+          "status_at": "2026-12-11",
+          "status_history": [
+            {
+              "status": "挂起",
+              "at": "2026-12-11",
+              "by": "cli"
+            },
+            {
+              "status": "采纳",
+              "at": "2026-12-11",
+              "by": "cli"
+            }
+          ],
+          "landed": "_rigcheck/defect_viewer/js/anim.js：头部赋值移到服装不符 early-return 之前；gate 用 a.gate_mm，归属用 hit.meta.outfit || primary_outfit；无逐帧 meta 但有摘要时写「动作段摘要 N 段 · 逐帧读数未登记」；回归：小春头部「归属 私服｜摘要 2 段」，芳乃私服页「归属 制服｜当前服装无动作读数」。"
+        },
+        {
+          "id": "R53-F5",
+          "category": "形变",
+          "tier": "已复核",
+          "claim": "P1 · 形变页资产级 glb_gate PASS 不读新鲜度：丛雨 files.glb.stale=content_changed（冻结指纹 1abe0c91… 与现件不符）、status 带 6 条 STALE_FREEZE + RULE_REV_UNKNOWN，形变页仍显示绿色「结构闸门（glb_gate · PASS）· 无 FAIL/WARN findings」，srcNote 还写「指针件精确匹配」——最该看形变的页面反而给出无保留的 PASS。home 页已有新鲜度行（R22-F3 只在概览），defect 页没接。",
+          "status": "采纳",
+          "evidence": [
+            "_rigcheck/defect_viewer/app.js",
+            "_rigcheck/defect_viewer/js/util.js",
+            "rigcheck-dist/千恋万花-丛雨/asset.json",
+            "_rigcheck/reports/status.json"
+          ],
+          "assets": [
+            "千恋万花-丛雨"
+          ],
+          "status_at": "2026-12-11",
+          "status_history": [
+            {
+              "status": "挂起",
+              "at": "2026-12-11",
+              "by": "cli"
+            },
+            {
+              "status": "采纳",
+              "at": "2026-12-11",
+              "by": "cli"
+            }
+          ],
+          "landed": "_rigcheck/defect_viewer/js/util.js + app.js：glbGateBriefHtml 接 stale/resolvedBy/ruleRevUnknown，PASS 块补「读数过期…」「判据版本未固化…」「指针经槽位回找…」三条披露；回归：丛雨形变页 glb_gate 块三条均可见，未改 pass/fail 语义。"
+        },
+        {
+          "id": "R53-F6",
+          "category": "流程",
+          "tier": "已复核",
+          "claim": "P2 · 指针「槽位回找」静默改路径，页面按 raw 判归属：丛雨 asset.json 的 files.glb.raw 指向不存在的「私服/绑定工作区（tripo-p2.0）/congyu_sym_animated.glb」，status_scan._pick_by_slot 回找到「和服/...」并只写 resolved_by=槽位回找；home 用 raw 的 split[1] 得「私服」，概览因此不提示「当前看的是私服、读数来自和服」，defect 还标「指针件精确匹配」。",
+          "status": "采纳",
+          "evidence": [
+            "_rigcheck/status_scan.py",
+            "_rigcheck/defect_viewer/js/home.js",
+            "rigcheck-dist/千恋万花-丛雨/asset.json",
+            "_rigcheck/reports/status.json"
+          ],
+          "assets": [
+            "千恋万花-丛雨"
+          ],
+          "status_at": "2026-12-11",
+          "status_history": [
+            {
+              "status": "挂起",
+              "at": "2026-12-11",
+              "by": "cli"
+            },
+            {
+              "status": "采纳",
+              "at": "2026-12-11",
+              "by": "cli"
+            }
+          ],
+          "landed": "_rigcheck/defect_viewer/js/home.js：指针归属改从 files.glb.path 解析（rigcheck-dist/<asset>/<outfit>/…），并显示 raw→resolved 对照；回归：丛雨私服概览出现「指针件（和服）≠ 当前私服」与「已按槽位回找改用和服」两条提示。"
+        },
+        {
+          "id": "R53-F7",
+          "category": "工具",
+          "tier": "已复核",
+          "claim": "P2 · 左栏切页不写 URL：showPane(k) 只切 pane/标题，不调 syncUrl；rail 处理器只有 defect 分支走 setAsset，概览/变体切完后地址栏仍是 ?tab=uv。实测从 UV 点「概览」标题变「当前资产」而 URL 仍 tab=uv，刷新/收藏回 UV——深链契约（docs/2026-12-08-viewer_hub）只在初次加载成立。",
+          "status": "采纳",
+          "evidence": [
+            "_rigcheck/defect_viewer/app.js",
+            "docs/2026-12-08-viewer_hub.md"
+          ],
+          "assets": [
+            "千恋万花-丛雨"
+          ],
+          "status_at": "2026-12-11",
+          "status_history": [
+            {
+              "status": "挂起",
+              "at": "2026-12-11",
+              "by": "cli"
+            },
+            {
+              "status": "采纳",
+              "at": "2026-12-11",
+              "by": "cli"
+            }
+          ],
+          "landed": "_rigcheck/defect_viewer/app.js：showPane 结束处仅在 window.__viewerReady 后 syncUrl，初始化恢复不覆盖深链；回归：UV→概览 URL tab=overview、概览→变体 tab=variant，刷新仍在同页，vtab=3d 同步。"
+        },
+        {
+          "id": "R53-F8",
+          "category": "工具",
+          "tier": "已复核",
+          "claim": "P2 · 共用 3D canvas 的无障碍名固定为「3D 形变视图」，并宣称「逐条超线边与接缝读数在『读数表』子页」——白模/UV 密度/动作页也复用 #c，读屏用户在白模页会听到形变页的说明；index.html 静态 aria-label 也在首帧就写死「3D 形变视图（读数加载中）」。",
+          "status": "采纳",
+          "evidence": [
+            "_rigcheck/defect_viewer/app.js",
+            "_rigcheck/defect_viewer/index.html"
+          ],
+          "assets": [
+            "千恋万花-丛雨"
+          ],
+          "status_at": "2026-12-11",
+          "status_history": [
+            {
+              "status": "挂起",
+              "at": "2026-12-11",
+              "by": "cli"
+            },
+            {
+              "status": "采纳",
+              "at": "2026-12-11",
+              "by": "cli"
+            }
+          ],
+          "landed": "_rigcheck/defect_viewer/app.js + index.html：updateCanvasLabel 按 curTab 给白模/UV/动作/形变/通用视图名，形变专属提示只在 defect 追加；静态 aria-label 改「3D 视图（读数加载中）」；回归：白模 3D 页 label 为「白模 3D 视图」，概览为「3D 视图」。"
+        },
+        {
+          "id": "R53-F9",
+          "category": "贴图",
+          "tier": "已复核",
+          "claim": "P3 · UV 成本卡的「尺寸 / 零面积三角」把两个判据塞进一格：`合规`只回答 POT 尺寸，254 个零面积三角被显示成中性「 / 254 个」，读者会把「合规」覆盖到零面积三角；而零面积三角另有 <2% 容忍口径。",
+          "status": "采纳",
+          "evidence": [
+            "_rigcheck/defect_viewer/js/uv.js",
+            "_rigcheck/reports/uv/千恋万花-丛雨/congyu_sym_animated_uv.json",
+            "docs/2026-12-08-metric_consumer_ledger_cases.md"
+          ],
+          "assets": [
+            "千恋万花-丛雨"
+          ],
+          "status_at": "2026-12-11",
+          "status_history": [
+            {
+              "status": "挂起",
+              "at": "2026-12-11",
+              "by": "cli"
+            },
+            {
+              "status": "采纳",
+              "at": "2026-12-11",
+              "by": "cli"
+            }
+          ],
+          "landed": "_rigcheck/defect_viewer/js/uv.js：成本卡拆「贴图尺寸」与「零面积三角」两格；回归：丛雨 UV 成本卡显示「贴图尺寸 合规」「零面积三角 254 个」，不再把合规覆盖到零面积。"
+        },
+        {
+          "id": "R53-F10",
+          "category": "工具",
+          "tier": "已复核",
+          "claim": "P1 · 白模 3D 摘要把「未跑分件探针」显示成绿色 0 可疑：摘要的 n_suspect 只来自 partmap 的 _parts.json 登记条目（viewer_serve.py:1224-1232），未登记时为 undefined，app.js:338 用 `?? 0` 落成绿色 0；但 3D 本体走 /api/obj-three，obj_three.py:362-368 在无 parts_override 时自己重算 parts 并给可疑件上橙色。界面说「0 可疑」，画面却画着可疑色。卡片 title 同时写「未登记/损坏，不能开 3D」，点击守卫只拦 broken（app.js:1316），未登记卡仍可进 3D，进一步触发该假绿。",
+          "status": "采纳",
+          "evidence": [
+            "_rigcheck/defect_viewer/app.js",
+            "_rigcheck/viewer_serve.py",
+            "_rigcheck/obj_three.py"
+          ],
+          "assets": [
+            "千恋万花-丛雨"
+          ],
+          "status_at": "2026-12-11",
+          "status_history": [
+            {
+              "status": "挂起",
+              "at": "2026-12-11",
+              "by": "cli"
+            },
+            {
+              "status": "采纳",
+              "at": "2026-12-11",
+              "by": "cli"
+            }
+          ],
+          "landed": "_rigcheck/defect_viewer/app.js：摘要用 obj_three 现算 parts 兜底未登记件（可疑 N（未登记，3D 现算）），无现算数据显 —；卡片 title 区分 broken/未登记；回归：芳乃已登记卡摘要 53/14 正常；盘内暂无未登记变体，未登记分支按源码逻辑落地。"
+        },
+        {
+          "id": "R53-F11",
+          "category": "贴图",
+          "tier": "已复核",
+          "claim": "P1 · S5 桥卡「X/Y 已确认」把目视三态与去光照/分辨率/PBR 产物等非目视项混进同一分母：uv.js:55 `passed=list.filter(status===pass)`，uv.js:267 header 写 `${passed}/${list.length} 已确认`；但 docs/1007 明定只有 fv_* 是目视裁定，decision/pbr_set 是决策与落盘产物。芳乃 S5 中 uv_saved/source_registered 已 pass、5 项 fv_* 全 missing，桥卡仍显示「2/11 已确认」，resourceBar 也按全项判 ok，与「AI 不替用户说通过」冲突。",
+          "status": "采纳",
+          "evidence": [
+            "_rigcheck/defect_viewer/js/uv.js",
+            "rigcheck-assets/千恋万花-朝武芳乃/S5贴图观感.json",
+            "docs/1007-目视判定执行规范.md"
+          ],
+          "assets": [
+            "千恋万花-朝武芳乃"
+          ],
+          "status_at": "2026-12-11",
+          "status_history": [
+            {
+              "status": "挂起",
+              "at": "2026-12-11",
+              "by": "cli"
+            },
+            {
+              "status": "采纳",
+              "at": "2026-12-11",
+              "by": "cli"
+            }
+          ],
+          "landed": "_rigcheck/defect_viewer/js/uv.js：S5 label 拆「目视 fv_* x/y · 全项 a/b」，resourceBar 按目视判色；回归：芳乃 v4-uv 桥卡/资源条实测「目视 0/5 · 全项 2/12」，不再把 uv_saved 等非目视项算成目视已确认。"
+        },
+        {
+          "id": "R53-F12",
+          "category": "贴图",
+          "tier": "已复核",
+          "claim": "P1 · UV 页顶部绿色 PASS 落在「无贴图/无密度」件上：芳乃 朝武芳乃-私服-v4-uv.glb 读数 textures=0、island_density=null、worst_islands_world=[]、verdict_code=PASS；uv.js:918 顶部 chip 直接显示「通过」，而正文②清晰度轨因 disl.median==null 被隐藏，实际没有密度读数支撑这个 PASS。读者会把「UV 布局可查」读成「清晰度也通过」。",
+          "status": "证伪",
+          "evidence": [
+            "_rigcheck/defect_viewer/js/uv.js",
+            "_rigcheck/reports/uv/千恋万花-朝武芳乃/fangnai_sifu_v4_uv.json"
+          ],
+          "plan": "无贴图且无 pbrTwin/密度时，chip 改「布局可查 · 密度未测」并置 warn 色，title 说明 PASS 只覆盖 UV 布局/方法；有 pbrTwin 时沿用同源 PBR 读数并标来源。",
+          "assets": [
+            "千恋万花-朝武芳乃"
+          ],
+          "status_at": "2026-12-11",
+          "status_history": [
+            {
+              "status": "挂起",
+              "at": "2026-12-11",
+              "by": "cli"
+            },
+            {
+              "status": "证伪",
+              "at": "2026-12-11",
+              "by": "cli",
+              "note": "实测推翻；代码里 noDensityPass 兜底保留给真正无 pbrTwin 的件"
+            }
+          ],
+          "falsified_by": "主代理实测芳乃 v4-uv：densityR 选中同源 2K PBR（pbrTwin，textures=3），②清晰度块显示 16,673.3 px/m 并标「2K PBR 读数」；顶部文案明确「生成源 GLB 无贴图；同源 2K PBR 已生成…密度/成本看该版读数」。PASS 有同源密度支撑，不是无读数假绿。"
+        },
+        {
+          "id": "R53-F13",
+          "category": "工具",
+          "tier": "线索",
+          "claim": "线索 · 白模「跨度/跨≥3 带长壳」用写死 Y 轴包围盒：app.js:506-513 bandSpan 读 bbox[2],bbox[3]（恒 Y），而 part_peek.py:475-481 按最长轴 >1.15× 动态判 up 并用该轴写 y_band。非 Y-up 资产上「高度带」列与「跨度」列会分叉，app.js:787 的长壳告警随之失真；Y-up 存量不受影响。",
+          "status": "挂起",
+          "evidence": [
+            "_rigcheck/defect_viewer/app.js",
+            "_rigcheck/part_peek.py"
+          ],
+          "plan": "用 part 的 y_band/up 轴元数据算 bandSpan，或统一由后端带出 band 跨度；找一个非 Y-up GLB 实测后再定采纳/证伪。",
+          "assets": [
+            "千恋万花-丛雨"
+          ],
+          "status_at": "2026-12-11",
+          "status_history": [
+            {
+              "status": "挂起",
+              "at": "2026-12-11",
+              "by": "cli"
+            }
+          ]
+        },
+        {
+          "id": "R53-F14",
+          "category": "工具",
+          "tier": "线索",
+          "claim": "线索 · 同批选版线索表把缺失指标渲染成 0：variant_reads.js:56-60 `Number(v.metrics?.[m.key] || 0)`，缺 key 时 val=0、条长 0%，而表头明写「越低越好」——缺读数的版本在互比表里反而像「最优」。丛雨当前五指标齐全未触发，需一个部分指标资产验证。",
+          "status": "挂起",
+          "evidence": [
+            "_rigcheck/defect_viewer/js/variant_reads.js"
+          ],
+          "plan": "缺失值保留 null 并显示「—」/不计条长，排序与「基准版」选择排除无读数版本；用部分指标资产做回归。",
+          "assets": [
+            "千恋万花-丛雨"
+          ],
+          "status_at": "2026-12-11",
+          "status_history": [
+            {
+              "status": "挂起",
+              "at": "2026-12-11",
+              "by": "cli"
+            }
+          ]
+        },
+        {
+          "id": "R53-F15",
+          "category": "工具",
+          "tier": "线索",
+          "claim": "线索 · partjson 缓存无 TTL/失效：app.js:744/1375 与 variant_reads.js:90/213 用 cachedJson('partjson', url, url) 按 URL 缓存，只在顶栏 ⟳ clearCaches() 时整体清；重跑 part_peek / variant_scan --force 后分件预期与可疑数仍可能显示旧值。docs/1030 §十二 只给 partmap 做了 visibilitychange 失效，partjson 无对应失效路径。",
+          "status": "挂起",
+          "evidence": [
+            "_rigcheck/defect_viewer/app.js",
+            "_rigcheck/defect_viewer/js/variant_reads.js",
+            "docs/1030-viewer_dock_consolidation_2026-12-06.md"
+          ],
+          "plan": "给 partjson 缓存加读数 mtime/sha 键或 visibilitychange 失效，与 partmap 同规则；重跑探针后不按 ⟳ 也能看到新数。",
+          "assets": [
+            "千恋万花-丛雨"
+          ],
+          "status_at": "2026-12-11",
+          "status_history": [
+            {
+              "status": "挂起",
+              "at": "2026-12-11",
+              "by": "cli"
+            }
+          ]
+        }
+      ]
     }
   ]
 }
