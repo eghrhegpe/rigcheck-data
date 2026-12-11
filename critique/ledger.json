@@ -10887,14 +10887,14 @@
           "category": "贴图",
           "tier": "已复核",
           "claim": "P2 · 同一「UV 岛」在页面上三套口径并存：读数 517（glb_uv_peek 共享顶点并查集）、2D 视图 549（uv_islands.js 按 position+UV 边并查集，2026-12-11 复现脚本实测）、小春截断 10,246 vs 1,322；页面不标口径，docs/1197 又引用 517 作 UV 岛——交接/评审时无法判断哪个数该进闸门。与 R11-F1/R38-F43 同根，本轮新增的是「同页同时显示且不标注」的界面证据。",
-          "status": "挂起",
+          "status": "采纳",
           "evidence": [
             "_rigcheck/glb_uv_peek.py",
             "_rigcheck/defect_viewer/js/uv_islands.js",
             "_rigcheck/reports/uv/千恋万花-丛雨/congyu_sym_animated_uv.json",
-            "docs/1197-white_model_vs_uv_relationship_2026-12-09.md"
+            "docs/1197-white_model_vs_uv_relationship_2026-12-09.md",
+            "docs/decisions/ADR-011-UV岛定义以glb_uv_peek共享UV顶点为准.md"
           ],
-          "plan": "页面已把 2D 数改标「2D 连通块」并并列「读数岛」，但并集定义未统一（丛雨 549 vs 517、小春截断 10,246 vs 1,322）；下一步定闸门口径（建议 glb_uv_peek 共享顶点并查集为唯一判据）或复用同一实现，与 R11-F1/R38-F43 合并结清。",
           "assets": [
             "千恋万花-丛雨"
           ],
@@ -10909,8 +10909,19 @@
               "status": "挂起",
               "at": "2026-12-11",
               "by": "cli"
+            },
+            {
+              "status": "采纳",
+              "at": "2026-12-11",
+              "by": "cli"
+            },
+            {
+              "status": "采纳",
+              "at": "2026-12-11",
+              "by": "cli"
             }
-          ]
+          ],
+          "landed": "_rigcheck/defect_viewer/js/uv_islands.js 改共享 UV 顶点并查集（与 glb_uv_peek 同口径）；丛雨 2D 549→517 与读数一致，小春截断 10,246→488 并改报「2D 可见子集」+ 整件 1,322；ADR-011 定死口径，单测新增点连通负例 5/5。"
         },
         {
           "id": "R53-F3",
