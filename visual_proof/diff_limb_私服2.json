@@ -1,0 +1,51 @@
+{
+ "schema": "imgdiff/1",
+ "a": "_rigcheck/reports/visual_proof/limb_私服2/skirt_私服2_rest_front.png",
+ "b": "_rigcheck/reports/visual_proof/limb_私服2/skirt_私服2_pose_front.png",
+ "size": [
+  700,
+  700
+ ],
+ "same_frame": false,
+ "frame_check": "bbox",
+ "same_frame_px": 1,
+ "bbox": {
+  "a": [
+   91,
+   0,
+   559,
+   599
+  ],
+  "b": [
+   91,
+   0,
+   608,
+   599
+  ],
+  "dmax": 49
+ },
+ "fg_px": [
+  59691,
+  55260
+ ],
+ "fg_ratio": [
+  0.1218,
+  0.1128
+ ],
+ "metrics": {
+  "global_mean_abs_diff": 5.293,
+  "p95_abs_diff": 8.0,
+  "over_ratio": 0.04389,
+  "over_threshold": 32,
+  "silhouette_iou": 0.7146,
+  "max_abs_diff": 225.0,
+  "hot_px": 21506,
+  "hot_bbox": [
+   228,
+   170,
+   609,
+   601
+  ]
+ },
+ "verdict": "INVALID_FRAME"
+}

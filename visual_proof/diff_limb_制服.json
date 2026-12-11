@@ -1,0 +1,51 @@
+{
+ "schema": "imgdiff/1",
+ "a": "_rigcheck/reports/visual_proof/limb_制服/skirt_制服_rest_front.png",
+ "b": "_rigcheck/reports/visual_proof/limb_制服/skirt_制服_pose_front.png",
+ "size": [
+  700,
+  700
+ ],
+ "same_frame": false,
+ "frame_check": "bbox",
+ "same_frame_px": 1,
+ "bbox": {
+  "a": [
+   297,
+   2,
+   474,
+   608
+  ],
+  "b": [
+   235,
+   2,
+   474,
+   608
+  ],
+  "dmax": 62
+ },
+ "fg_px": [
+  57738,
+  54560
+ ],
+ "fg_ratio": [
+  0.1178,
+  0.1113
+ ],
+ "metrics": {
+  "global_mean_abs_diff": 3.597,
+  "p95_abs_diff": 0.0,
+  "over_ratio": 0.03273,
+  "over_threshold": 32,
+  "silhouette_iou": 0.799,
+  "max_abs_diff": 163.0,
+  "hot_px": 16037,
+  "hot_bbox": [
+   234,
+   242,
+   387,
+   585
+  ]
+ },
+ "verdict": "INVALID_FRAME"
+}
