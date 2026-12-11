@@ -1,0 +1,445 @@
+{
+ "rev": 4,
+ "weights_source": "",
+ "thresholds": {
+  "max_share": 0.4,
+  "min_cov": 0.99,
+  "min_move_mm": 2.0,
+  "min_moved_verts": 20,
+  "max_owner": 0.3,
+  "probe_deg": 20.0
+ },
+ "g1": {
+  "verdict": "OK",
+  "max_share": 0.2734,
+  "parts": 8,
+  "verts": 179878
+ },
+ "g2": {
+  "verdict": "OK",
+  "coverage": 1.0,
+  "worst": null
+ },
+ "g3": {
+  "verdict": "OK",
+  "moves": {
+   "DEF-upper_arm.L": {
+    "max_mm": 123.23,
+    "n_moved": 13698,
+    "as": "DEF-upper_arm.L",
+    "bone_type": "deform"
+   },
+   "DEF-upper_arm.R": {
+    "max_mm": 124.38,
+    "n_moved": 13066,
+    "as": "DEF-upper_arm.R",
+    "bone_type": "deform"
+   },
+   "DEF-forearm.L": {
+    "max_mm": 25.13,
+    "n_moved": 3975,
+    "as": "DEF-forearm.L",
+    "bone_type": "deform"
+   },
+   "DEF-forearm.R": {
+    "max_mm": 25.28,
+    "n_moved": 3434,
+    "as": "DEF-forearm.R",
+    "bone_type": "deform"
+   },
+   "DEF-thigh.L": {
+    "max_mm": 196.57,
+    "n_moved": 68313,
+    "as": "DEF-thigh.L",
+    "bone_type": "deform"
+   },
+   "DEF-thigh.R": {
+    "max_mm": 196.57,
+    "n_moved": 69213,
+    "as": "DEF-thigh.R",
+    "bone_type": "deform"
+   },
+   "DEF-shin.L": {
+    "max_mm": 118.18,
+    "n_moved": 9815,
+    "as": "DEF-shin.L",
+    "bone_type": "deform"
+   },
+   "DEF-shin.R": {
+    "max_mm": 118.65,
+    "n_moved": 9582,
+    "as": "DEF-shin.R",
+    "bone_type": "deform"
+   },
+   "DEF-spine.006": {
+    "max_mm": 58.28,
+    "n_moved": 28784,
+    "as": "DEF-spine.006",
+    "bone_type": "deform"
+   }
+  },
+  "expected_empty": [],
+  "min_moved_verts": 20,
+  "dead": []
+ },
+ "g4": {
+  "verdict": "OK",
+  "owner": 0.1265,
+  "top": [
+   [
+    "DEF-spine.006",
+    22756.77
+   ],
+   [
+    "DEF-spine",
+    19864.63
+   ],
+   [
+    "DEF-thigh.R",
+    17446.64
+   ]
+  ]
+ },
+ "g5": {
+  "verdict": "OK",
+  "height_m": 1.1673,
+  "bones": []
+ },
+ "g2b": {
+  "verdict": "OK",
+  "zero_parts": [],
+  "partial_parts": []
+ },
+ "g8": {
+  "verdict": "SKIP",
+  "clips": [],
+  "dead": [],
+  "big_suspect": [],
+  "reason": "文件里没有可绑到该骨架的 action"
+ },
+ "g9": {
+  "verdict": "OK",
+  "mode": "warn",
+  "weighted": 33,
+  "broken": []
+ },
+ "engine": true,
+ "deform_model": "lbs",
+ "union": false,
+ "union_class": null,
+ "bbone_multi": 0,
+ "g6": {
+  "verdict": "FAIL SKIN+CLOTH",
+  "verdict_raw": "FAIL SKIN+CLOTH",
+  "auto_shot": "_rigcheck/reports/g6_leg_L_thigh.R_+60.png",
+  "worst": {
+   "skin": {
+    "p999": 3.3,
+    "max": 7.471,
+    "part": "leg_L"
+   },
+   "hair": null,
+   "cloth": {
+    "p999": 3.796,
+    "max": 4.851,
+    "part": "cloth_skirt"
+   }
+  },
+  "cells": 240,
+  "parts": [
+   {
+    "part": "arm_L",
+    "class": "skin",
+    "p999": 2.4,
+    "spike_rate": 0.0,
+    "worst_bone": "DEF-upper_arm.L",
+    "deg": -60.0,
+    "probes": [],
+    "breadth": null
+   },
+   {
+    "part": "arm_R",
+    "class": "skin",
+    "p999": 2.293,
+    "spike_rate": 0.00014,
+    "worst_bone": "DEF-upper_arm.R",
+    "deg": -60.0,
+    "probes": [],
+    "breadth": null
+   },
+   {
+    "part": "body",
+    "class": "skin",
+    "p999": 3.298,
+    "spike_rate": 0.00134,
+    "worst_bone": "DEF-thigh.L",
+    "deg": 60.0,
+    "probes": [],
+    "breadth": null
+   },
+   {
+    "part": "cloth_skirt",
+    "class": "cloth",
+    "p999": 3.796,
+    "spike_rate": 0.0003,
+    "worst_bone": "DEF-thigh.R",
+    "deg": 60.0,
+    "probes": [],
+    "breadth": null
+   },
+   {
+    "part": "head",
+    "class": "skin",
+    "p999": 2.194,
+    "spike_rate": 0.0,
+    "worst_bone": "DEF-spine.005",
+    "deg": 60.0,
+    "probes": [],
+    "breadth": null
+   },
+   {
+    "part": "hip",
+    "class": "cloth",
+    "p999": 2.719,
+    "spike_rate": 0.00435,
+    "worst_bone": "DEF-thigh.R",
+    "deg": 60.0,
+    "probes": [],
+    "breadth": null
+   },
+   {
+    "part": "leg_L",
+    "class": "skin",
+    "p999": 3.3,
+    "spike_rate": 0.00171,
+    "worst_bone": "DEF-thigh.R",
+    "deg": 60.0,
+    "probes": [],
+    "breadth": null
+   },
+   {
+    "part": "leg_R",
+    "class": "skin",
+    "p999": 2.708,
+    "spike_rate": 0.00132,
+    "worst_bone": "DEF-thigh.L",
+    "deg": 60.0,
+    "probes": [],
+    "breadth": null
+   }
+  ]
+ },
+ "g6t": {
+  "verdict": "SKIP",
+  "classes": [
+   "cloth"
+  ],
+  "worst": null,
+  "auto_section": "",
+  "auto_section_matrix": "",
+  "auto_section_matrix_cells": "",
+  "section_matrix_rows": [],
+  "parts": []
+ },
+ "g7": {
+  "verdict": "SKIP",
+  "hair_dragged": 0,
+  "hair_stuck": 0,
+  "cells": {
+   "DEF-upper_arm.L|+60|+0": {
+    "bone": "DEF-upper_arm.L",
+    "x": 60.0,
+    "z": 0.0,
+    "flips": 8,
+    "by_klass": {
+     "skin": 8,
+     "hair": 0,
+     "cloth": 0
+    },
+    "hair_dragged": 0,
+    "hair_stuck": 0,
+    "max_mm": 0.15,
+    "over1mm": 0,
+    "worst": [
+     "body",
+     "arm_L",
+     0.15
+    ]
+   },
+   "DEF-upper_arm.L|-60|+0": {
+    "bone": "DEF-upper_arm.L",
+    "x": -60.0,
+    "z": 0.0,
+    "flips": 14,
+    "by_klass": {
+     "skin": 14,
+     "hair": 0,
+     "cloth": 0
+    },
+    "hair_dragged": 0,
+    "hair_stuck": 0,
+    "max_mm": 1.8,
+    "over1mm": 6,
+    "worst": [
+     "arm_L",
+     "body",
+     1.8
+    ]
+   },
+   "DEF-upper_arm.R|+60|+0": {
+    "bone": "DEF-upper_arm.R",
+    "x": 60.0,
+    "z": 0.0,
+    "flips": 12,
+    "by_klass": {
+     "skin": 12,
+     "hair": 0,
+     "cloth": 0
+    },
+    "hair_dragged": 0,
+    "hair_stuck": 0,
+    "max_mm": 10.83,
+    "over1mm": 6,
+    "worst": [
+     "arm_R",
+     "body",
+     10.83
+    ]
+   },
+   "DEF-thigh.L|+45|+0": {
+    "bone": "DEF-thigh.L",
+    "x": 45.0,
+    "z": 0.0,
+    "flips": 21,
+    "by_klass": {
+     "skin": 6,
+     "hair": 0,
+     "cloth": 15
+    },
+    "hair_dragged": 0,
+    "hair_stuck": 0,
+    "max_mm": 4.81,
+    "over1mm": 21,
+    "worst": [
+     "body",
+     "cloth_skirt",
+     4.81
+    ]
+   }
+  },
+  "worst": {
+   "bone": "DEF-upper_arm.R",
+   "x": 60.0,
+   "z": 0.0,
+   "flips": 12,
+   "by_klass": {
+    "skin": 12,
+    "hair": 0,
+    "cloth": 0
+   },
+   "hair_dragged": 0,
+   "hair_stuck": 0,
+   "max_mm": 10.83,
+   "over1mm": 6,
+   "worst": [
+    "arm_R",
+    "body",
+    10.83
+   ]
+  },
+  "hair": 0,
+  "total": 55,
+  "limit": 3,
+  "reason": "无 hair 类件（无头发骨/无真头发件），判据无处落"
+ },
+ "motion_smoke": {
+  "ran": true,
+  "g6": "FAIL SKIN+CLOTH",
+  "g8": "SKIP",
+  "clip": 0,
+  "cells": 240,
+  "parts": [
+   {
+    "part": "arm_L",
+    "class": "skin",
+    "p999": 2.4,
+    "spike_rate": 0.0,
+    "worst_bone": "DEF-upper_arm.L",
+    "deg": -60.0,
+    "probes": [],
+    "breadth": null
+   },
+   {
+    "part": "arm_R",
+    "class": "skin",
+    "p999": 2.293,
+    "spike_rate": 0.00014,
+    "worst_bone": "DEF-upper_arm.R",
+    "deg": -60.0,
+    "probes": [],
+    "breadth": null
+   },
+   {
+    "part": "body",
+    "class": "skin",
+    "p999": 3.298,
+    "spike_rate": 0.00134,
+    "worst_bone": "DEF-thigh.L",
+    "deg": 60.0,
+    "probes": [],
+    "breadth": null
+   },
+   {
+    "part": "cloth_skirt",
+    "class": "cloth",
+    "p999": 3.796,
+    "spike_rate": 0.0003,
+    "worst_bone": "DEF-thigh.R",
+    "deg": 60.0,
+    "probes": [],
+    "breadth": null
+   },
+   {
+    "part": "head",
+    "class": "skin",
+    "p999": 2.194,
+    "spike_rate": 0.0,
+    "worst_bone": "DEF-spine.005",
+    "deg": 60.0,
+    "probes": [],
+    "breadth": null
+   },
+   {
+    "part": "hip",
+    "class": "cloth",
+    "p999": 2.719,
+    "spike_rate": 0.00435,
+    "worst_bone": "DEF-thigh.R",
+    "deg": 60.0,
+    "probes": [],
+    "breadth": null
+   },
+   {
+    "part": "leg_L",
+    "class": "skin",
+    "p999": 3.3,
+    "spike_rate": 0.00171,
+    "worst_bone": "DEF-thigh.R",
+    "deg": 60.0,
+    "probes": [],
+    "breadth": null
+   },
+   {
+    "part": "leg_R",
+    "class": "skin",
+    "p999": 2.708,
+    "spike_rate": 0.00132,
+    "worst_bone": "DEF-thigh.L",
+    "deg": 60.0,
+    "probes": [],
+    "breadth": null
+   }
+  ]
+ },
+ "verdict": "FAIL"
+}

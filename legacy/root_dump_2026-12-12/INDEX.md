@@ -1,0 +1,79 @@
+# 根级散件归档（2026-12-12）
+
+由 `python _rigcheck/toollint.py --triage-reports --write` 迁出。
+判据：`reports/` **根级只减不增**（规则 14，docs/218）；这些件在 .py / .md 里都没有引用，
+属于一次性 survey / trial 读数，进 `legacy/` 归档（内容原样，未改动）。
+
+## 清单（71 件）
+
+- `armL.json`
+- `armL_diff_front.png`
+- `armL_diff_side.png`
+- `armL_heat_front.png`
+- `armL_heat_side.png`
+- `armL_panel_front.png`
+- `armL_panel_side.png`
+- `armL_pose_front.png`
+- `armL_pose_side.png`
+- `armL_rest_front.png`
+- `armL_rest_side.png`
+- `bleed_attr_2026-12-11.json`
+- `c2_calibration_12_2026-12-08.md`
+- `core_g6_fix1.json`
+- `core_g6_fixwrist.json`
+- `core_g6_hip5.json`
+- `core_g6_koharu.json`
+- `core_g6_matsuri.json`
+- `core_g6_matsuri_eng.json`
+- `g10_fail.json`
+- `g10_warn.json`
+- `g10_web.json`
+- `g6_Body_upper_arm.L_-60.png`
+- `g6_Matsuri_Body_spine.005_+60.png`
+- `g6_arm_L_01_upper_arm.R_-60.png`
+- `g6_arm_L_02_upper_arm.R_+60.png`
+- `g6_arm_L_03_upper_arm.R_+60.png`
+- `g6_arm_L_03_upper_arm.R_-60.png`
+- `g6_arm_L_06_upper_arm.L_+60.png`
+- `g6_arm_L_07_thigh.L_+60.png`
+- `g6_arm_L_09_thigh.R_+60.png`
+- `g6_arm_R_02_upper_arm.L_+60.png`
+- `g6_arm_R_02_upper_arm.R_+60.png`
+- `g6_arm_R_03_upper_arm.L_-60.png`
+- `g6_arm_R_03_upper_arm.R_-60.png`
+- `g6_arm_R_07_upper_arm.L_-60.png`
+- `g6_arm_R_upper_arm.R_-60.png`
+- `g6_body_1067_upper_arm.R_+60.png`
+- `g6_body__b01_spine.005_+60.png`
+- `g6_body__b02_upper_arm.L_+60.png`
+- `g6_body__b10_spine.005_+60.png`
+- `g6_body_thigh.L_+60.png`
+- `g6_cloth_top_65_upper_arm.L_+60.png`
+- `g6_cloth_top_袖子_03_upper_arm.L_-60.png`
+- `g6_cloth_top_袖子_03_upper_arm.R_+60.png`
+- `g6_foot_L_01_thigh.R_+60.png`
+- `g6_hair_long_R_01_thigh.R_-60.png`
+- `g6_leg_L_thigh.R_+60.png`
+- `g6_leg_袜子_01_thigh.L_+60.png`
+- `g6_other_01_upper_arm.L_-60.png`
+- `g6_other_08_upper_arm.L_+60.png`
+- `g6_other_140_upper_arm.L_+60.png`
+- `g6_other_216_upper_arm.R_+60.png`
+- `g6_other_591_upper_arm.R_+60.png`
+- `g6_other_90_upper_arm.L_-60.png`
+- `g6_发_upper_arm.R_+60.png`
+- `g6_袖子_upper_arm.L_-60.png`
+- `maskfix_congyu.json`
+- `ownership_2026-12-11.json`
+- `pose_sep_2026-12-11.json`
+- `prebind_2026-12-11.json`
+- `restpose_2026-12-11.json`
+- `restpose_vs_bleed.json`
+- `scan_2026-12-11.jsonl`
+- `seam_band_k015.json`
+- `shadow_lying.json`
+- `shadow_upright.json`
+- `spike_hand.json`
+- `spike_thigh.json`
+- `unicorn_rebuild_trial_2026-12-08.md`
+- `watchlist.md`

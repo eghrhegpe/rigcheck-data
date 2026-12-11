@@ -1,0 +1,620 @@
+{
+ "rev": 4,
+ "weights_source": "",
+ "thresholds": {
+  "max_share": 0.4,
+  "min_cov": 0.99,
+  "min_move_mm": 2.0,
+  "min_moved_verts": 20,
+  "max_owner": 0.3,
+  "probe_deg": 20.0
+ },
+ "g1": {
+  "verdict": "FAIL",
+  "max_share": 1.0,
+  "parts": 1,
+  "verts": 26745
+ },
+ "g2": {
+  "verdict": "OK",
+  "coverage": 1.0,
+  "worst": null
+ },
+ "g3": {
+  "verdict": "OK",
+  "moves": {
+   "DEF-upper_arm.L": {
+    "max_mm": 27.47,
+    "n_moved": 3755,
+    "as": "DEF-upper_arm.L",
+    "bone_type": "deform"
+   },
+   "DEF-upper_arm.R": {
+    "max_mm": 27.48,
+    "n_moved": 3748,
+    "as": "DEF-upper_arm.R",
+    "bone_type": "deform"
+   },
+   "DEF-forearm.L": {
+    "max_mm": 24.82,
+    "n_moved": 2427,
+    "as": "DEF-forearm.L",
+    "bone_type": "deform"
+   },
+   "DEF-forearm.R": {
+    "max_mm": 24.85,
+    "n_moved": 2433,
+    "as": "DEF-forearm.R",
+    "bone_type": "deform"
+   },
+   "DEF-thigh.L": {
+    "max_mm": 38.7,
+    "n_moved": 2824,
+    "as": "DEF-thigh.L",
+    "bone_type": "deform"
+   },
+   "DEF-thigh.R": {
+    "max_mm": 20.11,
+    "n_moved": 2530,
+    "as": "DEF-thigh.R",
+    "bone_type": "deform"
+   },
+   "DEF-shin.L": {
+    "max_mm": 10.13,
+    "n_moved": 2008,
+    "as": "DEF-shin.L",
+    "bone_type": "deform"
+   },
+   "DEF-shin.R": {
+    "max_mm": 59.94,
+    "n_moved": 2138,
+    "as": "DEF-shin.R",
+    "bone_type": "deform"
+   },
+   "DEF-spine.006": {
+    "max_mm": 63.36,
+    "n_moved": 5149,
+    "as": "DEF-spine.006",
+    "bone_type": "deform"
+   }
+  },
+  "expected_empty": [],
+  "min_moved_verts": 20,
+  "dead": []
+ },
+ "g4": {
+  "verdict": "OK",
+  "owner": 0.0801,
+  "top": [
+   [
+    "DEF-spine.006",
+    2142.91
+   ],
+   [
+    "DEF-spine.001",
+    1634.33
+   ],
+   [
+    "DEF-foot.L",
+    897.38
+   ]
+  ]
+ },
+ "g5": {
+  "verdict": "OK",
+  "height_m": 0.9995,
+  "bones": []
+ },
+ "g2b": {
+  "verdict": "OK",
+  "zero_parts": [],
+  "partial_parts": []
+ },
+ "g8": {
+  "verdict": "OK",
+  "clips": [
+   "walk_cycle",
+   "idle"
+  ],
+  "dead": [],
+  "big_suspect": [],
+  "reason": null
+ },
+ "g9": {
+  "verdict": "WARN",
+  "mode": "warn",
+  "weighted": 110,
+  "broken": [
+   {
+    "bone": "DEF-breast.L",
+    "parent": "ORG-breast.L",
+    "verts": 2909
+   },
+   {
+    "bone": "DEF-breast.R",
+    "parent": "ORG-breast.R",
+    "verts": 2732
+   },
+   {
+    "bone": "DEF-brow.B.L.002",
+    "parent": "brow.B.L.002",
+    "verts": 12
+   },
+   {
+    "bone": "DEF-brow.B.L.003",
+    "parent": "brow.B.L.003",
+    "verts": 386
+   },
+   {
+    "bone": "DEF-brow.B.R.002",
+    "parent": "brow.B.R.002",
+    "verts": 10
+   },
+   {
+    "bone": "DEF-brow.B.R.003",
+    "parent": "brow.B.R.003",
+    "verts": 344
+   },
+   {
+    "bone": "DEF-brow.T.L",
+    "parent": "brow.T.L",
+    "verts": 67
+   },
+   {
+    "bone": "DEF-brow.T.L.001",
+    "parent": "brow.T.L.001",
+    "verts": 36
+   },
+   {
+    "bone": "DEF-brow.T.L.002",
+    "parent": "brow.T.L.002",
+    "verts": 36
+   },
+   {
+    "bone": "DEF-brow.T.L.003",
+    "parent": "brow.T.L.003",
+    "verts": 3
+   },
+   {
+    "bone": "DEF-brow.T.R",
+    "parent": "brow.T.R",
+    "verts": 53
+   },
+   {
+    "bone": "DEF-cheek.B.L",
+    "parent": "lips.L",
+    "verts": 417
+   },
+   {
+    "bone": "DEF-cheek.B.L.001",
+    "parent": "cheek.B.L.001",
+    "verts": 349
+   },
+   {
+    "bone": "DEF-cheek.B.R",
+    "parent": "lips.R",
+    "verts": 514
+   },
+   {
+    "bone": "DEF-cheek.B.R.001",
+    "parent": "cheek.B.R.001",
+    "verts": 384
+   },
+   {
+    "bone": "DEF-cheek.T.L",
+    "parent": "brow.T.L",
+    "verts": 469
+   },
+   {
+    "bone": "DEF-cheek.T.L.001",
+    "parent": "cheek.T.L.001",
+    "verts": 328
+   },
+   {
+    "bone": "DEF-cheek.T.R",
+    "parent": "brow.T.R",
+    "verts": 529
+   },
+   {
+    "bone": "DEF-cheek.T.R.001",
+    "parent": "cheek.T.R.001",
+    "verts": 383
+   },
+   {
+    "bone": "DEF-chin",
+    "parent": "chin",
+    "verts": 145
+   },
+   {
+    "bone": "DEF-chin.L",
+    "parent": "chin.L",
+    "verts": 48
+   },
+   {
+    "bone": "DEF-chin.R",
+    "parent": "chin.R",
+    "verts": 131
+   },
+   {
+    "bone": "DEF-ear.L",
+    "parent": "ear.L",
+    "verts": 1940
+   },
+   {
+    "bone": "DEF-ear.L.003",
+    "parent": "ear.L.003",
+    "verts": 345
+   },
+   {
+    "bone": "DEF-ear.L.004",
+    "parent": "ear.L.004",
+    "verts": 990
+   },
+   {
+    "bone": "DEF-ear.R",
+    "parent": "ear.R",
+    "verts": 801
+   },
+   {
+    "bone": "DEF-ear.R.003",
+    "parent": "ear.R.003",
+    "verts": 1036
+   },
+   {
+    "bone": "DEF-ear.R.004",
+    "parent": "ear.R.004",
+    "verts": 2564
+   },
+   {
+    "bone": "DEF-f_pinky.01.L",
+    "parent": "ORG-palm.04.L",
+    "verts": 9
+   },
+   {
+    "bone": "DEF-forehead.L",
+    "parent": "ORG-face",
+    "verts": 134
+   },
+   {
+    "bone": "DEF-forehead.L.001",
+    "parent": "ORG-face",
+    "verts": 135
+   },
+   {
+    "bone": "DEF-forehead.L.002",
+    "parent": "ORG-face",
+    "verts": 60
+   },
+   {
+    "bone": "DEF-forehead.R",
+    "parent": "ORG-face",
+    "verts": 76
+   },
+   {
+    "bone": "DEF-forehead.R.002",
+    "parent": "ORG-face",
+    "verts": 82
+   },
+   {
+    "bone": "DEF-jaw",
+    "parent": "jaw",
+    "verts": 577
+   },
+   {
+    "bone": "DEF-jaw.L",
+    "parent": "jaw.L",
+    "verts": 2041
+   },
+   {
+    "bone": "DEF-jaw.L.001",
+    "parent": "jaw.L.001",
+    "verts": 1295
+   },
+   {
+    "bone": "DEF-jaw.R",
+    "parent": "jaw.R",
+    "verts": 1084
+   },
+   {
+    "bone": "DEF-jaw.R.001",
+    "parent": "jaw.R.001",
+    "verts": 703
+   },
+   {
+    "bone": "DEF-lid.B.L",
+    "parent": "MCH-lid.B.L",
+    "verts": 160
+   },
+   {
+    "bone": "DEF-lid.B.L.001",
+    "parent": "MCH-lid.B.L.001",
+    "verts": 50
+   },
+   {
+    "bone": "DEF-lid.B.L.002",
+    "parent": "MCH-lid.B.L.002",
+    "verts": 4
+   },
+   {
+    "bone": "DEF-lid.B.L.003",
+    "parent": "MCH-lid.B.L.003",
+    "verts": 9
+   },
+   {
+    "bone": "DEF-lid.B.R",
+    "parent": "MCH-lid.B.R",
+    "verts": 250
+   },
+   {
+    "bone": "DEF-lid.B.R.001",
+    "parent": "MCH-lid.B.R.001",
+    "verts": 13
+   },
+   {
+    "bone": "DEF-lid.B.R.002",
+    "parent": "MCH-lid.B.R.002",
+    "verts": 22
+   },
+   {
+    "bone": "DEF-lid.B.R.003",
+    "parent": "MCH-lid.B.R.003",
+    "verts": 7
+   },
+   {
+    "bone": "DEF-lid.T.L",
+    "parent": "MCH-lid.T.L",
+    "verts": 18
+   },
+   {
+    "bone": "DEF-lid.T.L.002",
+    "parent": "MCH-lid.T.L.002",
+    "verts": 2
+   },
+   {
+    "bone": "DEF-lid.T.L.003",
+    "parent": "MCH-lid.T.L.003",
+    "verts": 10
+   },
+   {
+    "bone": "DEF-lid.T.R",
+    "parent": "MCH-lid.T.R",
+    "verts": 10
+   },
+   {
+    "bone": "DEF-lid.T.R.002",
+    "parent": "MCH-lid.T.R.002",
+    "verts": 4
+   },
+   {
+    "bone": "DEF-lid.T.R.003",
+    "parent": "MCH-lid.T.R.003",
+    "verts": 20
+   },
+   {
+    "bone": "DEF-lip.T.L.001",
+    "parent": "lip.T.L.001",
+    "verts": 31
+   },
+   {
+    "bone": "DEF-lip.T.R.001",
+    "parent": "lip.T.R.001",
+    "verts": 26
+   },
+   {
+    "bone": "DEF-nose.004",
+    "parent": "nose.004",
+    "verts": 84
+   },
+   {
+    "bone": "DEF-nose.L",
+    "parent": "nose.L",
+    "verts": 279
+   },
+   {
+    "bone": "DEF-nose.L.001",
+    "parent": "nose.L.001",
+    "verts": 112
+   },
+   {
+    "bone": "DEF-nose.R",
+    "parent": "nose.R",
+    "verts": 355
+   },
+   {
+    "bone": "DEF-nose.R.001",
+    "parent": "nose.R.001",
+    "verts": 172
+   },
+   {
+    "bone": "DEF-palm.01.L",
+    "parent": "ORG-palm.01.L",
+    "verts": 232
+   },
+   {
+    "bone": "DEF-palm.01.R",
+    "parent": "ORG-palm.01.R",
+    "verts": 233
+   },
+   {
+    "bone": "DEF-palm.02.L",
+    "parent": "ORG-palm.02.L",
+    "verts": 337
+   },
+   {
+    "bone": "DEF-palm.02.R",
+    "parent": "ORG-palm.02.R",
+    "verts": 332
+   },
+   {
+    "bone": "DEF-palm.03.L",
+    "parent": "ORG-palm.03.L",
+    "verts": 205
+   },
+   {
+    "bone": "DEF-palm.03.R",
+    "parent": "ORG-palm.03.R",
+    "verts": 208
+   },
+   {
+    "bone": "DEF-palm.04.L",
+    "parent": "ORG-palm.04.L",
+    "verts": 452
+   },
+   {
+    "bone": "DEF-palm.04.R",
+    "parent": "ORG-palm.04.R",
+    "verts": 450
+   },
+   {
+    "bone": "DEF-pelvis.L",
+    "parent": "ORG-pelvis.L",
+    "verts": 413
+   },
+   {
+    "bone": "DEF-pelvis.R",
+    "parent": "ORG-pelvis.R",
+    "verts": 473
+   },
+   {
+    "bone": "DEF-shoulder.L",
+    "parent": "ORG-shoulder.L",
+    "verts": 1844
+   },
+   {
+    "bone": "DEF-shoulder.R",
+    "parent": "ORG-shoulder.R",
+    "verts": 1769
+   },
+   {
+    "bone": "DEF-temple.L",
+    "parent": "ORG-face",
+    "verts": 197
+   },
+   {
+    "bone": "DEF-temple.R",
+    "parent": "ORG-face",
+    "verts": 164
+   },
+   {
+    "bone": "DEF-thigh.L",
+    "parent": "ORG-spine",
+    "verts": 647
+   },
+   {
+    "bone": "DEF-thigh.R",
+    "parent": "ORG-spine",
+    "verts": 687
+   },
+   {
+    "bone": "DEF-thumb.01.L",
+    "parent": "ORG-palm.01.L",
+    "verts": 267
+   },
+   {
+    "bone": "DEF-thumb.01.R",
+    "parent": "ORG-palm.01.R",
+    "verts": 270
+   },
+   {
+    "bone": "DEF-tongue",
+    "parent": "tongue",
+    "verts": 1316
+   },
+   {
+    "bone": "DEF-tongue.001",
+    "parent": "tongue.001",
+    "verts": 2106
+   },
+   {
+    "bone": "DEF-tongue.002",
+    "parent": "tongue.002",
+    "verts": 842
+   },
+   {
+    "bone": "DEF-upper_arm.L",
+    "parent": "ORG-shoulder.L",
+    "verts": 1502
+   },
+   {
+    "bone": "DEF-upper_arm.R",
+    "parent": "ORG-shoulder.R",
+    "verts": 1449
+   }
+  ]
+ },
+ "engine": false,
+ "deform_model": "bbone",
+ "union": false,
+ "union_class": null,
+ "bbone_multi": 52,
+ "g6": {
+  "verdict": "OK",
+  "verdict_raw": "OK",
+  "auto_shot": "",
+  "worst": {
+   "skin": null,
+   "hair": null,
+   "cloth": {
+    "p999": 2.204,
+    "max": 10.757,
+    "part": "Matsuri_Body"
+   }
+  },
+  "cells": 30,
+  "parts": [
+   {
+    "part": "Matsuri_Body",
+    "class": "cloth",
+    "p999": 2.204,
+    "spike_rate": 0.00018,
+    "worst_bone": "DEF-spine.005",
+    "deg": 60.0,
+    "probes": [],
+    "breadth": null
+   }
+  ]
+ },
+ "g6t": {
+  "verdict": "SKIP",
+  "classes": [
+   "cloth"
+  ],
+  "worst": null,
+  "auto_section": "",
+  "auto_section_matrix": "",
+  "auto_section_matrix_cells": "",
+  "section_matrix_rows": [],
+  "parts": []
+ },
+ "g7": {
+  "verdict": "SKIP",
+  "hair_dragged": 0,
+  "hair_stuck": 0,
+  "cells": {},
+  "worst": null,
+  "hair": 0,
+  "total": 0,
+  "limit": 3,
+  "reason": "件间无贴合面（未拆件？），穿透无从测"
+ },
+ "motion_smoke": {
+  "ran": true,
+  "g6": "OK",
+  "g8": "OK",
+  "clip": 2,
+  "cells": 30,
+  "parts": [
+   {
+    "part": "Matsuri_Body",
+    "class": "cloth",
+    "p999": 2.204,
+    "spike_rate": 0.00018,
+    "worst_bone": "DEF-spine.005",
+    "deg": 60.0,
+    "probes": [],
+    "breadth": null
+   }
+  ]
+ },
+ "verdict": "FAIL"
+}
