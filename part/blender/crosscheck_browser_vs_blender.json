@@ -1,0 +1,253 @@
+{
+ "date": "2026-12-14",
+ "caliber": "同一正交投影参数（SC=min(W,H)/DIM*0.86、ortho=W/SC、900x840）；浏览器 Canvas 2D 画家算法 vs Blender 5.2.5 Workbench flat 真 z-buffer",
+ "assets": {
+  "百可花_和服": {
+   "xpos": {
+    "iou": 0.9825,
+    "bbox_delta_px": 1,
+    "region_agree": 0.9992,
+    "px_browser": 171629,
+    "px_blender": 168629
+   },
+   "xneg": {
+    "iou": 0.9824,
+    "bbox_delta_px": 1,
+    "region_agree": 0.99947,
+    "px_browser": 171645,
+    "px_blender": 168629
+   },
+   "zpos": {
+    "iou": 0.9776,
+    "bbox_delta_px": 1,
+    "region_agree": 0.99962,
+    "px_browser": 98211,
+    "px_blender": 96007
+   },
+   "zneg": {
+    "iou": 0.9775,
+    "bbox_delta_px": 1,
+    "region_agree": 0.99941,
+    "px_browser": 98219,
+    "px_blender": 96008
+   },
+   "ypos": {
+    "iou": 0.9837,
+    "bbox_delta_px": 1,
+    "region_agree": 0.99903,
+    "px_browser": 106633,
+    "px_blender": 104898
+   },
+   "yneg": {
+    "iou": 0.9837,
+    "bbox_delta_px": 1,
+    "region_agree": 0.99701,
+    "px_browser": 106639,
+    "px_blender": 104898
+   }
+  },
+  "蕾娜_当地服饰": {
+   "xpos": {
+    "iou": 0.981,
+    "bbox_delta_px": 1,
+    "region_agree": 0.9998,
+    "px_browser": 63388,
+    "px_blender": 62186
+   },
+   "xneg": {
+    "iou": 0.981,
+    "bbox_delta_px": 1,
+    "region_agree": 0.99972,
+    "px_browser": 63388,
+    "px_blender": 62186
+   },
+   "zpos": {
+    "iou": 0.983,
+    "bbox_delta_px": 1,
+    "region_agree": 0.9949,
+    "px_browser": 132395,
+    "px_blender": 130144
+   },
+   "zneg": {
+    "iou": 0.983,
+    "bbox_delta_px": 1,
+    "region_agree": 0.99925,
+    "px_browser": 132396,
+    "px_blender": 130144
+   },
+   "ypos": {
+    "iou": 0.9796,
+    "bbox_delta_px": 0,
+    "region_agree": 0.99957,
+    "px_browser": 44447,
+    "px_blender": 43539
+   },
+   "yneg": {
+    "iou": 0.9795,
+    "bbox_delta_px": 0,
+    "region_agree": 0.99945,
+    "px_browser": 44450,
+    "px_blender": 43539
+   }
+  }
+ },
+ "pick_vs_raycast": {
+  "caliber": "页内鼠标点选读出的原始面号 vs Blender scene.ray_cast 命中 polygon index（+Z 正交视图，同一 SC/cen/尺寸）",
+  "百可花_和服": {
+   "n": 12,
+   "agree": 12,
+   "points": [
+    {
+     "px": 360,
+     "py": 300,
+     "page": null,
+     "blender_ray": null
+    },
+    {
+     "px": 420,
+     "py": 260,
+     "page": 22271,
+     "blender_ray": 22271
+    },
+    {
+     "px": 470,
+     "py": 340,
+     "page": 19555,
+     "blender_ray": 19555
+    },
+    {
+     "px": 500,
+     "py": 400,
+     "page": 9862,
+     "blender_ray": 9862
+    },
+    {
+     "px": 430,
+     "py": 430,
+     "page": 10535,
+     "blender_ray": 10535
+    },
+    {
+     "px": 380,
+     "py": 470,
+     "page": 10530,
+     "blender_ray": 10530
+    },
+    {
+     "px": 450,
+     "py": 520,
+     "page": null,
+     "blender_ray": null
+    },
+    {
+     "px": 410,
+     "py": 600,
+     "page": null,
+     "blender_ray": null
+    },
+    {
+     "px": 470,
+     "py": 650,
+     "page": null,
+     "blender_ray": null
+    },
+    {
+     "px": 505,
+     "py": 300,
+     "page": 10364,
+     "blender_ray": 10364
+    },
+    {
+     "px": 330,
+     "py": 420,
+     "page": null,
+     "blender_ray": null
+    },
+    {
+     "px": 520,
+     "py": 470,
+     "page": 9786,
+     "blender_ray": 9786
+    }
+   ]
+  },
+  "蕾娜_当地服饰": {
+   "n": 12,
+   "agree": 12,
+   "points": [
+    {
+     "px": 360,
+     "py": 300,
+     "page": 22598,
+     "blender_ray": 22598
+    },
+    {
+     "px": 420,
+     "py": 260,
+     "page": 32092,
+     "blender_ray": 32092
+    },
+    {
+     "px": 470,
+     "py": 340,
+     "page": 31325,
+     "blender_ray": 31325
+    },
+    {
+     "px": 500,
+     "py": 400,
+     "page": 39632,
+     "blender_ray": 39632
+    },
+    {
+     "px": 430,
+     "py": 430,
+     "page": 36506,
+     "blender_ray": 36506
+    },
+    {
+     "px": 380,
+     "py": 470,
+     "page": 35605,
+     "blender_ray": 35605
+    },
+    {
+     "px": 450,
+     "py": 520,
+     "page": 15949,
+     "blender_ray": 15949
+    },
+    {
+     "px": 410,
+     "py": 600,
+     "page": 18904,
+     "blender_ray": 18904
+    },
+    {
+     "px": 470,
+     "py": 650,
+     "page": 8893,
+     "blender_ray": 8893
+    },
+    {
+     "px": 505,
+     "py": 300,
+     "page": null,
+     "blender_ray": null
+    },
+    {
+     "px": 330,
+     "py": 420,
+     "page": 23193,
+     "blender_ray": 23193
+    },
+    {
+     "px": 520,
+     "py": 470,
+     "page": 39827,
+     "blender_ray": 39827
+    }
+   ]
+  }
+ }
+}

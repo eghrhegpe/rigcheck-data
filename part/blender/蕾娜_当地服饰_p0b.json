@@ -1,0 +1,85 @@
+{
+ "asset": "rigcheck-assets/千恋万花-蕾娜/当地服饰/生成源（混元3d-3.0）/蕾娜-混元v1.obj",
+ "sha": "195b4cc9bc840c1021a582b031e93de342ab4441aa3863e01280357b6a8d023c",
+ "blender": "5.2.5 LTS",
+ "weld_mm": 0.1,
+ "checks": [
+  {
+   "code": "VERT_COUNT",
+   "ok": true,
+   "msg": "Blender 顶点 29813 vs 加载器 29813",
+   "detail": null
+  },
+  {
+   "code": "POLY_COUNT",
+   "ok": true,
+   "msg": "Blender 面 59854 vs 加载器 59854 vs 文本 59854",
+   "detail": null
+  },
+  {
+   "code": "POLY_INDEX_BLENDER",
+   "ok": true,
+   "msg": "Blender 面序 vs 加载器：59854/59854 逐面相等",
+   "detail": {
+    "bad": [],
+    "bad_count": 0
+   }
+  },
+  {
+   "code": "POLY_INDEX_TEXT",
+   "ok": true,
+   "msg": "文本序 vs 加载器：59854/59854 逐面相等",
+   "detail": {
+    "bad": [],
+    "bad_count": 0
+   }
+  },
+  {
+   "code": "VERT_BITS",
+   "ok": true,
+   "msg": "顶点 float32 逐点哈希 c01bc41e6f0e12a5 vs c01bc41e6f0e12a5",
+   "detail": null
+  },
+  {
+   "code": "BBOX",
+   "ok": true,
+   "msg": "bbox 最大偏差 0.000027 mm",
+   "detail": null
+  },
+  {
+   "code": "SHELL_COUNT",
+   "ok": true,
+   "msg": "Blender 焊 0.1mm 后壳 1 vs manifest 1",
+   "detail": {
+    "blender_top": [
+     29813
+    ],
+    "manifest_top": [
+     59854
+    ]
+   }
+  },
+  {
+   "code": "SAMPLE",
+   "ok": true,
+   "msg": "抽样 100 面（seed=20261214）逐面相等",
+   "detail": {
+    "faces": [
+     1647,
+     2004,
+     2179,
+     2489,
+     3531,
+     3793,
+     3998,
+     4048,
+     4325,
+     4736,
+     5334,
+     6031
+    ]
+   }
+  }
+ ],
+ "verdict": "PASS"
+}

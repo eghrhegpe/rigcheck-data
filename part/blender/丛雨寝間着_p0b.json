@@ -1,0 +1,93 @@
+{
+ "asset": "rigcheck-assets/千恋万花-丛雨/寝間着/生成源（tripo3d-p2）/智能网格/丛雨-居家服-v4.obj",
+ "sha": "7d8193f6d0e450903d6b12dc6d119d7efc2c6ec84fd71ff80dd6b434c39d24b2",
+ "blender": "5.2.5 LTS",
+ "weld_mm": 0.1,
+ "checks": [
+  {
+   "code": "VERT_COUNT",
+   "ok": true,
+   "msg": "Blender 顶点 37850 vs 加载器 37850",
+   "detail": null
+  },
+  {
+   "code": "POLY_COUNT",
+   "ok": true,
+   "msg": "Blender 面 27554 vs 加载器 27554 vs 文本 27554",
+   "detail": null
+  },
+  {
+   "code": "POLY_INDEX_BLENDER",
+   "ok": true,
+   "msg": "Blender 面序 vs 加载器：27554/27554 逐面相等",
+   "detail": {
+    "bad": [],
+    "bad_count": 0
+   }
+  },
+  {
+   "code": "POLY_INDEX_TEXT",
+   "ok": true,
+   "msg": "文本序 vs 加载器：27554/27554 逐面相等",
+   "detail": {
+    "bad": [],
+    "bad_count": 0
+   }
+  },
+  {
+   "code": "VERT_BITS",
+   "ok": true,
+   "msg": "顶点 float32 逐点哈希 6d91d4f60bfae38f vs 6d91d4f60bfae38f",
+   "detail": null
+  },
+  {
+   "code": "BBOX",
+   "ok": true,
+   "msg": "bbox 最大偏差 0.000004 mm",
+   "detail": null
+  },
+  {
+   "code": "SHELL_COUNT",
+   "ok": true,
+   "msg": "Blender 焊 0.1mm 后壳 21 vs manifest 21",
+   "detail": {
+    "blender_top": [
+     18221,
+     3795,
+     924,
+     919,
+     591
+    ],
+    "manifest_top": [
+     19449,
+     4158,
+     1067,
+     1058,
+     585
+    ]
+   }
+  },
+  {
+   "code": "SAMPLE",
+   "ok": true,
+   "msg": "抽样 100 面（seed=20261214）逐面相等",
+   "detail": {
+    "faces": [
+     247,
+     823,
+     1002,
+     1089,
+     1244,
+     1765,
+     1896,
+     1999,
+     2024,
+     2162,
+     2368,
+     2667
+    ]
+   }
+  }
+ ],
+ "verdict": "PASS"
+}

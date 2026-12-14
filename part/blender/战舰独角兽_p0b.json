@@ -1,0 +1,93 @@
+{
+ "asset": "rigcheck-assets/战舰少女-独角兽/常服/生成源（tripo3d-p2）/贴图生成（4Kpbr）/战舰少女-独角兽-v1.obj",
+ "sha": "aaf0ee36c121dbeb7e61225966c941cd614eb00c5a7a0e59b7e8b5af7aeed3d8",
+ "blender": "5.2.5 LTS",
+ "weld_mm": 0.1,
+ "checks": [
+  {
+   "code": "VERT_COUNT",
+   "ok": true,
+   "msg": "Blender 顶点 137472 vs 加载器 137472",
+   "detail": null
+  },
+  {
+   "code": "POLY_COUNT",
+   "ok": true,
+   "msg": "Blender 面 45824 vs 加载器 45824 vs 文本 45824",
+   "detail": null
+  },
+  {
+   "code": "POLY_INDEX_BLENDER",
+   "ok": true,
+   "msg": "Blender 面序 vs 加载器：45824/45824 逐面相等",
+   "detail": {
+    "bad": [],
+    "bad_count": 0
+   }
+  },
+  {
+   "code": "POLY_INDEX_TEXT",
+   "ok": true,
+   "msg": "文本序 vs 加载器：45824/45824 逐面相等",
+   "detail": {
+    "bad": [],
+    "bad_count": 0
+   }
+  },
+  {
+   "code": "VERT_BITS",
+   "ok": true,
+   "msg": "顶点 float32 逐点哈希 98bf36797bd64111 vs 98bf36797bd64111",
+   "detail": null
+  },
+  {
+   "code": "BBOX",
+   "ok": true,
+   "msg": "bbox 最大偏差 0.000004 mm",
+   "detail": null
+  },
+  {
+   "code": "SHELL_COUNT",
+   "ok": true,
+   "msg": "Blender 焊 0.1mm 后壳 332 vs manifest 332",
+   "detail": {
+    "blender_top": [
+     3901,
+     3247,
+     1661,
+     1636,
+     576
+    ],
+    "manifest_top": [
+     6710,
+     6375,
+     3272,
+     3084,
+     1144
+    ]
+   }
+  },
+  {
+   "code": "SAMPLE",
+   "ok": true,
+   "msg": "抽样 100 面（seed=20261214）逐面相等",
+   "detail": {
+    "faces": [
+     495,
+     1647,
+     2004,
+     2179,
+     2489,
+     3531,
+     3793,
+     3998,
+     4048,
+     4325,
+     4736,
+     5334
+    ]
+   }
+  }
+ ],
+ "verdict": "PASS"
+}

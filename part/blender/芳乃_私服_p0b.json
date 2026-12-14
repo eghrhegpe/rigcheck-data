@@ -1,0 +1,93 @@
+{
+ "asset": "rigcheck-assets/千恋万花-朝武芳乃/私服/生成源（tripo3d-p2）/贴图生成（4K）/朝武芳乃-私服-v4-4k.obj",
+ "sha": "2de6a8496c554fe3022fd5c7bbbf64e12e2fbf028ab920d27eedb70aaccf79ab",
+ "blender": "5.2.5 LTS",
+ "weld_mm": 0.1,
+ "checks": [
+  {
+   "code": "VERT_COUNT",
+   "ok": true,
+   "msg": "Blender 顶点 40121 vs 加载器 40121",
+   "detail": null
+  },
+  {
+   "code": "POLY_COUNT",
+   "ok": true,
+   "msg": "Blender 面 29807 vs 加载器 29807 vs 文本 29807",
+   "detail": null
+  },
+  {
+   "code": "POLY_INDEX_BLENDER",
+   "ok": true,
+   "msg": "Blender 面序 vs 加载器：29807/29807 逐面相等",
+   "detail": {
+    "bad": [],
+    "bad_count": 0
+   }
+  },
+  {
+   "code": "POLY_INDEX_TEXT",
+   "ok": true,
+   "msg": "文本序 vs 加载器：29807/29807 逐面相等",
+   "detail": {
+    "bad": [],
+    "bad_count": 0
+   }
+  },
+  {
+   "code": "VERT_BITS",
+   "ok": true,
+   "msg": "顶点 float32 逐点哈希 1a4ae7cc9310f96a vs 1a4ae7cc9310f96a",
+   "detail": null
+  },
+  {
+   "code": "BBOX",
+   "ok": true,
+   "msg": "bbox 最大偏差 0.000004 mm",
+   "detail": null
+  },
+  {
+   "code": "SHELL_COUNT",
+   "ok": true,
+   "msg": "Blender 焊 0.1mm 后壳 65 vs manifest 65",
+   "detail": {
+    "blender_top": [
+     10080,
+     4935,
+     1739,
+     1262,
+     1258
+    ],
+    "manifest_top": [
+     10968,
+     5304,
+     1809,
+     1387,
+     1371
+    ]
+   }
+  },
+  {
+   "code": "SAMPLE",
+   "ok": true,
+   "msg": "抽样 100 面（seed=20261214）逐面相等",
+   "detail": {
+    "faces": [
+     823,
+     1002,
+     1089,
+     1244,
+     1765,
+     1896,
+     1999,
+     2024,
+     2162,
+     2368,
+     2667,
+     3015
+    ]
+   }
+  }
+ ],
+ "verdict": "PASS"
+}

@@ -1,0 +1,93 @@
+{
+ "asset": "rigcheck-assets/闪耀星骑士-百可花/和服/生成源（tripo3d-p2）/贴图/百可花-v2.obj",
+ "sha": "d8189ed7a5e89761ef81a8605d45580d7e2dd1a5d34260e2c032d94d45bf7f8d",
+ "blender": "5.2.5 LTS",
+ "weld_mm": 0.1,
+ "checks": [
+  {
+   "code": "VERT_COUNT",
+   "ok": true,
+   "msg": "Blender 顶点 26353 vs 加载器 26353",
+   "detail": null
+  },
+  {
+   "code": "POLY_COUNT",
+   "ok": true,
+   "msg": "Blender 面 48635 vs 加载器 48635 vs 文本 48635",
+   "detail": null
+  },
+  {
+   "code": "POLY_INDEX_BLENDER",
+   "ok": true,
+   "msg": "Blender 面序 vs 加载器：48635/48635 逐面相等",
+   "detail": {
+    "bad": [],
+    "bad_count": 0
+   }
+  },
+  {
+   "code": "POLY_INDEX_TEXT",
+   "ok": true,
+   "msg": "文本序 vs 加载器：48635/48635 逐面相等",
+   "detail": {
+    "bad": [],
+    "bad_count": 0
+   }
+  },
+  {
+   "code": "VERT_BITS",
+   "ok": true,
+   "msg": "顶点 float32 逐点哈希 d1d52b3f3789d8d6 vs d1d52b3f3789d8d6",
+   "detail": null
+  },
+  {
+   "code": "BBOX",
+   "ok": true,
+   "msg": "bbox 最大偏差 0.000006 mm",
+   "detail": null
+  },
+  {
+   "code": "SHELL_COUNT",
+   "ok": true,
+   "msg": "Blender 焊 0.1mm 后壳 119 vs manifest 119",
+   "detail": {
+    "blender_top": [
+     2720,
+     1940,
+     1443,
+     1138,
+     1024
+    ],
+    "manifest_top": [
+     5367,
+     3341,
+     2856,
+     2220,
+     2048
+    ]
+   }
+  },
+  {
+   "code": "SAMPLE",
+   "ok": true,
+   "msg": "抽样 100 面（seed=20261214）逐面相等",
+   "detail": {
+    "faces": [
+     495,
+     1647,
+     2004,
+     2179,
+     2489,
+     3531,
+     3793,
+     3998,
+     4048,
+     4325,
+     4736,
+     5334
+    ]
+   }
+  }
+ ],
+ "verdict": "PASS"
+}
