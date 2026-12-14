@@ -1,0 +1,141 @@
+{
+ "up_axis": "y",
+ "side_axis": "z",
+ "side_mid_mm": 0.0,
+ "asymmetry": null,
+ "shape_tol_mm": 3.5,
+ "bands": [
+  {
+   "band_mm": [
+    0.0,
+    15.0
+   ],
+   "left_area_mm2": 9690.0,
+   "right_area_mm2": 9672.5,
+   "delta": 0.002,
+   "far_frac": 0.239,
+   "tol_mm": 3.5,
+   "p50_mm": 1.77,
+   "p95_mm": 4.39,
+   "max_mm": 5.31,
+   "points": 6318,
+   "status": "WARN"
+  },
+  {
+   "band_mm": [
+    15.0,
+    30.0
+   ],
+   "left_area_mm2": 11874.9,
+   "right_area_mm2": 11895.2,
+   "delta": 0.002,
+   "far_frac": 0.148,
+   "tol_mm": 3.5,
+   "p50_mm": 1.54,
+   "p95_mm": 4.29,
+   "max_mm": 5.55,
+   "points": 10975,
+   "status": "OK"
+  },
+  {
+   "band_mm": [
+    30.0,
+    45.0
+   ],
+   "left_area_mm2": 5089.8,
+   "right_area_mm2": 5060.8,
+   "delta": 0.006,
+   "far_frac": 0.327,
+   "tol_mm": 3.5,
+   "p50_mm": 2.64,
+   "p95_mm": 4.39,
+   "max_mm": 5.03,
+   "points": 3563,
+   "status": "WARN"
+  },
+  {
+   "band_mm": [
+    45.0,
+    60.0
+   ],
+   "left_area_mm2": 4034.1,
+   "right_area_mm2": 4038.8,
+   "delta": 0.001,
+   "far_frac": 0.302,
+   "tol_mm": 3.5,
+   "p50_mm": 2.75,
+   "p95_mm": 4.07,
+   "max_mm": 5.26,
+   "points": 2751,
+   "status": "WARN"
+  },
+  {
+   "band_mm": [
+    60.0,
+    80.0
+   ],
+   "left_area_mm2": 6597.3,
+   "right_area_mm2": 6523.8,
+   "delta": 0.011,
+   "far_frac": 0.147,
+   "tol_mm": 3.5,
+   "p50_mm": 2.03,
+   "p95_mm": 3.97,
+   "max_mm": 5.32,
+   "points": 5226,
+   "status": "OK"
+  },
+  {
+   "band_mm": [
+    80.0,
+    110.0
+   ],
+   "left_area_mm2": 4950.5,
+   "right_area_mm2": 5006.9,
+   "delta": 0.011,
+   "far_frac": 0.161,
+   "tol_mm": 3.5,
+   "p50_mm": 2.55,
+   "p95_mm": 3.94,
+   "max_mm": 5.35,
+   "points": 3568,
+   "status": "WARN"
+  }
+ ],
+ "verdict": "BILATERAL_WARN",
+ "flagged_bands": [],
+ "asset": "rigcheck-assets/千恋万花-朝武芳乃/私服/生成源（tripo3d-p2）/贴图生成（4K）/朝武芳乃-私服-v4-4k.obj",
+ "sha256": "2de6a8496c554fe3022fd5c7bbbf64e12e2fbf028ab920d27eedb70aaccf79ab",
+ "faces": 29807,
+ "params": {
+  "bands": [
+   [
+    0.0,
+    15.0
+   ],
+   [
+    15.0,
+    30.0
+   ],
+   [
+    30.0,
+    45.0
+   ],
+   [
+    45.0,
+    60.0
+   ],
+   [
+    60.0,
+    80.0
+   ],
+   [
+    80.0,
+    110.0
+   ]
+  ],
+  "flag": 0.35,
+  "warn": 0.15,
+  "note": "面积按面重心归侧；delta 只表示几何不等量，不表示语义"
+ }
+}

@@ -1,0 +1,162 @@
+{
+ "up_axis": "y",
+ "side_axis": "z",
+ "side_mid_mm": 0.0,
+ "asymmetry": null,
+ "shape_tol_mm": 3.5,
+ "bands": [
+  {
+   "band_mm": [
+    0.0,
+    15.0
+   ],
+   "left_area_mm2": 8746.8,
+   "right_area_mm2": 8950.2,
+   "delta": 0.023,
+   "far_frac": 0.249,
+   "tol_mm": 3.5,
+   "p50_mm": 2.01,
+   "p95_mm": 6.01,
+   "max_mm": 8.54,
+   "points": 5903,
+   "status": "WARN"
+  },
+  {
+   "band_mm": [
+    15.0,
+    30.0
+   ],
+   "left_area_mm2": 4558.2,
+   "right_area_mm2": 4576.6,
+   "delta": 0.004,
+   "far_frac": 0.491,
+   "tol_mm": 3.5,
+   "p50_mm": 3.47,
+   "p95_mm": 6.34,
+   "max_mm": 7.99,
+   "points": 2383,
+   "status": "FLAG",
+   "note": "面积相近但形状不等（镜像远点占比高）"
+  },
+  {
+   "band_mm": [
+    30.0,
+    45.0
+   ],
+   "left_area_mm2": 3083.6,
+   "right_area_mm2": 3123.7,
+   "delta": 0.013,
+   "far_frac": 0.335,
+   "tol_mm": 3.5,
+   "p50_mm": 2.97,
+   "p95_mm": 5.72,
+   "max_mm": 6.72,
+   "points": 1552,
+   "status": "WARN"
+  },
+  {
+   "band_mm": [
+    45.0,
+    60.0
+   ],
+   "left_area_mm2": 2108.5,
+   "right_area_mm2": 2222.4,
+   "delta": 0.051,
+   "far_frac": 0.394,
+   "tol_mm": 3.5,
+   "p50_mm": 2.96,
+   "p95_mm": 5.88,
+   "max_mm": 6.14,
+   "points": 1156,
+   "status": "FLAG",
+   "note": "面积相近但形状不等（镜像远点占比高）"
+  },
+  {
+   "band_mm": [
+    60.0,
+    80.0
+   ],
+   "left_area_mm2": 2108.1,
+   "right_area_mm2": 2170.4,
+   "delta": 0.029,
+   "far_frac": 0.505,
+   "tol_mm": 3.5,
+   "p50_mm": 3.52,
+   "p95_mm": 5.63,
+   "max_mm": 7.42,
+   "points": 1198,
+   "status": "FLAG",
+   "note": "面积相近但形状不等（镜像远点占比高）"
+  },
+  {
+   "band_mm": [
+    80.0,
+    110.0
+   ],
+   "left_area_mm2": 3960.9,
+   "right_area_mm2": 4071.2,
+   "delta": 0.027,
+   "far_frac": 0.737,
+   "tol_mm": 3.5,
+   "p50_mm": 4.52,
+   "p95_mm": 5.85,
+   "max_mm": 6.75,
+   "points": 1693,
+   "status": "FLAG",
+   "note": "面积相近但形状不等（镜像远点占比高）"
+  }
+ ],
+ "verdict": "BILATERAL_ASYMMETRIC",
+ "flagged_bands": [
+  [
+   15.0,
+   30.0
+  ],
+  [
+   45.0,
+   60.0
+  ],
+  [
+   60.0,
+   80.0
+  ],
+  [
+   80.0,
+   110.0
+  ]
+ ],
+ "asset": "rigcheck-assets/千恋万花-丛雨/寝間着/生成源（tripo3d-p2）/智能网格/丛雨-居家服-v4.obj",
+ "sha256": "7d8193f6d0e450903d6b12dc6d119d7efc2c6ec84fd71ff80dd6b434c39d24b2",
+ "faces": 27554,
+ "params": {
+  "bands": [
+   [
+    0.0,
+    15.0
+   ],
+   [
+    15.0,
+    30.0
+   ],
+   [
+    30.0,
+    45.0
+   ],
+   [
+    45.0,
+    60.0
+   ],
+   [
+    60.0,
+    80.0
+   ],
+   [
+    80.0,
+    110.0
+   ]
+  ],
+  "flag": 0.35,
+  "warn": 0.15,
+  "note": "面积按面重心归侧；delta 只表示几何不等量，不表示语义"
+ }
+}

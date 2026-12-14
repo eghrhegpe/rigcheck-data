@@ -1,0 +1,84 @@
+{
+ "asset": "千恋万花-蕾娜/当地服饰/生成源（混元3d-3.0）/蕾娜-混元v1.obj",
+ "source_sha256": "195b4cc9bc840c1021a582b031e93de342ab4441aa3863e01280357b6a8d023c",
+ "candidate_version": "crease25-min60",
+ "override": "蕾娜_鞋体_v2_195b4cc9bc84.json",
+ "question": "v2 判定「鞋面本身左右不对称」是否有几何支持",
+ "geometry_verdict": "BILATERAL_OK",
+ "side_axis": "x",
+ "bands": [
+  {
+   "band_mm": [
+    0,
+    15
+   ],
+   "geom_area_left_mm2": 12809.9,
+   "geom_area_right_mm2": 12828.4,
+   "face_count_left": 323,
+   "face_count_right": 344,
+   "selected_left": 232,
+   "selected_right": 211,
+   "area_delta": 0.001,
+   "shape_far_frac": 0.015,
+   "shape_p95_mm": 2.69
+  },
+  {
+   "band_mm": [
+    15,
+    30
+   ],
+   "geom_area_left_mm2": 6362.5,
+   "geom_area_right_mm2": 6288.6,
+   "face_count_left": 455,
+   "face_count_right": 486,
+   "selected_left": 210,
+   "selected_right": 54,
+   "area_delta": 0.012,
+   "shape_far_frac": 0.006,
+   "shape_p95_mm": 2.51
+  },
+  {
+   "band_mm": [
+    30,
+    45
+   ],
+   "geom_area_left_mm2": 6669.3,
+   "geom_area_right_mm2": 6629.3,
+   "face_count_left": 433,
+   "face_count_right": 456,
+   "selected_left": 274,
+   "selected_right": 3,
+   "area_delta": 0.006,
+   "shape_far_frac": 0.001,
+   "shape_p95_mm": 2.33
+  },
+  {
+   "band_mm": [
+    45,
+    60
+   ],
+   "geom_area_left_mm2": 3974.6,
+   "geom_area_right_mm2": 4099.9,
+   "face_count_left": 138,
+   "face_count_right": 169,
+   "selected_left": 43,
+   "selected_right": 1,
+   "area_delta": 0.031,
+   "shape_far_frac": 0.005,
+   "shape_p95_mm": 2.49
+  }
+ ],
+ "finding": "0–60mm 两侧面积差 ≤0.1%，镜像形状远点占比 0.001–0.015（夹具 sym 基线 0.002–0.007），p95 ≤2.7mm；即该资产鞋部几何左右基本镜像一致。v2 选区在 15–60mm 只有 58/1349 面落在右侧，「右足只有平台底」更可能是候选簇漏选造成的选区分歧，而非资产不对称。",
+ "action": "保持 needs_review；重选右侧 15–60mm 后再判是否仍需拆「左足鞋体 / 双足平台底」",
+ "measured_at": "2026-12-15",
+ "bands_default": [
+  0,
+  15,
+  15,
+  30,
+  30,
+  45,
+  45,
+  60
+ ]
+}

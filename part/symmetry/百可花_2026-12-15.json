@@ -1,0 +1,172 @@
+{
+ "up_axis": "y",
+ "side_axis": "z",
+ "side_mid_mm": 0.0,
+ "asymmetry": null,
+ "shape_tol_mm": 3.5,
+ "bands": [
+  {
+   "band_mm": [
+    0.0,
+    15.0
+   ],
+   "left_area_mm2": 6818.8,
+   "right_area_mm2": 8665.9,
+   "delta": 0.213,
+   "far_frac": 0.619,
+   "tol_mm": 3.5,
+   "p50_mm": 5.63,
+   "p95_mm": 10.19,
+   "max_mm": 20.81,
+   "points": 3132,
+   "status": "FLAG",
+   "note": "面积相近但形状不等（镜像远点占比高）"
+  },
+  {
+   "band_mm": [
+    15.0,
+    30.0
+   ],
+   "left_area_mm2": 5094.8,
+   "right_area_mm2": 5093.2,
+   "delta": 0.0,
+   "far_frac": 0.716,
+   "tol_mm": 3.5,
+   "p50_mm": 7.97,
+   "p95_mm": 10.2,
+   "max_mm": 11.07,
+   "points": 2190,
+   "status": "FLAG",
+   "note": "面积相近但形状不等（镜像远点占比高）"
+  },
+  {
+   "band_mm": [
+    30.0,
+    45.0
+   ],
+   "left_area_mm2": 3196.7,
+   "right_area_mm2": 3129.6,
+   "delta": 0.021,
+   "far_frac": 0.8,
+   "tol_mm": 3.5,
+   "p50_mm": 8.7,
+   "p95_mm": 10.3,
+   "max_mm": 10.96,
+   "points": 1388,
+   "status": "FLAG",
+   "note": "面积相近但形状不等（镜像远点占比高）"
+  },
+  {
+   "band_mm": [
+    45.0,
+    60.0
+   ],
+   "left_area_mm2": 2344.0,
+   "right_area_mm2": 2341.1,
+   "delta": 0.001,
+   "far_frac": 0.751,
+   "tol_mm": 3.5,
+   "p50_mm": 7.78,
+   "p95_mm": 10.3,
+   "max_mm": 10.87,
+   "points": 1369,
+   "status": "FLAG",
+   "note": "面积相近但形状不等（镜像远点占比高）"
+  },
+  {
+   "band_mm": [
+    60.0,
+    80.0
+   ],
+   "left_area_mm2": 12191.7,
+   "right_area_mm2": 12640.3,
+   "delta": 0.035,
+   "far_frac": 0.45,
+   "tol_mm": 3.5,
+   "p50_mm": 3.14,
+   "p95_mm": 9.3,
+   "max_mm": 10.84,
+   "points": 5339,
+   "status": "FLAG",
+   "note": "面积相近但形状不等（镜像远点占比高）"
+  },
+  {
+   "band_mm": [
+    80.0,
+    110.0
+   ],
+   "left_area_mm2": 8992.5,
+   "right_area_mm2": 9010.8,
+   "delta": 0.002,
+   "far_frac": 0.574,
+   "tol_mm": 3.5,
+   "p50_mm": 4.19,
+   "p95_mm": 10.25,
+   "max_mm": 13.84,
+   "points": 5065,
+   "status": "FLAG",
+   "note": "面积相近但形状不等（镜像远点占比高）"
+  }
+ ],
+ "verdict": "BILATERAL_ASYMMETRIC",
+ "flagged_bands": [
+  [
+   0.0,
+   15.0
+  ],
+  [
+   15.0,
+   30.0
+  ],
+  [
+   30.0,
+   45.0
+  ],
+  [
+   45.0,
+   60.0
+  ],
+  [
+   60.0,
+   80.0
+  ],
+  [
+   80.0,
+   110.0
+  ]
+ ],
+ "asset": "rigcheck-assets/闪耀星骑士-百可花/和服/生成源（tripo3d-p2）/贴图/百可花-v2.obj",
+ "sha256": "d8189ed7a5e89761ef81a8605d45580d7e2dd1a5d34260e2c032d94d45bf7f8d",
+ "faces": 48635,
+ "params": {
+  "bands": [
+   [
+    0.0,
+    15.0
+   ],
+   [
+    15.0,
+    30.0
+   ],
+   [
+    30.0,
+    45.0
+   ],
+   [
+    45.0,
+    60.0
+   ],
+   [
+    60.0,
+    80.0
+   ],
+   [
+    80.0,
+    110.0
+   ]
+  ],
+  "flag": 0.35,
+  "warn": 0.15,
+  "note": "面积按面重心归侧；delta 只表示几何不等量，不表示语义"
+ }
+}
