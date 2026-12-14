@@ -4,10 +4,23 @@
  "faces": 59854,
  "params": {
   "crease_deg": 25.0,
-  "min_faces": 100,
+  "min_faces": 60,
   "weld_mm": 0.1,
   "up_axis": "y",
   "height_mm": 1170.3,
+  "axis_audit": {
+   "declared_up_axis": null,
+   "inferred_up_axis": "y",
+   "inferred_method": "min_plane_asymmetry",
+   "asymmetry": {
+    "x": 0.003,
+    "y": 1.0,
+    "z": 0.293
+   },
+   "ground_coordinate_mm": -0.0,
+   "vertical_extent_mm": 1170.3,
+   "confidence": "heuristic_5_asset_agreement"
+  },
   "seam_source": "crease",
   "texture": null,
   "color_k": null,
@@ -2641,18 +2654,217 @@
    "boundary_on_color_edge_share": null,
    "candidate_id": "cand_0005",
    "adjacent_mm": {
-    "other_faces": 566.7,
+    "other_faces": 314.9,
+    "cand_0006": 251.8,
     "cand_0003": 130.1,
     "cand_0002": 8.8
+   }
+  },
+  {
+   "faces": [
+    [
+     13349,
+     13349
+    ],
+    [
+     13351,
+     13352
+    ],
+    [
+     13354,
+     13354
+    ],
+    [
+     13356,
+     13359
+    ],
+    [
+     13452,
+     13456
+    ],
+    [
+     13458,
+     13459
+    ],
+    [
+     13464,
+     13464
+    ],
+    [
+     13471,
+     13472
+    ],
+    [
+     13474,
+     13474
+    ],
+    [
+     13479,
+     13479
+    ],
+    [
+     13482,
+     13484
+    ],
+    [
+     13493,
+     13494
+    ],
+    [
+     13506,
+     13506
+    ],
+    [
+     13526,
+     13526
+    ],
+    [
+     13530,
+     13532
+    ],
+    [
+     13534,
+     13534
+    ],
+    [
+     13536,
+     13536
+    ],
+    [
+     13538,
+     13538
+    ],
+    [
+     13542,
+     13542
+    ],
+    [
+     13544,
+     13544
+    ],
+    [
+     13546,
+     13547
+    ],
+    [
+     13550,
+     13550
+    ],
+    [
+     13553,
+     13553
+    ],
+    [
+     13556,
+     13556
+    ],
+    [
+     13570,
+     13570
+    ],
+    [
+     13573,
+     13573
+    ],
+    [
+     13616,
+     13628
+    ],
+    [
+     13630,
+     13630
+    ],
+    [
+     13650,
+     13650
+    ],
+    [
+     13687,
+     13687
+    ],
+    [
+     13827,
+     13828
+    ],
+    [
+     13838,
+     13838
+    ],
+    [
+     19191,
+     19191
+    ],
+    [
+     19201,
+     19201
+    ],
+    [
+     19711,
+     19711
+    ]
+   ],
+   "face_count": 64,
+   "share": 0.0011,
+   "area_mm2": 0.0,
+   "area_share": 0.0039,
+   "bbox_mm": [
+    [
+     -72.0,
+     -6.87
+    ],
+    [
+     0.02,
+     1.95
+    ],
+    [
+     -58.11,
+     81.36
+    ]
+   ],
+   "size_mm": [
+    65.13,
+    1.93,
+    139.47
+   ],
+   "centroid_mm": [
+    -37.93,
+    0.4,
+    5.01
+   ],
+   "shells": [],
+   "shell_count": 0,
+   "open_boundary_mm": 338.8,
+   "clipped_by_window_mm": 0.0,
+   "up_mm": [
+    0.0,
+    2.0
+   ],
+   "height_band": [
+    0.0,
+    0.002
+   ],
+   "touches_ground": true,
+   "layer": "unknown",
+   "layer_hint_note": "块跨皮肤/头发/布时不得猜层；层由人工按视觉证据给（docs/912）",
+   "seam_source": "crease",
+   "appearance_hex": null,
+   "appearance_clusters": [],
+   "appearance_mix": null,
+   "boundary_on_color_edge_mm": null,
+   "boundary_on_color_edge_share": null,
+   "candidate_id": "cand_0006",
+   "adjacent_mm": {
+    "cand_0005": 251.8,
+    "other_faces": 86.9
    }
   }
  ],
  "fragments": {
-  "count": 189,
-  "faces": 577,
-  "note": "小于 100 面的碎块，不做候选（不是部件，是折角噪声）"
+  "count": 188,
+  "faces": 513,
+  "note": "小于 60 面的碎块，不做候选（不是部件，是折角噪声）"
  },
- "unknown_faces_left": 56349,
+ "unknown_faces_left": 56285,
  "focus": {
   "up_frac": [
    0.0,

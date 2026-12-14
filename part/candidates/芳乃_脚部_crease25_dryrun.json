@@ -1,0 +1,61 @@
+{
+ "asset": "rigcheck-assets/千恋万花-朝武芳乃/私服/生成源（tripo3d-p2）/贴图生成（4K）/朝武芳乃-私服-v4-4k.obj",
+ "sha256": "2de6a8496c554fe3022fd5c7bbbf64e12e2fbf028ab920d27eedb70aaccf79ab",
+ "faces": 29807,
+ "window": {
+  "up_axis": "y",
+  "up_mm": [
+   0.0,
+   90.0
+  ],
+  "faces": 4944,
+  "ring": 8
+ },
+ "axis_audit": {
+  "declared_up_axis": null,
+  "inferred_up_axis": "y",
+  "inferred_method": "min_plane_asymmetry",
+  "asymmetry": {
+   "x": 0.0,
+   "y": 1.0,
+   "z": 0.0
+  },
+  "ground_coordinate_mm": 0.0,
+  "vertical_extent_mm": 999.5,
+  "confidence": "heuristic_5_asset_agreement"
+ },
+ "params": {
+  "crease_deg": 25.0,
+  "min_faces": 60,
+  "weld_mm": 0.1,
+  "up_axis": "y",
+  "height_mm": 999.5,
+  "axis_audit": {
+   "declared_up_axis": null,
+   "inferred_up_axis": "y",
+   "inferred_method": "min_plane_asymmetry",
+   "asymmetry": {
+    "x": 0.0,
+    "y": 1.0,
+    "z": 0.0
+   },
+   "ground_coordinate_mm": 0.0,
+   "vertical_extent_mm": 999.5,
+   "confidence": "heuristic_5_asset_agreement"
+  },
+  "seam_source": "crease",
+  "texture": null,
+  "color_k": null,
+  "color_err": null,
+  "palette_hex": null
+ },
+ "candidates": 6,
+ "confirmed_faces": 1984,
+ "confirmed_share_of_window": 0.4013,
+ "fragment_faces": 2960,
+ "fragment_share_of_window": 0.5987,
+ "unassigned_in_window": 0,
+ "overlap_faces": 0,
+ "verdict": "PASS",
+ "note": "dry-run 只验证面覆盖/不重叠/面号在界内；PASS 不代表语义正确，仍须人工签署（docs/913）"
+}
