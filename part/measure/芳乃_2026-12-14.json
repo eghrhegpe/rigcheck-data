@@ -1,0 +1,1728 @@
+{
+ "asset": "rigcheck-assets/千恋万花-朝武芳乃/私服/生成源（tripo3d-p2）/贴图生成（4K）/朝武芳乃-私服-v4-4k.obj",
+ "sha256": "2de6a8496c554fe3022fd5c7bbbf64e12e2fbf028ab920d27eedb70aaccf79ab",
+ "faces": 29807,
+ "axis": {
+  "up_axis": "y",
+  "asymmetry": {
+   "x": 0.0,
+   "y": 1.0,
+   "z": 0.0
+  },
+  "height_mm": 999.5
+ },
+ "params": {
+  "step_mm": 5.0,
+  "min_verts": 30,
+  "waist_band": [
+   0.5,
+   0.75
+  ],
+  "note": "切面周长/面积为整层轮廓凸包（手贴腿时会把手算进去）；分腿高度是「下层网格何时连通」的二分结果，不是关节位置"
+ },
+ "ground_patches": [
+  {
+   "verts": 256,
+   "length_mm": 59.1,
+   "width_mm": 43.0,
+   "top_mm": 19.5
+  },
+  {
+   "verts": 255,
+   "length_mm": 59.1,
+   "width_mm": 43.5,
+   "top_mm": 19.5
+  },
+  {
+   "verts": 59,
+   "length_mm": 73.2,
+   "width_mm": 23.9,
+   "top_mm": 19.5
+  },
+  {
+   "verts": 59,
+   "length_mm": 73.2,
+   "width_mm": 23.9,
+   "top_mm": 19.5
+  },
+  {
+   "verts": 54,
+   "length_mm": 73.2,
+   "width_mm": 26.9,
+   "top_mm": 19.5
+  },
+  {
+   "verts": 54,
+   "length_mm": 73.2,
+   "width_mm": 26.9,
+   "top_mm": 19.5
+  },
+  {
+   "verts": 40,
+   "length_mm": 7.8,
+   "width_mm": 6.8,
+   "top_mm": 19.5
+  },
+  {
+   "verts": 39,
+   "length_mm": 7.8,
+   "width_mm": 7.3,
+   "top_mm": 19.5
+  },
+  {
+   "verts": 37,
+   "length_mm": 8.8,
+   "width_mm": 4.4,
+   "top_mm": 19.5
+  },
+  {
+   "verts": 37,
+   "length_mm": 8.3,
+   "width_mm": 4.4,
+   "top_mm": 19.5
+  },
+  {
+   "verts": 36,
+   "length_mm": 7.3,
+   "width_mm": 5.9,
+   "top_mm": 19.5
+  },
+  {
+   "verts": 36,
+   "length_mm": 7.3,
+   "width_mm": 5.9,
+   "top_mm": 19.5
+  },
+  {
+   "verts": 34,
+   "length_mm": 7.3,
+   "width_mm": 4.9,
+   "top_mm": 19.0
+  },
+  {
+   "verts": 32,
+   "length_mm": 6.8,
+   "width_mm": 4.9,
+   "top_mm": 19.0
+  }
+ ],
+ "leg_merge_height_mm": null,
+ "foot_patch_verts": [
+  256,
+  255
+ ],
+ "leg_length_proxy_mm": null,
+ "merge_note": "两脚在 65% 高度内始终不连通：多壳资产把腿做成独立件",
+ "foot": {
+  "note": "接地块长短边 = 最低 2% 高度处连通块 bbox；厚底鞋这里只量到接触面"
+ },
+ "narrowest_in_band": {
+  "up_mm": 745.0,
+  "perimeter_mm": 860.4,
+  "width_mm": 231.0,
+  "depth_mm": 325.3
+ },
+ "narrowest_below_split": null,
+ "profile": [
+  {
+   "up_mm": 0.0,
+   "points": 82,
+   "perimeter_mm": 376.7,
+   "area_mm2": 10210.2,
+   "width_mm": 101.6,
+   "depth_mm": 113.8
+  },
+  {
+   "up_mm": 5.0,
+   "points": 86,
+   "perimeter_mm": 397.6,
+   "area_mm2": 11732.8,
+   "width_mm": 113.5,
+   "depth_mm": 117.9
+  },
+  {
+   "up_mm": 10.0,
+   "points": 94,
+   "perimeter_mm": 400.9,
+   "area_mm2": 11965.4,
+   "width_mm": 114.8,
+   "depth_mm": 118.8
+  },
+  {
+   "up_mm": 15.0,
+   "points": 391,
+   "perimeter_mm": 400.2,
+   "area_mm2": 11927.4,
+   "width_mm": 114.5,
+   "depth_mm": 117.8
+  },
+  {
+   "up_mm": 20.0,
+   "points": 432,
+   "perimeter_mm": 383.4,
+   "area_mm2": 11036.1,
+   "width_mm": 110.1,
+   "depth_mm": 114.0
+  },
+  {
+   "up_mm": 25.0,
+   "points": 556,
+   "perimeter_mm": 380.6,
+   "area_mm2": 10900.0,
+   "width_mm": 108.6,
+   "depth_mm": 115.2
+  },
+  {
+   "up_mm": 30.0,
+   "points": 196,
+   "perimeter_mm": 367.1,
+   "area_mm2": 9906.5,
+   "width_mm": 96.1,
+   "depth_mm": 111.1
+  },
+  {
+   "up_mm": 35.0,
+   "points": 94,
+   "perimeter_mm": 336.0,
+   "area_mm2": 8342.7,
+   "width_mm": 84.9,
+   "depth_mm": 107.1
+  },
+  {
+   "up_mm": 40.0,
+   "points": 94,
+   "perimeter_mm": 323.4,
+   "area_mm2": 7642.1,
+   "width_mm": 79.0,
+   "depth_mm": 105.9
+  },
+  {
+   "up_mm": 45.0,
+   "points": 99,
+   "perimeter_mm": 309.7,
+   "area_mm2": 6922.7,
+   "width_mm": 73.2,
+   "depth_mm": 103.9
+  },
+  {
+   "up_mm": 50.0,
+   "points": 105,
+   "perimeter_mm": 295.4,
+   "area_mm2": 6220.6,
+   "width_mm": 67.5,
+   "depth_mm": 100.9
+  },
+  {
+   "up_mm": 55.0,
+   "points": 109,
+   "perimeter_mm": 302.8,
+   "area_mm2": 6314.1,
+   "width_mm": 70.0,
+   "depth_mm": 98.4
+  },
+  {
+   "up_mm": 60.0,
+   "points": 152,
+   "perimeter_mm": 316.0,
+   "area_mm2": 6782.7,
+   "width_mm": 71.4,
+   "depth_mm": 101.0
+  },
+  {
+   "up_mm": 65.0,
+   "points": 114,
+   "perimeter_mm": 305.7,
+   "area_mm2": 6218.1,
+   "width_mm": 64.8,
+   "depth_mm": 104.6
+  },
+  {
+   "up_mm": 70.0,
+   "points": 114,
+   "perimeter_mm": 285.2,
+   "area_mm2": 5267.8,
+   "width_mm": 56.3,
+   "depth_mm": 104.1
+  },
+  {
+   "up_mm": 75.0,
+   "points": 349,
+   "perimeter_mm": 302.0,
+   "area_mm2": 5994.7,
+   "width_mm": 61.9,
+   "depth_mm": 103.0
+  },
+  {
+   "up_mm": 80.0,
+   "points": 259,
+   "perimeter_mm": 304.1,
+   "area_mm2": 6057.7,
+   "width_mm": 61.6,
+   "depth_mm": 104.3
+  },
+  {
+   "up_mm": 85.0,
+   "points": 159,
+   "perimeter_mm": 300.5,
+   "area_mm2": 5601.6,
+   "width_mm": 59.1,
+   "depth_mm": 101.8
+  },
+  {
+   "up_mm": 90.0,
+   "points": 51,
+   "perimeter_mm": 231.6,
+   "area_mm2": 3202.0,
+   "width_mm": 37.1,
+   "depth_mm": 94.9
+  },
+  {
+   "up_mm": 95.0,
+   "points": 51,
+   "perimeter_mm": 230.7,
+   "area_mm2": 3143.8,
+   "width_mm": 36.4,
+   "depth_mm": 94.5
+  },
+  {
+   "up_mm": 100.0,
+   "points": 50,
+   "perimeter_mm": 231.0,
+   "area_mm2": 3115.9,
+   "width_mm": 35.8,
+   "depth_mm": 94.7
+  },
+  {
+   "up_mm": 105.0,
+   "points": 46,
+   "perimeter_mm": 232.6,
+   "area_mm2": 3147.7,
+   "width_mm": 35.8,
+   "depth_mm": 95.9
+  },
+  {
+   "up_mm": 110.0,
+   "points": 50,
+   "perimeter_mm": 234.5,
+   "area_mm2": 3181.4,
+   "width_mm": 35.8,
+   "depth_mm": 97.1
+  },
+  {
+   "up_mm": 115.0,
+   "points": 46,
+   "perimeter_mm": 237.4,
+   "area_mm2": 3252.3,
+   "width_mm": 36.2,
+   "depth_mm": 98.5
+  },
+  {
+   "up_mm": 120.0,
+   "points": 46,
+   "perimeter_mm": 240.6,
+   "area_mm2": 3320.4,
+   "width_mm": 36.3,
+   "depth_mm": 100.1
+  },
+  {
+   "up_mm": 125.0,
+   "points": 46,
+   "perimeter_mm": 243.9,
+   "area_mm2": 3389.1,
+   "width_mm": 36.5,
+   "depth_mm": 101.6
+  },
+  {
+   "up_mm": 130.0,
+   "points": 46,
+   "perimeter_mm": 247.3,
+   "area_mm2": 3469.2,
+   "width_mm": 36.8,
+   "depth_mm": 103.1
+  },
+  {
+   "up_mm": 135.0,
+   "points": 46,
+   "perimeter_mm": 250.7,
+   "area_mm2": 3582.1,
+   "width_mm": 37.5,
+   "depth_mm": 104.6
+  },
+  {
+   "up_mm": 140.0,
+   "points": 46,
+   "perimeter_mm": 254.2,
+   "area_mm2": 3697.0,
+   "width_mm": 38.3,
+   "depth_mm": 106.1
+  },
+  {
+   "up_mm": 145.0,
+   "points": 50,
+   "perimeter_mm": 257.7,
+   "area_mm2": 3815.9,
+   "width_mm": 39.0,
+   "depth_mm": 107.6
+  },
+  {
+   "up_mm": 150.0,
+   "points": 46,
+   "perimeter_mm": 262.4,
+   "area_mm2": 3972.0,
+   "width_mm": 40.0,
+   "depth_mm": 109.5
+  },
+  {
+   "up_mm": 155.0,
+   "points": 46,
+   "perimeter_mm": 267.1,
+   "area_mm2": 4131.7,
+   "width_mm": 40.9,
+   "depth_mm": 111.3
+  },
+  {
+   "up_mm": 160.0,
+   "points": 46,
+   "perimeter_mm": 271.7,
+   "area_mm2": 4294.4,
+   "width_mm": 41.8,
+   "depth_mm": 113.2
+  },
+  {
+   "up_mm": 165.0,
+   "points": 46,
+   "perimeter_mm": 276.8,
+   "area_mm2": 4478.9,
+   "width_mm": 42.9,
+   "depth_mm": 115.0
+  },
+  {
+   "up_mm": 170.0,
+   "points": 46,
+   "perimeter_mm": 281.9,
+   "area_mm2": 4670.2,
+   "width_mm": 44.1,
+   "depth_mm": 116.8
+  },
+  {
+   "up_mm": 175.0,
+   "points": 50,
+   "perimeter_mm": 287.0,
+   "area_mm2": 4865.3,
+   "width_mm": 45.2,
+   "depth_mm": 118.5
+  },
+  {
+   "up_mm": 180.0,
+   "points": 62,
+   "perimeter_mm": 292.2,
+   "area_mm2": 5075.8,
+   "width_mm": 46.5,
+   "depth_mm": 120.3
+  },
+  {
+   "up_mm": 185.0,
+   "points": 62,
+   "perimeter_mm": 297.4,
+   "area_mm2": 5292.9,
+   "width_mm": 47.7,
+   "depth_mm": 122.1
+  },
+  {
+   "up_mm": 190.0,
+   "points": 58,
+   "perimeter_mm": 302.7,
+   "area_mm2": 5516.4,
+   "width_mm": 49.0,
+   "depth_mm": 123.9
+  },
+  {
+   "up_mm": 195.0,
+   "points": 52,
+   "perimeter_mm": 308.1,
+   "area_mm2": 5751.8,
+   "width_mm": 50.4,
+   "depth_mm": 125.5
+  },
+  {
+   "up_mm": 200.0,
+   "points": 52,
+   "perimeter_mm": 313.6,
+   "area_mm2": 5992.1,
+   "width_mm": 51.7,
+   "depth_mm": 127.2
+  },
+  {
+   "up_mm": 205.0,
+   "points": 52,
+   "perimeter_mm": 318.4,
+   "area_mm2": 6220.0,
+   "width_mm": 53.1,
+   "depth_mm": 128.8
+  },
+  {
+   "up_mm": 210.0,
+   "points": 52,
+   "perimeter_mm": 323.1,
+   "area_mm2": 6452.4,
+   "width_mm": 54.5,
+   "depth_mm": 130.3
+  },
+  {
+   "up_mm": 215.0,
+   "points": 56,
+   "perimeter_mm": 327.7,
+   "area_mm2": 6675.9,
+   "width_mm": 55.8,
+   "depth_mm": 132.0
+  },
+  {
+   "up_mm": 220.0,
+   "points": 52,
+   "perimeter_mm": 330.9,
+   "area_mm2": 6841.0,
+   "width_mm": 56.8,
+   "depth_mm": 133.1
+  },
+  {
+   "up_mm": 225.0,
+   "points": 52,
+   "perimeter_mm": 334.1,
+   "area_mm2": 7007.4,
+   "width_mm": 57.7,
+   "depth_mm": 134.2
+  },
+  {
+   "up_mm": 230.0,
+   "points": 52,
+   "perimeter_mm": 336.2,
+   "area_mm2": 7114.8,
+   "width_mm": 58.3,
+   "depth_mm": 135.1
+  },
+  {
+   "up_mm": 235.0,
+   "points": 52,
+   "perimeter_mm": 337.7,
+   "area_mm2": 7188.1,
+   "width_mm": 58.7,
+   "depth_mm": 135.9
+  },
+  {
+   "up_mm": 240.0,
+   "points": 56,
+   "perimeter_mm": 339.3,
+   "area_mm2": 7256.3,
+   "width_mm": 59.1,
+   "depth_mm": 136.7
+  },
+  {
+   "up_mm": 245.0,
+   "points": 52,
+   "perimeter_mm": 339.5,
+   "area_mm2": 7280.1,
+   "width_mm": 59.3,
+   "depth_mm": 136.5
+  },
+  {
+   "up_mm": 250.0,
+   "points": 56,
+   "perimeter_mm": 339.7,
+   "area_mm2": 7301.5,
+   "width_mm": 59.5,
+   "depth_mm": 136.3
+  },
+  {
+   "up_mm": 255.0,
+   "points": 52,
+   "perimeter_mm": 338.4,
+   "area_mm2": 7252.3,
+   "width_mm": 59.3,
+   "depth_mm": 135.9
+  },
+  {
+   "up_mm": 260.0,
+   "points": 52,
+   "perimeter_mm": 335.9,
+   "area_mm2": 7145.0,
+   "width_mm": 58.9,
+   "depth_mm": 134.9
+  },
+  {
+   "up_mm": 265.0,
+   "points": 56,
+   "perimeter_mm": 333.3,
+   "area_mm2": 7032.4,
+   "width_mm": 58.4,
+   "depth_mm": 134.0
+  },
+  {
+   "up_mm": 270.0,
+   "points": 52,
+   "perimeter_mm": 329.4,
+   "area_mm2": 6870.5,
+   "width_mm": 57.8,
+   "depth_mm": 132.5
+  },
+  {
+   "up_mm": 275.0,
+   "points": 56,
+   "perimeter_mm": 325.4,
+   "area_mm2": 6705.4,
+   "width_mm": 57.1,
+   "depth_mm": 130.9
+  },
+  {
+   "up_mm": 280.0,
+   "points": 52,
+   "perimeter_mm": 321.5,
+   "area_mm2": 6549.6,
+   "width_mm": 56.5,
+   "depth_mm": 129.4
+  },
+  {
+   "up_mm": 285.0,
+   "points": 52,
+   "perimeter_mm": 317.9,
+   "area_mm2": 6414.9,
+   "width_mm": 56.0,
+   "depth_mm": 128.0
+  },
+  {
+   "up_mm": 290.0,
+   "points": 64,
+   "perimeter_mm": 314.2,
+   "area_mm2": 6291.3,
+   "width_mm": 55.7,
+   "depth_mm": 126.5
+  },
+  {
+   "up_mm": 295.0,
+   "points": 68,
+   "perimeter_mm": 310.9,
+   "area_mm2": 6246.5,
+   "width_mm": 56.4,
+   "depth_mm": 125.0
+  },
+  {
+   "up_mm": 300.0,
+   "points": 66,
+   "perimeter_mm": 308.4,
+   "area_mm2": 6219.9,
+   "width_mm": 57.2,
+   "depth_mm": 123.5
+  },
+  {
+   "up_mm": 305.0,
+   "points": 68,
+   "perimeter_mm": 306.7,
+   "area_mm2": 6200.8,
+   "width_mm": 57.8,
+   "depth_mm": 121.9
+  },
+  {
+   "up_mm": 310.0,
+   "points": 68,
+   "perimeter_mm": 306.5,
+   "area_mm2": 6250.1,
+   "width_mm": 58.9,
+   "depth_mm": 120.6
+  },
+  {
+   "up_mm": 315.0,
+   "points": 78,
+   "perimeter_mm": 306.8,
+   "area_mm2": 6289.5,
+   "width_mm": 59.5,
+   "depth_mm": 119.5
+  },
+  {
+   "up_mm": 320.0,
+   "points": 60,
+   "perimeter_mm": 308.0,
+   "area_mm2": 6361.4,
+   "width_mm": 60.2,
+   "depth_mm": 118.7
+  },
+  {
+   "up_mm": 325.0,
+   "points": 60,
+   "perimeter_mm": 308.9,
+   "area_mm2": 6424.4,
+   "width_mm": 60.8,
+   "depth_mm": 118.2
+  },
+  {
+   "up_mm": 330.0,
+   "points": 64,
+   "perimeter_mm": 310.6,
+   "area_mm2": 6503.5,
+   "width_mm": 61.3,
+   "depth_mm": 118.2
+  },
+  {
+   "up_mm": 335.0,
+   "points": 60,
+   "perimeter_mm": 311.2,
+   "area_mm2": 6504.2,
+   "width_mm": 60.9,
+   "depth_mm": 118.4
+  },
+  {
+   "up_mm": 340.0,
+   "points": 64,
+   "perimeter_mm": 311.7,
+   "area_mm2": 6475.2,
+   "width_mm": 60.1,
+   "depth_mm": 119.0
+  },
+  {
+   "up_mm": 345.0,
+   "points": 66,
+   "perimeter_mm": 313.5,
+   "area_mm2": 6532.6,
+   "width_mm": 60.2,
+   "depth_mm": 120.0
+  },
+  {
+   "up_mm": 350.0,
+   "points": 64,
+   "perimeter_mm": 315.7,
+   "area_mm2": 6655.4,
+   "width_mm": 60.9,
+   "depth_mm": 121.2
+  },
+  {
+   "up_mm": 355.0,
+   "points": 58,
+   "perimeter_mm": 319.4,
+   "area_mm2": 6825.7,
+   "width_mm": 61.8,
+   "depth_mm": 122.7
+  },
+  {
+   "up_mm": 360.0,
+   "points": 58,
+   "perimeter_mm": 323.7,
+   "area_mm2": 7031.8,
+   "width_mm": 62.9,
+   "depth_mm": 124.3
+  },
+  {
+   "up_mm": 365.0,
+   "points": 54,
+   "perimeter_mm": 329.9,
+   "area_mm2": 7335.3,
+   "width_mm": 64.5,
+   "depth_mm": 126.7
+  },
+  {
+   "up_mm": 370.0,
+   "points": 58,
+   "perimeter_mm": 336.4,
+   "area_mm2": 7652.4,
+   "width_mm": 66.1,
+   "depth_mm": 129.1
+  },
+  {
+   "up_mm": 375.0,
+   "points": 54,
+   "perimeter_mm": 344.2,
+   "area_mm2": 8030.1,
+   "width_mm": 67.9,
+   "depth_mm": 131.9
+  },
+  {
+   "up_mm": 380.0,
+   "points": 54,
+   "perimeter_mm": 352.2,
+   "area_mm2": 8421.0,
+   "width_mm": 69.7,
+   "depth_mm": 134.7
+  },
+  {
+   "up_mm": 385.0,
+   "points": 54,
+   "perimeter_mm": 359.8,
+   "area_mm2": 8803.9,
+   "width_mm": 71.4,
+   "depth_mm": 137.3
+  },
+  {
+   "up_mm": 390.0,
+   "points": 54,
+   "perimeter_mm": 367.2,
+   "area_mm2": 9186.7,
+   "width_mm": 73.1,
+   "depth_mm": 139.7
+  },
+  {
+   "up_mm": 395.0,
+   "points": 54,
+   "perimeter_mm": 374.6,
+   "area_mm2": 9578.9,
+   "width_mm": 74.9,
+   "depth_mm": 142.1
+  },
+  {
+   "up_mm": 400.0,
+   "points": 54,
+   "perimeter_mm": 380.7,
+   "area_mm2": 9909.6,
+   "width_mm": 76.3,
+   "depth_mm": 144.3
+  },
+  {
+   "up_mm": 405.0,
+   "points": 54,
+   "perimeter_mm": 386.6,
+   "area_mm2": 10234.5,
+   "width_mm": 77.7,
+   "depth_mm": 146.5
+  },
+  {
+   "up_mm": 410.0,
+   "points": 77,
+   "perimeter_mm": 979.0,
+   "area_mm2": 32498.4,
+   "width_mm": 136.7,
+   "depth_mm": 448.9
+  },
+  {
+   "up_mm": 415.0,
+   "points": 126,
+   "perimeter_mm": 1034.4,
+   "area_mm2": 58550.8,
+   "width_mm": 216.1,
+   "depth_mm": 455.9
+  },
+  {
+   "up_mm": 420.0,
+   "points": 137,
+   "perimeter_mm": 1041.3,
+   "area_mm2": 59438.6,
+   "width_mm": 213.6,
+   "depth_mm": 460.5
+  },
+  {
+   "up_mm": 425.0,
+   "points": 159,
+   "perimeter_mm": 1048.3,
+   "area_mm2": 61000.3,
+   "width_mm": 211.1,
+   "depth_mm": 463.5
+  },
+  {
+   "up_mm": 430.0,
+   "points": 175,
+   "perimeter_mm": 1051.4,
+   "area_mm2": 60512.2,
+   "width_mm": 208.6,
+   "depth_mm": 466.4
+  },
+  {
+   "up_mm": 435.0,
+   "points": 198,
+   "perimeter_mm": 1054.3,
+   "area_mm2": 60020.7,
+   "width_mm": 206.1,
+   "depth_mm": 469.3
+  },
+  {
+   "up_mm": 440.0,
+   "points": 208,
+   "perimeter_mm": 1056.7,
+   "area_mm2": 59530.7,
+   "width_mm": 203.6,
+   "depth_mm": 471.8
+  },
+  {
+   "up_mm": 445.0,
+   "points": 206,
+   "perimeter_mm": 1059.2,
+   "area_mm2": 59098.2,
+   "width_mm": 201.1,
+   "depth_mm": 474.2
+  },
+  {
+   "up_mm": 450.0,
+   "points": 218,
+   "perimeter_mm": 1061.6,
+   "area_mm2": 58666.1,
+   "width_mm": 198.5,
+   "depth_mm": 476.6
+  },
+  {
+   "up_mm": 455.0,
+   "points": 218,
+   "perimeter_mm": 1063.6,
+   "area_mm2": 58190.5,
+   "width_mm": 196.0,
+   "depth_mm": 478.7
+  },
+  {
+   "up_mm": 460.0,
+   "points": 208,
+   "perimeter_mm": 1065.5,
+   "area_mm2": 57699.7,
+   "width_mm": 193.4,
+   "depth_mm": 480.8
+  },
+  {
+   "up_mm": 465.0,
+   "points": 214,
+   "perimeter_mm": 1067.5,
+   "area_mm2": 57217.4,
+   "width_mm": 190.9,
+   "depth_mm": 482.9
+  },
+  {
+   "up_mm": 470.0,
+   "points": 226,
+   "perimeter_mm": 1069.2,
+   "area_mm2": 56726.0,
+   "width_mm": 188.3,
+   "depth_mm": 484.7
+  },
+  {
+   "up_mm": 475.0,
+   "points": 226,
+   "perimeter_mm": 1070.6,
+   "area_mm2": 56226.4,
+   "width_mm": 185.8,
+   "depth_mm": 486.5
+  },
+  {
+   "up_mm": 480.0,
+   "points": 218,
+   "perimeter_mm": 1072.0,
+   "area_mm2": 55698.4,
+   "width_mm": 183.3,
+   "depth_mm": 488.2
+  },
+  {
+   "up_mm": 485.0,
+   "points": 226,
+   "perimeter_mm": 1073.4,
+   "area_mm2": 55121.5,
+   "width_mm": 180.8,
+   "depth_mm": 489.9
+  },
+  {
+   "up_mm": 490.0,
+   "points": 242,
+   "perimeter_mm": 1090.7,
+   "area_mm2": 57771.1,
+   "width_mm": 196.4,
+   "depth_mm": 490.9
+  },
+  {
+   "up_mm": 495.0,
+   "points": 246,
+   "perimeter_mm": 1092.2,
+   "area_mm2": 57490.0,
+   "width_mm": 195.2,
+   "depth_mm": 492.0
+  },
+  {
+   "up_mm": 500.0,
+   "points": 240,
+   "perimeter_mm": 1093.8,
+   "area_mm2": 57210.0,
+   "width_mm": 194.0,
+   "depth_mm": 493.0
+  },
+  {
+   "up_mm": 505.0,
+   "points": 252,
+   "perimeter_mm": 1095.4,
+   "area_mm2": 56886.9,
+   "width_mm": 192.8,
+   "depth_mm": 493.9
+  },
+  {
+   "up_mm": 510.0,
+   "points": 254,
+   "perimeter_mm": 1096.2,
+   "area_mm2": 56420.6,
+   "width_mm": 191.0,
+   "depth_mm": 494.6
+  },
+  {
+   "up_mm": 515.0,
+   "points": 263,
+   "perimeter_mm": 1096.6,
+   "area_mm2": 55898.6,
+   "width_mm": 188.6,
+   "depth_mm": 495.3
+  },
+  {
+   "up_mm": 520.0,
+   "points": 302,
+   "perimeter_mm": 1097.2,
+   "area_mm2": 55380.7,
+   "width_mm": 186.2,
+   "depth_mm": 496.0
+  },
+  {
+   "up_mm": 525.0,
+   "points": 279,
+   "perimeter_mm": 1097.4,
+   "area_mm2": 54884.1,
+   "width_mm": 184.0,
+   "depth_mm": 496.5
+  },
+  {
+   "up_mm": 530.0,
+   "points": 261,
+   "perimeter_mm": 1097.7,
+   "area_mm2": 54395.6,
+   "width_mm": 181.8,
+   "depth_mm": 497.1
+  },
+  {
+   "up_mm": 535.0,
+   "points": 274,
+   "perimeter_mm": 1098.0,
+   "area_mm2": 53897.5,
+   "width_mm": 179.6,
+   "depth_mm": 497.7
+  },
+  {
+   "up_mm": 540.0,
+   "points": 267,
+   "perimeter_mm": 1097.8,
+   "area_mm2": 53337.9,
+   "width_mm": 177.1,
+   "depth_mm": 498.1
+  },
+  {
+   "up_mm": 545.0,
+   "points": 291,
+   "perimeter_mm": 1097.3,
+   "area_mm2": 52755.7,
+   "width_mm": 174.6,
+   "depth_mm": 498.3
+  },
+  {
+   "up_mm": 550.0,
+   "points": 300,
+   "perimeter_mm": 1096.8,
+   "area_mm2": 52136.5,
+   "width_mm": 172.2,
+   "depth_mm": 498.4
+  },
+  {
+   "up_mm": 555.0,
+   "points": 305,
+   "perimeter_mm": 1096.1,
+   "area_mm2": 51490.2,
+   "width_mm": 169.7,
+   "depth_mm": 498.5
+  },
+  {
+   "up_mm": 560.0,
+   "points": 297,
+   "perimeter_mm": 1094.9,
+   "area_mm2": 50822.0,
+   "width_mm": 167.2,
+   "depth_mm": 498.5
+  },
+  {
+   "up_mm": 565.0,
+   "points": 306,
+   "perimeter_mm": 1093.8,
+   "area_mm2": 50067.6,
+   "width_mm": 164.5,
+   "depth_mm": 498.5
+  },
+  {
+   "up_mm": 570.0,
+   "points": 307,
+   "perimeter_mm": 1092.5,
+   "area_mm2": 49282.0,
+   "width_mm": 161.9,
+   "depth_mm": 498.5
+  },
+  {
+   "up_mm": 575.0,
+   "points": 302,
+   "perimeter_mm": 1091.3,
+   "area_mm2": 48505.2,
+   "width_mm": 159.4,
+   "depth_mm": 498.5
+  },
+  {
+   "up_mm": 580.0,
+   "points": 322,
+   "perimeter_mm": 1155.3,
+   "area_mm2": 69567.0,
+   "width_mm": 251.3,
+   "depth_mm": 498.5
+  },
+  {
+   "up_mm": 585.0,
+   "points": 330,
+   "perimeter_mm": 1160.9,
+   "area_mm2": 70272.6,
+   "width_mm": 254.0,
+   "depth_mm": 498.9
+  },
+  {
+   "up_mm": 590.0,
+   "points": 380,
+   "perimeter_mm": 1165.9,
+   "area_mm2": 71156.7,
+   "width_mm": 255.1,
+   "depth_mm": 500.0
+  },
+  {
+   "up_mm": 595.0,
+   "points": 375,
+   "perimeter_mm": 1175.6,
+   "area_mm2": 72586.6,
+   "width_mm": 261.4,
+   "depth_mm": 502.0
+  },
+  {
+   "up_mm": 600.0,
+   "points": 344,
+   "perimeter_mm": 1184.8,
+   "area_mm2": 73798.8,
+   "width_mm": 265.3,
+   "depth_mm": 504.7
+  },
+  {
+   "up_mm": 605.0,
+   "points": 350,
+   "perimeter_mm": 1191.8,
+   "area_mm2": 74819.2,
+   "width_mm": 265.6,
+   "depth_mm": 507.8
+  },
+  {
+   "up_mm": 610.0,
+   "points": 364,
+   "perimeter_mm": 1197.9,
+   "area_mm2": 76208.7,
+   "width_mm": 263.5,
+   "depth_mm": 510.9
+  },
+  {
+   "up_mm": 615.0,
+   "points": 406,
+   "perimeter_mm": 1203.1,
+   "area_mm2": 76920.2,
+   "width_mm": 262.6,
+   "depth_mm": 513.8
+  },
+  {
+   "up_mm": 620.0,
+   "points": 488,
+   "perimeter_mm": 1456.5,
+   "area_mm2": 97318.4,
+   "width_mm": 261.4,
+   "depth_mm": 649.7
+  },
+  {
+   "up_mm": 625.0,
+   "points": 561,
+   "perimeter_mm": 1562.6,
+   "area_mm2": 101089.5,
+   "width_mm": 260.0,
+   "depth_mm": 717.3
+  },
+  {
+   "up_mm": 630.0,
+   "points": 851,
+   "perimeter_mm": 1632.8,
+   "area_mm2": 117179.8,
+   "width_mm": 263.6,
+   "depth_mm": 741.7
+  },
+  {
+   "up_mm": 635.0,
+   "points": 679,
+   "perimeter_mm": 1595.9,
+   "area_mm2": 111682.7,
+   "width_mm": 263.6,
+   "depth_mm": 726.6
+  },
+  {
+   "up_mm": 640.0,
+   "points": 691,
+   "perimeter_mm": 1558.5,
+   "area_mm2": 105923.0,
+   "width_mm": 260.5,
+   "depth_mm": 706.1
+  },
+  {
+   "up_mm": 645.0,
+   "points": 513,
+   "perimeter_mm": 1520.0,
+   "area_mm2": 100908.0,
+   "width_mm": 256.9,
+   "depth_mm": 684.0
+  },
+  {
+   "up_mm": 650.0,
+   "points": 500,
+   "perimeter_mm": 1488.0,
+   "area_mm2": 99500.1,
+   "width_mm": 259.7,
+   "depth_mm": 663.3
+  },
+  {
+   "up_mm": 655.0,
+   "points": 508,
+   "perimeter_mm": 1454.6,
+   "area_mm2": 96804.0,
+   "width_mm": 263.2,
+   "depth_mm": 639.7
+  },
+  {
+   "up_mm": 660.0,
+   "points": 580,
+   "perimeter_mm": 1433.8,
+   "area_mm2": 93764.1,
+   "width_mm": 263.3,
+   "depth_mm": 628.3
+  },
+  {
+   "up_mm": 665.0,
+   "points": 391,
+   "perimeter_mm": 1390.3,
+   "area_mm2": 90154.9,
+   "width_mm": 264.2,
+   "depth_mm": 606.1
+  },
+  {
+   "up_mm": 670.0,
+   "points": 341,
+   "perimeter_mm": 1361.0,
+   "area_mm2": 87032.1,
+   "width_mm": 265.4,
+   "depth_mm": 586.3
+  },
+  {
+   "up_mm": 675.0,
+   "points": 324,
+   "perimeter_mm": 1314.0,
+   "area_mm2": 83577.0,
+   "width_mm": 265.7,
+   "depth_mm": 558.2
+  },
+  {
+   "up_mm": 680.0,
+   "points": 395,
+   "perimeter_mm": 1288.7,
+   "area_mm2": 81858.4,
+   "width_mm": 268.9,
+   "depth_mm": 539.1
+  },
+  {
+   "up_mm": 685.0,
+   "points": 366,
+   "perimeter_mm": 1272.1,
+   "area_mm2": 80245.1,
+   "width_mm": 267.3,
+   "depth_mm": 531.5
+  },
+  {
+   "up_mm": 690.0,
+   "points": 391,
+   "perimeter_mm": 1267.5,
+   "area_mm2": 79501.7,
+   "width_mm": 270.8,
+   "depth_mm": 529.6
+  },
+  {
+   "up_mm": 695.0,
+   "points": 363,
+   "perimeter_mm": 1250.8,
+   "area_mm2": 77707.4,
+   "width_mm": 267.8,
+   "depth_mm": 521.3
+  },
+  {
+   "up_mm": 700.0,
+   "points": 328,
+   "perimeter_mm": 1216.1,
+   "area_mm2": 74929.1,
+   "width_mm": 268.3,
+   "depth_mm": 500.1
+  },
+  {
+   "up_mm": 705.0,
+   "points": 323,
+   "perimeter_mm": 1178.7,
+   "area_mm2": 71372.1,
+   "width_mm": 263.7,
+   "depth_mm": 478.6
+  },
+  {
+   "up_mm": 710.0,
+   "points": 329,
+   "perimeter_mm": 1138.8,
+   "area_mm2": 67438.1,
+   "width_mm": 261.6,
+   "depth_mm": 457.1
+  },
+  {
+   "up_mm": 715.0,
+   "points": 336,
+   "perimeter_mm": 1097.8,
+   "area_mm2": 64346.6,
+   "width_mm": 254.5,
+   "depth_mm": 433.7
+  },
+  {
+   "up_mm": 720.0,
+   "points": 330,
+   "perimeter_mm": 1055.7,
+   "area_mm2": 61402.6,
+   "width_mm": 251.6,
+   "depth_mm": 408.0
+  },
+  {
+   "up_mm": 725.0,
+   "points": 327,
+   "perimeter_mm": 1006.7,
+   "area_mm2": 57389.5,
+   "width_mm": 245.5,
+   "depth_mm": 386.0
+  },
+  {
+   "up_mm": 730.0,
+   "points": 293,
+   "perimeter_mm": 977.6,
+   "area_mm2": 55260.7,
+   "width_mm": 238.9,
+   "depth_mm": 371.9
+  },
+  {
+   "up_mm": 735.0,
+   "points": 291,
+   "perimeter_mm": 952.1,
+   "area_mm2": 52429.8,
+   "width_mm": 240.1,
+   "depth_mm": 360.4
+  },
+  {
+   "up_mm": 740.0,
+   "points": 350,
+   "perimeter_mm": 885.5,
+   "area_mm2": 46120.4,
+   "width_mm": 234.6,
+   "depth_mm": 334.1
+  },
+  {
+   "up_mm": 745.0,
+   "points": 408,
+   "perimeter_mm": 860.4,
+   "area_mm2": 43769.1,
+   "width_mm": 231.0,
+   "depth_mm": 325.3
+  },
+  {
+   "up_mm": 750.0,
+   "points": 455,
+   "perimeter_mm": 833.7,
+   "area_mm2": 42066.5,
+   "width_mm": 228.7,
+   "depth_mm": 312.6
+  },
+  {
+   "up_mm": 755.0,
+   "points": 418,
+   "perimeter_mm": 817.7,
+   "area_mm2": 40627.9,
+   "width_mm": 225.4,
+   "depth_mm": 306.7
+  },
+  {
+   "up_mm": 760.0,
+   "points": 314,
+   "perimeter_mm": 793.1,
+   "area_mm2": 38107.4,
+   "width_mm": 218.2,
+   "depth_mm": 300.7
+  },
+  {
+   "up_mm": 765.0,
+   "points": 320,
+   "perimeter_mm": 783.2,
+   "area_mm2": 36175.8,
+   "width_mm": 214.8,
+   "depth_mm": 296.5
+  },
+  {
+   "up_mm": 770.0,
+   "points": 305,
+   "perimeter_mm": 749.6,
+   "area_mm2": 33396.9,
+   "width_mm": 210.2,
+   "depth_mm": 277.2
+  },
+  {
+   "up_mm": 775.0,
+   "points": 257,
+   "perimeter_mm": 717.7,
+   "area_mm2": 30300.6,
+   "width_mm": 203.6,
+   "depth_mm": 269.8
+  },
+  {
+   "up_mm": 780.0,
+   "points": 246,
+   "perimeter_mm": 713.0,
+   "area_mm2": 29876.6,
+   "width_mm": 197.9,
+   "depth_mm": 262.4
+  },
+  {
+   "up_mm": 785.0,
+   "points": 264,
+   "perimeter_mm": 704.4,
+   "area_mm2": 28900.2,
+   "width_mm": 192.4,
+   "depth_mm": 255.0
+  },
+  {
+   "up_mm": 790.0,
+   "points": 285,
+   "perimeter_mm": 673.6,
+   "area_mm2": 26074.0,
+   "width_mm": 184.5,
+   "depth_mm": 250.2
+  },
+  {
+   "up_mm": 795.0,
+   "points": 341,
+   "perimeter_mm": 655.1,
+   "area_mm2": 23457.4,
+   "width_mm": 183.8,
+   "depth_mm": 249.0
+  },
+  {
+   "up_mm": 800.0,
+   "points": 283,
+   "perimeter_mm": 644.4,
+   "area_mm2": 22239.4,
+   "width_mm": 180.1,
+   "depth_mm": 247.0
+  },
+  {
+   "up_mm": 805.0,
+   "points": 173,
+   "perimeter_mm": 533.1,
+   "area_mm2": 13146.3,
+   "width_mm": 172.5,
+   "depth_mm": 199.9
+  },
+  {
+   "up_mm": 810.0,
+   "points": 184,
+   "perimeter_mm": 537.8,
+   "area_mm2": 15090.2,
+   "width_mm": 188.0,
+   "depth_mm": 184.8
+  },
+  {
+   "up_mm": 815.0,
+   "points": 148,
+   "perimeter_mm": 558.4,
+   "area_mm2": 15371.6,
+   "width_mm": 191.8,
+   "depth_mm": 180.0
+  },
+  {
+   "up_mm": 820.0,
+   "points": 136,
+   "perimeter_mm": 556.7,
+   "area_mm2": 15183.0,
+   "width_mm": 188.2,
+   "depth_mm": 183.4
+  },
+  {
+   "up_mm": 825.0,
+   "points": 173,
+   "perimeter_mm": 557.9,
+   "area_mm2": 15491.5,
+   "width_mm": 190.8,
+   "depth_mm": 184.6
+  },
+  {
+   "up_mm": 830.0,
+   "points": 181,
+   "perimeter_mm": 559.7,
+   "area_mm2": 15260.4,
+   "width_mm": 190.5,
+   "depth_mm": 188.4
+  },
+  {
+   "up_mm": 835.0,
+   "points": 288,
+   "perimeter_mm": 569.9,
+   "area_mm2": 17124.7,
+   "width_mm": 190.0,
+   "depth_mm": 196.4
+  },
+  {
+   "up_mm": 840.0,
+   "points": 339,
+   "perimeter_mm": 571.7,
+   "area_mm2": 17651.0,
+   "width_mm": 190.5,
+   "depth_mm": 197.5
+  },
+  {
+   "up_mm": 845.0,
+   "points": 296,
+   "perimeter_mm": 570.0,
+   "area_mm2": 17561.7,
+   "width_mm": 190.7,
+   "depth_mm": 196.8
+  },
+  {
+   "up_mm": 850.0,
+   "points": 281,
+   "perimeter_mm": 569.3,
+   "area_mm2": 17739.0,
+   "width_mm": 190.3,
+   "depth_mm": 195.4
+  },
+  {
+   "up_mm": 855.0,
+   "points": 308,
+   "perimeter_mm": 577.2,
+   "area_mm2": 19730.0,
+   "width_mm": 191.7,
+   "depth_mm": 194.1
+  },
+  {
+   "up_mm": 860.0,
+   "points": 342,
+   "perimeter_mm": 575.1,
+   "area_mm2": 20106.7,
+   "width_mm": 187.6,
+   "depth_mm": 192.2
+  },
+  {
+   "up_mm": 865.0,
+   "points": 368,
+   "perimeter_mm": 575.7,
+   "area_mm2": 20409.8,
+   "width_mm": 184.6,
+   "depth_mm": 190.2
+  },
+  {
+   "up_mm": 870.0,
+   "points": 391,
+   "perimeter_mm": 580.4,
+   "area_mm2": 20921.9,
+   "width_mm": 184.5,
+   "depth_mm": 188.1
+  },
+  {
+   "up_mm": 875.0,
+   "points": 441,
+   "perimeter_mm": 599.3,
+   "area_mm2": 22757.2,
+   "width_mm": 203.0,
+   "depth_mm": 185.5
+  },
+  {
+   "up_mm": 880.0,
+   "points": 459,
+   "perimeter_mm": 612.6,
+   "area_mm2": 24438.9,
+   "width_mm": 209.4,
+   "depth_mm": 184.9
+  },
+  {
+   "up_mm": 885.0,
+   "points": 447,
+   "perimeter_mm": 619.9,
+   "area_mm2": 24960.3,
+   "width_mm": 212.6,
+   "depth_mm": 184.8
+  },
+  {
+   "up_mm": 890.0,
+   "points": 333,
+   "perimeter_mm": 625.9,
+   "area_mm2": 25463.4,
+   "width_mm": 215.1,
+   "depth_mm": 186.8
+  },
+  {
+   "up_mm": 895.0,
+   "points": 328,
+   "perimeter_mm": 630.0,
+   "area_mm2": 25842.9,
+   "width_mm": 216.7,
+   "depth_mm": 188.2
+  },
+  {
+   "up_mm": 900.0,
+   "points": 308,
+   "perimeter_mm": 632.7,
+   "area_mm2": 26029.5,
+   "width_mm": 217.5,
+   "depth_mm": 188.3
+  },
+  {
+   "up_mm": 905.0,
+   "points": 305,
+   "perimeter_mm": 634.5,
+   "area_mm2": 26153.0,
+   "width_mm": 217.7,
+   "depth_mm": 188.1
+  },
+  {
+   "up_mm": 910.0,
+   "points": 321,
+   "perimeter_mm": 633.8,
+   "area_mm2": 26431.5,
+   "width_mm": 217.2,
+   "depth_mm": 187.3
+  },
+  {
+   "up_mm": 915.0,
+   "points": 353,
+   "perimeter_mm": 632.5,
+   "area_mm2": 26552.9,
+   "width_mm": 216.2,
+   "depth_mm": 186.0
+  },
+  {
+   "up_mm": 920.0,
+   "points": 334,
+   "perimeter_mm": 628.4,
+   "area_mm2": 26294.2,
+   "width_mm": 214.0,
+   "depth_mm": 185.4
+  },
+  {
+   "up_mm": 925.0,
+   "points": 301,
+   "perimeter_mm": 620.9,
+   "area_mm2": 25422.0,
+   "width_mm": 211.2,
+   "depth_mm": 184.2
+  },
+  {
+   "up_mm": 930.0,
+   "points": 311,
+   "perimeter_mm": 611.3,
+   "area_mm2": 24243.1,
+   "width_mm": 207.4,
+   "depth_mm": 181.6
+  },
+  {
+   "up_mm": 935.0,
+   "points": 338,
+   "perimeter_mm": 604.9,
+   "area_mm2": 23574.5,
+   "width_mm": 208.6,
+   "depth_mm": 182.3
+  },
+  {
+   "up_mm": 940.0,
+   "points": 315,
+   "perimeter_mm": 589.3,
+   "area_mm2": 22086.8,
+   "width_mm": 203.4,
+   "depth_mm": 173.6
+  },
+  {
+   "up_mm": 945.0,
+   "points": 330,
+   "perimeter_mm": 579.1,
+   "area_mm2": 21035.2,
+   "width_mm": 202.0,
+   "depth_mm": 172.1
+  },
+  {
+   "up_mm": 950.0,
+   "points": 370,
+   "perimeter_mm": 567.2,
+   "area_mm2": 19740.0,
+   "width_mm": 198.4,
+   "depth_mm": 171.9
+  },
+  {
+   "up_mm": 955.0,
+   "points": 351,
+   "perimeter_mm": 549.0,
+   "area_mm2": 18217.0,
+   "width_mm": 192.1,
+   "depth_mm": 167.0
+  },
+  {
+   "up_mm": 960.0,
+   "points": 316,
+   "perimeter_mm": 521.7,
+   "area_mm2": 16773.8,
+   "width_mm": 181.0,
+   "depth_mm": 160.9
+  },
+  {
+   "up_mm": 965.0,
+   "points": 297,
+   "perimeter_mm": 483.6,
+   "area_mm2": 15281.0,
+   "width_mm": 160.2,
+   "depth_mm": 152.5
+  },
+  {
+   "up_mm": 970.0,
+   "points": 267,
+   "perimeter_mm": 479.9,
+   "area_mm2": 14319.5,
+   "width_mm": 161.0,
+   "depth_mm": 143.2
+  },
+  {
+   "up_mm": 975.0,
+   "points": 255,
+   "perimeter_mm": 445.7,
+   "area_mm2": 12127.8,
+   "width_mm": 144.9,
+   "depth_mm": 135.7
+  },
+  {
+   "up_mm": 980.0,
+   "points": 161,
+   "perimeter_mm": 390.0,
+   "area_mm2": 9213.4,
+   "width_mm": 121.5,
+   "depth_mm": 118.4
+  },
+  {
+   "up_mm": 985.0,
+   "points": 95,
+   "perimeter_mm": 260.6,
+   "area_mm2": 4014.6,
+   "width_mm": 77.3,
+   "depth_mm": 93.4
+  },
+  {
+   "up_mm": 990.0,
+   "points": 44,
+   "perimeter_mm": 202.5,
+   "area_mm2": 1625.6,
+   "width_mm": 43.0,
+   "depth_mm": 86.4
+  },
+  {
+   "up_mm": 995.0,
+   "points": 27,
+   "perimeter_mm": 159.6,
+   "area_mm2": 882.7,
+   "width_mm": 28.2,
+   "depth_mm": 71.9
+  }
+ ]
+}
