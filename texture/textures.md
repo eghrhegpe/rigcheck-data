@@ -1,6 +1,6 @@
 # 贴图库存审计（texaudit=1）
 
-根：`rigcheck-assets`　服装 22 套：**OK 7** / 黄 12 / 红 3
+根：`rigcheck-assets`　服装 22 套：**OK 8** / 黄 11 / 红 3
 
 ## 红项（现在拿不出可交付贴图）
 
@@ -34,10 +34,10 @@
 | 千恋万花-朝武芳乃 | 私服 | pack | `生成源（tripo3d-p2）/贴图生成（2K-基色）` | 2048 | B··· | v4 | - |
 | 千恋万花-朝武芳乃 | 私服 | pack | `生成源（tripo3d-p2）/贴图生成（2Kpbr）` | 2048 | BNRM | v4 | - |
 | 千恋万花-朝武芳乃 | 私服 | pack | `生成源（tripo3d-p2）/贴图生成（4K-基色）` | 4096 | B··· | v4 | - |
-| 千恋万花-朝武芳乃 | 私服 | pack | `生成源（tripo3d-p2）/贴图生成（4Kpbr）` | 4096 | BNRM | v4 | CROSS_OUTFIT |
+| 千恋万花-朝武芳乃 | 私服 | pack | `生成源（tripo3d-p2）/贴图生成（4Kpbr）` | 4096 | BNRM | v4 | - |
 | 千恋万花-朝武芳乃 | 私服 | glb_embedded | `生成源（tripo3d-p2）/贴图生成（2Kpbr）` | 2048 | BNRM | v4 | - |
 | 千恋万花-朝武芳乃 | 私服 | glb_embedded | `生成源（tripo3d-p2）/贴图生成（2K）` | 2048 | B··· | v4 | - |
-| 千恋万花-朝武芳乃 | 私服 | glb_embedded | `生成源（tripo3d-p2）/贴图生成（4Kpbr）` | 4096 | BNRM | v4 | CROSS_OUTFIT |
+| 千恋万花-朝武芳乃 | 私服 | glb_embedded | `生成源（tripo3d-p2）/贴图生成（4Kpbr）` | 4096 | BNRM | v4 | - |
 | 千恋万花-朝武芳乃 | 私服 | glb_embedded | `生成源（tripo3d-p2）/贴图生成（4K）` | 4096 | B··· | v4 | - |
 | 千恋万花-蕾娜 | 当地服饰 | pack | `生成源（混元3d-3.0）/贴图生成（4Kpbr-混元）` | 4096 | BNRM | - | NO_VERSION_TOKEN |
 | 千恋万花-鞍马小春 | 制服 | pack | `生成源（tripo3d-p2）/贴图生成（2K-基色-取自GLB）` | 2048 | B··· | v2 | - |
