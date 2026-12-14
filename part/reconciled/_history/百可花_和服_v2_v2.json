@@ -1,0 +1,793 @@
+{
+ "candidates_sha256": "d8189ed7a5e89761ef81a8605d45580d7e2dd1a5d34260e2c032d94d45bf7f8d",
+ "decisions": [
+  {
+   "action": "migrate_schema",
+   "migrated": [
+    "region_0001",
+    "region_unknown"
+   ],
+   "note": "region schema v1→v2：补 layer=unknown，不推断 garment（docs/912）"
+  }
+ ],
+ "generator": "part_region.py",
+ "history": [],
+ "manifest_sha256": "d8189ed7a5e89761ef81a8605d45580d7e2dd1a5d34260e2c032d94d45bf7f8d",
+ "metrics": {
+  "conflict_rate": 0.0,
+  "face_coverage": 1.0,
+  "note": "semantic_precision 只对人工确认的金标子集计算；未知率高不等于差，错标比 unknown 更糟",
+  "regions_confirmed": 0,
+  "regions_draft": 2,
+  "regions_in_review": 0,
+  "regions_total": 2,
+  "regions_unknown": 1,
+  "semantic_precision": null,
+  "shells_total": 119,
+  "unknown_rate": 0.7622
+ },
+ "problems": [],
+ "region_schema_version": 2,
+ "regions": [
+  {
+   "binding_role": "unknown",
+   "confidence": 0.6,
+   "evidence": {
+    "method": "geometry_demo",
+    "review_status": "draft",
+    "reviewer_note": "3 个壳并为同一语义区域（机制验证；不读 tripo_part_N，语义待人工）"
+   },
+   "face_count": 11564,
+   "geometry_candidates": [
+    {
+     "component_id": "shell_0010",
+     "confidence": 0.35,
+     "semantic": "torso"
+    },
+    {
+     "component_id": "shell_0015",
+     "confidence": 0.4,
+     "semantic": "body_ring"
+    }
+   ],
+   "layer": "unknown",
+   "layer_migrated_from": "absent",
+   "parent": null,
+   "region_id": "region_0001",
+   "semantic": "body_ring",
+   "shell_count": 3,
+   "shells": [
+    "shell_0010",
+    "shell_0011",
+    "shell_0015"
+   ],
+   "source_faces": [
+    [
+     2195,
+     2314
+    ],
+    [
+     2470,
+     2548
+    ],
+    [
+     3126,
+     3199
+    ],
+    [
+     3276,
+     3345
+    ],
+    [
+     3864,
+     4809
+    ],
+    [
+     4874,
+     6458
+    ],
+    [
+     6696,
+     6762
+    ],
+    [
+     7282,
+     7336
+    ],
+    [
+     9779,
+     10496
+    ],
+    [
+     11494,
+     11562
+    ],
+    [
+     12215,
+     12223
+    ],
+    [
+     12566,
+     12569
+    ],
+    [
+     12579,
+     12579
+    ],
+    [
+     14204,
+     14269
+    ],
+    [
+     14278,
+     14278
+    ],
+    [
+     16852,
+     17593
+    ],
+    [
+     18748,
+     18908
+    ],
+    [
+     22007,
+     23842
+    ],
+    [
+     29305,
+     29700
+    ],
+    [
+     31752,
+     32632
+    ],
+    [
+     33834,
+     34132
+    ],
+    [
+     36085,
+     36293
+    ],
+    [
+     40259,
+     42723
+    ],
+    [
+     44507,
+     45088
+    ],
+    [
+     45199,
+     45208
+    ],
+    [
+     48388,
+     48506
+    ]
+   ]
+  },
+  {
+   "binding_role": "unknown",
+   "confidence": 0.0,
+   "evidence": {
+    "method": "auto",
+    "review_status": "draft",
+    "reviewer_note": "reconcile 自动兜底：未被任何 region 认领的面"
+   },
+   "face_count": 37071,
+   "geometry_candidates": [],
+   "layer": "unknown",
+   "layer_migrated_from": "absent",
+   "parent": null,
+   "region_id": "region_unknown",
+   "semantic": "unknown",
+   "shell_count": 116,
+   "shells": [
+    "shell_0001",
+    "shell_0002",
+    "shell_0003",
+    "shell_0004",
+    "shell_0005",
+    "shell_0006",
+    "shell_0007",
+    "shell_0008",
+    "shell_0009",
+    "shell_0012",
+    "shell_0013",
+    "shell_0014",
+    "shell_0016",
+    "shell_0017",
+    "shell_0018",
+    "shell_0019",
+    "shell_0020",
+    "shell_0021",
+    "shell_0022",
+    "shell_0023",
+    "shell_0024",
+    "shell_0025",
+    "shell_0026",
+    "shell_0027",
+    "shell_0028",
+    "shell_0029",
+    "shell_0030",
+    "shell_0031",
+    "shell_0032",
+    "shell_0033",
+    "shell_0034",
+    "shell_0035",
+    "shell_0036",
+    "shell_0037",
+    "shell_0038",
+    "shell_0039",
+    "shell_0040",
+    "shell_0041",
+    "shell_0042",
+    "shell_0043",
+    "shell_0044",
+    "shell_0045",
+    "shell_0046",
+    "shell_0047",
+    "shell_0048",
+    "shell_0049",
+    "shell_0050",
+    "shell_0051",
+    "shell_0052",
+    "shell_0053",
+    "shell_0054",
+    "shell_0055",
+    "shell_0056",
+    "shell_0057",
+    "shell_0058",
+    "shell_0059",
+    "shell_0060",
+    "shell_0061",
+    "shell_0062",
+    "shell_0063",
+    "shell_0064",
+    "shell_0065",
+    "shell_0066",
+    "shell_0067",
+    "shell_0068",
+    "shell_0069",
+    "shell_0070",
+    "shell_0071",
+    "shell_0072",
+    "shell_0073",
+    "shell_0074",
+    "shell_0075",
+    "shell_0076",
+    "shell_0077",
+    "shell_0078",
+    "shell_0079",
+    "shell_0080",
+    "shell_0081",
+    "shell_0082",
+    "shell_0083",
+    "shell_0084",
+    "shell_0085",
+    "shell_0086",
+    "shell_0087",
+    "shell_0088",
+    "shell_0089",
+    "shell_0090",
+    "shell_0091",
+    "shell_0092",
+    "shell_0093",
+    "shell_0094",
+    "shell_0095",
+    "shell_0096",
+    "shell_0097",
+    "shell_0098",
+    "shell_0099",
+    "shell_0100",
+    "shell_0101",
+    "shell_0102",
+    "shell_0103",
+    "shell_0104",
+    "shell_0105",
+    "shell_0106",
+    "shell_0107",
+    "shell_0108",
+    "shell_0109",
+    "shell_0110",
+    "shell_0111",
+    "shell_0112",
+    "shell_0113",
+    "shell_0114",
+    "shell_0115",
+    "shell_0116",
+    "shell_0117",
+    "shell_0118",
+    "shell_0119"
+   ],
+   "source_faces": [
+    [
+     0,
+     2194
+    ],
+    [
+     2315,
+     2469
+    ],
+    [
+     2549,
+     3125
+    ],
+    [
+     3200,
+     3275
+    ],
+    [
+     3346,
+     3863
+    ],
+    [
+     4810,
+     4873
+    ],
+    [
+     6459,
+     6695
+    ],
+    [
+     6763,
+     7281
+    ],
+    [
+     7337,
+     9778
+    ],
+    [
+     10497,
+     11493
+    ],
+    [
+     11563,
+     12214
+    ],
+    [
+     12224,
+     12565
+    ],
+    [
+     12570,
+     12578
+    ],
+    [
+     12580,
+     14203
+    ],
+    [
+     14270,
+     14277
+    ],
+    [
+     14279,
+     16851
+    ],
+    [
+     17594,
+     18747
+    ],
+    [
+     18909,
+     22006
+    ],
+    [
+     23843,
+     29304
+    ],
+    [
+     29701,
+     31751
+    ],
+    [
+     32633,
+     33833
+    ],
+    [
+     34133,
+     36084
+    ],
+    [
+     36294,
+     40258
+    ],
+    [
+     42724,
+     44506
+    ],
+    [
+     45089,
+     45198
+    ],
+    [
+     45209,
+     48387
+    ],
+    [
+     48507,
+     48634
+    ]
+   ]
+  }
+ ],
+ "schema_migrations": [
+  {
+   "regions": [
+    "region_0001",
+    "region_unknown"
+   ],
+   "rule": "缺失 layer → unknown；不推断 garment",
+   "to": 2
+  }
+ ],
+ "schema_version": 1,
+ "shell_region_map": {
+  "shell_0001": [
+   "region_unknown"
+  ],
+  "shell_0002": [
+   "region_unknown"
+  ],
+  "shell_0003": [
+   "region_unknown"
+  ],
+  "shell_0004": [
+   "region_unknown"
+  ],
+  "shell_0005": [
+   "region_unknown"
+  ],
+  "shell_0006": [
+   "region_unknown"
+  ],
+  "shell_0007": [
+   "region_unknown"
+  ],
+  "shell_0008": [
+   "region_unknown"
+  ],
+  "shell_0009": [
+   "region_unknown"
+  ],
+  "shell_0010": [
+   "region_0001"
+  ],
+  "shell_0011": [
+   "region_0001"
+  ],
+  "shell_0012": [
+   "region_unknown"
+  ],
+  "shell_0013": [
+   "region_unknown"
+  ],
+  "shell_0014": [
+   "region_unknown"
+  ],
+  "shell_0015": [
+   "region_0001"
+  ],
+  "shell_0016": [
+   "region_unknown"
+  ],
+  "shell_0017": [
+   "region_unknown"
+  ],
+  "shell_0018": [
+   "region_unknown"
+  ],
+  "shell_0019": [
+   "region_unknown"
+  ],
+  "shell_0020": [
+   "region_unknown"
+  ],
+  "shell_0021": [
+   "region_unknown"
+  ],
+  "shell_0022": [
+   "region_unknown"
+  ],
+  "shell_0023": [
+   "region_unknown"
+  ],
+  "shell_0024": [
+   "region_unknown"
+  ],
+  "shell_0025": [
+   "region_unknown"
+  ],
+  "shell_0026": [
+   "region_unknown"
+  ],
+  "shell_0027": [
+   "region_unknown"
+  ],
+  "shell_0028": [
+   "region_unknown"
+  ],
+  "shell_0029": [
+   "region_unknown"
+  ],
+  "shell_0030": [
+   "region_unknown"
+  ],
+  "shell_0031": [
+   "region_unknown"
+  ],
+  "shell_0032": [
+   "region_unknown"
+  ],
+  "shell_0033": [
+   "region_unknown"
+  ],
+  "shell_0034": [
+   "region_unknown"
+  ],
+  "shell_0035": [
+   "region_unknown"
+  ],
+  "shell_0036": [
+   "region_unknown"
+  ],
+  "shell_0037": [
+   "region_unknown"
+  ],
+  "shell_0038": [
+   "region_unknown"
+  ],
+  "shell_0039": [
+   "region_unknown"
+  ],
+  "shell_0040": [
+   "region_unknown"
+  ],
+  "shell_0041": [
+   "region_unknown"
+  ],
+  "shell_0042": [
+   "region_unknown"
+  ],
+  "shell_0043": [
+   "region_unknown"
+  ],
+  "shell_0044": [
+   "region_unknown"
+  ],
+  "shell_0045": [
+   "region_unknown"
+  ],
+  "shell_0046": [
+   "region_unknown"
+  ],
+  "shell_0047": [
+   "region_unknown"
+  ],
+  "shell_0048": [
+   "region_unknown"
+  ],
+  "shell_0049": [
+   "region_unknown"
+  ],
+  "shell_0050": [
+   "region_unknown"
+  ],
+  "shell_0051": [
+   "region_unknown"
+  ],
+  "shell_0052": [
+   "region_unknown"
+  ],
+  "shell_0053": [
+   "region_unknown"
+  ],
+  "shell_0054": [
+   "region_unknown"
+  ],
+  "shell_0055": [
+   "region_unknown"
+  ],
+  "shell_0056": [
+   "region_unknown"
+  ],
+  "shell_0057": [
+   "region_unknown"
+  ],
+  "shell_0058": [
+   "region_unknown"
+  ],
+  "shell_0059": [
+   "region_unknown"
+  ],
+  "shell_0060": [
+   "region_unknown"
+  ],
+  "shell_0061": [
+   "region_unknown"
+  ],
+  "shell_0062": [
+   "region_unknown"
+  ],
+  "shell_0063": [
+   "region_unknown"
+  ],
+  "shell_0064": [
+   "region_unknown"
+  ],
+  "shell_0065": [
+   "region_unknown"
+  ],
+  "shell_0066": [
+   "region_unknown"
+  ],
+  "shell_0067": [
+   "region_unknown"
+  ],
+  "shell_0068": [
+   "region_unknown"
+  ],
+  "shell_0069": [
+   "region_unknown"
+  ],
+  "shell_0070": [
+   "region_unknown"
+  ],
+  "shell_0071": [
+   "region_unknown"
+  ],
+  "shell_0072": [
+   "region_unknown"
+  ],
+  "shell_0073": [
+   "region_unknown"
+  ],
+  "shell_0074": [
+   "region_unknown"
+  ],
+  "shell_0075": [
+   "region_unknown"
+  ],
+  "shell_0076": [
+   "region_unknown"
+  ],
+  "shell_0077": [
+   "region_unknown"
+  ],
+  "shell_0078": [
+   "region_unknown"
+  ],
+  "shell_0079": [
+   "region_unknown"
+  ],
+  "shell_0080": [
+   "region_unknown"
+  ],
+  "shell_0081": [
+   "region_unknown"
+  ],
+  "shell_0082": [
+   "region_unknown"
+  ],
+  "shell_0083": [
+   "region_unknown"
+  ],
+  "shell_0084": [
+   "region_unknown"
+  ],
+  "shell_0085": [
+   "region_unknown"
+  ],
+  "shell_0086": [
+   "region_unknown"
+  ],
+  "shell_0087": [
+   "region_unknown"
+  ],
+  "shell_0088": [
+   "region_unknown"
+  ],
+  "shell_0089": [
+   "region_unknown"
+  ],
+  "shell_0090": [
+   "region_unknown"
+  ],
+  "shell_0091": [
+   "region_unknown"
+  ],
+  "shell_0092": [
+   "region_unknown"
+  ],
+  "shell_0093": [
+   "region_unknown"
+  ],
+  "shell_0094": [
+   "region_unknown"
+  ],
+  "shell_0095": [
+   "region_unknown"
+  ],
+  "shell_0096": [
+   "region_unknown"
+  ],
+  "shell_0097": [
+   "region_unknown"
+  ],
+  "shell_0098": [
+   "region_unknown"
+  ],
+  "shell_0099": [
+   "region_unknown"
+  ],
+  "shell_0100": [
+   "region_unknown"
+  ],
+  "shell_0101": [
+   "region_unknown"
+  ],
+  "shell_0102": [
+   "region_unknown"
+  ],
+  "shell_0103": [
+   "region_unknown"
+  ],
+  "shell_0104": [
+   "region_unknown"
+  ],
+  "shell_0105": [
+   "region_unknown"
+  ],
+  "shell_0106": [
+   "region_unknown"
+  ],
+  "shell_0107": [
+   "region_unknown"
+  ],
+  "shell_0108": [
+   "region_unknown"
+  ],
+  "shell_0109": [
+   "region_unknown"
+  ],
+  "shell_0110": [
+   "region_unknown"
+  ],
+  "shell_0111": [
+   "region_unknown"
+  ],
+  "shell_0112": [
+   "region_unknown"
+  ],
+  "shell_0113": [
+   "region_unknown"
+  ],
+  "shell_0114": [
+   "region_unknown"
+  ],
+  "shell_0115": [
+   "region_unknown"
+  ],
+  "shell_0116": [
+   "region_unknown"
+  ],
+  "shell_0117": [
+   "region_unknown"
+  ],
+  "shell_0118": [
+   "region_unknown"
+  ],
+  "shell_0119": [
+   "region_unknown"
+  ]
+ },
+ "supersedes": {
+  "file": "百可花_和服.json",
+  "sha256": "fa20b2bb2e3bac18c61ab089eab04ffcabdf8b5bea07780eedafc69a62b11910",
+  "version": 1
+ },
+ "version": 2
+}

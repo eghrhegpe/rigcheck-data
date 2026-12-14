@@ -1,0 +1,1403 @@
+{
+ "candidates_sha256": null,
+ "decisions": [
+  {
+   "action": "migrate_schema",
+   "migrated": [
+    "region_unknown"
+   ],
+   "note": "region schema v1→v2：补 layer=unknown，不推断 garment（docs/912）"
+  }
+ ],
+ "generator": "part_region.py",
+ "history": [],
+ "manifest_sha256": "aaf0ee36c121dbeb7e61225966c941cd614eb00c5a7a0e59b7e8b5af7aeed3d8",
+ "metrics": {
+  "conflict_rate": 0.0,
+  "face_coverage": 1.0,
+  "note": "semantic_precision 只对人工确认的金标子集计算；未知率高不等于差，错标比 unknown 更糟",
+  "regions_confirmed": 0,
+  "regions_draft": 1,
+  "regions_in_review": 0,
+  "regions_total": 1,
+  "regions_unknown": 1,
+  "semantic_precision": null,
+  "shells_total": 332,
+  "unknown_rate": 1.0
+ },
+ "problems": [],
+ "region_schema_version": 2,
+ "regions": [
+  {
+   "binding_role": "unknown",
+   "confidence": 0.0,
+   "evidence": {
+    "method": "auto",
+    "review_status": "draft",
+    "reviewer_note": "reconcile 自动兜底：未被任何 region 认领的面"
+   },
+   "face_count": 45824,
+   "geometry_candidates": [],
+   "layer": "unknown",
+   "layer_migrated_from": "absent",
+   "parent": null,
+   "region_id": "region_unknown",
+   "semantic": "unknown",
+   "shell_count": 332,
+   "shells": [
+    "shell_0001",
+    "shell_0002",
+    "shell_0003",
+    "shell_0004",
+    "shell_0005",
+    "shell_0006",
+    "shell_0007",
+    "shell_0008",
+    "shell_0009",
+    "shell_0010",
+    "shell_0011",
+    "shell_0012",
+    "shell_0013",
+    "shell_0014",
+    "shell_0015",
+    "shell_0016",
+    "shell_0017",
+    "shell_0018",
+    "shell_0019",
+    "shell_0020",
+    "shell_0021",
+    "shell_0022",
+    "shell_0023",
+    "shell_0024",
+    "shell_0025",
+    "shell_0026",
+    "shell_0027",
+    "shell_0028",
+    "shell_0029",
+    "shell_0030",
+    "shell_0031",
+    "shell_0032",
+    "shell_0033",
+    "shell_0034",
+    "shell_0035",
+    "shell_0036",
+    "shell_0037",
+    "shell_0038",
+    "shell_0039",
+    "shell_0040",
+    "shell_0041",
+    "shell_0042",
+    "shell_0043",
+    "shell_0044",
+    "shell_0045",
+    "shell_0046",
+    "shell_0047",
+    "shell_0048",
+    "shell_0049",
+    "shell_0050",
+    "shell_0051",
+    "shell_0052",
+    "shell_0053",
+    "shell_0054",
+    "shell_0055",
+    "shell_0056",
+    "shell_0057",
+    "shell_0058",
+    "shell_0059",
+    "shell_0060",
+    "shell_0061",
+    "shell_0062",
+    "shell_0063",
+    "shell_0064",
+    "shell_0065",
+    "shell_0066",
+    "shell_0067",
+    "shell_0068",
+    "shell_0069",
+    "shell_0070",
+    "shell_0071",
+    "shell_0072",
+    "shell_0073",
+    "shell_0074",
+    "shell_0075",
+    "shell_0076",
+    "shell_0077",
+    "shell_0078",
+    "shell_0079",
+    "shell_0080",
+    "shell_0081",
+    "shell_0082",
+    "shell_0083",
+    "shell_0084",
+    "shell_0085",
+    "shell_0086",
+    "shell_0087",
+    "shell_0088",
+    "shell_0089",
+    "shell_0090",
+    "shell_0091",
+    "shell_0092",
+    "shell_0093",
+    "shell_0094",
+    "shell_0095",
+    "shell_0096",
+    "shell_0097",
+    "shell_0098",
+    "shell_0099",
+    "shell_0100",
+    "shell_0101",
+    "shell_0102",
+    "shell_0103",
+    "shell_0104",
+    "shell_0105",
+    "shell_0106",
+    "shell_0107",
+    "shell_0108",
+    "shell_0109",
+    "shell_0110",
+    "shell_0111",
+    "shell_0112",
+    "shell_0113",
+    "shell_0114",
+    "shell_0115",
+    "shell_0116",
+    "shell_0117",
+    "shell_0118",
+    "shell_0119",
+    "shell_0120",
+    "shell_0121",
+    "shell_0122",
+    "shell_0123",
+    "shell_0124",
+    "shell_0125",
+    "shell_0126",
+    "shell_0127",
+    "shell_0128",
+    "shell_0129",
+    "shell_0130",
+    "shell_0131",
+    "shell_0132",
+    "shell_0133",
+    "shell_0134",
+    "shell_0135",
+    "shell_0136",
+    "shell_0137",
+    "shell_0138",
+    "shell_0139",
+    "shell_0140",
+    "shell_0141",
+    "shell_0142",
+    "shell_0143",
+    "shell_0144",
+    "shell_0145",
+    "shell_0146",
+    "shell_0147",
+    "shell_0148",
+    "shell_0149",
+    "shell_0150",
+    "shell_0151",
+    "shell_0152",
+    "shell_0153",
+    "shell_0154",
+    "shell_0155",
+    "shell_0156",
+    "shell_0157",
+    "shell_0158",
+    "shell_0159",
+    "shell_0160",
+    "shell_0161",
+    "shell_0162",
+    "shell_0163",
+    "shell_0164",
+    "shell_0165",
+    "shell_0166",
+    "shell_0167",
+    "shell_0168",
+    "shell_0169",
+    "shell_0170",
+    "shell_0171",
+    "shell_0172",
+    "shell_0173",
+    "shell_0174",
+    "shell_0175",
+    "shell_0176",
+    "shell_0177",
+    "shell_0178",
+    "shell_0179",
+    "shell_0180",
+    "shell_0181",
+    "shell_0182",
+    "shell_0183",
+    "shell_0184",
+    "shell_0185",
+    "shell_0186",
+    "shell_0187",
+    "shell_0188",
+    "shell_0189",
+    "shell_0190",
+    "shell_0191",
+    "shell_0192",
+    "shell_0193",
+    "shell_0194",
+    "shell_0195",
+    "shell_0196",
+    "shell_0197",
+    "shell_0198",
+    "shell_0199",
+    "shell_0200",
+    "shell_0201",
+    "shell_0202",
+    "shell_0203",
+    "shell_0204",
+    "shell_0205",
+    "shell_0206",
+    "shell_0207",
+    "shell_0208",
+    "shell_0209",
+    "shell_0210",
+    "shell_0211",
+    "shell_0212",
+    "shell_0213",
+    "shell_0214",
+    "shell_0215",
+    "shell_0216",
+    "shell_0217",
+    "shell_0218",
+    "shell_0219",
+    "shell_0220",
+    "shell_0221",
+    "shell_0222",
+    "shell_0223",
+    "shell_0224",
+    "shell_0225",
+    "shell_0226",
+    "shell_0227",
+    "shell_0228",
+    "shell_0229",
+    "shell_0230",
+    "shell_0231",
+    "shell_0232",
+    "shell_0233",
+    "shell_0234",
+    "shell_0235",
+    "shell_0236",
+    "shell_0237",
+    "shell_0238",
+    "shell_0239",
+    "shell_0240",
+    "shell_0241",
+    "shell_0242",
+    "shell_0243",
+    "shell_0244",
+    "shell_0245",
+    "shell_0246",
+    "shell_0247",
+    "shell_0248",
+    "shell_0249",
+    "shell_0250",
+    "shell_0251",
+    "shell_0252",
+    "shell_0253",
+    "shell_0254",
+    "shell_0255",
+    "shell_0256",
+    "shell_0257",
+    "shell_0258",
+    "shell_0259",
+    "shell_0260",
+    "shell_0261",
+    "shell_0262",
+    "shell_0263",
+    "shell_0264",
+    "shell_0265",
+    "shell_0266",
+    "shell_0267",
+    "shell_0268",
+    "shell_0269",
+    "shell_0270",
+    "shell_0271",
+    "shell_0272",
+    "shell_0273",
+    "shell_0274",
+    "shell_0275",
+    "shell_0276",
+    "shell_0277",
+    "shell_0278",
+    "shell_0279",
+    "shell_0280",
+    "shell_0281",
+    "shell_0282",
+    "shell_0283",
+    "shell_0284",
+    "shell_0285",
+    "shell_0286",
+    "shell_0287",
+    "shell_0288",
+    "shell_0289",
+    "shell_0290",
+    "shell_0291",
+    "shell_0292",
+    "shell_0293",
+    "shell_0294",
+    "shell_0295",
+    "shell_0296",
+    "shell_0297",
+    "shell_0298",
+    "shell_0299",
+    "shell_0300",
+    "shell_0301",
+    "shell_0302",
+    "shell_0303",
+    "shell_0304",
+    "shell_0305",
+    "shell_0306",
+    "shell_0307",
+    "shell_0308",
+    "shell_0309",
+    "shell_0310",
+    "shell_0311",
+    "shell_0312",
+    "shell_0313",
+    "shell_0314",
+    "shell_0315",
+    "shell_0316",
+    "shell_0317",
+    "shell_0318",
+    "shell_0319",
+    "shell_0320",
+    "shell_0321",
+    "shell_0322",
+    "shell_0323",
+    "shell_0324",
+    "shell_0325",
+    "shell_0326",
+    "shell_0327",
+    "shell_0328",
+    "shell_0329",
+    "shell_0330",
+    "shell_0331",
+    "shell_0332"
+   ],
+   "source_faces": [
+    [
+     0,
+     45823
+    ]
+   ]
+  }
+ ],
+ "schema_migrations": [
+  {
+   "regions": [
+    "region_unknown"
+   ],
+   "rule": "缺失 layer → unknown；不推断 garment",
+   "to": 2
+  }
+ ],
+ "schema_version": 1,
+ "shell_region_map": {
+  "shell_0001": [
+   "region_unknown"
+  ],
+  "shell_0002": [
+   "region_unknown"
+  ],
+  "shell_0003": [
+   "region_unknown"
+  ],
+  "shell_0004": [
+   "region_unknown"
+  ],
+  "shell_0005": [
+   "region_unknown"
+  ],
+  "shell_0006": [
+   "region_unknown"
+  ],
+  "shell_0007": [
+   "region_unknown"
+  ],
+  "shell_0008": [
+   "region_unknown"
+  ],
+  "shell_0009": [
+   "region_unknown"
+  ],
+  "shell_0010": [
+   "region_unknown"
+  ],
+  "shell_0011": [
+   "region_unknown"
+  ],
+  "shell_0012": [
+   "region_unknown"
+  ],
+  "shell_0013": [
+   "region_unknown"
+  ],
+  "shell_0014": [
+   "region_unknown"
+  ],
+  "shell_0015": [
+   "region_unknown"
+  ],
+  "shell_0016": [
+   "region_unknown"
+  ],
+  "shell_0017": [
+   "region_unknown"
+  ],
+  "shell_0018": [
+   "region_unknown"
+  ],
+  "shell_0019": [
+   "region_unknown"
+  ],
+  "shell_0020": [
+   "region_unknown"
+  ],
+  "shell_0021": [
+   "region_unknown"
+  ],
+  "shell_0022": [
+   "region_unknown"
+  ],
+  "shell_0023": [
+   "region_unknown"
+  ],
+  "shell_0024": [
+   "region_unknown"
+  ],
+  "shell_0025": [
+   "region_unknown"
+  ],
+  "shell_0026": [
+   "region_unknown"
+  ],
+  "shell_0027": [
+   "region_unknown"
+  ],
+  "shell_0028": [
+   "region_unknown"
+  ],
+  "shell_0029": [
+   "region_unknown"
+  ],
+  "shell_0030": [
+   "region_unknown"
+  ],
+  "shell_0031": [
+   "region_unknown"
+  ],
+  "shell_0032": [
+   "region_unknown"
+  ],
+  "shell_0033": [
+   "region_unknown"
+  ],
+  "shell_0034": [
+   "region_unknown"
+  ],
+  "shell_0035": [
+   "region_unknown"
+  ],
+  "shell_0036": [
+   "region_unknown"
+  ],
+  "shell_0037": [
+   "region_unknown"
+  ],
+  "shell_0038": [
+   "region_unknown"
+  ],
+  "shell_0039": [
+   "region_unknown"
+  ],
+  "shell_0040": [
+   "region_unknown"
+  ],
+  "shell_0041": [
+   "region_unknown"
+  ],
+  "shell_0042": [
+   "region_unknown"
+  ],
+  "shell_0043": [
+   "region_unknown"
+  ],
+  "shell_0044": [
+   "region_unknown"
+  ],
+  "shell_0045": [
+   "region_unknown"
+  ],
+  "shell_0046": [
+   "region_unknown"
+  ],
+  "shell_0047": [
+   "region_unknown"
+  ],
+  "shell_0048": [
+   "region_unknown"
+  ],
+  "shell_0049": [
+   "region_unknown"
+  ],
+  "shell_0050": [
+   "region_unknown"
+  ],
+  "shell_0051": [
+   "region_unknown"
+  ],
+  "shell_0052": [
+   "region_unknown"
+  ],
+  "shell_0053": [
+   "region_unknown"
+  ],
+  "shell_0054": [
+   "region_unknown"
+  ],
+  "shell_0055": [
+   "region_unknown"
+  ],
+  "shell_0056": [
+   "region_unknown"
+  ],
+  "shell_0057": [
+   "region_unknown"
+  ],
+  "shell_0058": [
+   "region_unknown"
+  ],
+  "shell_0059": [
+   "region_unknown"
+  ],
+  "shell_0060": [
+   "region_unknown"
+  ],
+  "shell_0061": [
+   "region_unknown"
+  ],
+  "shell_0062": [
+   "region_unknown"
+  ],
+  "shell_0063": [
+   "region_unknown"
+  ],
+  "shell_0064": [
+   "region_unknown"
+  ],
+  "shell_0065": [
+   "region_unknown"
+  ],
+  "shell_0066": [
+   "region_unknown"
+  ],
+  "shell_0067": [
+   "region_unknown"
+  ],
+  "shell_0068": [
+   "region_unknown"
+  ],
+  "shell_0069": [
+   "region_unknown"
+  ],
+  "shell_0070": [
+   "region_unknown"
+  ],
+  "shell_0071": [
+   "region_unknown"
+  ],
+  "shell_0072": [
+   "region_unknown"
+  ],
+  "shell_0073": [
+   "region_unknown"
+  ],
+  "shell_0074": [
+   "region_unknown"
+  ],
+  "shell_0075": [
+   "region_unknown"
+  ],
+  "shell_0076": [
+   "region_unknown"
+  ],
+  "shell_0077": [
+   "region_unknown"
+  ],
+  "shell_0078": [
+   "region_unknown"
+  ],
+  "shell_0079": [
+   "region_unknown"
+  ],
+  "shell_0080": [
+   "region_unknown"
+  ],
+  "shell_0081": [
+   "region_unknown"
+  ],
+  "shell_0082": [
+   "region_unknown"
+  ],
+  "shell_0083": [
+   "region_unknown"
+  ],
+  "shell_0084": [
+   "region_unknown"
+  ],
+  "shell_0085": [
+   "region_unknown"
+  ],
+  "shell_0086": [
+   "region_unknown"
+  ],
+  "shell_0087": [
+   "region_unknown"
+  ],
+  "shell_0088": [
+   "region_unknown"
+  ],
+  "shell_0089": [
+   "region_unknown"
+  ],
+  "shell_0090": [
+   "region_unknown"
+  ],
+  "shell_0091": [
+   "region_unknown"
+  ],
+  "shell_0092": [
+   "region_unknown"
+  ],
+  "shell_0093": [
+   "region_unknown"
+  ],
+  "shell_0094": [
+   "region_unknown"
+  ],
+  "shell_0095": [
+   "region_unknown"
+  ],
+  "shell_0096": [
+   "region_unknown"
+  ],
+  "shell_0097": [
+   "region_unknown"
+  ],
+  "shell_0098": [
+   "region_unknown"
+  ],
+  "shell_0099": [
+   "region_unknown"
+  ],
+  "shell_0100": [
+   "region_unknown"
+  ],
+  "shell_0101": [
+   "region_unknown"
+  ],
+  "shell_0102": [
+   "region_unknown"
+  ],
+  "shell_0103": [
+   "region_unknown"
+  ],
+  "shell_0104": [
+   "region_unknown"
+  ],
+  "shell_0105": [
+   "region_unknown"
+  ],
+  "shell_0106": [
+   "region_unknown"
+  ],
+  "shell_0107": [
+   "region_unknown"
+  ],
+  "shell_0108": [
+   "region_unknown"
+  ],
+  "shell_0109": [
+   "region_unknown"
+  ],
+  "shell_0110": [
+   "region_unknown"
+  ],
+  "shell_0111": [
+   "region_unknown"
+  ],
+  "shell_0112": [
+   "region_unknown"
+  ],
+  "shell_0113": [
+   "region_unknown"
+  ],
+  "shell_0114": [
+   "region_unknown"
+  ],
+  "shell_0115": [
+   "region_unknown"
+  ],
+  "shell_0116": [
+   "region_unknown"
+  ],
+  "shell_0117": [
+   "region_unknown"
+  ],
+  "shell_0118": [
+   "region_unknown"
+  ],
+  "shell_0119": [
+   "region_unknown"
+  ],
+  "shell_0120": [
+   "region_unknown"
+  ],
+  "shell_0121": [
+   "region_unknown"
+  ],
+  "shell_0122": [
+   "region_unknown"
+  ],
+  "shell_0123": [
+   "region_unknown"
+  ],
+  "shell_0124": [
+   "region_unknown"
+  ],
+  "shell_0125": [
+   "region_unknown"
+  ],
+  "shell_0126": [
+   "region_unknown"
+  ],
+  "shell_0127": [
+   "region_unknown"
+  ],
+  "shell_0128": [
+   "region_unknown"
+  ],
+  "shell_0129": [
+   "region_unknown"
+  ],
+  "shell_0130": [
+   "region_unknown"
+  ],
+  "shell_0131": [
+   "region_unknown"
+  ],
+  "shell_0132": [
+   "region_unknown"
+  ],
+  "shell_0133": [
+   "region_unknown"
+  ],
+  "shell_0134": [
+   "region_unknown"
+  ],
+  "shell_0135": [
+   "region_unknown"
+  ],
+  "shell_0136": [
+   "region_unknown"
+  ],
+  "shell_0137": [
+   "region_unknown"
+  ],
+  "shell_0138": [
+   "region_unknown"
+  ],
+  "shell_0139": [
+   "region_unknown"
+  ],
+  "shell_0140": [
+   "region_unknown"
+  ],
+  "shell_0141": [
+   "region_unknown"
+  ],
+  "shell_0142": [
+   "region_unknown"
+  ],
+  "shell_0143": [
+   "region_unknown"
+  ],
+  "shell_0144": [
+   "region_unknown"
+  ],
+  "shell_0145": [
+   "region_unknown"
+  ],
+  "shell_0146": [
+   "region_unknown"
+  ],
+  "shell_0147": [
+   "region_unknown"
+  ],
+  "shell_0148": [
+   "region_unknown"
+  ],
+  "shell_0149": [
+   "region_unknown"
+  ],
+  "shell_0150": [
+   "region_unknown"
+  ],
+  "shell_0151": [
+   "region_unknown"
+  ],
+  "shell_0152": [
+   "region_unknown"
+  ],
+  "shell_0153": [
+   "region_unknown"
+  ],
+  "shell_0154": [
+   "region_unknown"
+  ],
+  "shell_0155": [
+   "region_unknown"
+  ],
+  "shell_0156": [
+   "region_unknown"
+  ],
+  "shell_0157": [
+   "region_unknown"
+  ],
+  "shell_0158": [
+   "region_unknown"
+  ],
+  "shell_0159": [
+   "region_unknown"
+  ],
+  "shell_0160": [
+   "region_unknown"
+  ],
+  "shell_0161": [
+   "region_unknown"
+  ],
+  "shell_0162": [
+   "region_unknown"
+  ],
+  "shell_0163": [
+   "region_unknown"
+  ],
+  "shell_0164": [
+   "region_unknown"
+  ],
+  "shell_0165": [
+   "region_unknown"
+  ],
+  "shell_0166": [
+   "region_unknown"
+  ],
+  "shell_0167": [
+   "region_unknown"
+  ],
+  "shell_0168": [
+   "region_unknown"
+  ],
+  "shell_0169": [
+   "region_unknown"
+  ],
+  "shell_0170": [
+   "region_unknown"
+  ],
+  "shell_0171": [
+   "region_unknown"
+  ],
+  "shell_0172": [
+   "region_unknown"
+  ],
+  "shell_0173": [
+   "region_unknown"
+  ],
+  "shell_0174": [
+   "region_unknown"
+  ],
+  "shell_0175": [
+   "region_unknown"
+  ],
+  "shell_0176": [
+   "region_unknown"
+  ],
+  "shell_0177": [
+   "region_unknown"
+  ],
+  "shell_0178": [
+   "region_unknown"
+  ],
+  "shell_0179": [
+   "region_unknown"
+  ],
+  "shell_0180": [
+   "region_unknown"
+  ],
+  "shell_0181": [
+   "region_unknown"
+  ],
+  "shell_0182": [
+   "region_unknown"
+  ],
+  "shell_0183": [
+   "region_unknown"
+  ],
+  "shell_0184": [
+   "region_unknown"
+  ],
+  "shell_0185": [
+   "region_unknown"
+  ],
+  "shell_0186": [
+   "region_unknown"
+  ],
+  "shell_0187": [
+   "region_unknown"
+  ],
+  "shell_0188": [
+   "region_unknown"
+  ],
+  "shell_0189": [
+   "region_unknown"
+  ],
+  "shell_0190": [
+   "region_unknown"
+  ],
+  "shell_0191": [
+   "region_unknown"
+  ],
+  "shell_0192": [
+   "region_unknown"
+  ],
+  "shell_0193": [
+   "region_unknown"
+  ],
+  "shell_0194": [
+   "region_unknown"
+  ],
+  "shell_0195": [
+   "region_unknown"
+  ],
+  "shell_0196": [
+   "region_unknown"
+  ],
+  "shell_0197": [
+   "region_unknown"
+  ],
+  "shell_0198": [
+   "region_unknown"
+  ],
+  "shell_0199": [
+   "region_unknown"
+  ],
+  "shell_0200": [
+   "region_unknown"
+  ],
+  "shell_0201": [
+   "region_unknown"
+  ],
+  "shell_0202": [
+   "region_unknown"
+  ],
+  "shell_0203": [
+   "region_unknown"
+  ],
+  "shell_0204": [
+   "region_unknown"
+  ],
+  "shell_0205": [
+   "region_unknown"
+  ],
+  "shell_0206": [
+   "region_unknown"
+  ],
+  "shell_0207": [
+   "region_unknown"
+  ],
+  "shell_0208": [
+   "region_unknown"
+  ],
+  "shell_0209": [
+   "region_unknown"
+  ],
+  "shell_0210": [
+   "region_unknown"
+  ],
+  "shell_0211": [
+   "region_unknown"
+  ],
+  "shell_0212": [
+   "region_unknown"
+  ],
+  "shell_0213": [
+   "region_unknown"
+  ],
+  "shell_0214": [
+   "region_unknown"
+  ],
+  "shell_0215": [
+   "region_unknown"
+  ],
+  "shell_0216": [
+   "region_unknown"
+  ],
+  "shell_0217": [
+   "region_unknown"
+  ],
+  "shell_0218": [
+   "region_unknown"
+  ],
+  "shell_0219": [
+   "region_unknown"
+  ],
+  "shell_0220": [
+   "region_unknown"
+  ],
+  "shell_0221": [
+   "region_unknown"
+  ],
+  "shell_0222": [
+   "region_unknown"
+  ],
+  "shell_0223": [
+   "region_unknown"
+  ],
+  "shell_0224": [
+   "region_unknown"
+  ],
+  "shell_0225": [
+   "region_unknown"
+  ],
+  "shell_0226": [
+   "region_unknown"
+  ],
+  "shell_0227": [
+   "region_unknown"
+  ],
+  "shell_0228": [
+   "region_unknown"
+  ],
+  "shell_0229": [
+   "region_unknown"
+  ],
+  "shell_0230": [
+   "region_unknown"
+  ],
+  "shell_0231": [
+   "region_unknown"
+  ],
+  "shell_0232": [
+   "region_unknown"
+  ],
+  "shell_0233": [
+   "region_unknown"
+  ],
+  "shell_0234": [
+   "region_unknown"
+  ],
+  "shell_0235": [
+   "region_unknown"
+  ],
+  "shell_0236": [
+   "region_unknown"
+  ],
+  "shell_0237": [
+   "region_unknown"
+  ],
+  "shell_0238": [
+   "region_unknown"
+  ],
+  "shell_0239": [
+   "region_unknown"
+  ],
+  "shell_0240": [
+   "region_unknown"
+  ],
+  "shell_0241": [
+   "region_unknown"
+  ],
+  "shell_0242": [
+   "region_unknown"
+  ],
+  "shell_0243": [
+   "region_unknown"
+  ],
+  "shell_0244": [
+   "region_unknown"
+  ],
+  "shell_0245": [
+   "region_unknown"
+  ],
+  "shell_0246": [
+   "region_unknown"
+  ],
+  "shell_0247": [
+   "region_unknown"
+  ],
+  "shell_0248": [
+   "region_unknown"
+  ],
+  "shell_0249": [
+   "region_unknown"
+  ],
+  "shell_0250": [
+   "region_unknown"
+  ],
+  "shell_0251": [
+   "region_unknown"
+  ],
+  "shell_0252": [
+   "region_unknown"
+  ],
+  "shell_0253": [
+   "region_unknown"
+  ],
+  "shell_0254": [
+   "region_unknown"
+  ],
+  "shell_0255": [
+   "region_unknown"
+  ],
+  "shell_0256": [
+   "region_unknown"
+  ],
+  "shell_0257": [
+   "region_unknown"
+  ],
+  "shell_0258": [
+   "region_unknown"
+  ],
+  "shell_0259": [
+   "region_unknown"
+  ],
+  "shell_0260": [
+   "region_unknown"
+  ],
+  "shell_0261": [
+   "region_unknown"
+  ],
+  "shell_0262": [
+   "region_unknown"
+  ],
+  "shell_0263": [
+   "region_unknown"
+  ],
+  "shell_0264": [
+   "region_unknown"
+  ],
+  "shell_0265": [
+   "region_unknown"
+  ],
+  "shell_0266": [
+   "region_unknown"
+  ],
+  "shell_0267": [
+   "region_unknown"
+  ],
+  "shell_0268": [
+   "region_unknown"
+  ],
+  "shell_0269": [
+   "region_unknown"
+  ],
+  "shell_0270": [
+   "region_unknown"
+  ],
+  "shell_0271": [
+   "region_unknown"
+  ],
+  "shell_0272": [
+   "region_unknown"
+  ],
+  "shell_0273": [
+   "region_unknown"
+  ],
+  "shell_0274": [
+   "region_unknown"
+  ],
+  "shell_0275": [
+   "region_unknown"
+  ],
+  "shell_0276": [
+   "region_unknown"
+  ],
+  "shell_0277": [
+   "region_unknown"
+  ],
+  "shell_0278": [
+   "region_unknown"
+  ],
+  "shell_0279": [
+   "region_unknown"
+  ],
+  "shell_0280": [
+   "region_unknown"
+  ],
+  "shell_0281": [
+   "region_unknown"
+  ],
+  "shell_0282": [
+   "region_unknown"
+  ],
+  "shell_0283": [
+   "region_unknown"
+  ],
+  "shell_0284": [
+   "region_unknown"
+  ],
+  "shell_0285": [
+   "region_unknown"
+  ],
+  "shell_0286": [
+   "region_unknown"
+  ],
+  "shell_0287": [
+   "region_unknown"
+  ],
+  "shell_0288": [
+   "region_unknown"
+  ],
+  "shell_0289": [
+   "region_unknown"
+  ],
+  "shell_0290": [
+   "region_unknown"
+  ],
+  "shell_0291": [
+   "region_unknown"
+  ],
+  "shell_0292": [
+   "region_unknown"
+  ],
+  "shell_0293": [
+   "region_unknown"
+  ],
+  "shell_0294": [
+   "region_unknown"
+  ],
+  "shell_0295": [
+   "region_unknown"
+  ],
+  "shell_0296": [
+   "region_unknown"
+  ],
+  "shell_0297": [
+   "region_unknown"
+  ],
+  "shell_0298": [
+   "region_unknown"
+  ],
+  "shell_0299": [
+   "region_unknown"
+  ],
+  "shell_0300": [
+   "region_unknown"
+  ],
+  "shell_0301": [
+   "region_unknown"
+  ],
+  "shell_0302": [
+   "region_unknown"
+  ],
+  "shell_0303": [
+   "region_unknown"
+  ],
+  "shell_0304": [
+   "region_unknown"
+  ],
+  "shell_0305": [
+   "region_unknown"
+  ],
+  "shell_0306": [
+   "region_unknown"
+  ],
+  "shell_0307": [
+   "region_unknown"
+  ],
+  "shell_0308": [
+   "region_unknown"
+  ],
+  "shell_0309": [
+   "region_unknown"
+  ],
+  "shell_0310": [
+   "region_unknown"
+  ],
+  "shell_0311": [
+   "region_unknown"
+  ],
+  "shell_0312": [
+   "region_unknown"
+  ],
+  "shell_0313": [
+   "region_unknown"
+  ],
+  "shell_0314": [
+   "region_unknown"
+  ],
+  "shell_0315": [
+   "region_unknown"
+  ],
+  "shell_0316": [
+   "region_unknown"
+  ],
+  "shell_0317": [
+   "region_unknown"
+  ],
+  "shell_0318": [
+   "region_unknown"
+  ],
+  "shell_0319": [
+   "region_unknown"
+  ],
+  "shell_0320": [
+   "region_unknown"
+  ],
+  "shell_0321": [
+   "region_unknown"
+  ],
+  "shell_0322": [
+   "region_unknown"
+  ],
+  "shell_0323": [
+   "region_unknown"
+  ],
+  "shell_0324": [
+   "region_unknown"
+  ],
+  "shell_0325": [
+   "region_unknown"
+  ],
+  "shell_0326": [
+   "region_unknown"
+  ],
+  "shell_0327": [
+   "region_unknown"
+  ],
+  "shell_0328": [
+   "region_unknown"
+  ],
+  "shell_0329": [
+   "region_unknown"
+  ],
+  "shell_0330": [
+   "region_unknown"
+  ],
+  "shell_0331": [
+   "region_unknown"
+  ],
+  "shell_0332": [
+   "region_unknown"
+  ]
+ },
+ "supersedes": {
+  "file": "战舰独角兽.json",
+  "sha256": "fc5ddb68d56eab978ff0315dfd242bc1cdf36fa3c9c3afc5bffc6615ff56c029",
+  "version": 1
+ },
+ "version": 2
+}
