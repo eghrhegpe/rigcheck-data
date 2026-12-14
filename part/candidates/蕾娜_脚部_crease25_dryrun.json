@@ -1,0 +1,36 @@
+{
+ "asset": "rigcheck-assets/千恋万花-蕾娜/当地服饰/生成源（混元3d-3.0）/蕾娜-混元v1.obj",
+ "sha256": "195b4cc9bc840c1021a582b031e93de342ab4441aa3863e01280357b6a8d023c",
+ "faces": 59854,
+ "window": {
+  "up_axis": "y",
+  "up_mm": [
+   0.0,
+   105.3
+  ],
+  "faces": 4082,
+  "ring": 8
+ },
+ "params": {
+  "crease_deg": 25.0,
+  "min_faces": 100,
+  "weld_mm": 0.1,
+  "up_axis": "y",
+  "height_mm": 1170.3,
+  "seam_source": "crease",
+  "texture": null,
+  "color_k": null,
+  "color_err": null,
+  "palette_hex": null
+ },
+ "candidates": 5,
+ "confirmed_faces": 3505,
+ "confirmed_share_of_window": 0.8586,
+ "fragment_faces": 577,
+ "fragment_share_of_window": 0.1414,
+ "unassigned_in_window": 0,
+ "overlap_faces": 0,
+ "face_id_max": 19800,
+ "verdict": "PASS",
+ "note": "dry-run 只验证面覆盖/不重叠/面号在界内；PASS 不代表语义正确，仍须人工签署（docs/913）"
+}
