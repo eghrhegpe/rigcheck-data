@@ -1,0 +1,64 @@
+{
+ "based_on": {
+  "manifest": "_rigcheck/reports/part/manifest/千恋万花-蕾娜/当地服饰/manifest.json",
+  "source_sha256": "195b4cc9bc840c1021a582b031e93de342ab4441aa3863e01280357b6a8d023c",
+  "weld_tolerance_mm": 0.1
+ },
+ "candidates": [
+  {
+   "component_id": "shell_0001",
+   "confidence": 0.35,
+   "evidence": [
+    "largest_shell(100.0% faces)",
+    "ring(ang_cov=1.00,cv=0.61)"
+   ],
+   "features": {
+    "ang_cover": 1.0,
+    "bbox": [
+     -0.4183,
+     -0.0,
+     -0.2114,
+     0.4209,
+     1.1703,
+     0.1155
+    ],
+    "component_id": "shell_0001",
+    "elong": 2.57,
+    "faces": 59854,
+    "hspan": 1.1703,
+    "points": 179562,
+    "radius_cv": 0.609,
+    "signed_vol": 0.021307,
+    "thin": 1.395,
+    "xspan": 0.8392,
+    "y_low_ratio": 0.0,
+    "y_top_ratio": 1.0,
+    "zspan": 0.3269
+   },
+   "role": "primary",
+   "semantic": "torso"
+  }
+ ],
+ "coverage": {
+  "candidate_face_share": 1.0,
+  "candidates": 1,
+  "components": 1,
+  "unresolved": 0
+ },
+ "generator": "part_classify.py",
+ "method": "geometry_only",
+ "model": {
+  "height": 1.1703,
+  "model_bbox": [
+   -0.4183,
+   -0.0,
+   -0.2114,
+   0.4209,
+   1.1703,
+   0.1155
+  ]
+ },
+ "note": "候选即假设：前后/左右/内外一律留 unknown，等视觉或人工确认；本文件不是结论。",
+ "schema_version": 1,
+ "unresolved": []
+}

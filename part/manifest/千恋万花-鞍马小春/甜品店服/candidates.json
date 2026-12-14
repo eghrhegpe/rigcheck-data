@@ -1,0 +1,163 @@
+{
+ "based_on": {
+  "manifest": "_rigcheck/reports/part/manifest/千恋万花-鞍马小春/甜品店服/manifest.json",
+  "source_sha256": "4215249709c3709ab1624ebbe626e5d11ed1d360cfa9c3d01b32d2cfa91c7df6",
+  "weld_tolerance_mm": 0.1
+ },
+ "candidates": [
+  {
+   "component_id": "shell_0011",
+   "confidence": 0.35,
+   "evidence": [
+    "largest_shell(32.6% faces)",
+    "ring(ang_cov=1.00,cv=0.54)"
+   ],
+   "features": {
+    "ang_cover": 1.0,
+    "bbox": [
+     -0.1067,
+     0.403,
+     -0.3451,
+     0.1756,
+     0.9888,
+     0.3363
+    ],
+    "component_id": "shell_0011",
+    "elong": 2.41,
+    "faces": 8815,
+    "hspan": 0.5857,
+    "points": 33293,
+    "radius_cv": 0.535,
+    "signed_vol": 0.030746,
+    "thin": 0.859,
+    "xspan": 0.2824,
+    "y_low_ratio": 0.405,
+    "y_top_ratio": 0.993,
+    "zspan": 0.6815
+   },
+   "role": "primary",
+   "semantic": "torso"
+  },
+  {
+   "component_id": "shell_0016",
+   "confidence": 0.4,
+   "evidence": [
+    "ring(ang_cov=0.88,cv=0.28)",
+    "segment(6.2% faces)"
+   ],
+   "features": {
+    "ang_cover": 0.875,
+    "bbox": [
+     -0.0828,
+     0.8036,
+     0.0432,
+     0.0642,
+     0.9863,
+     0.1077
+    ],
+    "component_id": "shell_0016",
+    "elong": 2.28,
+    "faces": 1689,
+    "hspan": 0.1827,
+    "points": 5942,
+    "radius_cv": 0.276,
+    "signed_vol": 0.001484,
+    "thin": 1.243,
+    "xspan": 0.147,
+    "y_low_ratio": 0.807,
+    "y_top_ratio": 0.99,
+    "zspan": 0.0645
+   },
+   "role": "primary",
+   "semantic": "body_ring"
+  },
+  {
+   "component_id": "shell_0029",
+   "confidence": 0.4,
+   "evidence": [
+    "ring(ang_cov=0.89,cv=0.25)",
+    "segment(7.0% faces)"
+   ],
+   "features": {
+    "ang_cover": 0.889,
+    "bbox": [
+     -0.076,
+     0.8031,
+     -0.117,
+     0.0681,
+     0.9824,
+     -0.0462
+    ],
+    "component_id": "shell_0029",
+    "elong": 2.03,
+    "faces": 1885,
+    "hspan": 0.1793,
+    "points": 6622,
+    "radius_cv": 0.25,
+    "signed_vol": 0.001572,
+    "thin": 1.244,
+    "xspan": 0.1441,
+    "y_low_ratio": 0.806,
+    "y_top_ratio": 0.986,
+    "zspan": 0.0708
+   },
+   "role": "primary",
+   "semantic": "body_ring"
+  }
+ ],
+ "coverage": {
+  "candidate_face_share": 0.458,
+  "candidates": 3,
+  "components": 35,
+  "unresolved": 32
+ },
+ "generator": "part_classify.py",
+ "method": "geometry_only",
+ "model": {
+  "height": 0.9961,
+  "model_bbox": [
+   -0.1756,
+   0.0,
+   -0.5,
+   0.1756,
+   0.9961,
+   0.5
+  ]
+ },
+ "note": "候选即假设：前后/左右/内外一律留 unknown，等视觉或人工确认；本文件不是结论。",
+ "schema_version": 1,
+ "unresolved": [
+  "shell_0001",
+  "shell_0002",
+  "shell_0003",
+  "shell_0004",
+  "shell_0005",
+  "shell_0006",
+  "shell_0007",
+  "shell_0008",
+  "shell_0009",
+  "shell_0010",
+  "shell_0012",
+  "shell_0013",
+  "shell_0014",
+  "shell_0015",
+  "shell_0017",
+  "shell_0018",
+  "shell_0019",
+  "shell_0020",
+  "shell_0021",
+  "shell_0022",
+  "shell_0023",
+  "shell_0024",
+  "shell_0025",
+  "shell_0026",
+  "shell_0027",
+  "shell_0028",
+  "shell_0030",
+  "shell_0031",
+  "shell_0032",
+  "shell_0033",
+  "shell_0034",
+  "shell_0035"
+ ]
+}

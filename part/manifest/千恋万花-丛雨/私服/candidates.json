@@ -1,0 +1,174 @@
+{
+ "based_on": {
+  "manifest": "_rigcheck/reports/part/manifest/千恋万花-丛雨/私服/manifest.json",
+  "source_sha256": "4982a0542dea511a05cde46d4027bdc197a0414ef011d6e78ee343b5bf637b65",
+  "weld_tolerance_mm": 0.1
+ },
+ "candidates": [
+  {
+   "component_id": "shell_0005",
+   "confidence": 0.4,
+   "evidence": [
+    "ring(ang_cov=1.00,cv=0.24)",
+    "segment(14.7% faces)"
+   ],
+   "features": {
+    "ang_cover": 1.0,
+    "bbox": [
+     -0.0515,
+     0.4048,
+     -0.1458,
+     0.1628,
+     0.604,
+     0.1453
+    ],
+    "component_id": "shell_0005",
+    "elong": 1.36,
+    "faces": 7514,
+    "hspan": 0.1992,
+    "points": 22542,
+    "radius_cv": 0.242,
+    "signed_vol": 0.001573,
+    "thin": 0.685,
+    "xspan": 0.2144,
+    "y_low_ratio": 0.405,
+    "y_top_ratio": 0.604,
+    "zspan": 0.291
+   },
+   "role": "primary",
+   "semantic": "body_ring"
+  },
+  {
+   "component_id": "shell_0012",
+   "confidence": 0.4,
+   "evidence": [
+    "ring(ang_cov=0.99,cv=0.30)",
+    "segment(10.3% faces)"
+   ],
+   "features": {
+    "ang_cover": 0.986,
+    "bbox": [
+     -0.0042,
+     0.5981,
+     -0.1106,
+     0.1248,
+     0.8076,
+     0.1101
+    ],
+    "component_id": "shell_0012",
+    "elong": 1.71,
+    "faces": 5235,
+    "hspan": 0.2095,
+    "points": 15705,
+    "radius_cv": 0.3,
+    "signed_vol": 0.002045,
+    "thin": 0.949,
+    "xspan": 0.1289,
+    "y_low_ratio": 0.598,
+    "y_top_ratio": 0.808,
+    "zspan": 0.2207
+   },
+   "role": "primary",
+   "semantic": "body_ring"
+  },
+  {
+   "component_id": "shell_0013",
+   "confidence": 0.45,
+   "evidence": [
+    "largest_shell(21.6% faces)",
+    "ring(ang_cov=1.00,cv=0.26)"
+   ],
+   "features": {
+    "ang_cover": 1.0,
+    "bbox": [
+     -0.0266,
+     0.7378,
+     -0.071,
+     0.1321,
+     0.9761,
+     0.0842
+    ],
+    "component_id": "shell_0013",
+    "elong": 1.02,
+    "faces": 11025,
+    "hspan": 0.2383,
+    "points": 33075,
+    "radius_cv": 0.263,
+    "signed_vol": 0.004572,
+    "thin": 1.502,
+    "xspan": 0.1587,
+    "y_low_ratio": 0.738,
+    "y_top_ratio": 0.977,
+    "zspan": 0.1553
+   },
+   "role": "primary",
+   "semantic": "body_ring"
+  }
+ ],
+ "coverage": {
+  "candidate_face_share": 0.467,
+  "candidates": 3,
+  "components": 46,
+  "unresolved": 43
+ },
+ "generator": "part_classify.py",
+ "method": "geometry_only",
+ "model": {
+  "height": 0.9995,
+  "model_bbox": [
+   -0.1667,
+   0.0,
+   -0.3899,
+   0.1667,
+   0.9995,
+   0.3899
+  ]
+ },
+ "note": "候选即假设：前后/左右/内外一律留 unknown，等视觉或人工确认；本文件不是结论。",
+ "schema_version": 1,
+ "unresolved": [
+  "shell_0001",
+  "shell_0002",
+  "shell_0003",
+  "shell_0004",
+  "shell_0006",
+  "shell_0007",
+  "shell_0008",
+  "shell_0009",
+  "shell_0010",
+  "shell_0011",
+  "shell_0014",
+  "shell_0015",
+  "shell_0016",
+  "shell_0017",
+  "shell_0018",
+  "shell_0019",
+  "shell_0020",
+  "shell_0021",
+  "shell_0022",
+  "shell_0023",
+  "shell_0024",
+  "shell_0025",
+  "shell_0026",
+  "shell_0027",
+  "shell_0028",
+  "shell_0029",
+  "shell_0030",
+  "shell_0031",
+  "shell_0032",
+  "shell_0033",
+  "shell_0034",
+  "shell_0035",
+  "shell_0036",
+  "shell_0037",
+  "shell_0038",
+  "shell_0039",
+  "shell_0040",
+  "shell_0041",
+  "shell_0042",
+  "shell_0043",
+  "shell_0044",
+  "shell_0045",
+  "shell_0046"
+ ]
+}

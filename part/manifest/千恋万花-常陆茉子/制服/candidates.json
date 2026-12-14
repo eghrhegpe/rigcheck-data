@@ -1,0 +1,137 @@
+{
+ "based_on": {
+  "manifest": "_rigcheck/reports/part/manifest/千恋万花-常陆茉子/制服/manifest.json",
+  "source_sha256": "2f0dd213414deba76e06c94168696ffdac4fc978de44b27e5bcb52a5ca0d6c2f",
+  "weld_tolerance_mm": 0.1
+ },
+ "candidates": [
+  {
+   "component_id": "shell_0011",
+   "confidence": 0.45,
+   "evidence": [
+    "largest_shell(27.0% faces)",
+    "ring(ang_cov=1.00,cv=0.26)"
+   ],
+   "features": {
+    "ang_cover": 1.0,
+    "bbox": [
+     -0.1267,
+     0.5757,
+     -0.0896,
+     0.0901,
+     0.9741,
+     0.0872
+    ],
+    "component_id": "shell_0011",
+    "elong": 1.23,
+    "faces": 13493,
+    "hspan": 0.3984,
+    "points": 40479,
+    "radius_cv": 0.257,
+    "signed_vol": 0.00319,
+    "thin": 1.838,
+    "xspan": 0.2168,
+    "y_low_ratio": 0.576,
+    "y_top_ratio": 0.975,
+    "zspan": 0.1768
+   },
+   "role": "primary",
+   "semantic": "body_ring"
+  },
+  {
+   "component_id": "shell_0018",
+   "confidence": 0.4,
+   "evidence": [
+    "ring(ang_cov=0.86,cv=0.21)",
+    "segment(7.9% faces)"
+   ],
+   "features": {
+    "ang_cover": 0.861,
+    "bbox": [
+     -0.0554,
+     0.7876,
+     -0.0623,
+     0.0593,
+     0.936,
+     0.0647
+    ],
+    "component_id": "shell_0018",
+    "elong": 1.11,
+    "faces": 3936,
+    "hspan": 0.1484,
+    "points": 11808,
+    "radius_cv": 0.209,
+    "signed_vol": -0.001782,
+    "thin": 1.169,
+    "xspan": 0.1147,
+    "y_low_ratio": 0.788,
+    "y_top_ratio": 0.936,
+    "zspan": 0.127
+   },
+   "role": "primary",
+   "semantic": "body_ring"
+  }
+ ],
+ "coverage": {
+  "candidate_face_share": 0.349,
+  "candidates": 2,
+  "components": 41,
+  "unresolved": 39
+ },
+ "generator": "part_classify.py",
+ "method": "geometry_only",
+ "model": {
+  "height": 0.9995,
+  "model_bbox": [
+   -0.1267,
+   0.0,
+   -0.3025,
+   0.1267,
+   0.9995,
+   0.3025
+  ]
+ },
+ "note": "候选即假设：前后/左右/内外一律留 unknown，等视觉或人工确认；本文件不是结论。",
+ "schema_version": 1,
+ "unresolved": [
+  "shell_0001",
+  "shell_0002",
+  "shell_0003",
+  "shell_0004",
+  "shell_0005",
+  "shell_0006",
+  "shell_0007",
+  "shell_0008",
+  "shell_0009",
+  "shell_0010",
+  "shell_0012",
+  "shell_0013",
+  "shell_0014",
+  "shell_0015",
+  "shell_0016",
+  "shell_0017",
+  "shell_0019",
+  "shell_0020",
+  "shell_0021",
+  "shell_0022",
+  "shell_0023",
+  "shell_0024",
+  "shell_0025",
+  "shell_0026",
+  "shell_0027",
+  "shell_0028",
+  "shell_0029",
+  "shell_0030",
+  "shell_0031",
+  "shell_0032",
+  "shell_0033",
+  "shell_0034",
+  "shell_0035",
+  "shell_0036",
+  "shell_0037",
+  "shell_0038",
+  "shell_0039",
+  "shell_0040",
+  "shell_0041"
+ ]
+}

@@ -1,0 +1,64 @@
+{
+ "based_on": {
+  "manifest": "_rigcheck/reports/part/manifest/樱花云-所长/常服/manifest.json",
+  "source_sha256": "f45985279316ee43dfb9a768da51861c82c912fcf9db78f877b4bef3da7a0241",
+  "weld_tolerance_mm": 0.1
+ },
+ "candidates": [
+  {
+   "component_id": "shell_0001",
+   "confidence": 0.35,
+   "evidence": [
+    "largest_shell(100.0% faces)",
+    "ring(ang_cov=1.00,cv=0.45)"
+   ],
+   "features": {
+    "ang_cover": 1.0,
+    "bbox": [
+     -0.4113,
+     -0.0,
+     -0.2302,
+     0.4106,
+     1.1441,
+     0.2477
+    ],
+    "component_id": "shell_0001",
+    "elong": 1.72,
+    "faces": 59938,
+    "hspan": 1.1441,
+    "points": 179814,
+    "radius_cv": 0.454,
+    "signed_vol": 0.028977,
+    "thin": 1.392,
+    "xspan": 0.8218,
+    "y_low_ratio": 0.0,
+    "y_top_ratio": 1.0,
+    "zspan": 0.4779
+   },
+   "role": "primary",
+   "semantic": "torso"
+  }
+ ],
+ "coverage": {
+  "candidate_face_share": 1.0,
+  "candidates": 1,
+  "components": 1,
+  "unresolved": 0
+ },
+ "generator": "part_classify.py",
+ "method": "geometry_only",
+ "model": {
+  "height": 1.1441,
+  "model_bbox": [
+   -0.4113,
+   -0.0,
+   -0.2302,
+   0.4106,
+   1.1441,
+   0.2477
+  ]
+ },
+ "note": "候选即假设：前后/左右/内外一律留 unknown，等视觉或人工确认；本文件不是结论。",
+ "schema_version": 1,
+ "unresolved": []
+}

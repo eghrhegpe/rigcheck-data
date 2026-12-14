@@ -1,0 +1,127 @@
+{
+ "based_on": {
+  "manifest": "_rigcheck/reports/part/manifest/千恋万花-朝武芳乃/寝衣装/manifest.json",
+  "source_sha256": "f3be551a2fd1136540d03c8c2fa27405dad9e98c9cdf93bf2ee80fa9204ed5f0",
+  "weld_tolerance_mm": 0.1
+ },
+ "candidates": [
+  {
+   "component_id": "shell_0001",
+   "confidence": 0.4,
+   "evidence": [
+    "ring(ang_cov=0.99,cv=0.26)",
+    "segment(11.5% faces)"
+   ],
+   "features": {
+    "ang_cover": 0.986,
+    "bbox": [
+     -0.1296,
+     0.1099,
+     -0.1785,
+     0.1599,
+     0.6489,
+     0.1785
+    ],
+    "component_id": "shell_0001",
+    "elong": 1.23,
+    "faces": 3197,
+    "hspan": 0.5391,
+    "points": 12184,
+    "radius_cv": 0.26,
+    "signed_vol": 0.000356,
+    "thin": 1.51,
+    "xspan": 0.2896,
+    "y_low_ratio": 0.11,
+    "y_top_ratio": 0.649,
+    "zspan": 0.3569
+   },
+   "role": "primary",
+   "semantic": "body_ring"
+  },
+  {
+   "component_id": "shell_0007",
+   "confidence": 0.35,
+   "evidence": [
+    "largest_shell(63.7% faces)",
+    "ring(ang_cov=1.00,cv=0.56)"
+   ],
+   "features": {
+    "ang_cover": 1.0,
+    "bbox": [
+     -0.1643,
+     0.375,
+     -0.3289,
+     0.1252,
+     0.9995,
+     0.3289
+    ],
+    "component_id": "shell_0007",
+    "elong": 2.27,
+    "faces": 17756,
+    "hspan": 0.6245,
+    "points": 68385,
+    "radius_cv": 0.558,
+    "signed_vol": 0.016994,
+    "thin": 0.95,
+    "xspan": 0.2896,
+    "y_low_ratio": 0.375,
+    "y_top_ratio": 1.0,
+    "zspan": 0.6577
+   },
+   "role": "primary",
+   "semantic": "torso"
+  }
+ ],
+ "coverage": {
+  "candidate_face_share": 0.751,
+  "candidates": 2,
+  "components": 31,
+  "unresolved": 29
+ },
+ "generator": "part_classify.py",
+ "method": "geometry_only",
+ "model": {
+  "height": 0.9995,
+  "model_bbox": [
+   -0.1643,
+   0.0,
+   -0.3948,
+   0.1643,
+   0.9995,
+   0.3948
+  ]
+ },
+ "note": "候选即假设：前后/左右/内外一律留 unknown，等视觉或人工确认；本文件不是结论。",
+ "schema_version": 1,
+ "unresolved": [
+  "shell_0002",
+  "shell_0003",
+  "shell_0004",
+  "shell_0005",
+  "shell_0006",
+  "shell_0008",
+  "shell_0009",
+  "shell_0010",
+  "shell_0011",
+  "shell_0012",
+  "shell_0013",
+  "shell_0014",
+  "shell_0015",
+  "shell_0016",
+  "shell_0017",
+  "shell_0018",
+  "shell_0019",
+  "shell_0020",
+  "shell_0021",
+  "shell_0022",
+  "shell_0023",
+  "shell_0024",
+  "shell_0025",
+  "shell_0026",
+  "shell_0027",
+  "shell_0028",
+  "shell_0029",
+  "shell_0030",
+  "shell_0031"
+ ]
+}

@@ -1,0 +1,117 @@
+{
+ "based_on": {
+  "manifest": "_rigcheck/reports/part/manifest/千恋万花-丛雨/寝間着/manifest.json",
+  "source_sha256": "7d8193f6d0e450903d6b12dc6d119d7efc2c6ec84fd71ff80dd6b434c39d24b2",
+  "weld_tolerance_mm": 0.1
+ },
+ "candidates": [
+  {
+   "component_id": "shell_0001",
+   "confidence": 0.4,
+   "evidence": [
+    "ring(ang_cov=0.99,cv=0.27)",
+    "segment(15.1% faces)"
+   ],
+   "features": {
+    "ang_cover": 0.986,
+    "bbox": [
+     0.009,
+     0.0,
+     -0.0837,
+     0.1482,
+     0.6123,
+     0.0784
+    ],
+    "component_id": "shell_0001",
+    "elong": 1.16,
+    "faces": 4158,
+    "hspan": 0.6123,
+    "points": 15886,
+    "radius_cv": 0.269,
+    "signed_vol": 0.002852,
+    "thin": 3.777,
+    "xspan": 0.1392,
+    "y_low_ratio": 0.0,
+    "y_top_ratio": 0.613,
+    "zspan": 0.1621
+   },
+   "role": "primary",
+   "semantic": "body_ring"
+  },
+  {
+   "component_id": "shell_0002",
+   "confidence": 0.35,
+   "evidence": [
+    "largest_shell(70.6% faces)",
+    "ring(ang_cov=1.00,cv=0.42)"
+   ],
+   "features": {
+    "ang_cover": 1.0,
+    "bbox": [
+     -0.1809,
+     0.2412,
+     -0.3484,
+     0.1482,
+     0.9995,
+     0.345
+    ],
+    "component_id": "shell_0002",
+    "elong": 2.11,
+    "faces": 19449,
+    "hspan": 0.7583,
+    "points": 74707,
+    "radius_cv": 0.425,
+    "signed_vol": 0.023679,
+    "thin": 1.094,
+    "xspan": 0.3291,
+    "y_low_ratio": 0.241,
+    "y_top_ratio": 1.0,
+    "zspan": 0.6934
+   },
+   "role": "primary",
+   "semantic": "torso"
+  }
+ ],
+ "coverage": {
+  "candidate_face_share": 0.857,
+  "candidates": 2,
+  "components": 21,
+  "unresolved": 19
+ },
+ "generator": "part_classify.py",
+ "method": "geometry_only",
+ "model": {
+  "height": 0.9995,
+  "model_bbox": [
+   -0.1809,
+   0.0,
+   -0.4392,
+   0.1809,
+   0.9995,
+   0.4392
+  ]
+ },
+ "note": "候选即假设：前后/左右/内外一律留 unknown，等视觉或人工确认；本文件不是结论。",
+ "schema_version": 1,
+ "unresolved": [
+  "shell_0003",
+  "shell_0004",
+  "shell_0005",
+  "shell_0006",
+  "shell_0007",
+  "shell_0008",
+  "shell_0009",
+  "shell_0010",
+  "shell_0011",
+  "shell_0012",
+  "shell_0013",
+  "shell_0014",
+  "shell_0015",
+  "shell_0016",
+  "shell_0017",
+  "shell_0018",
+  "shell_0019",
+  "shell_0020",
+  "shell_0021"
+ ]
+}

@@ -1,0 +1,159 @@
+{
+ "based_on": {
+  "manifest": "_rigcheck/reports/part/manifest/千恋万花-马庭芦花/私服/manifest.json",
+  "source_sha256": "2fbc31006ad6fb8dc8f4e3597990fd5092a1f7db5afef7a8065cccce595ac546",
+  "weld_tolerance_mm": 0.1
+ },
+ "candidates": [
+  {
+   "component_id": "shell_0001",
+   "confidence": 0.4,
+   "evidence": [
+    "ring(ang_cov=0.97,cv=0.21)",
+    "segment(6.9% faces)"
+   ],
+   "features": {
+    "ang_cover": 0.972,
+    "bbox": [
+     -0.1169,
+     0.1538,
+     -0.1604,
+     0.1169,
+     0.5542,
+     0.1589
+    ],
+    "component_id": "shell_0001",
+    "elong": 1.37,
+    "faces": 3617,
+    "hspan": 0.4004,
+    "points": 10851,
+    "radius_cv": 0.206,
+    "signed_vol": 0.00296,
+    "thin": 1.254,
+    "xspan": 0.2339,
+    "y_low_ratio": 0.154,
+    "y_top_ratio": 0.554,
+    "zspan": 0.3193
+   },
+   "role": "primary",
+   "semantic": "body_ring"
+  },
+  {
+   "component_id": "shell_0010",
+   "confidence": 0.35,
+   "evidence": [
+    "largest_shell(40.0% faces)",
+    "ring(ang_cov=1.00,cv=0.48)"
+   ],
+   "features": {
+    "ang_cover": 1.0,
+    "bbox": [
+     -0.1057,
+     0.3125,
+     -0.282,
+     0.116,
+     0.9995,
+     0.2791
+    ],
+    "component_id": "shell_0010",
+    "elong": 2.53,
+    "faces": 21054,
+    "hspan": 0.687,
+    "points": 63162,
+    "radius_cv": 0.485,
+    "signed_vol": 0.027445,
+    "thin": 1.225,
+    "xspan": 0.2217,
+    "y_low_ratio": 0.313,
+    "y_top_ratio": 1.0,
+    "zspan": 0.561
+   },
+   "role": "primary",
+   "semantic": "torso"
+  }
+ ],
+ "coverage": {
+  "candidate_face_share": 0.469,
+  "candidates": 2,
+  "components": 63,
+  "unresolved": 61
+ },
+ "generator": "part_classify.py",
+ "method": "geometry_only",
+ "model": {
+  "height": 0.9995,
+  "model_bbox": [
+   -0.1169,
+   0.0,
+   -0.3474,
+   0.1169,
+   0.9995,
+   0.3474
+  ]
+ },
+ "note": "候选即假设：前后/左右/内外一律留 unknown，等视觉或人工确认；本文件不是结论。",
+ "schema_version": 1,
+ "unresolved": [
+  "shell_0002",
+  "shell_0003",
+  "shell_0004",
+  "shell_0005",
+  "shell_0006",
+  "shell_0007",
+  "shell_0008",
+  "shell_0009",
+  "shell_0011",
+  "shell_0012",
+  "shell_0013",
+  "shell_0014",
+  "shell_0015",
+  "shell_0016",
+  "shell_0017",
+  "shell_0018",
+  "shell_0019",
+  "shell_0020",
+  "shell_0021",
+  "shell_0022",
+  "shell_0023",
+  "shell_0024",
+  "shell_0025",
+  "shell_0026",
+  "shell_0027",
+  "shell_0028",
+  "shell_0029",
+  "shell_0030",
+  "shell_0031",
+  "shell_0032",
+  "shell_0033",
+  "shell_0034",
+  "shell_0035",
+  "shell_0036",
+  "shell_0037",
+  "shell_0038",
+  "shell_0039",
+  "shell_0040",
+  "shell_0041",
+  "shell_0042",
+  "shell_0043",
+  "shell_0044",
+  "shell_0045",
+  "shell_0046",
+  "shell_0047",
+  "shell_0048",
+  "shell_0049",
+  "shell_0050",
+  "shell_0051",
+  "shell_0052",
+  "shell_0053",
+  "shell_0054",
+  "shell_0055",
+  "shell_0056",
+  "shell_0057",
+  "shell_0058",
+  "shell_0059",
+  "shell_0060",
+  "shell_0061",
+  "shell_0062",
+  "shell_0063"
+ ]
+}
