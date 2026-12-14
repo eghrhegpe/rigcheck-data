@@ -1,0 +1,129 @@
+{
+ "candidates_sha256": null,
+ "generator": "part_region.py",
+ "manifest_sha256": "7d8193f6d0e450903d6b12dc6d119d7efc2c6ec84fd71ff80dd6b434c39d24b2",
+ "metrics": {
+  "conflict_rate": 0.0,
+  "face_coverage": 1.0,
+  "note": "semantic_precision 需金标子集才有意义，本阶段不填；未知率高不等于差，错标比 unknown 更糟",
+  "regions_confirmed": 0,
+  "regions_draft": 1,
+  "regions_total": 1,
+  "semantic_precision": null,
+  "shells_total": 21,
+  "unknown_rate": 1.0
+ },
+ "problems": [],
+ "regions": [
+  {
+   "binding_role": "unknown",
+   "confidence": 0.0,
+   "evidence": {
+    "method": "auto",
+    "review_status": "draft",
+    "reviewer_note": "reconcile 自动兜底：未被任何 region 认领的面"
+   },
+   "face_count": 27554,
+   "geometry_candidates": [],
+   "parent": null,
+   "region_id": "region_unknown",
+   "semantic": "unknown",
+   "shell_count": 21,
+   "shells": [
+    "shell_0001",
+    "shell_0002",
+    "shell_0003",
+    "shell_0004",
+    "shell_0005",
+    "shell_0006",
+    "shell_0007",
+    "shell_0008",
+    "shell_0009",
+    "shell_0010",
+    "shell_0011",
+    "shell_0012",
+    "shell_0013",
+    "shell_0014",
+    "shell_0015",
+    "shell_0016",
+    "shell_0017",
+    "shell_0018",
+    "shell_0019",
+    "shell_0020",
+    "shell_0021"
+   ],
+   "source_faces": [
+    [
+     0,
+     27553
+    ]
+   ]
+  }
+ ],
+ "schema_version": 1,
+ "shell_region_map": {
+  "shell_0001": [
+   "region_unknown"
+  ],
+  "shell_0002": [
+   "region_unknown"
+  ],
+  "shell_0003": [
+   "region_unknown"
+  ],
+  "shell_0004": [
+   "region_unknown"
+  ],
+  "shell_0005": [
+   "region_unknown"
+  ],
+  "shell_0006": [
+   "region_unknown"
+  ],
+  "shell_0007": [
+   "region_unknown"
+  ],
+  "shell_0008": [
+   "region_unknown"
+  ],
+  "shell_0009": [
+   "region_unknown"
+  ],
+  "shell_0010": [
+   "region_unknown"
+  ],
+  "shell_0011": [
+   "region_unknown"
+  ],
+  "shell_0012": [
+   "region_unknown"
+  ],
+  "shell_0013": [
+   "region_unknown"
+  ],
+  "shell_0014": [
+   "region_unknown"
+  ],
+  "shell_0015": [
+   "region_unknown"
+  ],
+  "shell_0016": [
+   "region_unknown"
+  ],
+  "shell_0017": [
+   "region_unknown"
+  ],
+  "shell_0018": [
+   "region_unknown"
+  ],
+  "shell_0019": [
+   "region_unknown"
+  ],
+  "shell_0020": [
+   "region_unknown"
+  ],
+  "shell_0021": [
+   "region_unknown"
+  ]
+ }
+}
