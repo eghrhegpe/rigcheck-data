@@ -1,0 +1,136 @@
+{
+ "schema_version": 1,
+ "generated_for": "G3.1",
+ "at": "2026-12-14",
+ "assets": [
+  {
+   "order": 1,
+   "asset": "蕾娜_当地服饰",
+   "why": "先验证：单一连通壳内能否切出多个语义",
+   "reconciled": "_rigcheck/reports/part/reconciled/蕾娜_当地服饰_v2.json",
+   "version": 2,
+   "source_sha256": "195b4cc9bc84",
+   "faces": 59854,
+   "shells": 1,
+   "regions_total": 1,
+   "biggest_region_share": 1.0,
+   "unknown_rate": 1.0,
+   "rows": [
+    {
+     "region_id": "region_unknown",
+     "semantic": "unknown",
+     "faces": 59854,
+     "status": "draft",
+     "shells": 1
+    }
+   ],
+   "biggest_shell_share": 1.0
+  },
+  {
+   "order": 2,
+   "asset": "百可花_和服",
+   "why": "再验证：多 Object/多壳是否干扰语义判断",
+   "reconciled": "_rigcheck/reports/part/reconciled/百可花_和服.json",
+   "version": 1,
+   "source_sha256": "d8189ed7a5e8",
+   "faces": 48635,
+   "shells": 119,
+   "regions_total": 2,
+   "biggest_region_share": 0.7622,
+   "unknown_rate": 0.7622,
+   "rows": [
+    {
+     "region_id": "region_0001",
+     "semantic": "body_ring",
+     "faces": 11564,
+     "status": "draft",
+     "shells": 3
+    },
+    {
+     "region_id": "region_unknown",
+     "semantic": "unknown",
+     "faces": 37071,
+     "status": "draft",
+     "shells": 116
+    }
+   ],
+   "biggest_shell_share": 0.1104
+  },
+  {
+   "order": 3,
+   "asset": "芳乃_私服",
+   "why": "确认已合并区域，补裙身",
+   "reconciled": "_rigcheck/reports/part/reconciled/芳乃_私服.json",
+   "version": 1,
+   "source_sha256": "2de6a8496c55",
+   "faces": 29807,
+   "shells": 65,
+   "regions_total": 2,
+   "biggest_region_share": 0.6066,
+   "unknown_rate": 0.3934,
+   "rows": [
+    {
+     "region_id": "region_0001",
+     "semantic": "body_ring",
+     "faces": 18081,
+     "status": "draft",
+     "shells": 3
+    },
+    {
+     "region_id": "region_unknown",
+     "semantic": "unknown",
+     "faces": 11726,
+     "status": "draft",
+     "shells": 62
+    }
+   ],
+   "biggest_shell_share": 0.368
+  },
+  {
+   "order": 4,
+   "asset": "丛雨寝間着",
+   "why": "重点：占比 70.6% 的大壳",
+   "reconciled": "_rigcheck/reports/part/reconciled/丛雨寝間着.json",
+   "version": 1,
+   "source_sha256": "7d8193f6d0e4",
+   "faces": 27554,
+   "shells": 21,
+   "regions_total": 1,
+   "biggest_region_share": 1.0,
+   "unknown_rate": 1.0,
+   "rows": [
+    {
+     "region_id": "region_unknown",
+     "semantic": "unknown",
+     "faces": 27554,
+     "status": "draft",
+     "shells": 21
+    }
+   ],
+   "biggest_shell_share": 0.7059
+  },
+  {
+   "order": 5,
+   "asset": "战舰独角兽",
+   "why": "处理 332 壳带来的复杂度",
+   "reconciled": "_rigcheck/reports/part/reconciled/战舰独角兽.json",
+   "version": 1,
+   "source_sha256": "aaf0ee36c121",
+   "faces": 45824,
+   "shells": 332,
+   "regions_total": 1,
+   "biggest_region_share": 1.0,
+   "unknown_rate": 1.0,
+   "rows": [
+    {
+     "region_id": "region_unknown",
+     "semantic": "unknown",
+     "faces": 45824,
+     "status": "draft",
+     "shells": 332
+    }
+   ],
+   "biggest_shell_share": 0.1464
+  }
+ ]
+}

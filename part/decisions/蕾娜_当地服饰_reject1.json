@@ -1,0 +1,47 @@
+{
+ "asset": "千恋万花-蕾娜/当地服饰",
+ "source_sha256": "195b4cc9bc840c1021a582b031e93de342ab4441aa3863e01280357b6a8d023c",
+ "action": "reject_region",
+ "region_ids": [
+  "region_0001",
+  "region_0002"
+ ],
+ "reason": "INVALID_GEOMETRIC_SPLIT",
+ "reviewer": "human:user",
+ "at": "2026-12-14T19:20:00+08:00",
+ "views": [
+  "+X",
+  "−X",
+  "+Z",
+  "−Z"
+ ],
+ "note": "两条 region 是把整件衣服按 z=0 平面分成两半，不是前片/后片：分割线穿过头顶与脚踝，两侧各 29,927 面完全相等；region_0001 的 29,927 面全部 z≥0（越界 0），region_0002 有 336 面 z>0。否决的是这次分区方案，不是「蕾娜有前后片」这件事；重划须用新 region id。",
+ "evidence": {
+  "split_plane": "z=0",
+  "face_count": [
+   29927,
+   29927
+  ],
+  "boundary_crosses_body": true,
+  "semantic_validity": false,
+  "z_stats": {
+   "region_0001": {
+    "mean": 0.0452,
+    "p01": 0.0017,
+    "p50": 0.0402,
+    "p99": 0.1037,
+    "z_lt0": 0
+   },
+   "region_0002": {
+    "mean": -0.0455,
+    "p01": -0.1951,
+    "p50": -0.0314,
+    "p99": 0.0001,
+    "z_gt0": 336
+   }
+  },
+  "visual": "_rigcheck/reports/part/blender/crosscheck_five_2026-12-14.json + 蕾娜_当地服饰_六视图.png"
+ },
+ "replacement_required": true,
+ "decision": "REJECTED"
+}
