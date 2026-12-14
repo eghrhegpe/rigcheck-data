@@ -20,11 +20,13 @@
   ],
   "note": "切面周长/面积为整层轮廓凸包（手贴腿时会把手算进去）；分腿高度是「下层网格何时连通」的二分结果，不是关节位置"
  },
+ "ground_contact": [],
  "ground_patches": [],
  "leg_merge_height_mm": null,
  "foot_patch_verts": [],
  "leg_length_proxy_mm": null,
- "merge_note": "两脚在 65% 高度内始终不连通：多壳资产把腿做成独立件",
+ "merge_status": "NO_VALID_INTERSECTION",
+ "merge_note": "测量范围内没有可用的双脚截面（脚不接地或低于最小顶点数）",
  "foot": {
   "note": "接地块长短边 = 最低 2% 高度处连通块 bbox；厚底鞋这里只量到接触面"
  },
@@ -35,6 +37,63 @@
   "depth_mm": 306.7
  },
  "narrowest_below_split": null,
+ "sections": [
+  {
+   "height_mm": 20.0,
+   "section": {
+    "height_mm": 20.0,
+    "points": 188,
+    "perimeter_mm": 390.8,
+    "area_mm2": 11195.4,
+    "width_mm": 104.1,
+    "depth_mm": 120.1
+   }
+  },
+  {
+   "height_mm": 60.0,
+   "section": {
+    "height_mm": 60.0,
+    "points": 140,
+    "perimeter_mm": 319.2,
+    "area_mm2": 6847.6,
+    "width_mm": 64.4,
+    "depth_mm": 116.4
+   }
+  },
+  {
+   "height_mm": 120.0,
+   "section": {
+    "height_mm": 120.0,
+    "points": 166,
+    "perimeter_mm": 808.9,
+    "area_mm2": 25724.1,
+    "width_mm": 119.6,
+    "depth_mm": 365.2
+   }
+  },
+  {
+   "height_mm": 180.0,
+   "section": {
+    "height_mm": 180.0,
+    "points": 178,
+    "perimeter_mm": 720.9,
+    "area_mm2": 21984.1,
+    "width_mm": 97.2,
+    "depth_mm": 321.9
+   }
+  },
+  {
+   "height_mm": 240.0,
+   "section": {
+    "height_mm": 240.0,
+    "points": 266,
+    "perimeter_mm": 728.7,
+    "area_mm2": 24221.5,
+    "width_mm": 103.8,
+    "depth_mm": 331.2
+   }
+  }
+ ],
  "profile": [
   {
    "up_mm": 0.0,

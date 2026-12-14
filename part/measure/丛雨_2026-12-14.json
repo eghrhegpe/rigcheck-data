@@ -20,6 +20,71 @@
   ],
   "note": "切面周长/面积为整层轮廓凸包（手贴腿时会把手算进去）；分腿高度是「下层网格何时连通」的二分结果，不是关节位置"
  },
+ "ground_contact": [
+  {
+   "verts": 984,
+   "length_mm": 134.8,
+   "width_mm": 51.3,
+   "top_mm": 19.5,
+   "definition": "GROUND_CONTACT_ONLY"
+  },
+  {
+   "verts": 546,
+   "length_mm": 88.9,
+   "width_mm": 49.8,
+   "top_mm": 19.5,
+   "definition": "GROUND_CONTACT_ONLY"
+  },
+  {
+   "verts": 502,
+   "length_mm": 134.3,
+   "width_mm": 49.3,
+   "top_mm": 17.1,
+   "definition": "GROUND_CONTACT_ONLY"
+  },
+  {
+   "verts": 68,
+   "length_mm": 13.7,
+   "width_mm": 9.8,
+   "top_mm": 11.7,
+   "definition": "GROUND_CONTACT_ONLY"
+  },
+  {
+   "verts": 42,
+   "length_mm": 7.3,
+   "width_mm": 6.3,
+   "top_mm": 10.3,
+   "definition": "GROUND_CONTACT_ONLY"
+  },
+  {
+   "verts": 39,
+   "length_mm": 6.8,
+   "width_mm": 5.9,
+   "top_mm": 10.3,
+   "definition": "GROUND_CONTACT_ONLY"
+  },
+  {
+   "verts": 38,
+   "length_mm": 6.8,
+   "width_mm": 5.4,
+   "top_mm": 9.8,
+   "definition": "GROUND_CONTACT_ONLY"
+  },
+  {
+   "verts": 37,
+   "length_mm": 10.3,
+   "width_mm": 4.4,
+   "top_mm": 9.3,
+   "definition": "GROUND_CONTACT_ONLY"
+  },
+  {
+   "verts": 31,
+   "length_mm": 6.8,
+   "width_mm": 6.8,
+   "top_mm": 10.3,
+   "definition": "GROUND_CONTACT_ONLY"
+  }
+ ],
  "ground_patches": [
   {
    "verts": 984,
@@ -82,6 +147,7 @@
   546
  ],
  "leg_length_proxy_mm": 508.8,
+ "merge_status": "OK",
  "merge_note": "",
  "foot": {
   "note": "接地块长短边 = 最低 2% 高度处连通块 bbox；厚底鞋这里只量到接触面"
@@ -98,6 +164,63 @@
   "width_mm": 41.4,
   "depth_mm": 113.1
  },
+ "sections": [
+  {
+   "height_mm": 20.0,
+   "section": {
+    "height_mm": 20.0,
+    "points": 117,
+    "perimeter_mm": 400.5,
+    "area_mm2": 11788.5,
+    "width_mm": 103.4,
+    "depth_mm": 123.7
+   }
+  },
+  {
+   "height_mm": 60.0,
+   "section": {
+    "height_mm": 60.0,
+    "points": 91,
+    "perimeter_mm": 285.2,
+    "area_mm2": 4843.5,
+    "width_mm": 46.3,
+    "depth_mm": 114.6
+   }
+  },
+  {
+   "height_mm": 120.0,
+   "section": {
+    "height_mm": 120.0,
+    "points": 38,
+    "perimeter_mm": 302.8,
+    "area_mm2": 5123.5,
+    "width_mm": 44.2,
+    "depth_mm": 123.6
+   }
+  },
+  {
+   "height_mm": 180.0,
+   "section": {
+    "height_mm": 180.0,
+    "points": 38,
+    "perimeter_mm": 357.4,
+    "area_mm2": 7597.1,
+    "width_mm": 57.4,
+    "depth_mm": 145.0
+   }
+  },
+  {
+   "height_mm": 240.0,
+   "section": {
+    "height_mm": 240.0,
+    "points": 42,
+    "perimeter_mm": 378.7,
+    "area_mm2": 8850.5,
+    "width_mm": 64.6,
+    "depth_mm": 153.9
+   }
+  }
+ ],
  "profile": [
   {
    "up_mm": 0.0,

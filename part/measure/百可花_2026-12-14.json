@@ -20,6 +20,22 @@
   ],
   "note": "切面周长/面积为整层轮廓凸包（手贴腿时会把手算进去）；分腿高度是「下层网格何时连通」的二分结果，不是关节位置"
  },
+ "ground_contact": [
+  {
+   "verts": 76,
+   "length_mm": 128.4,
+   "width_mm": 49.8,
+   "top_mm": 18.1,
+   "definition": "GROUND_CONTACT_ONLY"
+  },
+  {
+   "verts": 76,
+   "length_mm": 128.4,
+   "width_mm": 50.3,
+   "top_mm": 18.1,
+   "definition": "GROUND_CONTACT_ONLY"
+  }
+ ],
  "ground_patches": [
   {
    "verts": 76,
@@ -40,7 +56,8 @@
   76
  ],
  "leg_length_proxy_mm": null,
- "merge_note": "两脚在 65% 高度内始终不连通：多壳资产把腿做成独立件",
+ "merge_status": "NOT_APPLICABLE_MULTISHELL",
+ "merge_note": "两脚属于不同壳（多壳资产把腿做成独立件），合流高度不适用",
  "foot": {
   "note": "接地块长短边 = 最低 2% 高度处连通块 bbox；厚底鞋这里只量到接触面"
  },
@@ -51,6 +68,63 @@
   "depth_mm": 365.8
  },
  "narrowest_below_split": null,
+ "sections": [
+  {
+   "height_mm": 20.0,
+   "section": {
+    "height_mm": 20.0,
+    "points": 115,
+    "perimeter_mm": 407.0,
+    "area_mm2": 12055.3,
+    "width_mm": 118.2,
+    "depth_mm": 109.8
+   }
+  },
+  {
+   "height_mm": 60.0,
+   "section": {
+    "height_mm": 60.0,
+    "points": 133,
+    "perimeter_mm": 303.5,
+    "area_mm2": 5423.6,
+    "width_mm": 50.2,
+    "depth_mm": 122.4
+   }
+  },
+  {
+   "height_mm": 120.0,
+   "section": {
+    "height_mm": 120.0,
+    "points": 148,
+    "perimeter_mm": 313.2,
+    "area_mm2": 6115.2,
+    "width_mm": 55.0,
+    "depth_mm": 124.6
+   }
+  },
+  {
+   "height_mm": 180.0,
+   "section": {
+    "height_mm": 180.0,
+    "points": 76,
+    "perimeter_mm": 1164.9,
+    "area_mm2": 65400.4,
+    "width_mm": 232.3,
+    "depth_mm": 478.4
+   }
+  },
+  {
+   "height_mm": 240.0,
+   "section": {
+    "height_mm": 240.0,
+    "points": 89,
+    "perimeter_mm": 1534.3,
+    "area_mm2": 137401.3,
+    "width_mm": 359.8,
+    "depth_mm": 579.3
+   }
+  }
+ ],
  "profile": [
   {
    "up_mm": 0.0,
