@@ -1,0 +1,100 @@
+{
+ "rule": "只有 params.axis_audit.status=='VERIFIED' 的记录可被下游消费",
+ "entries": [
+  {
+   "path": "reports/part/candidates/render_蕾娜_seg40/_reconciled_used.json",
+   "status": "INVALIDATED_AXIS_ERROR",
+   "reason": "no_axis_audit（早于 2323b11 的 z 轴读数）"
+  },
+  {
+   "path": "reports/part/candidates/render_蕾娜_seg40/render_meta.json",
+   "status": "INVALIDATED_AXIS_ERROR",
+   "reason": "no_axis_audit（早于 2323b11 的 z 轴读数）"
+  },
+  {
+   "path": "reports/part/candidates/render_蕾娜_头部_crease25/render_meta.json",
+   "status": "INVALIDATED_AXIS_ERROR",
+   "reason": "no_axis_audit（早于 2323b11 的 z 轴读数）"
+  },
+  {
+   "path": "reports/part/candidates/render_蕾娜_头部_外观k4/render_meta.json",
+   "status": "INVALIDATED_AXIS_ERROR",
+   "reason": "no_axis_audit（早于 2323b11 的 z 轴读数）"
+  },
+  {
+   "path": "reports/part/candidates/render_蕾娜_头部_贴图/render_meta.json",
+   "status": "INVALIDATED_AXIS_ERROR",
+   "reason": "no_axis_audit（早于 2323b11 的 z 轴读数）"
+  },
+  {
+   "path": "reports/part/candidates/render_蕾娜_脚部_crease25/render_meta.json",
+   "status": "INVALIDATED_AXIS_ERROR",
+   "reason": "no_axis_audit（早于 2323b11 的 z 轴读数）"
+  },
+  {
+   "path": "reports/part/candidates/render_蕾娜_脚部_外观k4/render_meta.json",
+   "status": "INVALIDATED_AXIS_ERROR",
+   "reason": "no_axis_audit（早于 2323b11 的 z 轴读数）"
+  },
+  {
+   "path": "reports/part/candidates/render_蕾娜_脚部_贴图/render_meta.json",
+   "status": "INVALIDATED_AXIS_ERROR",
+   "reason": "no_axis_audit（早于 2323b11 的 z 轴读数）"
+  },
+  {
+   "path": "reports/part/candidates/丛雨_脚部_crease25.json",
+   "status": "VERIFIED",
+   "reason": "up_axis=y"
+  },
+  {
+   "path": "reports/part/candidates/战舰_脚部_crease25.json",
+   "status": "VERIFIED",
+   "reason": "up_axis=y"
+  },
+  {
+   "path": "reports/part/candidates/百可花_脚部_crease25.json",
+   "status": "VERIFIED",
+   "reason": "up_axis=y"
+  },
+  {
+   "path": "reports/part/candidates/芳乃_脚部_crease25.json",
+   "status": "VERIFIED",
+   "reason": "up_axis=y"
+  },
+  {
+   "path": "reports/part/candidates/蕾娜_seg40_dryrun_decision.json",
+   "status": "INVALIDATED_AXIS_ERROR",
+   "reason": "no_axis_audit（早于 2323b11 的 z 轴读数）"
+  },
+  {
+   "path": "reports/part/candidates/蕾娜_头部_crease25.json",
+   "status": "INVALIDATED_AXIS_ERROR",
+   "reason": "no_axis_audit（早于 2323b11 的 z 轴读数）"
+  },
+  {
+   "path": "reports/part/candidates/蕾娜_头部_外观k4.json",
+   "status": "INVALIDATED_AXIS_ERROR",
+   "reason": "no_axis_audit（早于 2323b11 的 z 轴读数）"
+  },
+  {
+   "path": "reports/part/candidates/蕾娜_当地服饰_seg40.json",
+   "status": "INVALIDATED_AXIS_ERROR",
+   "reason": "no_axis_audit（早于 2323b11 的 z 轴读数）"
+  },
+  {
+   "path": "reports/part/candidates/蕾娜_当地服饰_seg40_v2.json",
+   "status": "INVALIDATED_AXIS_ERROR",
+   "reason": "no_axis_audit（早于 2323b11 的 z 轴读数）"
+  },
+  {
+   "path": "reports/part/candidates/蕾娜_脚部_crease25.json",
+   "status": "VERIFIED",
+   "reason": "up_axis=y"
+  },
+  {
+   "path": "reports/part/candidates/蕾娜_脚部_外观k4.json",
+   "status": "INVALIDATED_AXIS_ERROR",
+   "reason": "no_axis_audit（早于 2323b11 的 z 轴读数）"
+  }
+ ]
+}
