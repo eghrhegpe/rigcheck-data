@@ -1,0 +1,226 @@
+{
+ "date": "2026-12-14",
+ "caliber": "同一正交投影（SC=min(W,H)/DIM*0.86、ortho=W/SC、900x840）；浏览器 Canvas 画家算法 vs Blender 5.2.5 Workbench flat z-buffer；像素按调色板归类比 region",
+ "assets": {
+  "蕾娜": {
+   "xpos": {
+    "iou": 0.981,
+    "bbox_delta_px": 1,
+    "region_agree": 0.9998,
+    "px_browser": 63388,
+    "px_blender": 62186
+   },
+   "xneg": {
+    "iou": 0.981,
+    "bbox_delta_px": 1,
+    "region_agree": 0.99972,
+    "px_browser": 63388,
+    "px_blender": 62186
+   },
+   "zpos": {
+    "iou": 0.983,
+    "bbox_delta_px": 1,
+    "region_agree": 0.9949,
+    "px_browser": 132395,
+    "px_blender": 130144
+   },
+   "zneg": {
+    "iou": 0.983,
+    "bbox_delta_px": 1,
+    "region_agree": 0.99925,
+    "px_browser": 132396,
+    "px_blender": 130144
+   },
+   "ypos": {
+    "iou": 0.9796,
+    "bbox_delta_px": 0,
+    "region_agree": 0.99957,
+    "px_browser": 44447,
+    "px_blender": 43539
+   },
+   "yneg": {
+    "iou": 0.9795,
+    "bbox_delta_px": 0,
+    "region_agree": 0.99945,
+    "px_browser": 44450,
+    "px_blender": 43539
+   }
+  },
+  "百可花": {
+   "xpos": {
+    "iou": 0.9825,
+    "bbox_delta_px": 1,
+    "region_agree": 0.9992,
+    "px_browser": 171629,
+    "px_blender": 168629
+   },
+   "xneg": {
+    "iou": 0.9824,
+    "bbox_delta_px": 1,
+    "region_agree": 0.99947,
+    "px_browser": 171645,
+    "px_blender": 168629
+   },
+   "zpos": {
+    "iou": 0.9776,
+    "bbox_delta_px": 1,
+    "region_agree": 0.99962,
+    "px_browser": 98211,
+    "px_blender": 96007
+   },
+   "zneg": {
+    "iou": 0.9775,
+    "bbox_delta_px": 1,
+    "region_agree": 0.99941,
+    "px_browser": 98219,
+    "px_blender": 96008
+   },
+   "ypos": {
+    "iou": 0.9837,
+    "bbox_delta_px": 1,
+    "region_agree": 0.99903,
+    "px_browser": 106633,
+    "px_blender": 104898
+   },
+   "yneg": {
+    "iou": 0.9837,
+    "bbox_delta_px": 1,
+    "region_agree": 0.99701,
+    "px_browser": 106639,
+    "px_blender": 104898
+   }
+  },
+  "芳乃": {
+   "xpos": {
+    "iou": 0.9803,
+    "bbox_delta_px": 1,
+    "region_agree": 0.99989,
+    "px_browser": 123827,
+    "px_blender": 121383
+   },
+   "xneg": {
+    "iou": 0.9803,
+    "bbox_delta_px": 1,
+    "region_agree": 0.99978,
+    "px_browser": 123820,
+    "px_blender": 121383
+   },
+   "zpos": {
+    "iou": 0.9664,
+    "bbox_delta_px": 1,
+    "region_agree": 0.99985,
+    "px_browser": 65301,
+    "px_blender": 63104
+   },
+   "zneg": {
+    "iou": 0.9664,
+    "bbox_delta_px": 1,
+    "region_agree": 0.99985,
+    "px_browser": 65296,
+    "px_blender": 63104
+   },
+   "ypos": {
+    "iou": 0.9684,
+    "bbox_delta_px": 0,
+    "region_agree": 0.99983,
+    "px_browser": 40184,
+    "px_blender": 38914
+   },
+   "yneg": {
+    "iou": 0.9683,
+    "bbox_delta_px": 0,
+    "region_agree": 0.99988,
+    "px_browser": 40187,
+    "px_blender": 38914
+   }
+  },
+  "丛雨": {
+   "xpos": {
+    "iou": 0.9746,
+    "bbox_delta_px": 1,
+    "region_agree": 1.0,
+    "px_browser": 156468,
+    "px_blender": 152500
+   },
+   "xneg": {
+    "iou": 0.9747,
+    "bbox_delta_px": 1,
+    "region_agree": 1.0,
+    "px_browser": 156452,
+    "px_blender": 152500
+   },
+   "zpos": {
+    "iou": 0.974,
+    "bbox_delta_px": 1,
+    "region_agree": 1.0,
+    "px_browser": 91236,
+    "px_blender": 88867
+   },
+   "zneg": {
+    "iou": 0.9741,
+    "bbox_delta_px": 1,
+    "region_agree": 1.0,
+    "px_browser": 91230,
+    "px_blender": 88868
+   },
+   "ypos": {
+    "iou": 0.9698,
+    "bbox_delta_px": 1,
+    "region_agree": 1.0,
+    "px_browser": 67051,
+    "px_blender": 65029
+   },
+   "yneg": {
+    "iou": 0.9699,
+    "bbox_delta_px": 1,
+    "region_agree": 1.0,
+    "px_browser": 67048,
+    "px_blender": 65029
+   }
+  },
+  "战舰": {
+   "xpos": {
+    "iou": 0.9785,
+    "bbox_delta_px": 1,
+    "region_agree": 1.0,
+    "px_browser": 135228,
+    "px_blender": 132314
+   },
+   "xneg": {
+    "iou": 0.9784,
+    "bbox_delta_px": 1,
+    "region_agree": 1.0,
+    "px_browser": 135229,
+    "px_blender": 132314
+   },
+   "zpos": {
+    "iou": 0.9742,
+    "bbox_delta_px": 1,
+    "region_agree": 1.0,
+    "px_browser": 86429,
+    "px_blender": 84198
+   },
+   "zneg": {
+    "iou": 0.9741,
+    "bbox_delta_px": 1,
+    "region_agree": 1.0,
+    "px_browser": 86434,
+    "px_blender": 84198
+   },
+   "ypos": {
+    "iou": 0.9862,
+    "bbox_delta_px": 0,
+    "region_agree": 1.0,
+    "px_browser": 58937,
+    "px_blender": 58124
+   },
+   "yneg": {
+    "iou": 0.9862,
+    "bbox_delta_px": 0,
+    "region_agree": 1.0,
+    "px_browser": 58940,
+    "px_blender": 58124
+   }
+  }
+ }
+}
