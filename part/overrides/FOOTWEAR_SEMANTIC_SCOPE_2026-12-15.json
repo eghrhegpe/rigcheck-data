@@ -1,0 +1,42 @@
+{
+ "policy_id": "FOOTWEAR_SEMANTIC_SCOPE",
+ "frozen_at": "2026-12-15",
+ "authority": "user_adjudication",
+ "rules": [
+  {
+   "object": "white_tabi",
+   "class": "not_shoe_body",
+   "also_not": "leg_or_body",
+   "handling": "ontology 无经证实的足袋语义时标 unknown 或暂挂 garment 语义，不得塞进 leg_or_body"
+  },
+  {
+   "object": "red_functional_strap",
+   "class": "shoe_body",
+   "condition": "必须看到面实际覆盖在鞋带结构上；颜色相近/邻接/靠近鞋底均不充分"
+  },
+  {
+   "object": "shoe_accessory",
+   "scope": "仅独立装饰件（非结构性挂件）",
+   "forbidden": "不用于收纳构成凉鞋主体的功能鞋带"
+  },
+  {
+   "object": "shoe_collar_upper_bound",
+   "definition": "鞋带自身最高结构边缘（连续实体边界）",
+   "not": "足袋口 / 脚踝最细处 / 固定高度阈值",
+   "note": "鞋带可能倾斜、左右不等高、局部交叉；跨越边界或无法确定归属的三角面保留 unknown"
+  }
+ ],
+ "consequences": [
+  "668 面维持 unknown，不重新分类",
+  "不创建 v2.1",
+  "v2 冻结，新版本另建并记录 supersedes"
+ ],
+ "measured_reference": {
+  "left_strap_like_faces": 123,
+  "height_p50_mm": 38.2,
+  "p90": 43.2,
+  "p99": 48.2,
+  "max": 50.8,
+  "usage": "仅作结构参考位置，不作分类阈值；鞋口上界以鞋带实体连续边界为准"
+ }
+}
