@@ -674,9 +674,9 @@
  "candidate_source": "symmetry_missing_candidate",
  "boundary_confidence": "pending",
  "evidence": [
-  "reports/part/overrides/蕾娜_右侧缺失候选_15-60_2026-12-15.json",
+  "reports/part/overrides/蕾娜_右侧未选镜像候选_15-60_2026-12-15.json",
   "reports/part/overrides/蕾娜_v2_对称性复核_2026-12-15.json",
   "docs/917-左右不对称检测与可判定夹具_2026-12-15.md"
  ],
- "note": "候选面集，不是 Override：镜像推导，未经人工确认，不构成边界；boundary_method 尚未成立，故不写该字段（12-15 裁决）。"
+ "note": "候选面集，不是 Override：镜像推导，未经人工确认，不构成边界。候选集命名 RIGHT_SIDE_UNSELECTED_MIRROR_CANDIDATES（右侧未选镜像对应候选），不是「缺失面」。candidate_source 保留已冻结枚举 symmetry_missing_candidate。"
 }
