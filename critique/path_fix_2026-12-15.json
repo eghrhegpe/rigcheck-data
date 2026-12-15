@@ -972,7 +972,8 @@
    "field": "landed"
   }
  ],
- "unresolved": [
+ "unresolved_evidence": [],
+ "unresolved_landed": [
   {
    "finding": "R4-F1",
    "path": "docs/105-defect_viewer_2026-11-29.md",
@@ -1378,5 +1379,20 @@
    "path": "docs/016",
    "why": "landed：归档目录里也没有同名文件"
   }
- ]
+ ],
+ "provenance": {
+  "head": "018c43143dd60c9537fc95fb3a661f5a518e088c",
+  "mode": "worktree",
+  "inputs": [
+   {
+    "path": "critique/ledger.json",
+    "read_mode": "worktree",
+    "sha256": "d90cfbd7195812ca9213da062cca9127cc2e03f07d5d2ad5f2b494c4426a9d0c",
+    "head_sha256": "d90cfbd7195812ca9213da062cca9127cc2e03f07d5d2ad5f2b494c4426a9d0c",
+    "note": null
+   }
+  ],
+  "tool": "input_provenance.py",
+  "schema": "v1"
+ }
 }
