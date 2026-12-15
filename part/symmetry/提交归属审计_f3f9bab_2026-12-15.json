@@ -1,0 +1,27 @@
+{
+ "kind": "commit_attribution_audit",
+ "commit_sha": "f3f9bab9c5e64030dae0546d8f6b5cd778c53397",
+ "commit_subject": "skirt: ProxyShapeAudit P0（只读）+ digest 拆 measurement/identity",
+ "commit_author": "doubao-agent",
+ "commit_date": "2026-12-15T08:38:49+08:00",
+ "finding": "该提交由并行会话创建，把我这边的对称筛查改动一并带入；提交说明只描述 skirt 工作，与其中 8 个 part/* 文件不对应。",
+ "carried_files": [
+  {"path": "part/part_override.py", "add": 5, "del": 2},
+  {"path": "part/part_sym_missing.py", "add": 200, "del": 0},
+  {"path": "part/part_symmetry.py", "add": 108, "del": 17},
+  {"path": "run.py", "add": 27, "del": 0},
+  {"path": "tests/fixtures/symmetry/ambiguous_axis.obj", "add": 14, "del": 0},
+  {"path": "tests/fixtures/symmetry/labels.json", "add": 14, "del": 14},
+  {"path": "tests/fixtures/symmetry/make_sym_fixtures.py", "add": 15, "del": 6},
+  {"path": "tests/test_part_symmetry.py", "add": 95, "del": 2}
+ ],
+ "verification": "内容完整（diffstat 与本地改动一致，测试 13/13 通过）；未重写历史，文件仍指向该 SHA。",
+ "not_verified": "未由用户侧独立核对提交对象；本记录只做归属标注，不替代验收。",
+ "own_commits": [
+  {"repo": "_rigcheck", "sha": "5198bcd", "subject": "feat(part): 左右不对称检测 + 可判定合成夹具 S-01..S-07"},
+  {"repo": "_rigcheck/reports", "sha": "382c9f7", "subject": "part/sym: 五套左右不对称读数 + 蕾娜 v2 对称性复核"},
+  {"repo": "_rigcheck/reports", "sha": "80ac9a9", "subject": "part/sym: 蕾娜右侧缺失候选 668 面 + 五套读数改三态"},
+  {"repo": "main", "sha": "b415014", "subject": "docs/917: 补 12-15 裁决落地"}
+ ],
+ "policy": "提交前必须 git diff --cached --name-only 核对；本仓库与并行会话共用索引，lock 冲突时轮询、不删 lock。"
+}
