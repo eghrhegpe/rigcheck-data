@@ -1,0 +1,56 @@
+{
+  "record_type": "candidate_set_status",
+  "candidate_set": "G3_43",
+  "asset": "千恋万花-蕾娜",
+  "asset_sha256": "195b4cc9bc840c1021a582b031e93de342ab4441aa3863e01280357b6a8d023c",
+  "status": "HISTORICAL_REVIEW_SET",
+  "active_review_eligibility": false,
+  "premise_status": "BOUNDARY_REFERENCE_INVALIDATED",
+  "premise_ref": "蕾娜_鞋带顶沿48.2mm_失效记录_2026-12-15.json",
+  "semantic_decision": "UNSIGNED",
+  "reclassification_required": true,
+  "source_override": "v2",
+  "source_override_hash": "f4a8adc44b7f",
+  "source_override_frozen": true,
+  "face_count": 43,
+  "tiering": {
+    "A_45.2_48.5": {
+      "n": 16,
+      "suggestion": "3 leg_or_body / 13 unknown",
+      "sign_status": "PAUSED_UNSIGNED"
+    },
+    "B_48.5_53.0": {
+      "n": 12,
+      "suggestion": "2 leg_or_body / 10 unknown",
+      "sign_status": "PAUSED_UNSIGNED"
+    },
+    "C_53.0_58.6": {
+      "n": 15,
+      "suggestion": "1 leg_or_body / 14 unknown（旧 max 门限）",
+      "sign_status": "PAUSED_UNSIGNED"
+    }
+  },
+  "retained": [
+    "原始 43 面面号集合（永久可追溯）",
+    "A/B/C 分档与逐面观察记录（历史审查记录）",
+    "5 条既有 leg_or_body 建议（暂停签署，不撤销、不视为已推翻）",
+    "3 条真实单边折脊疑点（17496 / 17487 / 17641）"
+  ],
+  "revoked": [
+    "当前作为左侧踝口越界审查集的资格"
+  ],
+  "not_done": [
+    "未创建新 Override",
+    "未签任何面",
+    "未把 43 面批量归入 shoe_body",
+    "未生成新一轮待审集合"
+  ],
+  "reviewer_decision": null,
+  "evidence_review_user": "2026-12-15 裁决：保留历史 cohort，撤销当前越界审查资格；不整体作废、不提前改判",
+  "archive": {
+    "status": "FINAL_ARCHIVED",
+    "archived_on": "2026-12-15",
+    "ref": "蕾娜_鞋口上界_P1_联合裁决_2026-12-15.json",
+    "note": "43 面长期挂在历史审查集；未签署、未重分类、未生成新待审集"
+  }
+}

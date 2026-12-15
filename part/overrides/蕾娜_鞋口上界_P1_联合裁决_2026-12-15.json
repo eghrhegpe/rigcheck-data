@@ -1,0 +1,218 @@
+{
+  "record_type": "boundary_adjudication",
+  "id": "P1",
+  "asset": "千恋万花-蕾娜",
+  "asset_sha256": "195b4cc9bc840c1021a582b031e93de342ab4441aa3863e01280357b6a8d023c",
+  "window_mm": [
+    45,
+    75
+  ],
+  "status": "BOUNDARY_UNRESOLVED",
+  "status_options": [
+    "SHOE_BODY_UPPER_EDGE",
+    "OTHER_STRUCTURE_BOUNDARY",
+    "BOUNDARY_UNRESOLVED"
+  ],
+  "evidence": {
+    "loops": {
+      "method": "0.25mm 步长切平面 + 0.35mm 端点量化 + 面号重叠追踪，单踝掩码 x<0 且径向 <=70mm",
+      "range_mm": [
+        36.0,
+        70.0
+      ],
+      "slices": 137,
+      "loop_count_by_height": {
+        "3_loops_mm": [
+          [
+            43.75,
+            44.25
+          ],
+          [
+            47.25,
+            48.5
+          ]
+        ],
+        "2_loops_mm": [
+          [
+            38.25,
+            41.75
+          ],
+          [
+            43.5,
+            43.5
+          ],
+          [
+            44.5,
+            52.75
+          ]
+        ],
+        "1_loop_mm": [
+          [
+            36.0,
+            38.0
+          ],
+          [
+            42.0,
+            43.25
+          ],
+          [
+            53.0,
+            70.0
+          ]
+        ]
+      },
+      "topological_event": {
+        "type": "loop_merge",
+        "height_mm": 52.75,
+        "note": "截面环数由 2/3 降为 1，53.0mm 以上恒为单环"
+      },
+      "perimeter_slope_mm_per_mm": {
+        "60-63": -4.11,
+        "63-66": -3.02,
+        "66-70": -1.61
+      },
+      "slope_r2": {
+        "60-63": 0.999,
+        "63-66": 0.942,
+        "66-70": 0.458
+      },
+      "conclusion": "60–70mm 内无环数变化、无分裂合并、面号重叠连续（66–83/片），仅周长收缩率在 66mm 附近由约 -4.3 降至 -1.6，属 C1 折变，不构成边界"
+    },
+    "ridge": {
+      "method": "共享边二面角 >=40°，单踝掩码，边中点高度 45–75mm",
+      "n_edges": 27,
+      "n_components": 5,
+      "height_range_mm": [
+        42.0,
+        64.4
+      ],
+      "angular_bins_10deg": {
+        "max_components": 10,
+        "of": 36
+      },
+      "max_angular_gap_deg": 230,
+      "three_fold_edges": [
+        {
+          "edge": [
+            4128,
+            4135
+          ],
+          "angle": 63.6,
+          "y_mm": 60.5
+        },
+        {
+          "edge": [
+            4114,
+            4128
+          ],
+          "angle": 60.9,
+          "y_mm": 62.0
+        },
+        {
+          "edge": [
+            4106,
+            4114
+          ],
+          "angle": 51.8,
+          "y_mm": 62.8
+        }
+      ],
+      "three_fold_component": {
+        "n_edges": 8,
+        "h_mm": [
+          43.7,
+          63.2
+        ],
+        "angular_bins": 9,
+        "max_gap_deg": 230
+      },
+      "conclusion": "三折边同属一个 8 边小分量，该分量方位覆盖约 130°、最大空档 230°，沿轮廓斜向延伸而非水平绕行；不构成闭合或近似闭合的结构边界"
+    },
+    "color": {
+      "ref": "蕾娜_鞋带顶沿48.2mm_失效记录_2026-12-15.json",
+      "red_cover_ge_50pct_mm": [
+        16.0,
+        64.0
+      ],
+      "note": "45–65mm 红面属同一连通表面（1518 面跨 13–85.1mm），颜色不能提供边界"
+    },
+    "uv_seams": {
+      "method": "UV 共享角点一致性判定接缝（容差 1e-4），单踝掩码 35–80mm",
+      "n_uv_islands": 1437,
+      "largest_island": {
+        "faces": 1361,
+        "h_mm": [
+          25.1,
+          640.0
+        ]
+      },
+      "seam_edges_in_band": 81,
+      "seam_height_percentiles": {
+        "p25": 40.2,
+        "p50": 46.7,
+        "p75": 60.5,
+        "p90": 63.9
+      },
+      "top_components": [
+        {
+          "n_edges": 28,
+          "h_mm": [
+            33.7,
+            83.3
+          ],
+          "azimuth_bins_10deg": 11,
+          "max_gap_deg": 260
+        },
+        {
+          "n_edges": 26,
+          "h_mm": [
+            32.4,
+            90.3
+          ],
+          "azimuth_bins_10deg": 14,
+          "max_gap_deg": 210
+        }
+      ],
+      "conclusion": "UV 为混元自动图集，岛跨整条腿，接缝全为纵向泊位切缝，无横向闭合接缝 → 该证据轴不成立"
+    },
+    "crease_field": {
+      "method": "逐面共享边最大二面角，投影到 10°×1mm 场（单踝 35–85mm）",
+      "coverage_ge40deg_peak": {
+        "height_mm": 56.0,
+        "pct": 13.9
+      },
+      "coverage_by_height": {
+        "56": 13.9,
+        "58": 13.9,
+        "62": 11.1,
+        "66": 2.8,
+        "68_84": "0–2.8"
+      },
+      "shape": "斜向折边带：(约200°,55mm)→(300°,62mm)；低处 36–48mm 为窄方位竖直折边",
+      "conclusion": "全程无某高度接近 100% 的方位覆盖单峰 → 不存在横向结构边界；折边沿侧面轮廓斜走"
+    }
+  },
+  "joint_conclusion": {
+    "shoe_body_upper_edge": false,
+    "other_structure_boundary": false,
+    "reason": "五项证据均不支持下述任一：①63–66mm 为鞋体上界；②存在另一层闭合结构边界。环路无离散事件（仅 66mm 斜率折变，R²=0.46）、折脊不闭合（最大空档 230°、上止 64.4mm）、颜色连续无断点、UV 接缝为纵向自动图集切缝、折边场无横向单峰（峰值覆盖 13.9%）。唯一硬事件为 52.75mm 环数并合，位置在审查带内部，不能充当上沿。",
+    "status": "BOUNDARY_UNRESOLVED",
+    "semantic_authority": false,
+    "axes_tested": [
+      "loops",
+      "ridge",
+      "color",
+      "uv_seams",
+      "crease_field"
+    ]
+  },
+  "reviewer_decision": null,
+  "archive": {
+    "status": "FINAL_ARCHIVED",
+    "archived_on": "2026-12-15",
+    "archived_by_user_instruction": "先归档",
+    "manual_selection_axis": "NOT_STARTED（人工圈选未启用，留待后续）",
+    "reopen_condition": "仅在出现新的独立证据轴（人工圈选闭环度、外部语义参照、或换源模型）时重开",
+    "semantic_authority": false
+  }
+}

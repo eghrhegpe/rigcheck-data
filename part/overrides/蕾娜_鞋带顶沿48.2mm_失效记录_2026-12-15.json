@@ -1,0 +1,65 @@
+{
+  "record_type": "measurement_invalidation",
+  "asset": "千恋万花-蕾娜",
+  "asset_sha256": "195b4cc9bc840c1021a582b031e93de342ab4441aa3863e01280357b6a8d023c",
+  "measurement": {
+    "name": "鞋带顶沿参考位",
+    "value_mm": 48.2,
+    "status": "MEASUREMENT_ARTIFACT",
+    "reason": "COLOR_THRESHOLD_CONTAMINATION_AND_HEIGHT_WINDOW_TRUNCATION",
+    "semantic_authority": false,
+    "superseded_by": null
+  },
+  "original_method": {
+    "color_criterion": "Delta_rgb <= 25 相对单一亮红参照样本",
+    "height_window_mm": [
+      12,
+      55
+    ],
+    "selected_faces": 123,
+    "percentiles": {
+      "p50": 38.2,
+      "p90": 43.2,
+      "p99": 48.2,
+      "max": 50.8
+    }
+  },
+  "failure_analysis": [
+    "颜色判据过宽：Delta<=25 把连续暗红皮革整块计入，未区分结构",
+    "高度窗截断：查询带封顶 55mm，p99 与 max 均贴近窗上限，不能代表结构上沿",
+    "取 p99 而非结构上沿：统计量被当作边界，缺乏结构验证环节",
+    "红主导面自 44–46mm 连通至 85.1mm（1518 面单连通块），48.2mm 处无材质/结构断点"
+  ],
+  "remeasurement_2026_12_15": {
+    "height_range_mm": [
+      10,
+      90
+    ],
+    "step_mm": 0.5,
+    "metric": "红主导面积占切片总面积比例（R - max(G,B) >= 25）",
+    "red_cover_ge_50pct_range_mm": [
+      16.0,
+      64.0
+    ],
+    "cover_at_48_2mm_pct": 36.0,
+    "cover_89pct_at_mm": 64.0,
+    "cover_38pct_at_mm": 65.0,
+    "color_cluster_upper_extent_mm": 64.0,
+    "color_cluster_upper_extent_note": "颜色覆盖统计，仅作旁证，不接替 48.2 成为鞋口边界",
+    "verified_structure_upper_edge_mm": null,
+    "verified_structure_upper_edge_note": "未建立：颜色在 64–66mm 为覆盖率过渡带而非材质断点，且 45–65mm 红面属同一连通表面"
+  },
+  "discipline": {
+    "original_data_retained": true,
+    "frozen_scope_modified": false,
+    "frozen_scope_ref": "FOOTWEAR_SEMANTIC_SCOPE_2026-12-15.json",
+    "note": "旧测量值、方法与查询范围全部保留；仅在测量事件记录中标记失效，不改写已冻结的语义范围文件"
+  },
+  "reviewer_decision": null,
+  "evidence_review_user": "2026-12-15 批准标记 MEASUREMENT_ARTIFACT；明确 64.0mm 颜色上界不得接替 48.2mm 作为鞋口边界",
+  "archive": {
+    "status": "FINAL_ARCHIVED",
+    "archived_on": "2026-12-15",
+    "note": "失效判定归档；原始测量数据与方法保留"
+  }
+}
