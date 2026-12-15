@@ -2,6 +2,19 @@
  "up_axis": "y",
  "side_axis": "x",
  "side_mid_mm": 1.3,
+ "axis": {
+  "up_axis": "y",
+  "span_mm": {
+   "x": 783.4,
+   "z": 299.3
+  },
+  "span_ratio": 2.617,
+  "basis": "full_body_span",
+  "asymmetry": null,
+  "side_axis": "x",
+  "confidence": 1.617,
+  "status": "OK"
+ },
  "asymmetry": null,
  "shape_tol_mm": 3.5,
  "bands": [
@@ -102,7 +115,27 @@
    "status": "OK"
   }
  ],
- "verdict": "BILATERAL_OK",
+ "verdict": "SCREEN_PASS",
+ "policy": {
+  "area_delta_threshold": 0.35,
+  "mirror_far_point_ratio_threshold": 0.35,
+  "purpose": "candidate_screening",
+  "authority": "non_semantic",
+  "may_confirm_semantic": false,
+  "may_reject_asset_asymmetry": false,
+  "covers": [
+   "band_area_delta",
+   "mirror_shape_far_ratio",
+   "one_sided_geometry"
+  ],
+  "does_not_cover": [
+   "multi_layer_same_place",
+   "inner_outer_skin",
+   "hidden_shell_count",
+   "material_or_semantic_assignment"
+  ],
+  "known_blind_spot": "鞋壳与脚面共面时（蕾娜 15–60mm，p95 2.5mm）镜像判据看不见「被裸足顶替」"
+ },
  "flagged_bands": [],
  "asset": "rigcheck-assets/千恋万花-蕾娜/当地服饰/生成源（混元3d-3.0）/蕾娜-混元v1.obj",
  "sha256": "195b4cc9bc840c1021a582b031e93de342ab4441aa3863e01280357b6a8d023c",

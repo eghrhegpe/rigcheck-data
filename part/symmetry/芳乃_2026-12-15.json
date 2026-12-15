@@ -2,6 +2,19 @@
  "up_axis": "y",
  "side_axis": "z",
  "side_mid_mm": 0.0,
+ "axis": {
+  "up_axis": "y",
+  "span_mm": {
+   "x": 253.1,
+   "z": 726.6
+  },
+  "span_ratio": 2.87,
+  "basis": "full_body_span",
+  "asymmetry": null,
+  "side_axis": "z",
+  "confidence": 1.87,
+  "status": "OK"
+ },
  "asymmetry": null,
  "shape_tol_mm": 3.5,
  "bands": [
@@ -102,7 +115,27 @@
    "status": "WARN"
   }
  ],
- "verdict": "BILATERAL_WARN",
+ "verdict": "SCREEN_FLAG",
+ "policy": {
+  "area_delta_threshold": 0.35,
+  "mirror_far_point_ratio_threshold": 0.35,
+  "purpose": "candidate_screening",
+  "authority": "non_semantic",
+  "may_confirm_semantic": false,
+  "may_reject_asset_asymmetry": false,
+  "covers": [
+   "band_area_delta",
+   "mirror_shape_far_ratio",
+   "one_sided_geometry"
+  ],
+  "does_not_cover": [
+   "multi_layer_same_place",
+   "inner_outer_skin",
+   "hidden_shell_count",
+   "material_or_semantic_assignment"
+  ],
+  "known_blind_spot": "鞋壳与脚面共面时（蕾娜 15–60mm，p95 2.5mm）镜像判据看不见「被裸足顶替」"
+ },
  "flagged_bands": [],
  "asset": "rigcheck-assets/千恋万花-朝武芳乃/私服/生成源（tripo3d-p2）/贴图生成（4K）/朝武芳乃-私服-v4-4k.obj",
  "sha256": "2de6a8496c554fe3022fd5c7bbbf64e12e2fbf028ab920d27eedb70aaccf79ab",
