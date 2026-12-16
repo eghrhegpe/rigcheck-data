@@ -1,21 +1,95 @@
 {
- "files": 77,
- "prod": 13438,
- "test": 2903,
- "total": 16341,
+ "files": 92,
+ "prod": 22802,
+ "test": 0,
+ "total": 22802,
  "baseline": {
   "prod": 12730,
   "test": 2648,
   "total": 15378
  },
  "deleted": [
+  "audit_shots_layout.py",
   "contact_sheet.py",
   "preview_sheet.py",
   "shot_util.py",
+  "test_backfill_shot_manifest.py",
+  "test_bind_views.py",
+  "test_bind_views_iso.py",
+  "test_classify_shots.py",
+  "test_eyediag_render.py",
+  "test_eyediag_snapshot.py",
+  "test_migrate_shots_layout.py",
+  "test_normalize_views.py",
+  "test_pose_audit.py",
+  "test_pose_sweep.py",
+  "test_pose_util.py",
+  "test_preview_geom.py",
   "test_preview_sheet.py",
-  "legend_render.py"
+  "test_repose.py",
+  "test_shot_audit.py",
+  "test_shot_base.py",
+  "test_shot_base_guard.py",
+  "test_shot_diff.py",
+  "test_shot_manifest.py",
+  "test_shot_track.py",
+  "test_shot_util.py",
+  "test_shotlib.py",
+  "test_split_shots_tree.py",
+  "test_view_contract.py",
+  "test_view_selfcheck.py",
+  "legend_render.py",
+  "test_sheet.py",
+  "test_shot_contract.py",
+  "test_shot_shadow.py",
+  "test_metrics_pure.py",
+  "test_shot_pixgate.py"
  ],
- "new": [],
+ "new": [
+  "_b4old_script_snapshot.py",
+  "anim_shots.py",
+  "arm_pose_sweep.py",
+  "bl_pose.py",
+  "deliver_shots.py",
+  "deliver_shots_audit.py",
+  "deliver_snapshot.py",
+  "enrich_shot_manifest.py",
+  "frame_heat.py",
+  "gate_snapshot.py",
+  "hair_motion_shot.py",
+  "hair_pen_shot.py",
+  "hand_pose.py",
+  "ik_shot.py",
+  "pose_canonical.py",
+  "pose_evidence.py",
+  "pose_metrics.py",
+  "pose_pair_delta.py",
+  "pose_probe.py",
+  "pose_report.py",
+  "pose_scan.py",
+  "pose_transfer.py",
+  "probe_b22_pose.py",
+  "probe_pose_equiv.py",
+  "render_ortho_views.py",
+  "rig_build_tpose.py",
+  "rig_snapshot.py",
+  "ruler_compare.py",
+  "script_snapshot.py",
+  "section_compare.py",
+  "section_snapshot.py",
+  "shell_render_blender.py",
+  "shot_compare.py",
+  "shot_framing.py",
+  "shot_meta.py",
+  "shot_report.py",
+  "shots_compare.py",
+  "shots_compare_sheet.py",
+  "skirt_pose_shot.py",
+  "stress_shot.py",
+  "suspect_render.py",
+  "tex_render_blender.py",
+  "uv_shot.py"
+ ],
  "changed": [
   {
    "name": "anim_render.py",
@@ -23,14 +97,59 @@
    "to": 207
   },
   {
+   "name": "backfill_shot_manifest.py",
+   "from": 91,
+   "to": 89
+  },
+  {
+   "name": "batch_shots_backfill.py",
+   "from": 165,
+   "to": 178
+  },
+  {
+   "name": "bind_views.py",
+   "from": 559,
+   "to": 855
+  },
+  {
+   "name": "mesh_render.py",
+   "from": 155,
+   "to": 156
+  },
+  {
+   "name": "pose_audit.py",
+   "from": 119,
+   "to": 121
+  },
+  {
+   "name": "pose_hash.py",
+   "from": 53,
+   "to": 67
+  },
+  {
    "name": "pose_shot.py",
    "from": 462,
    "to": 457
   },
   {
+   "name": "pose_sweep.py",
+   "from": 407,
+   "to": 466
+  },
+  {
+   "name": "pose_util.py",
+   "from": 77,
+   "to": 78
+  },
+  {
    "name": "preview_parts.py",
    "from": 281,
-   "to": 280
+   "to": 285
+  },
+  {
+   "name": "ref_overlay.py",
+   "from": 707,
+   "to": 705
   },
   {
    "name": "ref_overlay_render.py",
@@ -38,19 +157,39 @@
    "to": 257
   },
   {
+   "name": "render_common.py",
+   "from": 270,
+   "to": 324
+  },
+  {
+   "name": "shot_audit.py",
+   "from": 195,
+   "to": 346
+  },
+  {
+   "name": "shot_diff.py",
+   "from": 310,
+   "to": 295
+  },
+  {
+   "name": "shot_manifest.py",
+   "from": 47,
+   "to": 225
+  },
+  {
+   "name": "shot_turnaround.py",
+   "from": 304,
+   "to": 428
+  },
+  {
    "name": "shotlib.py",
    "from": 577,
-   "to": 788
+   "to": 792
   },
   {
    "name": "smart_render.py",
    "from": 134,
    "to": 132
-  },
-  {
-   "name": "test_view_selfcheck.py",
-   "from": 366,
-   "to": 402
   },
   {
    "name": "turntable_render.py",
@@ -60,12 +199,42 @@
   {
    "name": "view_selfcheck.py",
    "from": 886,
-   "to": 628
+   "to": 634
+  },
+  {
+   "name": "viewer_serve.py",
+   "from": 2748,
+   "to": 2764
   },
   {
    "name": "sheet.py",
    "from": 116,
-   "to": 470
+   "to": 687
+  },
+  {
+   "name": "shot.py",
+   "from": 467,
+   "to": 745
+  },
+  {
+   "name": "shot_engine.py",
+   "from": 180,
+   "to": 212
+  },
+  {
+   "name": "shot_shadow.py",
+   "from": 154,
+   "to": 155
+  },
+  {
+   "name": "shot_ssim.py",
+   "from": 124,
+   "to": 220
+  },
+  {
+   "name": "hits_audit.py",
+   "from": 199,
+   "to": 278
   }
  ],
  "budget": {
@@ -75,7 +244,6 @@
  },
  "fixtures": 0,
  "over": [
-  "prod 13438>2400",
-  "test 2903>700"
+  "prod 22802>2400"
  ]
 }

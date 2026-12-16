@@ -1,0 +1,112 @@
+{
+ "scanned_files": 1107,
+ "candidates": 31,
+ "buckets": {
+  "registered-pending-uv": 10,
+  "NEW-UNREGISTERED": 4,
+  "uses-canonical-primitive": 4,
+  "registered-canonical": 3,
+  "registered-pending-batchcopy": 3,
+  "registered-exception": 3,
+  "registered-pending-key": 4
+ },
+ "new_unregistered": [
+  {
+   "file": "bleed_diag.py",
+   "func": "rasterize",
+   "line": 89,
+   "criteria": [
+    "G"
+   ],
+   "relation_guess": "uv-corner 或 face",
+   "bucket": "NEW-UNREGISTERED",
+   "note_space": null,
+   "note_status": null,
+   "triggers": {
+    "W3": null,
+    "G": "find(f[0][1])"
+   },
+   "evidence": "    own = np.full((R, R), -1, dtype=np.int32)"
+  },
+  {
+   "file": "bleed_diag.py",
+   "func": "pick_face_island",
+   "line": 122,
+   "criteria": [
+    "G"
+   ],
+   "relation_guess": "uv-corner 或 face",
+   "bucket": "NEW-UNREGISTERED",
+   "note_space": null,
+   "note_status": null,
+   "triggers": {
+    "W3": null,
+    "G": "find(t)"
+   },
+   "evidence": "    \"\"\"脸岛：肤色均值的最大岛（原判据），且质心在 z 上部 0.70 以上。\"\"\""
+  },
+  {
+   "file": "uv/uv_area_budget.py",
+   "func": "main",
+   "line": 189,
+   "criteria": [
+    "G"
+   ],
+   "relation_guess": "uv-corner 或 face",
+   "bucket": "NEW-UNREGISTERED",
+   "note_space": null,
+   "note_status": null,
+   "triggers": {
+    "W3": null,
+    "G": "loop_uf.find(loop_id)"
+   },
+   "evidence": "    argv = sys.argv[1:]"
+  },
+  {
+   "file": "defect_viewer/js/uv_islands.js",
+   "func": "(file-level)",
+   "line": 1,
+   "criteria": [
+    "JS-LEX"
+   ],
+   "relation_guess": "非 Python（前端）",
+   "bucket": "NEW-UNREGISTERED",
+   "note_space": null,
+   "note_status": null,
+   "triggers": {
+    "W3": null,
+    "G": "parent[ x7"
+   },
+   "canonical_call": false,
+   "evidence": "js parent[] union-find"
+  }
+ ],
+ "parse_fail": [],
+ "ledger_sites": 23,
+ "ledger_site_keys": [
+  "bleed_diag.py::islands.find",
+  "core/topo.py::find",
+  "core/topo.py::lazy_union_find.find",
+  "core/topo.py::uf_find",
+  "core/uv_island.py::_raw_islands.find",
+  "hair/hair_seam.py::run_inside.find",
+  "hair/hair_wind_test.py::run_inside.find",
+  "papers/sleeve_seam_probe.py::uv_islands.find",
+  "part/part_split.py::weld_material_aware.find",
+  "piece_texture.py::shells.f",
+  "pixlib.py::components.find",
+  "pmx/pmx_peek.py::_uv_shell_stats.find",
+  "seam/seam_budget.py::run_inside.find",
+  "shell/shell_bbox_match.py::shells.find",
+  "shell/shell_key.py::shells.find",
+  "skin_classify.py::cluster.find",
+  "uv/uv_area_budget.py::find",
+  "uv/uv_probe.py::_islands.find",
+  "uv/uv_seam_metrics.py::chart_id.find",
+  "uv/uv_swap_core.py::chart_ids_of_faces.find",
+  "uv/uv_topology.py::bowties.find",
+  "uv/uv_topology.py::face_shells.find",
+  "weld_remap.py::distance_remap.find"
+ ],
+ "notes_orphans": []
+}

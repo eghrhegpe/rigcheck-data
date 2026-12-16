@@ -1,0 +1,380 @@
+{
+ "schema": 3,
+ "asset": "犹格索托斯的庭院-特莉波卡",
+ "level": "topology",
+ "layers": [
+  {
+   "id": "P0",
+   "label": "结构层/硬阻断"
+  },
+  {
+   "id": "P1",
+   "label": "几何可用性（深穿/非流形/绕向）"
+  },
+  {
+   "id": "P2",
+   "label": "布线拓扑"
+  },
+  {
+   "id": "P3",
+   "label": "可迁移性（碎件/块/边界）"
+  }
+ ],
+ "recommendations": {
+  "犹格索托斯的庭院-特莉波卡/夏日装扮/生成源（tripo3d-p2）": {
+   "stem": "特莉波卡-夏日装扮-v3",
+   "wording": "候选基准版 特莉波卡-夏日装扮-v3（不构成推荐）",
+   "reasons": [
+    "结构层三行未签收（P0 未完成，ADR-016）：STRUCT_HAND_COUNT=SKIPPED、STRUCT_HAND_SPLIT=UNVERIFIED、STRUCT_PARTS_PRESENT=UNVERIFIED"
+   ],
+   "layers": [
+    "P0 结构层/硬阻断：最优 特莉波卡-夏日装扮-v3",
+    "P1 几何可用性（深穿/非流形/绕向）：最优 特莉波卡-夏日装扮-v4",
+    "P2 布线拓扑：最优 特莉波卡-夏日装扮-v3",
+    "P3 可迁移性（碎件/块/边界）：最优 特莉波卡-夏日装扮-v4"
+   ],
+   "dimensions": [
+    {
+     "dimension": "结构与硬阻断",
+     "winner": "特莉波卡-夏日装扮-v3",
+     "value": "结构 OKOKOK / 非自交阻断 0 项 / 签收 0 条"
+    },
+    {
+     "dimension": "几何可用性",
+     "winner": "特莉波卡-夏日装扮-v4",
+     "value": "超深度线 34 处 / 非流形 214 / 绕向 104"
+    },
+    {
+     "dimension": "布线拓扑",
+     "winner": "特莉波卡-夏日装扮-v3",
+     "value": "奇异 49 / 蝶形 17 / 翻转 11"
+    },
+    {
+     "dimension": "可迁移性",
+     "winner": "特莉波卡-夏日装扮-v4",
+     "value": "可疑 3 / 块 72 / 边界 1991"
+    }
+   ],
+   "conflicts": [
+    "几何可用性 指向 特莉波卡-夏日装扮-v4（超深度线 34 处 / 非流形 214 / 绕向 104）",
+    "可迁移性 指向 特莉波卡-夏日装扮-v4（可疑 3 / 块 72 / 边界 1991）"
+   ],
+   "needs_human": true
+  }
+ },
+ "freshness_tally": {
+  "fresh": 4,
+  "stale": 0,
+  "missing": 0,
+  "unpinned": 0,
+  "rev_skew": 0,
+  "rev_retyped": 0
+ },
+ "warn": [
+  "犹格索托斯的庭院-特莉波卡/夏日装扮/生成源（tripo3d-p2）: 特莉波卡-夏日装扮-v4 结构硬裁未过 H2_foot_loose——按 L1-08 不能当基准版（焊腰/切脚这类操作不可逆，须先做）",
+  "犹格索托斯的庭院-特莉波卡/夏日装扮/生成源（tripo3d-p2）: 特莉波卡-夏日装扮-v1 结构硬裁未过 H2_foot_loose——按 L1-08 不能当基准版（焊腰/切脚这类操作不可逆，须先做）",
+  "犹格索托斯的庭院-特莉波卡/夏日装扮/生成源（tripo3d-p2）: 特莉波卡-夏日装扮-v2 结构硬裁未过 H1_body_whole、H3_hand_on_body——按 L1-08 不能当基准版（焊腰/切脚这类操作不可逆，须先做）",
+  "犹格索托斯的庭院-特莉波卡/夏日装扮/生成源（tripo3d-p2）: 几何可用性 指向 特莉波卡-夏日装扮-v4（超深度线 34 处 / 非流形 214 / 绕向 104）",
+  "犹格索托斯的庭院-特莉波卡/夏日装扮/生成源（tripo3d-p2）: 可迁移性 指向 特莉波卡-夏日装扮-v4（可疑 3 / 块 72 / 边界 1991）"
+ ],
+ "metrics": [
+  {
+   "key": "n_suspect",
+   "label": "可疑件",
+   "lower_better": true
+  },
+  {
+   "key": "nonmanifold",
+   "label": "非流形边",
+   "lower_better": true
+  },
+  {
+   "key": "flip",
+   "label": "绕向冲突边",
+   "lower_better": true
+  },
+  {
+   "key": "components",
+   "label": "焊后块",
+   "lower_better": true
+  },
+  {
+   "key": "boundary",
+   "label": "边界边",
+   "lower_better": true
+  }
+ ],
+ "order": [
+  "nonmanifold",
+  "flip",
+  "n_suspect",
+  "components"
+ ],
+ "tie_break": [
+  "boundary",
+  "name"
+ ],
+ "caveat": "同批互比，不对其他资产外推；碎≠碎，可疑件多为发丝/裙褶薄壳（docs/712）。基准版 = 当前批次加工起点，非最终版、非最优版，可替换（docs/717）。名次带 freshness 标注：非 fresh 的读数不参与「可信冠军」口径（docs/720、1091）。",
+ "variants": [
+  {
+   "name": "智能网格/特莉波卡-夏日装扮-v1.obj",
+   "group": "犹格索托斯的庭院-特莉波卡/夏日装扮/生成源（tripo3d-p2）",
+   "source": "/_rigcheck/reports/part/犹格索托斯的庭院-特莉波卡/特莉波卡-夏日装扮-v1_parts.json",
+   "metrics": {
+    "parts": 88,
+    "n_suspect": 9,
+    "nonmanifold": 248,
+    "flip": 11,
+    "boundary": 3896,
+    "components": 88,
+    "verts": 27400,
+    "faces": 29324
+   },
+   "struct_h": {
+    "body": 0,
+    "dom": {
+     "foot": 0,
+     "knee": 0,
+     "skirt": 0,
+     "chest": 1
+    },
+    "fingertip_part": 0,
+    "H1_body_whole": true,
+    "H2_foot_loose": false,
+    "H3_hand_on_body": true,
+    "skirt_loose": false
+   },
+   "gate_freshness": "fresh",
+   "gate_verdict": "BLOCKED",
+   "gate_blocked": [
+    "SELF_INTERSECT"
+   ],
+   "struct": {
+    "STRUCT_PARTS_PRESENT": "UNVERIFIED",
+    "STRUCT_HAND_COUNT": "SKIPPED",
+    "STRUCT_HAND_SPLIT": "UNVERIFIED"
+   },
+   "struct_signed": 0,
+   "topo_freshness": "unpinned",
+   "quad_pct": 74.69,
+   "bowtie": 15,
+   "flip_quad": 17,
+   "singular": 79,
+   "area_p95": 10.369368685847132,
+   "edge_cv": 1.0019879794824542,
+   "si_freshness": "fresh",
+   "si_same": 2027,
+   "si_cross": 6657,
+   "si_deep_same": 52,
+   "si_deep_cross": 78,
+   "sidecar_missing": [],
+   "freshness": "fresh",
+   "freshness_note": "",
+   "dup_n": 1,
+   "dup_of": "特莉波卡-夏日装扮-v1",
+   "rank": 3,
+   "legacy_rank": 3,
+   "is_baseline": false,
+   "rank_trusted": 3,
+   "trusted": true,
+   "registered_baseline": "",
+   "pointer_matches": false,
+   "basis": "按 ADR-016 分层：P0 结构/硬阻断 → P1 自交深穿 → P2 布线拓扑 → P3 焊接/碎件（同批互比，无加权分）；缺读数的层取 INF 沉底并标注"
+  },
+  {
+   "name": "智能网格/特莉波卡-夏日装扮-v2.obj",
+   "group": "犹格索托斯的庭院-特莉波卡/夏日装扮/生成源（tripo3d-p2）",
+   "source": "/_rigcheck/reports/part/犹格索托斯的庭院-特莉波卡/特莉波卡-夏日装扮-v2_parts.json",
+   "metrics": {
+    "parts": 82,
+    "n_suspect": 3,
+    "nonmanifold": 240,
+    "flip": 45,
+    "boundary": 3279,
+    "components": 82,
+    "verts": 26873,
+    "faces": 29399
+   },
+   "struct_h": {
+    "body": 0,
+    "dom": {
+     "foot": 6,
+     "knee": 1,
+     "skirt": 0,
+     "chest": 2
+    },
+    "fingertip_part": 1,
+    "H1_body_whole": false,
+    "H2_foot_loose": true,
+    "H3_hand_on_body": false,
+    "skirt_loose": false
+   },
+   "gate_freshness": "fresh",
+   "gate_verdict": "BLOCKED",
+   "gate_blocked": [
+    "SELF_INTERSECT"
+   ],
+   "struct": {
+    "STRUCT_PARTS_PRESENT": "UNVERIFIED",
+    "STRUCT_HAND_COUNT": "SKIPPED",
+    "STRUCT_HAND_SPLIT": "UNVERIFIED"
+   },
+   "struct_signed": 0,
+   "topo_freshness": "unpinned",
+   "quad_pct": 72.65,
+   "bowtie": 29,
+   "flip_quad": 31,
+   "singular": 138,
+   "area_p95": 6.211500325390368,
+   "edge_cv": 0.9531712455269762,
+   "si_freshness": "fresh",
+   "si_same": 2270,
+   "si_cross": 5242,
+   "si_deep_same": 16,
+   "si_deep_cross": 84,
+   "sidecar_missing": [],
+   "freshness": "fresh",
+   "freshness_note": "",
+   "dup_n": 1,
+   "dup_of": "特莉波卡-夏日装扮-v2",
+   "rank": 4,
+   "legacy_rank": 2,
+   "is_baseline": false,
+   "rank_trusted": 4,
+   "trusted": true,
+   "registered_baseline": "",
+   "pointer_matches": false,
+   "basis": "按 ADR-016 分层：P0 结构/硬阻断 → P1 自交深穿 → P2 布线拓扑 → P3 焊接/碎件（同批互比，无加权分）；缺读数的层取 INF 沉底并标注"
+  },
+  {
+   "name": "智能网格/特莉波卡-夏日装扮-v3.obj",
+   "group": "犹格索托斯的庭院-特莉波卡/夏日装扮/生成源（tripo3d-p2）",
+   "source": "/_rigcheck/reports/part/犹格索托斯的庭院-特莉波卡/特莉波卡-夏日装扮-v3_parts.json",
+   "metrics": {
+    "parts": 85,
+    "n_suspect": 6,
+    "nonmanifold": 310,
+    "flip": 46,
+    "boundary": 2997,
+    "components": 85,
+    "verts": 27123,
+    "faces": 28831
+   },
+   "struct_h": {
+    "body": 0,
+    "dom": {
+     "foot": 9,
+     "knee": 0,
+     "skirt": 0,
+     "chest": 0
+    },
+    "fingertip_part": 0,
+    "H1_body_whole": true,
+    "H2_foot_loose": true,
+    "H3_hand_on_body": true,
+    "skirt_loose": false
+   },
+   "gate_freshness": "fresh",
+   "gate_verdict": "BLOCKED",
+   "gate_blocked": [
+    "SELF_INTERSECT"
+   ],
+   "struct": {
+    "STRUCT_PARTS_PRESENT": "UNVERIFIED",
+    "STRUCT_HAND_COUNT": "SKIPPED",
+    "STRUCT_HAND_SPLIT": "UNVERIFIED"
+   },
+   "struct_signed": 0,
+   "topo_freshness": "unpinned",
+   "quad_pct": 78.97,
+   "bowtie": 17,
+   "flip_quad": 11,
+   "singular": 49,
+   "area_p95": 6.997478523531607,
+   "edge_cv": 0.9230188245618446,
+   "si_freshness": "fresh",
+   "si_same": 2192,
+   "si_cross": 5999,
+   "si_deep_same": 10,
+   "si_deep_cross": 96,
+   "sidecar_missing": [],
+   "freshness": "fresh",
+   "freshness_note": "",
+   "dup_n": 1,
+   "dup_of": "特莉波卡-夏日装扮-v3",
+   "rank": 1,
+   "legacy_rank": 4,
+   "is_baseline": true,
+   "rank_trusted": 1,
+   "trusted": true,
+   "registered_baseline": "",
+   "pointer_matches": false,
+   "basis": "按 ADR-016 分层：P0 结构/硬阻断 → P1 自交深穿 → P2 布线拓扑 → P3 焊接/碎件（同批互比，无加权分）；缺读数的层取 INF 沉底并标注"
+  },
+  {
+   "name": "智能网格/特莉波卡-夏日装扮-v4.obj",
+   "group": "犹格索托斯的庭院-特莉波卡/夏日装扮/生成源（tripo3d-p2）",
+   "source": "/_rigcheck/reports/part/犹格索托斯的庭院-特莉波卡/特莉波卡-夏日装扮-v4_parts.json",
+   "metrics": {
+    "parts": 72,
+    "n_suspect": 3,
+    "nonmanifold": 214,
+    "flip": 104,
+    "boundary": 1991,
+    "components": 72,
+    "verts": 26964,
+    "faces": 29270
+   },
+   "struct_h": {
+    "body": 0,
+    "dom": {
+     "foot": 0,
+     "knee": 0,
+     "skirt": 0,
+     "chest": 1
+    },
+    "fingertip_part": 0,
+    "H1_body_whole": true,
+    "H2_foot_loose": false,
+    "H3_hand_on_body": true,
+    "skirt_loose": false
+   },
+   "gate_freshness": "fresh",
+   "gate_verdict": "BLOCKED",
+   "gate_blocked": [
+    "SELF_INTERSECT"
+   ],
+   "struct": {
+    "STRUCT_PARTS_PRESENT": "UNVERIFIED",
+    "STRUCT_HAND_COUNT": "SKIPPED",
+    "STRUCT_HAND_SPLIT": "UNVERIFIED"
+   },
+   "struct_signed": 0,
+   "topo_freshness": "unpinned",
+   "quad_pct": 78.68,
+   "bowtie": 22,
+   "flip_quad": 14,
+   "singular": 49,
+   "area_p95": 8.830023777457615,
+   "edge_cv": 0.9837538405948858,
+   "si_freshness": "fresh",
+   "si_same": 3630,
+   "si_cross": 5521,
+   "si_deep_same": 16,
+   "si_deep_cross": 18,
+   "sidecar_missing": [],
+   "freshness": "fresh",
+   "freshness_note": "",
+   "dup_n": 1,
+   "dup_of": "特莉波卡-夏日装扮-v4",
+   "rank": 2,
+   "legacy_rank": 1,
+   "is_baseline": false,
+   "rank_trusted": 2,
+   "trusted": true,
+   "registered_baseline": "",
+   "pointer_matches": false,
+   "basis": "按 ADR-016 分层：P0 结构/硬阻断 → P1 自交深穿 → P2 布线拓扑 → P3 焊接/碎件（同批互比，无加权分）；缺读数的层取 INF 沉底并标注"
+  }
+ ]
+}

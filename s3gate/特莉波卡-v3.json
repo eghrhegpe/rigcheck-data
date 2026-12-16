@@ -1,0 +1,183 @@
+{
+ "file": "rigcheck-assets/犹格索托斯的庭院-特莉波卡/夏日装扮/生成源（tripo3d-p2）/智能网格/特莉波卡-夏日装扮-v3.obj",
+ "src_sha": "089dcade1cbbbf61",
+ "s3gate_rev": 2,
+ "ext": ".obj",
+ "readouts": {
+  "verts": 27123,
+  "faces": 28831,
+  "tri_equiv": 51600,
+  "components": 85,
+  "weld_components": 85,
+  "dup_verts": 0,
+  "boundary_edges": 2997,
+  "nonmanifold_edges": 310,
+  "flip_edges": 46,
+  "uv_vt": 0,
+  "uv_islands": null,
+  "parts_total": 85,
+  "shells": 85,
+  "shell_merges": 0,
+  "suspect": 6,
+  "lineage_guess": "tripo_split",
+  "strata": {
+   "lineage": "tripo_split",
+   "n_files": 115,
+   "n_parts": 8156,
+   "small_n": false,
+   "metrics": {
+    "shells_per_1k": {
+     "value": 1.65,
+     "p50": 1.77,
+     "p95": 3.54,
+     "p99": 10.41,
+     "max": 11.21
+    },
+    "bnd_per_1k": {
+     "value": 58.08,
+     "p50": 83.42,
+     "p95": 199.07,
+     "p99": 365.62,
+     "max": 458.87
+    },
+    "nm_per_1k": {
+     "value": 6.01,
+     "p50": 25.61,
+     "p95": 73.47,
+     "p99": 110.72,
+     "max": 246.23
+    }
+   }
+  }
+ },
+ "topk": [
+  {
+   "part": 37,
+   "score": 0.981,
+   "nm_pct": 0.98,
+   "hole_pct": 0.74,
+   "faces": 86,
+   "verts": 89,
+   "nm_edges": 35,
+   "hole_ratio": 0.61,
+   "suspect": "碎61% 非流形39%",
+   "bbox": [
+    0.108,
+    0.117,
+    0.846,
+    0.853,
+    -0.011,
+    0.006
+   ],
+   "y_band": 0.85
+  },
+  {
+   "part": 58,
+   "score": 0.922,
+   "nm_pct": 0.92,
+   "hole_pct": 0.76,
+   "faces": 59,
+   "verts": 56,
+   "nm_edges": 4,
+   "hole_ratio": 0.64,
+   "suspect": "碎64% 非流形7%",
+   "bbox": [
+    0.103,
+    0.112,
+    0.871,
+    0.894,
+    0.016,
+    0.034
+   ],
+   "y_band": 0.88
+  },
+  {
+   "part": 2,
+   "score": 0.907,
+   "nm_pct": 0.91,
+   "hole_pct": 0.26,
+   "faces": 996,
+   "verts": 825,
+   "nm_edges": 42,
+   "hole_ratio": 0.09,
+   "suspect": "非流形5%",
+   "bbox": [
+    0.012,
+    0.096,
+    0.716,
+    0.799,
+    -0.176,
+    -0.094
+   ],
+   "y_band": 0.76
+  }
+ ],
+ "unverified": [],
+ "verdict": "BLOCKED",
+ "rc": 1,
+ "checks": [
+  {
+   "code": "WELD_OK",
+   "level": "PASS",
+   "detail": "连通块 85（焊后 85）、重合顶点 0、边界边 2,997",
+   "action": "",
+   "exec": "OK"
+  },
+  {
+   "code": "PART_SUSPECT",
+   "level": "PASS_WITH_LIMITS",
+   "detail": "可疑件 6/85（非流形6 碎2）",
+   "action": "碎/开壳件先 mesh_render/变体页目检定夺，确认缺面才送生成端局部重建（docs/704 §八：非流形/边界边多不是重生成理由）",
+   "exec": "OK"
+  },
+  {
+   "code": "UV_ABSENT",
+   "level": "PASS_WITH_LIMITS",
+   "detail": "零 vt（当前件未带 UV）",
+   "action": "单网格走 S4a 网页 Smart UV（Save 后导出 UV-only 件），拆分件直接 S5a（s4a-smart-uv/docs/730）",
+   "exec": "OK"
+  },
+  {
+   "code": "TRI_BUDGET",
+   "level": "PASS",
+   "detail": "三角≈51,600（面 28,831 = 三角 6,062 + 四边 22,769）｜pc 80,000 过 / mobile 35,000 超",
+   "action": "",
+   "exec": "OK"
+  },
+  {
+   "code": "FACE_BONE_RATIO",
+   "level": "PASS",
+   "detail": "预测 @150骨=344（顺）｜@60骨=860（可做）",
+   "action": "",
+   "exec": "OK"
+  },
+  {
+   "code": "FLIP_SHEET",
+   "level": "PASS_WITH_LIMITS",
+   "detail": "绕向冲突边 46、负体积块 18、零体积薄片块 0",
+   "action": "焊后仍非流形/翻面的话用 mesh_render --weld 目检",
+   "exec": "OK"
+  },
+  {
+   "code": "FACING",
+   "level": "PASS_WITH_LIMITS",
+   "detail": "面朝 +X（轴 MEDIUM·符号 MEDIUM，矢状面 θ=89.8° IoU 0.479 对比度 3.23，up=Y 身高 1.0m）",
+   "action": "候选 ['+X'] → run.py objface \"rigcheck-assets/犹格索托斯的庭院-特莉波卡/夏日装扮/生成源（tripo3d-p2）/智能网格/特莉波卡-夏日装扮-v3.obj\" --render 出两图，或绑骨后 facing.py 复核",
+   "exec": "OK"
+  },
+  {
+   "code": "JOINT_LOOPS",
+   "level": "PASS",
+   "detail": "全局四边面 79.0%，最差档 OK｜膝 L quad 97%/密度 12.4｜肘 L quad 53%/密度 75.7｜肩 L quad 82%/密度 467.8",
+   "action": "『≥3 圈循环边』的圈数需边环游走才能数，本行只判连通性与密度",
+   "exec": "OK"
+  },
+  {
+   "code": "SELF_INTERSECT",
+   "level": "BLOCKED",
+   "detail": "真穿模 7358 处；法向穿透 p50 0.108% 对角线、max 1.951%（交线长 max 1.588%，不是深度）（另有退化面 6 个，不计入穿模）",
+   "action": "按 evidence 的 face_a/face_b 定位后改模或重生成",
+   "exec": "OK"
+  }
+ ]
+}

@@ -1,0 +1,382 @@
+{
+ "files": 677,
+ "coreless": 243,
+ "providers": 4,
+ "wired": 430,
+ "clusters": [
+  {
+   "members": [
+    "weight_bind_probe.py",
+    "glb_ruler.py",
+    "weight_fix_probe.py",
+    "procedural_weight_probe.py",
+    "long_edge_cut.py"
+   ],
+   "loc": 857,
+   "shared": [
+    "core.xform.world_rot",
+    "op.export_scene.gltf",
+    "op.import_scene.gltf",
+    "op.wm.read_factory_settings",
+    "out.glb",
+    "unit.mm"
+   ],
+   "domain": [
+    "core.xform.world_rot",
+    "unit.mm"
+   ],
+   "pair_min": 0.857,
+   "domain_share": 0.33,
+   "j": 0.857
+  },
+  {
+   "members": [
+    "anim_ik_run.py",
+    "anim_ik_walk.py"
+   ],
+   "loc": 961,
+   "shared": [
+    "core.eval.evald",
+    "core.eval.evald_full",
+    "core.geom.sole_z",
+    "core.ik.aim",
+    "core.ik.bone_world_matrix",
+    "core.ik.set_orientation",
+    "core.ik.wmat",
+    "core.io.load_rig",
+    "core.rig.dominants",
+    "core.skirt._skirt_pairs",
+    "core.skirt.skirt_pairs",
+    "core.verdict.emit_rc",
+    "op.export_scene.gltf"
+   ],
+   "domain": [
+    "core.eval.evald",
+    "core.eval.evald_full",
+    "core.geom.sole_z",
+    "core.ik.aim",
+    "core.ik.bone_world_matrix",
+    "core.ik.set_orientation",
+    "core.ik.wmat",
+    "core.io.load_rig",
+    "core.rig.dominants",
+    "core.skirt._skirt_pairs",
+    "core.skirt.skirt_pairs",
+    "core.verdict.emit_rc"
+   ],
+   "pair_min": 1.0,
+   "domain_share": 0.92,
+   "j": 1.0
+  },
+  {
+   "members": [
+    "proportion_rings.py",
+    "body_proportion.py"
+   ],
+   "loc": 451,
+   "shared": [
+    "op.import_scene.gltf",
+    "op.object.transform_apply",
+    "op.render.render",
+    "op.wm.obj_import",
+    "out.glb",
+    "out.gltf"
+   ],
+   "domain": [],
+   "pair_min": 0.857,
+   "domain_share": 0.0,
+   "j": 0.857
+  },
+  {
+   "members": [
+    "rig_from_component.py",
+    "rig_from_obj.py"
+   ],
+   "loc": 386,
+   "shared": [
+    "core.geom.seg_dist",
+    "op.object.join",
+    "op.object.mode_set",
+    "op.object.select_all",
+    "op.render.render",
+    "op.wm.obj_import",
+    "op.wm.read_factory_settings",
+    "op.wm.save_as_mainfile"
+   ],
+   "domain": [
+    "core.geom.seg_dist"
+   ],
+   "pair_min": 0.889,
+   "domain_share": 0.12,
+   "j": 0.889
+  },
+  {
+   "members": [
+    "rig_parts.py",
+    "skirt_rig_min.py"
+   ],
+   "loc": 358,
+   "shared": [
+    "core.rig.new_bone",
+    "mod.ARMATURE",
+    "op.export_scene.gltf",
+    "op.import_scene.gltf",
+    "op.object.mode_set",
+    "op.wm.obj_import",
+    "op.wm.read_factory_settings",
+    "out.obj"
+   ],
+   "domain": [
+    "core.rig.new_bone",
+    "mod.ARMATURE"
+   ],
+   "pair_min": 0.889,
+   "domain_share": 0.25,
+   "j": 0.889
+  },
+  {
+   "members": [
+    "skirt_topo_pipeline.py",
+    "skirt_autobone.py"
+   ],
+   "loc": 350,
+   "shared": [
+    "op.auto_skirt.build",
+    "op.auto_skirt.finish_control_edit",
+    "op.auto_skirt.workflow_next",
+    "op.export_scene.gltf",
+    "op.import_scene.gltf",
+    "op.object.mode_set",
+    "op.object.select_all",
+    "op.wm.read_factory_settings"
+   ],
+   "domain": [
+    "op.auto_skirt.build",
+    "op.auto_skirt.finish_control_edit",
+    "op.auto_skirt.workflow_next"
+   ],
+   "pair_min": 0.889,
+   "domain_share": 0.38,
+   "j": 0.889
+  },
+  {
+   "members": [
+    "skirt_batch_recheck.py",
+    "skirt_collide_isl.py"
+   ],
+   "loc": 338,
+   "shared": [
+    "core.geom.dseg",
+    "core.geom.seg_dist",
+    "core.pose.reset_pose",
+    "core.pose.set_bone_euler",
+    "core.skirt.bvh_tris",
+    "op.import_scene.gltf",
+    "op.wm.read_factory_settings"
+   ],
+   "domain": [
+    "core.geom.dseg",
+    "core.geom.seg_dist",
+    "core.pose.reset_pose",
+    "core.pose.set_bone_euler",
+    "core.skirt.bvh_tris"
+   ],
+   "pair_min": 0.875,
+   "domain_share": 0.71,
+   "j": 0.875
+  },
+  {
+   "members": [
+    "skirt_ring_bind.py",
+    "verify_delivery.py"
+   ],
+   "loc": 320,
+   "shared": [
+    "core.pose.reset_pose",
+    "core.pose.set_bone_euler",
+    "core.skirt.collide",
+    "op.import_scene.gltf",
+    "op.render.render",
+    "op.wm.read_factory_settings"
+   ],
+   "domain": [
+    "core.pose.reset_pose",
+    "core.pose.set_bone_euler",
+    "core.skirt.collide"
+   ],
+   "pair_min": 0.857,
+   "domain_share": 0.5,
+   "j": 0.857
+  },
+  {
+   "members": [
+    "uv_pack_groups.py",
+    "uv_weld_pack.py"
+   ],
+   "loc": 270,
+   "shared": [
+    "op.mesh.select_all",
+    "op.object.mode_set",
+    "op.uv.pack_islands",
+    "op.uv.select_all",
+    "op.wm.obj_export",
+    "op.wm.obj_import",
+    "op.wm.read_factory_settings",
+    "out.obj"
+   ],
+   "domain": [
+    "op.mesh.select_all",
+    "op.uv.pack_islands",
+    "op.uv.select_all"
+   ],
+   "pair_min": 0.889,
+   "domain_share": 0.38,
+   "j": 0.889
+  },
+  {
+   "members": [
+    "densify_strain.py",
+    "densify_band.py"
+   ],
+   "loc": 241,
+   "shared": [
+    "op.mesh.select_all",
+    "op.mesh.subdivide",
+    "op.object.mode_set",
+    "op.wm.open_mainfile",
+    "op.wm.save_as_mainfile",
+    "unit.mm"
+   ],
+   "domain": [
+    "op.mesh.select_all",
+    "op.mesh.subdivide",
+    "unit.mm"
+   ],
+   "pair_min": 0.857,
+   "domain_share": 0.5,
+   "j": 0.857
+  }
+ ],
+ "families": [
+  {
+   "name": "other",
+   "n": 299,
+   "loc": 63279,
+   "sigs": 190,
+   "coreless": 109,
+   "coreless_loc": 17102,
+   "per_sig": 1.57
+  },
+  {
+   "name": "render_vrt",
+   "n": 69,
+   "loc": 16287,
+   "sigs": 61,
+   "coreless": 23,
+   "coreless_loc": 4393,
+   "per_sig": 1.13
+  },
+  {
+   "name": "pose_anim",
+   "n": 55,
+   "loc": 14800,
+   "sigs": 51,
+   "coreless": 17,
+   "coreless_loc": 3543,
+   "per_sig": 1.08
+  },
+  {
+   "name": "rig_skin",
+   "n": 49,
+   "loc": 12574,
+   "sigs": 43,
+   "coreless": 15,
+   "coreless_loc": 3087,
+   "per_sig": 1.14
+  },
+  {
+   "name": "skirt",
+   "n": 46,
+   "loc": 14649,
+   "sigs": 39,
+   "coreless": 20,
+   "coreless_loc": 2741,
+   "per_sig": 1.18
+  },
+  {
+   "name": "weight",
+   "n": 38,
+   "loc": 8585,
+   "sigs": 30,
+   "coreless": 11,
+   "coreless_loc": 1802,
+   "per_sig": 1.27
+  },
+  {
+   "name": "io_gate",
+   "n": 37,
+   "loc": 8798,
+   "sigs": 33,
+   "coreless": 15,
+   "coreless_loc": 3101,
+   "per_sig": 1.12
+  },
+  {
+   "name": "uv",
+   "n": 32,
+   "loc": 7526,
+   "sigs": 29,
+   "coreless": 14,
+   "coreless_loc": 3264,
+   "per_sig": 1.1
+  },
+  {
+   "name": "hair",
+   "n": 21,
+   "loc": 4447,
+   "sigs": 19,
+   "coreless": 12,
+   "coreless_loc": 1682,
+   "per_sig": 1.11
+  },
+  {
+   "name": "ik",
+   "n": 10,
+   "loc": 2263,
+   "sigs": 6,
+   "coreless": 0,
+   "coreless_loc": 0,
+   "per_sig": 1.67
+  },
+  {
+   "name": "proportion",
+   "n": 10,
+   "loc": 1783,
+   "sigs": 9,
+   "coreless": 4,
+   "coreless_loc": 779,
+   "per_sig": 1.11
+  },
+  {
+   "name": "topo",
+   "n": 9,
+   "loc": 3412,
+   "sigs": 9,
+   "coreless": 2,
+   "coreless_loc": 841,
+   "per_sig": 1.0
+  },
+  {
+   "name": "mask_region",
+   "n": 2,
+   "loc": 714,
+   "sigs": 2,
+   "coreless": 1,
+   "coreless_loc": 295,
+   "per_sig": 1.0
+  }
+ ],
+ "singles": 654,
+ "min_j": 0.82,
+ "min_shared": 6
+}

@@ -1,0 +1,153 @@
+{
+ "schema": "bfs-connectivity-candidates/1",
+ "generated": "2026-12-14",
+ "scope": "发现性扫描候选；不进强制闸门，不构成迁移义务",
+ "why": "并查集台账（W1/W2/G）按模式匹配找根循环，命中不到 BFS/DFS 连通分量。BFS 形态的重复实现会长期隐形，需要单独一类召回。",
+ "entries": [
+  {
+   "id": "BFS-001",
+   "file": "head/head_split.py",
+   "line": 52,
+   "symbol": "face_shells",
+   "form": "bfs-dfs-stack",
+   "evidence": [
+    "seen=set()",
+    "stack=[f]",
+    "stack.pop()",
+    "e.link_faces"
+   ],
+   "key_space": "face-space",
+   "relation": "edge-shared",
+   "same_semantics_as": "uv/uv_topology.py::face_shells",
+   "contract_diff": [
+    "输入接口：bpy Mesh vs (vi, ef)",
+    "成员顺序：栈弹出顺序（DFS）vs 下标升序",
+    "并列顺序：推导同为最小面下标，未用 bpy 实测"
+   ],
+   "consumers": [
+    "head/head_split.py:317",
+    "head/head_split.py:357"
+   ],
+   "consumer_note": "两处都用 shells[0] 当主壳",
+   "status": "candidate",
+   "in_migration_scope": false,
+   "decision": "本次 B2-6 只审计登记，不迁移、不合并；接口与成员顺序不同，强行互换会静默换主壳"
+  },
+  {
+   "id": "BFS-002",
+   "file": "asset_contract.py",
+   "line": 159,
+   "symbol": "islands_of",
+   "form": "bfs-dfs-stack",
+   "evidence": [
+    "seen=set()",
+    "stack=[f0]",
+    "e.link_faces"
+   ],
+   "key_space": "face-space",
+   "relation": "edge-shared",
+   "same_semantics_as": "uv/uv_topology.py::face_shells",
+   "contract_diff": [
+    "输出投影不同：每岛 (面积, 对角线, 质心, 材质集)，不返回面下标",
+    "无排序契约（供计数与最小面积用）"
+   ],
+   "consumers": [
+    "asset_contract.check_islands → 每件岛数/最小岛面积"
+   ],
+   "consumer_note": "与 face_shells 同关系、不同输出投影；机器宽高比/面积读数依赖它，未审前不动",
+   "status": "candidate",
+   "in_migration_scope": false,
+   "decision": "只登记；若将来收敛 face_shells，可在此复用同一原语，但要另建输出投影"
+  },
+  {
+   "id": "BFS-003",
+   "file": "fix_tiny_islands.py",
+   "line": 43,
+   "symbol": "island_faces",
+   "form": "bfs-dfs-stack",
+   "evidence": [
+    "seen=set()",
+    "stack=[f0]",
+    "e.link_faces"
+   ],
+   "key_space": "face-space",
+   "relation": "edge-shared",
+   "same_semantics_as": "uv/uv_topology.py::face_shells",
+   "contract_diff": [
+    "返回未排序的面列表；调用方按 len 过滤小岛并删除"
+   ],
+   "consumers": [
+    "fix_tiny_islands.main（删小岛，会改几何）"
+   ],
+   "consumer_note": "会删面，属破坏性工具，先登记不动",
+   "status": "candidate",
+   "in_migration_scope": false,
+   "decision": "只登记；破坏性操作，收敛前必须先证明面集逐位相同"
+  },
+  {
+   "id": "BFS-004",
+   "file": "body/body_metrics.py",
+   "line": 80,
+   "symbol": "islands",
+   "form": "bfs-dfs-stack",
+   "evidence": [
+    "seen=set()",
+    "st=[i]",
+    "adj 由 me.edges 建"
+   ],
+   "key_space": "vertex",
+   "relation": "edge-shared",
+   "same_semantics_as": "core.topo.components",
+   "contract_diff": [
+    "返回顶点列表的列表，未排序；随后按体积/朝向选躯干"
+   ],
+   "consumers": [
+    "body/body_metrics.py 内部（躯干岛选择）"
+   ],
+   "consumer_note": "名字叫 islands，量的是顶点连通块，与 UV 无关",
+   "status": "candidate",
+   "in_migration_scope": false,
+   "decision": "只登记；语义与 UV 岛无关，改名或收敛需另立任务"
+  },
+  {
+   "id": "BFS-005",
+   "file": "defect_inv.py",
+   "line": 93,
+   "symbol": "_shell_count",
+   "form": "third-party(trimesh.graph)",
+   "evidence": [
+    "trimesh.graph.connected_component_labels(",
+    "m.face_adjacency",
+    "node_count=len(m.faces)",
+    "measured: trimesh 5.2.2 / python 3.12.11 / golden sha256 3ed7740…"
+   ],
+   "key_space": "face-space",
+   "relation": "edge-shared (manifold-only)",
+   "same_semantics_as": "uv/uv_topology.py::face_shells 的近似——但不是同一口径",
+   "contract_diff": [
+    "trimesh.graph.face_adjacency 只在恰好 2 张面共享的边上连边；3 面及以上共边（非流形边）不进邻接",
+    "face_shells 对任意重数全并",
+    "实测 golden：非流形边 327 条；全重数 62 壳；只走 2 面边 158 壳；trimesh 实测 158 壳"
+   ],
+   "consumers": [
+    "defect_inv.main → 报告字段 shells"
+   ],
+   "consumer_note": "读数差异 62 vs 158，属口径差不是实现差",
+   "status": "candidate",
+   "in_migration_scope": false,
+   "decision": "口径差异，不登记为重复实现；禁止按「同关系」收敛到 components，否则读数 158→62",
+   "evidence_scope": "trimesh 文档只规定 face_adjacency = 共享边的面索引对，未把「三面共边时该边的面互不连接」写成规范保证。158 vs 62 与最小例子（三面共边→邻接为空）都是本仓实测，不是跨版本承诺；升级 trimesh 须重跑 golden 并更新本条。"
+  }
+ ],
+ "planned_rule": {
+  "status": "not-implemented",
+  "detect": [
+   "visited/seen 容器（set/dict/np.zeros）+ 遍历邻接（link_faces/link_edges/adj[...]/edge_table）",
+   "+ 组件成员收集（comp.append / comps.append / shells.append）",
+   "+ 栈或队列驱动（stack.pop / deque.popleft / pop(0)）"
+  ],
+  "output": "候选清单，人工判语义；不得直接判定为并查集回潮，也不得自动视为应迁移",
+  "false_positive_risk": "普通图遍历、可达性搜索、BFS 层级遍历都会命中，必须人工分类"
+ },
+ "note_2026_12_14": "新增 BFS-005：defect_inv 借 trimesh 的面邻接是 manifold-only 口径，与 face_shells 的任意重数全并非同一关系（golden 实测 158 vs 62，机制由 327 条非流形边解释）。"
+}

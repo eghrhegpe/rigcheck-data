@@ -1,4 +1,6 @@
 {
+ "candidate_set_label": "RIGHT_SIDE_UNSELECTED_MIRROR_CANDIDATES",
+ "candidate_set_label_zh": "右侧未选中的镜像对应候选面",
  "asset": "rigcheck-assets/千恋万花-蕾娜/当地服饰/生成源（混元3d-3.0）/蕾娜-混元v1.obj",
  "source_sha256": "195b4cc9bc840c1021a582b031e93de342ab4441aa3863e01280357b6a8d023c",
  "band_mm": [
@@ -44,6 +46,12 @@
   "max": 3.03
  },
  "multi_to_one_faces": 6,
+ "support_stats": {
+  "hit_faces": 713,
+  "hit_faces_source_count_ge3": 402,
+  "candidate_faces_source_count_ge3": 374,
+  "candidate_faces_in_v2": 0
+ },
  "manifest_columns": [
   "face_id",
   "height_band",
@@ -11702,7 +11710,5 @@
   18568,
   18571
  ],
- "note": "候选集不是「缺失面」：右侧几何存在（未匹配点 0.0%，距离 p95 1.37mm），缺的是 v2 选区覆盖。668 面含踝部以上腿部面，必须六视图逐面分类；3.5mm 只是候选对应阈值，不是认领阈值，也不构成鞋口边界。",
- "candidate_set_label": "RIGHT_SIDE_UNSELECTED_MIRROR_CANDIDATES",
- "candidate_set_label_zh": "右侧未选中的镜像对应候选面"
+ "note": "候选不是「缺失面」：右侧几何存在，缺的是 v2 选区覆盖。候选只表示「左侧镜像过去落在这些右侧面上」；含踝部以上腿部面，须逐面分类。3.5mm 是候选对应阈值，不是认领阈值，也不构成鞋口边界。"
 }

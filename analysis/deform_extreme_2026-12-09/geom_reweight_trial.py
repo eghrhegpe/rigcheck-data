@@ -1,7 +1,9 @@
+import os as _os, sys as _sys
+_sys.path.insert(0, _os.path.dirname(_os.path.abspath(__file__)))
+import bpy, sys, numpy as np
 # 试验脚本（2026-12-09）：几何法重绑权重，验证「单影响能否被救」
 # 用法：blender -b --factory-startup -P geom_reweight_trial.py -- <in.blend> <out.glb>
 # 结论：膝 166.9x→6.09x，但肩/髋仍有 25–177x，只证明方向，不达交付质量。
-import bpy, sys, numpy as np
 from collections import Counter
 blend, outglb = sys.argv[-2], sys.argv[-1]
 bpy.ops.wm.open_mainfile(filepath=blend)

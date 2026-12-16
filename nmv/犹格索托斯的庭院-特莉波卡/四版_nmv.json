@@ -1,0 +1,994 @@
+{
+ "detector_id": "L0-06_NONMANIFOLD_VERTEX",
+ "revision": "nmv_v1",
+ "results": [
+  {
+   "detector_id": "L0-06_NONMANIFOLD_VERTEX",
+   "revision": "nmv_v1",
+   "status": "ok",
+   "measurements": {
+    "vertices": 27400,
+    "faces": 29324,
+    "nonmanifold_vertices": 55,
+    "disconnected_fan": 55,
+    "branching_link": 288,
+    "branching_on_nonmanifold_edge": 288,
+    "branching_off_edge": 0,
+    "isolated_vertices": 0,
+    "vertices_on_nonmanifold_edge": 292,
+    "vertices_on_nm_edge_not_in_defect": 0,
+    "dup_face_at_vertex": 0,
+    "link_max_degree_p99": 3
+   },
+   "verdict": "FAIL",
+   "evidence": {
+    "worst": [
+     {
+      "vertex_id": 51,
+      "reason": "DISCONNECTED_FAN",
+      "link_components": 2,
+      "link_max_degree": 3,
+      "xyz": [
+       0.06,
+       0.11,
+       0.09
+      ]
+     },
+     {
+      "vertex_id": 172,
+      "reason": "DISCONNECTED_FAN",
+      "link_components": 2,
+      "link_max_degree": 2,
+      "xyz": [
+       0.06,
+       0.12,
+       0.09
+      ]
+     },
+     {
+      "vertex_id": 173,
+      "reason": "DISCONNECTED_FAN",
+      "link_components": 2,
+      "link_max_degree": 2,
+      "xyz": [
+       0.06,
+       0.11,
+       0.09
+      ]
+     },
+     {
+      "vertex_id": 352,
+      "reason": "DISCONNECTED_FAN",
+      "link_components": 2,
+      "link_max_degree": 2,
+      "xyz": [
+       0.06,
+       0.11,
+       0.09
+      ]
+     },
+     {
+      "vertex_id": 611,
+      "reason": "DISCONNECTED_FAN",
+      "link_components": 2,
+      "link_max_degree": 2,
+      "xyz": [
+       0.1,
+       0.42,
+       0.05
+      ]
+     },
+     {
+      "vertex_id": 874,
+      "reason": "DISCONNECTED_FAN",
+      "link_components": 2,
+      "link_max_degree": 2,
+      "xyz": [
+       0.11,
+       0.43,
+       0.05
+      ]
+     },
+     {
+      "vertex_id": 1720,
+      "reason": "DISCONNECTED_FAN",
+      "link_components": 2,
+      "link_max_degree": 2,
+      "xyz": [
+       0.05,
+       0.77,
+       0.12
+      ]
+     },
+     {
+      "vertex_id": 1737,
+      "reason": "DISCONNECTED_FAN",
+      "link_components": 2,
+      "link_max_degree": 2,
+      "xyz": [
+       0.05,
+       0.77,
+       0.12
+      ]
+     },
+     {
+      "vertex_id": 2941,
+      "reason": "DISCONNECTED_FAN",
+      "link_components": 2,
+      "link_max_degree": 2,
+      "xyz": [
+       0.05,
+       0.78,
+       0.12
+      ]
+     },
+     {
+      "vertex_id": 3038,
+      "reason": "DISCONNECTED_FAN",
+      "link_components": 2,
+      "link_max_degree": 2,
+      "xyz": [
+       0.04,
+       0.79,
+       0.14
+      ]
+     },
+     {
+      "vertex_id": 3042,
+      "reason": "DISCONNECTED_FAN",
+      "link_components": 2,
+      "link_max_degree": 2,
+      "xyz": [
+       0.05,
+       0.78,
+       0.12
+      ]
+     },
+     {
+      "vertex_id": 3135,
+      "reason": "DISCONNECTED_FAN",
+      "link_components": 2,
+      "link_max_degree": 2,
+      "xyz": [
+       0.12,
+       0.91,
+       0.05
+      ]
+     },
+     {
+      "vertex_id": 3137,
+      "reason": "DISCONNECTED_FAN",
+      "link_components": 2,
+      "link_max_degree": 2,
+      "xyz": [
+       0.11,
+       0.91,
+       0.04
+      ]
+     },
+     {
+      "vertex_id": 3157,
+      "reason": "DISCONNECTED_FAN",
+      "link_components": 2,
+      "link_max_degree": 2,
+      "xyz": [
+       0.14,
+       0.91,
+       -0.01
+      ]
+     },
+     {
+      "vertex_id": 3223,
+      "reason": "DISCONNECTED_FAN",
+      "link_components": 2,
+      "link_max_degree": 2,
+      "xyz": [
+       0.06,
+       0.78,
+       0.11
+      ]
+     },
+     {
+      "vertex_id": 3228,
+      "reason": "DISCONNECTED_FAN",
+      "link_components": 2,
+      "link_max_degree": 2,
+      "xyz": [
+       0.06,
+       0.78,
+       0.12
+      ]
+     },
+     {
+      "vertex_id": 3382,
+      "reason": "DISCONNECTED_FAN",
+      "link_components": 2,
+      "link_max_degree": 2,
+      "xyz": [
+       0.03,
+       0.78,
+       0.12
+      ]
+     },
+     {
+      "vertex_id": 3422,
+      "reason": "DISCONNECTED_FAN",
+      "link_components": 2,
+      "link_max_degree": 2,
+      "xyz": [
+       0.03,
+       0.78,
+       0.11
+      ]
+     },
+     {
+      "vertex_id": 3834,
+      "reason": "DISCONNECTED_FAN",
+      "link_components": 2,
+      "link_max_degree": 2,
+      "xyz": [
+       0.12,
+       0.85,
+       0.0
+      ]
+     },
+     {
+      "vertex_id": 3835,
+      "reason": "DISCONNECTED_FAN",
+      "link_components": 2,
+      "link_max_degree": 2,
+      "xyz": [
+       0.12,
+       0.86,
+       0.0
+      ]
+     }
+    ],
+    "criterion": "link 连通 且 邻居 degree<=2（core.topo.vertex_link_stats）"
+   },
+   "file": "/home/user/dev/AI-3d-model-library/rigcheck-assets/犹格索托斯的庭院-特莉波卡/夏日装扮/生成源（tripo3d-p2）/智能网格/特莉波卡-夏日装扮-v1.obj",
+   "src_sha16": "b40b387bd7bb924c"
+  },
+  {
+   "detector_id": "L0-06_NONMANIFOLD_VERTEX",
+   "revision": "nmv_v1",
+   "status": "ok",
+   "measurements": {
+    "vertices": 26873,
+    "faces": 29399,
+    "nonmanifold_vertices": 63,
+    "disconnected_fan": 63,
+    "branching_link": 279,
+    "branching_on_nonmanifold_edge": 279,
+    "branching_off_edge": 0,
+    "isolated_vertices": 0,
+    "vertices_on_nonmanifold_edge": 299,
+    "vertices_on_nm_edge_not_in_defect": 10,
+    "dup_face_at_vertex": 0,
+    "link_max_degree_p99": 3
+   },
+   "verdict": "FAIL",
+   "evidence": {
+    "worst": [
+     {
+      "vertex_id": 27,
+      "reason": "DISCONNECTED_FAN",
+      "link_components": 2,
+      "link_max_degree": 2,
+      "xyz": [
+       0.07,
+       0.07,
+       0.08
+      ]
+     },
+     {
+      "vertex_id": 170,
+      "reason": "DISCONNECTED_FAN",
+      "link_components": 2,
+      "link_max_degree": 2,
+      "xyz": [
+       0.06,
+       0.11,
+       0.09
+      ]
+     },
+     {
+      "vertex_id": 807,
+      "reason": "DISCONNECTED_FAN",
+      "link_components": 2,
+      "link_max_degree": 2,
+      "xyz": [
+       0.1,
+       0.44,
+       0.05
+      ]
+     },
+     {
+      "vertex_id": 1358,
+      "reason": "DISCONNECTED_FAN",
+      "link_components": 2,
+      "link_max_degree": 2,
+      "xyz": [
+       0.06,
+       0.74,
+       0.27
+      ]
+     },
+     {
+      "vertex_id": 1679,
+      "reason": "DISCONNECTED_FAN",
+      "link_components": 2,
+      "link_max_degree": 2,
+      "xyz": [
+       0.04,
+       0.75,
+       0.12
+      ]
+     },
+     {
+      "vertex_id": 1976,
+      "reason": "DISCONNECTED_FAN",
+      "link_components": 2,
+      "link_max_degree": 2,
+      "xyz": [
+       0.08,
+       0.55,
+       0.1
+      ]
+     },
+     {
+      "vertex_id": 1996,
+      "reason": "DISCONNECTED_FAN",
+      "link_components": 3,
+      "link_max_degree": 2,
+      "xyz": [
+       0.07,
+       0.56,
+       0.09
+      ]
+     },
+     {
+      "vertex_id": 2583,
+      "reason": "DISCONNECTED_FAN",
+      "link_components": 2,
+      "link_max_degree": 2,
+      "xyz": [
+       -0.0,
+       0.56,
+       -0.01
+      ]
+     },
+     {
+      "vertex_id": 2856,
+      "reason": "DISCONNECTED_FAN",
+      "link_components": 2,
+      "link_max_degree": 2,
+      "xyz": [
+       0.12,
+       0.75,
+       -0.0
+      ]
+     },
+     {
+      "vertex_id": 2987,
+      "reason": "DISCONNECTED_FAN",
+      "link_components": 2,
+      "link_max_degree": 2,
+      "xyz": [
+       0.06,
+       0.78,
+       0.13
+      ]
+     },
+     {
+      "vertex_id": 3004,
+      "reason": "DISCONNECTED_FAN",
+      "link_components": 2,
+      "link_max_degree": 3,
+      "xyz": [
+       0.06,
+       0.79,
+       0.13
+      ]
+     },
+     {
+      "vertex_id": 3005,
+      "reason": "DISCONNECTED_FAN",
+      "link_components": 2,
+      "link_max_degree": 2,
+      "xyz": [
+       0.07,
+       0.77,
+       0.12
+      ]
+     },
+     {
+      "vertex_id": 3006,
+      "reason": "DISCONNECTED_FAN",
+      "link_components": 2,
+      "link_max_degree": 2,
+      "xyz": [
+       0.07,
+       0.77,
+       0.12
+      ]
+     },
+     {
+      "vertex_id": 3040,
+      "reason": "DISCONNECTED_FAN",
+      "link_components": 2,
+      "link_max_degree": 2,
+      "xyz": [
+       0.07,
+       0.77,
+       0.11
+      ]
+     },
+     {
+      "vertex_id": 3060,
+      "reason": "DISCONNECTED_FAN",
+      "link_components": 2,
+      "link_max_degree": 3,
+      "xyz": [
+       0.06,
+       0.79,
+       0.12
+      ]
+     },
+     {
+      "vertex_id": 3065,
+      "reason": "DISCONNECTED_FAN",
+      "link_components": 2,
+      "link_max_degree": 2,
+      "xyz": [
+       0.06,
+       0.78,
+       0.13
+      ]
+     },
+     {
+      "vertex_id": 3076,
+      "reason": "DISCONNECTED_FAN",
+      "link_components": 2,
+      "link_max_degree": 2,
+      "xyz": [
+       0.06,
+       0.79,
+       0.12
+      ]
+     },
+     {
+      "vertex_id": 3115,
+      "reason": "DISCONNECTED_FAN",
+      "link_components": 2,
+      "link_max_degree": 3,
+      "xyz": [
+       0.05,
+       0.79,
+       0.13
+      ]
+     },
+     {
+      "vertex_id": 3126,
+      "reason": "DISCONNECTED_FAN",
+      "link_components": 2,
+      "link_max_degree": 3,
+      "xyz": [
+       0.04,
+       0.78,
+       0.13
+      ]
+     },
+     {
+      "vertex_id": 3789,
+      "reason": "DISCONNECTED_FAN",
+      "link_components": 2,
+      "link_max_degree": 3,
+      "xyz": [
+       0.08,
+       0.81,
+       -0.0
+      ]
+     }
+    ],
+    "criterion": "link 连通 且 邻居 degree<=2（core.topo.vertex_link_stats）"
+   },
+   "file": "/home/user/dev/AI-3d-model-library/rigcheck-assets/犹格索托斯的庭院-特莉波卡/夏日装扮/生成源（tripo3d-p2）/智能网格/特莉波卡-夏日装扮-v2.obj",
+   "src_sha16": "1ca6fec2458db641"
+  },
+  {
+   "detector_id": "L0-06_NONMANIFOLD_VERTEX",
+   "revision": "nmv_v1",
+   "status": "ok",
+   "measurements": {
+    "vertices": 27123,
+    "faces": 28831,
+    "nonmanifold_vertices": 48,
+    "disconnected_fan": 48,
+    "branching_link": 339,
+    "branching_on_nonmanifold_edge": 339,
+    "branching_off_edge": 0,
+    "isolated_vertices": 0,
+    "vertices_on_nonmanifold_edge": 340,
+    "vertices_on_nm_edge_not_in_defect": 1,
+    "dup_face_at_vertex": 0,
+    "link_max_degree_p99": 3
+   },
+   "verdict": "FAIL",
+   "evidence": {
+    "worst": [
+     {
+      "vertex_id": 492,
+      "reason": "DISCONNECTED_FAN",
+      "link_components": 2,
+      "link_max_degree": 2,
+      "xyz": [
+       0.03,
+       0.12,
+       0.08
+      ]
+     },
+     {
+      "vertex_id": 1434,
+      "reason": "DISCONNECTED_FAN",
+      "link_components": 2,
+      "link_max_degree": 2,
+      "xyz": [
+       0.08,
+       0.76,
+       0.15
+      ]
+     },
+     {
+      "vertex_id": 1501,
+      "reason": "DISCONNECTED_FAN",
+      "link_components": 2,
+      "link_max_degree": 2,
+      "xyz": [
+       0.04,
+       0.78,
+       0.11
+      ]
+     },
+     {
+      "vertex_id": 1557,
+      "reason": "DISCONNECTED_FAN",
+      "link_components": 2,
+      "link_max_degree": 2,
+      "xyz": [
+       0.12,
+       0.56,
+       0.09
+      ]
+     },
+     {
+      "vertex_id": 1764,
+      "reason": "DISCONNECTED_FAN",
+      "link_components": 2,
+      "link_max_degree": 2,
+      "xyz": [
+       0.08,
+       0.59,
+       0.06
+      ]
+     },
+     {
+      "vertex_id": 1849,
+      "reason": "DISCONNECTED_FAN",
+      "link_components": 2,
+      "link_max_degree": 2,
+      "xyz": [
+       0.05,
+       0.6,
+       0.06
+      ]
+     },
+     {
+      "vertex_id": 1856,
+      "reason": "DISCONNECTED_FAN",
+      "link_components": 2,
+      "link_max_degree": 2,
+      "xyz": [
+       0.04,
+       0.6,
+       0.05
+      ]
+     },
+     {
+      "vertex_id": 2387,
+      "reason": "DISCONNECTED_FAN",
+      "link_components": 2,
+      "link_max_degree": 2,
+      "xyz": [
+       0.05,
+       0.79,
+       0.13
+      ]
+     },
+     {
+      "vertex_id": 2594,
+      "reason": "DISCONNECTED_FAN",
+      "link_components": 2,
+      "link_max_degree": 2,
+      "xyz": [
+       0.07,
+       0.91,
+       0.07
+      ]
+     },
+     {
+      "vertex_id": 2611,
+      "reason": "DISCONNECTED_FAN",
+      "link_components": 2,
+      "link_max_degree": 2,
+      "xyz": [
+       0.06,
+       0.91,
+       0.06
+      ]
+     },
+     {
+      "vertex_id": 2890,
+      "reason": "DISCONNECTED_FAN",
+      "link_components": 2,
+      "link_max_degree": 2,
+      "xyz": [
+       0.04,
+       0.88,
+       0.07
+      ]
+     },
+     {
+      "vertex_id": 3032,
+      "reason": "DISCONNECTED_FAN",
+      "link_components": 2,
+      "link_max_degree": 2,
+      "xyz": [
+       0.08,
+       0.81,
+       0.0
+      ]
+     },
+     {
+      "vertex_id": 3445,
+      "reason": "DISCONNECTED_FAN",
+      "link_components": 2,
+      "link_max_degree": 2,
+      "xyz": [
+       0.06,
+       0.89,
+       0.05
+      ]
+     },
+     {
+      "vertex_id": 3568,
+      "reason": "DISCONNECTED_FAN",
+      "link_components": 2,
+      "link_max_degree": 2,
+      "xyz": [
+       0.07,
+       0.91,
+       0.06
+      ]
+     },
+     {
+      "vertex_id": 3572,
+      "reason": "DISCONNECTED_FAN",
+      "link_components": 2,
+      "link_max_degree": 2,
+      "xyz": [
+       0.04,
+       0.93,
+       0.05
+      ]
+     },
+     {
+      "vertex_id": 3815,
+      "reason": "DISCONNECTED_FAN",
+      "link_components": 2,
+      "link_max_degree": 2,
+      "xyz": [
+       0.11,
+       0.89,
+       0.04
+      ]
+     },
+     {
+      "vertex_id": 3913,
+      "reason": "DISCONNECTED_FAN",
+      "link_components": 2,
+      "link_max_degree": 2,
+      "xyz": [
+       0.11,
+       0.89,
+       0.02
+      ]
+     },
+     {
+      "vertex_id": 3915,
+      "reason": "DISCONNECTED_FAN",
+      "link_components": 2,
+      "link_max_degree": 2,
+      "xyz": [
+       0.11,
+       0.89,
+       0.02
+      ]
+     },
+     {
+      "vertex_id": 5235,
+      "reason": "DISCONNECTED_FAN",
+      "link_components": 2,
+      "link_max_degree": 1,
+      "xyz": [
+       0.11,
+       0.59,
+       -0.04
+      ]
+     },
+     {
+      "vertex_id": 5239,
+      "reason": "DISCONNECTED_FAN",
+      "link_components": 2,
+      "link_max_degree": 2,
+      "xyz": [
+       0.13,
+       0.56,
+       -0.06
+      ]
+     }
+    ],
+    "criterion": "link 连通 且 邻居 degree<=2（core.topo.vertex_link_stats）"
+   },
+   "file": "/home/user/dev/AI-3d-model-library/rigcheck-assets/犹格索托斯的庭院-特莉波卡/夏日装扮/生成源（tripo3d-p2）/智能网格/特莉波卡-夏日装扮-v3.obj",
+   "src_sha16": "089dcade1cbbbf61"
+  },
+  {
+   "detector_id": "L0-06_NONMANIFOLD_VERTEX",
+   "revision": "nmv_v1",
+   "status": "ok",
+   "measurements": {
+    "vertices": 26964,
+    "faces": 29270,
+    "nonmanifold_vertices": 55,
+    "disconnected_fan": 55,
+    "branching_link": 282,
+    "branching_on_nonmanifold_edge": 282,
+    "branching_off_edge": 0,
+    "isolated_vertices": 0,
+    "vertices_on_nonmanifold_edge": 284,
+    "vertices_on_nm_edge_not_in_defect": 1,
+    "dup_face_at_vertex": 0,
+    "link_max_degree_p99": 3
+   },
+   "verdict": "FAIL",
+   "evidence": {
+    "worst": [
+     {
+      "vertex_id": 519,
+      "reason": "DISCONNECTED_FAN",
+      "link_components": 2,
+      "link_max_degree": 2,
+      "xyz": [
+       0.14,
+       0.56,
+       0.02
+      ]
+     },
+     {
+      "vertex_id": 1088,
+      "reason": "DISCONNECTED_FAN",
+      "link_components": 2,
+      "link_max_degree": 2,
+      "xyz": [
+       0.06,
+       0.75,
+       0.3
+      ]
+     },
+     {
+      "vertex_id": 1512,
+      "reason": "DISCONNECTED_FAN",
+      "link_components": 2,
+      "link_max_degree": 2,
+      "xyz": [
+       0.13,
+       0.56,
+       0.04
+      ]
+     },
+     {
+      "vertex_id": 1611,
+      "reason": "DISCONNECTED_FAN",
+      "link_components": 2,
+      "link_max_degree": 2,
+      "xyz": [
+       0.13,
+       0.61,
+       0.03
+      ]
+     },
+     {
+      "vertex_id": 1628,
+      "reason": "DISCONNECTED_FAN",
+      "link_components": 2,
+      "link_max_degree": 2,
+      "xyz": [
+       0.13,
+       0.61,
+       0.01
+      ]
+     },
+     {
+      "vertex_id": 1674,
+      "reason": "DISCONNECTED_FAN",
+      "link_components": 2,
+      "link_max_degree": 2,
+      "xyz": [
+       0.12,
+       0.62,
+       -0.02
+      ]
+     },
+     {
+      "vertex_id": 1722,
+      "reason": "DISCONNECTED_FAN",
+      "link_components": 2,
+      "link_max_degree": 4,
+      "xyz": [
+       0.14,
+       0.75,
+       -0.0
+      ]
+     },
+     {
+      "vertex_id": 1907,
+      "reason": "DISCONNECTED_FAN",
+      "link_components": 2,
+      "link_max_degree": 2,
+      "xyz": [
+       0.1,
+       0.62,
+       0.05
+      ]
+     },
+     {
+      "vertex_id": 1908,
+      "reason": "DISCONNECTED_FAN",
+      "link_components": 2,
+      "link_max_degree": 2,
+      "xyz": [
+       0.1,
+       0.62,
+       0.06
+      ]
+     },
+     {
+      "vertex_id": 2028,
+      "reason": "DISCONNECTED_FAN",
+      "link_components": 2,
+      "link_max_degree": 2,
+      "xyz": [
+       0.06,
+       0.62,
+       0.06
+      ]
+     },
+     {
+      "vertex_id": 2383,
+      "reason": "DISCONNECTED_FAN",
+      "link_components": 2,
+      "link_max_degree": 2,
+      "xyz": [
+       -0.01,
+       0.72,
+       0.03
+      ]
+     },
+     {
+      "vertex_id": 2392,
+      "reason": "DISCONNECTED_FAN",
+      "link_components": 2,
+      "link_max_degree": 2,
+      "xyz": [
+       -0.01,
+       0.72,
+       -0.02
+      ]
+     },
+     {
+      "vertex_id": 2499,
+      "reason": "DISCONNECTED_FAN",
+      "link_components": 2,
+      "link_max_degree": 2,
+      "xyz": [
+       0.06,
+       0.79,
+       0.12
+      ]
+     },
+     {
+      "vertex_id": 2933,
+      "reason": "DISCONNECTED_FAN",
+      "link_components": 2,
+      "link_max_degree": 2,
+      "xyz": [
+       0.09,
+       0.77,
+       0.04
+      ]
+     },
+     {
+      "vertex_id": 2937,
+      "reason": "DISCONNECTED_FAN",
+      "link_components": 2,
+      "link_max_degree": 2,
+      "xyz": [
+       0.1,
+       0.77,
+       0.02
+      ]
+     },
+     {
+      "vertex_id": 2985,
+      "reason": "DISCONNECTED_FAN",
+      "link_components": 2,
+      "link_max_degree": 2,
+      "xyz": [
+       0.08,
+       0.81,
+       -0.0
+      ]
+     },
+     {
+      "vertex_id": 3169,
+      "reason": "DISCONNECTED_FAN",
+      "link_components": 2,
+      "link_max_degree": 2,
+      "xyz": [
+       0.04,
+       0.81,
+       0.06
+      ]
+     },
+     {
+      "vertex_id": 3269,
+      "reason": "DISCONNECTED_FAN",
+      "link_components": 2,
+      "link_max_degree": 2,
+      "xyz": [
+       0.05,
+       0.9,
+       0.07
+      ]
+     },
+     {
+      "vertex_id": 3271,
+      "reason": "DISCONNECTED_FAN",
+      "link_components": 2,
+      "link_max_degree": 2,
+      "xyz": [
+       0.07,
+       0.94,
+       0.08
+      ]
+     },
+     {
+      "vertex_id": 4404,
+      "reason": "DISCONNECTED_FAN",
+      "link_components": 2,
+      "link_max_degree": 2,
+      "xyz": [
+       0.06,
+       0.12,
+       -0.1
+      ]
+     }
+    ],
+    "criterion": "link 连通 且 邻居 degree<=2（core.topo.vertex_link_stats）"
+   },
+   "file": "/home/user/dev/AI-3d-model-library/rigcheck-assets/犹格索托斯的庭院-特莉波卡/夏日装扮/生成源（tripo3d-p2）/智能网格/特莉波卡-夏日装扮-v4.obj",
+   "src_sha16": "abdf08dfcf5742bc"
+  }
+ ]
+}

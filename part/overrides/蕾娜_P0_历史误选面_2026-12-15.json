@@ -1,0 +1,90 @@
+{
+ "task": "P0 清理：v1/v2 中明显不属于脚部的历史误选面",
+ "date": "2026-12-15",
+ "policy": "不原地删除历史 Override；只记录原始面号与误选原因，通过新版本修订后重跑 SHA/面集/覆盖率/六视图",
+ "v1_gt_100mm": [
+  {
+   "face_id": 19298,
+   "height_mm": 642.3,
+   "centroid_mm": [
+    -60.8,
+    642.3,
+    -61.4
+   ],
+   "area_mm2": 24.2
+  },
+  {
+   "face_id": 19697,
+   "height_mm": 280.9,
+   "centroid_mm": [
+    -64.7,
+    280.9,
+    21.3
+   ],
+   "area_mm2": 43.1
+  }
+ ],
+ "v2_gt_100mm": [
+  {
+   "face_id": 13256,
+   "height_mm": 491.2,
+   "centroid_mm": [
+    -29.4,
+    491.2,
+    -131.2
+   ],
+   "area_mm2": 81.7
+  },
+  {
+   "face_id": 17646,
+   "height_mm": 118.1,
+   "centroid_mm": [
+    -41.5,
+    118.1,
+    -44.7
+   ],
+   "area_mm2": 8.8
+  },
+  {
+   "face_id": 19107,
+   "height_mm": 438.8,
+   "centroid_mm": [
+    40.8,
+    438.8,
+    -156.6
+   ],
+   "area_mm2": 10.3
+  },
+  {
+   "face_id": 19298,
+   "height_mm": 642.3,
+   "centroid_mm": [
+    -60.8,
+    642.3,
+    -61.4
+   ],
+   "area_mm2": 24.2
+  },
+  {
+   "face_id": 19697,
+   "height_mm": 280.9,
+   "centroid_mm": [
+    -64.7,
+    280.9,
+    21.3
+   ],
+   "area_mm2": 43.1
+  }
+ ],
+ "relation": {
+  "v1_subset_of_v2": true,
+  "intersection": 458,
+  "shared_anomalies": [
+   19298,
+   19697
+  ]
+ },
+ "root_cause_hypothesis": "v1/v2 均为 bootstrap 框选（note 已写明非语义签署），框选过程带入了脚部以外的零散面；v2 在 v1 基础上扩选，额外带入 3 面",
+ "action": "下一版 Override 排除上述 v2 的 5 面（v1 的 2 面为子集，随之消解），并复核覆盖率变化；本轮不改历史文件",
+ "correction": "此前口述『v1/v2 各 2 面在 642mm』不准确：v1 的 2 面为 642.3 / 280.9mm；v2 共 5 面 >100mm"
+}

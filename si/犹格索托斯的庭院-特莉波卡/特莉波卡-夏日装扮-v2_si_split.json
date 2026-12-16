@@ -1,0 +1,122 @@
+{
+ "file": "rigcheck-assets/犹格索托斯的庭院-特莉波卡/夏日装扮/生成源（tripo3d-p2）/智能网格/特莉波卡-夏日装扮-v2.obj",
+ "tool": "si_split",
+ "rev": 1,
+ "src_sha16": "1ca6fec2458db641",
+ "triangles": 50756,
+ "parts": 82,
+ "pairs": 6731,
+ "unique": 7512,
+ "same": 2270,
+ "cross": 5242,
+ "deep_same": 16,
+ "deep_cross": 84,
+ "min_depth_rel": 0.01,
+ "depth_rel_p50": 0.000964521,
+ "depth_rel_p90": 0.0041297062,
+ "depth_rel_rel_max": 0.0185309248,
+ "diag_mm": 1336.4146838837112,
+ "top_pairs": [
+  {
+   "a": 0,
+   "b": 0,
+   "a_faces": 10155,
+   "b_faces": 10155,
+   "a_y": 0.69,
+   "b_y": 0.69,
+   "hits": 1294,
+   "depth_rel_p50": 0.0009054076
+  },
+  {
+   "a": 1,
+   "b": 9,
+   "a_faces": 6130,
+   "b_faces": 438,
+   "a_y": 0.54,
+   "b_y": 0.38,
+   "hits": 725,
+   "depth_rel_p50": 0.0014583797
+  },
+  {
+   "a": 1,
+   "b": 7,
+   "a_faces": 6130,
+   "b_faces": 457,
+   "a_y": 0.54,
+   "b_y": 0.42,
+   "hits": 716,
+   "depth_rel_p50": 0.0015272206
+  },
+  {
+   "a": 0,
+   "b": 1,
+   "a_faces": 10155,
+   "b_faces": 6130,
+   "a_y": 0.69,
+   "b_y": 0.54,
+   "hits": 453,
+   "depth_rel_p50": 0.0012473673
+  },
+  {
+   "a": 3,
+   "b": 3,
+   "a_faces": 940,
+   "b_faces": 940,
+   "a_y": 0.76,
+   "b_y": 0.76,
+   "hits": 273,
+   "depth_rel_p50": 0.0005567134
+  },
+  {
+   "a": 1,
+   "b": 3,
+   "a_faces": 6130,
+   "b_faces": 940,
+   "a_y": 0.54,
+   "b_y": 0.76,
+   "hits": 262,
+   "depth_rel_p50": 0.0008941835
+  },
+  {
+   "a": 4,
+   "b": 4,
+   "a_faces": 931,
+   "b_faces": 931,
+   "a_y": 0.76,
+   "b_y": 0.76,
+   "hits": 262,
+   "depth_rel_p50": 0.0003644078
+  },
+  {
+   "a": 1,
+   "b": 4,
+   "a_faces": 6130,
+   "b_faces": 931,
+   "a_y": 0.54,
+   "b_y": 0.76,
+   "hits": 247,
+   "depth_rel_p50": 0.0012765499
+  },
+  {
+   "a": 1,
+   "b": 28,
+   "a_faces": 6130,
+   "b_faces": 89,
+   "a_y": 0.54,
+   "b_y": 0.82,
+   "hits": 226,
+   "depth_rel_p50": 0.0006524921
+  },
+  {
+   "a": 1,
+   "b": 18,
+   "a_faces": 6130,
+   "b_faces": 322,
+   "a_y": 0.54,
+   "b_y": 0.12,
+   "hits": 140,
+   "depth_rel_p50": 0.0031083166
+  }
+ ],
+ "note": "same=同件自卷（回生成端/改模）；cross=跨件层叠（本地 clearance）；min_depth_rel 是参考线不是门"
+}

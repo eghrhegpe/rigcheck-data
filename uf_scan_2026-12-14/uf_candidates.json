@@ -1,0 +1,1928 @@
+{
+ "generated_from": "git working tree (只读扫描，未改任何生产代码)",
+ "files_scanned": 1107,
+ "parse_fail": [],
+ "criteria": {
+  "W1": "窄：同索引自比（UF_GATE 口径）",
+  "W2": "宽：while 里 Subscript 与 Name/Subscript 比较",
+  "W3": "无 while：parent 类数组 Subscript 赋值 ≥2",
+  "G": "分组：X[find(i)] 形态"
+ },
+ "candidates": [
+  {
+   "file": "bleed_diag.py",
+   "func": "islands.find",
+   "line": 73,
+   "criteria": [
+    "W1",
+    "W2"
+   ],
+   "relation_guess": "unknown",
+   "bucket": "registered-pending-uv",
+   "note_space": "uv-corner",
+   "note_status": "pending-uv",
+   "triggers": {
+    "W3": null,
+    "G": null
+   },
+   "evidence": "        while parent[x] != x:"
+  },
+  {
+   "file": "bleed_diag.py",
+   "func": "rasterize",
+   "line": 89,
+   "criteria": [
+    "G"
+   ],
+   "relation_guess": "uv-corner 或 face",
+   "bucket": "NEW-UNREGISTERED",
+   "note_space": null,
+   "note_status": null,
+   "triggers": {
+    "W3": null,
+    "G": "find(f[0][1])"
+   },
+   "evidence": "    own = np.full((R, R), -1, dtype=np.int32)"
+  },
+  {
+   "file": "bleed_diag.py",
+   "func": "pick_face_island",
+   "line": 122,
+   "criteria": [
+    "G"
+   ],
+   "relation_guess": "uv-corner 或 face",
+   "bucket": "NEW-UNREGISTERED",
+   "note_space": null,
+   "note_status": null,
+   "triggers": {
+    "W3": null,
+    "G": "find(t)"
+   },
+   "evidence": "    \"\"\"脸岛：肤色均值的最大岛（原判据），且质心在 z 上部 0.70 以上。\"\"\""
+  },
+  {
+   "file": "core/quadq.py",
+   "func": "singular_clusters",
+   "line": 250,
+   "criteria": [
+    "G"
+   ],
+   "relation_guess": "unknown",
+   "bucket": "uses-canonical-primitive",
+   "note_space": null,
+   "note_status": null,
+   "triggers": {
+    "W3": null,
+    "G": "uf.find(int(v))"
+   },
+   "evidence": "    \"\"\"奇异点（内部 valence≠4）及经网格边连通的聚集。"
+  },
+  {
+   "file": "core/topo.py",
+   "func": "uf_find",
+   "line": 134,
+   "criteria": [
+    "W1",
+    "W2"
+   ],
+   "relation_guess": "unknown",
+   "bucket": "registered-canonical",
+   "note_space": "core",
+   "note_status": "canonical",
+   "triggers": {
+    "W3": null,
+    "G": null
+   },
+   "evidence": "    \"\"\"路径减半的找根（列表式 API，供只持有 parent 列表的旧调用方用）。\"\"\""
+  },
+  {
+   "file": "core/topo.py",
+   "func": "find",
+   "line": 169,
+   "criteria": [
+    "W1",
+    "W2"
+   ],
+   "relation_guess": "unknown",
+   "bucket": "registered-canonical",
+   "note_space": "core",
+   "note_status": "canonical",
+   "triggers": {
+    "W3": null,
+    "G": null
+   },
+   "evidence": "        p = self.p"
+  },
+  {
+   "file": "core/topo.py",
+   "func": "lazy_union_find.find",
+   "line": 211,
+   "criteria": [
+    "W1",
+    "W2"
+   ],
+   "relation_guess": "unknown",
+   "bucket": "registered-canonical",
+   "note_space": "core",
+   "note_status": "canonical",
+   "triggers": {
+    "W3": null,
+    "G": null
+   },
+   "evidence": "        parent.setdefault(a, a)"
+  },
+  {
+   "file": "core/uv_island.py",
+   "func": "_raw_islands.find",
+   "line": 44,
+   "criteria": [
+    "W1",
+    "W2"
+   ],
+   "relation_guess": "unknown",
+   "bucket": "registered-pending-uv",
+   "note_space": "uv-corner",
+   "note_status": "pending-uv",
+   "triggers": {
+    "W3": null,
+    "G": null
+   },
+   "evidence": "        while parent[a] != a:"
+  },
+  {
+   "file": "hair/hair_seam.py",
+   "func": "run_inside.find",
+   "line": 35,
+   "criteria": [
+    "W1",
+    "W2"
+   ],
+   "relation_guess": "unknown",
+   "bucket": "registered-pending-batchcopy",
+   "note_space": "vertex",
+   "note_status": "pending-batchcopy",
+   "triggers": {
+    "W3": null,
+    "G": null
+   },
+   "evidence": "        while par[x] != x:"
+  },
+  {
+   "file": "hair/hair_wind_test.py",
+   "func": "run_inside.find",
+   "line": 59,
+   "criteria": [
+    "W1",
+    "W2"
+   ],
+   "relation_guess": "unknown",
+   "bucket": "registered-pending-batchcopy",
+   "note_space": "vertex",
+   "note_status": "pending-batchcopy",
+   "triggers": {
+    "W3": null,
+    "G": null
+   },
+   "evidence": "        while par[x] != x:"
+  },
+  {
+   "file": "head/head_split_scan.py",
+   "func": "scan",
+   "line": 35,
+   "criteria": [
+    "G"
+   ],
+   "relation_guess": "uv-corner 或 face",
+   "bucket": "uses-canonical-primitive",
+   "note_space": null,
+   "note_status": null,
+   "triggers": {
+    "W3": null,
+    "G": "find(remap.get(f[0], f[0]))"
+   },
+   "evidence": "    nv, (xs, ys, zs), faces, remap, n_weld = rigcheck_util.load_obj_faces(path)"
+  },
+  {
+   "file": "mesh/mesh_topology.py",
+   "func": "build",
+   "line": 79,
+   "criteria": [
+    "G"
+   ],
+   "relation_guess": "uv-corner 或 face",
+   "bucket": "uses-canonical-primitive",
+   "note_space": null,
+   "note_status": null,
+   "triggers": {
+    "W3": null,
+    "G": "uf_find(parent, v)"
+   },
+   "evidence": "    \"\"\"一次读 OBJ，产出 obj_peek / part_peek 共用的拓扑读数。\"\"\""
+  },
+  {
+   "file": "papers/sleeve_seam_probe.py",
+   "func": "uv_islands.find",
+   "line": 85,
+   "criteria": [
+    "W1",
+    "W2"
+   ],
+   "relation_guess": "unknown",
+   "bucket": "registered-pending-uv",
+   "note_space": "uv-corner",
+   "note_status": "pending-uv",
+   "triggers": {
+    "W3": null,
+    "G": null
+   },
+   "evidence": "        while parent[a] != a:"
+  },
+  {
+   "file": "part/part_manifest.py",
+   "func": "shells_of",
+   "line": 69,
+   "criteria": [
+    "G"
+   ],
+   "relation_guess": "uv-corner 或 face",
+   "bucket": "uses-canonical-primitive",
+   "note_space": null,
+   "note_status": null,
+   "triggers": {
+    "W3": null,
+    "G": "uf_find(parent, idx[0])"
+   },
+   "evidence": "    \"\"\"返回 (nv, faces, shells)。shells = [{\"faces\":[...]}]，按最小原始面号排序（确定性）。"
+  },
+  {
+   "file": "part/part_split.py",
+   "func": "weld_material_aware.find",
+   "line": 359,
+   "criteria": [
+    "W1",
+    "W2"
+   ],
+   "relation_guess": "unknown",
+   "bucket": "registered-exception",
+   "note_space": "vertex",
+   "note_status": "exception",
+   "triggers": {
+    "W3": null,
+    "G": null
+   },
+   "evidence": "        while parent[x] != x:"
+  },
+  {
+   "file": "piece_texture.py",
+   "func": "shells.f",
+   "line": 74,
+   "criteria": [
+    "W1",
+    "W2"
+   ],
+   "relation_guess": "unknown",
+   "bucket": "registered-pending-key",
+   "note_space": "quantized-vertex",
+   "note_status": "pending-key",
+   "triggers": {
+    "W3": null,
+    "G": null
+   },
+   "evidence": "        while par[x] != x:"
+  },
+  {
+   "file": "pixlib.py",
+   "func": "components.find",
+   "line": 76,
+   "criteria": [
+    "W1",
+    "W2"
+   ],
+   "relation_guess": "unknown",
+   "bucket": "registered-exception",
+   "note_space": "pixel",
+   "note_status": "exception",
+   "triggers": {
+    "W3": null,
+    "G": null
+   },
+   "evidence": "        while parent[i] != i:"
+  },
+  {
+   "file": "pmx/pmx_peek.py",
+   "func": "_uv_shell_stats.find",
+   "line": 255,
+   "criteria": [
+    "W1",
+    "W2"
+   ],
+   "relation_guess": "unknown",
+   "bucket": "registered-pending-uv",
+   "note_space": "vertex+uv",
+   "note_status": "pending-uv",
+   "triggers": {
+    "W3": null,
+    "G": null
+   },
+   "evidence": "        while par[a] != a:"
+  },
+  {
+   "file": "seam/seam_budget.py",
+   "func": "run_inside.find",
+   "line": 59,
+   "criteria": [
+    "W1",
+    "W2"
+   ],
+   "relation_guess": "unknown",
+   "bucket": "registered-pending-batchcopy",
+   "note_space": "vertex",
+   "note_status": "pending-batchcopy",
+   "triggers": {
+    "W3": null,
+    "G": null
+   },
+   "evidence": "        while par[x] != x:"
+  },
+  {
+   "file": "shell/shell_bbox_match.py",
+   "func": "shells.find",
+   "line": 39,
+   "criteria": [
+    "W1",
+    "W2"
+   ],
+   "relation_guess": "unknown",
+   "bucket": "registered-pending-key",
+   "note_space": "quantized-coord",
+   "note_status": "pending-key",
+   "triggers": {
+    "W3": null,
+    "G": null
+   },
+   "evidence": "        parent.setdefault(a, a)"
+  },
+  {
+   "file": "shell/shell_key.py",
+   "func": "shells.find",
+   "line": 29,
+   "criteria": [
+    "W1",
+    "W2"
+   ],
+   "relation_guess": "unknown",
+   "bucket": "registered-pending-key",
+   "note_space": "quantized-coord",
+   "note_status": "pending-key",
+   "triggers": {
+    "W3": null,
+    "G": null
+   },
+   "evidence": "        parent.setdefault(a, a)"
+  },
+  {
+   "file": "skin_classify.py",
+   "func": "cluster.find",
+   "line": 57,
+   "criteria": [
+    "W1",
+    "W2"
+   ],
+   "relation_guess": "unknown",
+   "bucket": "registered-exception",
+   "note_space": "spatial",
+   "note_status": "exception",
+   "triggers": {
+    "W3": null,
+    "G": null
+   },
+   "evidence": "        while par[a] != a:"
+  },
+  {
+   "file": "uv/uv_area_budget.py",
+   "func": "find",
+   "line": 64,
+   "criteria": [
+    "W1",
+    "W2"
+   ],
+   "relation_guess": "unknown",
+   "bucket": "registered-pending-uv",
+   "note_space": "uv-corner",
+   "note_status": "pending-uv",
+   "triggers": {
+    "W3": null,
+    "G": null
+   },
+   "evidence": "        while self.p[a] != a:"
+  },
+  {
+   "file": "uv/uv_area_budget.py",
+   "func": "main",
+   "line": 189,
+   "criteria": [
+    "G"
+   ],
+   "relation_guess": "uv-corner 或 face",
+   "bucket": "NEW-UNREGISTERED",
+   "note_space": null,
+   "note_status": null,
+   "triggers": {
+    "W3": null,
+    "G": "loop_uf.find(loop_id)"
+   },
+   "evidence": "    argv = sys.argv[1:]"
+  },
+  {
+   "file": "uv/uv_probe.py",
+   "func": "_islands.find",
+   "line": 45,
+   "criteria": [
+    "W1",
+    "W2"
+   ],
+   "relation_guess": "unknown",
+   "bucket": "registered-pending-uv",
+   "note_space": "uv-corner",
+   "note_status": "pending-uv",
+   "triggers": {
+    "W3": null,
+    "G": null
+   },
+   "evidence": "        while par[x] != x:"
+  },
+  {
+   "file": "uv/uv_seam_metrics.py",
+   "func": "chart_id.find",
+   "line": 91,
+   "criteria": [
+    "W1",
+    "W2"
+   ],
+   "relation_guess": "unknown",
+   "bucket": "registered-pending-uv",
+   "note_space": "uv-corner",
+   "note_status": "pending-uv",
+   "triggers": {
+    "W3": null,
+    "G": null
+   },
+   "evidence": "        while par[x] != x:"
+  },
+  {
+   "file": "uv/uv_swap_core.py",
+   "func": "chart_ids_of_faces.find",
+   "line": 68,
+   "criteria": [
+    "W1",
+    "W2"
+   ],
+   "relation_guess": "unknown",
+   "bucket": "registered-pending-uv",
+   "note_space": "uv-corner",
+   "note_status": "pending-uv",
+   "triggers": {
+    "W3": null,
+    "G": null
+   },
+   "evidence": "        while par[a] != a:"
+  },
+  {
+   "file": "uv/uv_topology.py",
+   "func": "face_shells.find",
+   "line": 68,
+   "criteria": [
+    "W1",
+    "W2"
+   ],
+   "relation_guess": "unknown",
+   "bucket": "registered-pending-uv",
+   "note_space": "face",
+   "note_status": "pending-uv",
+   "triggers": {
+    "W3": null,
+    "G": null
+   },
+   "evidence": "        while par[x] != x:"
+  },
+  {
+   "file": "uv/uv_topology.py",
+   "func": "bowties.find",
+   "line": 164,
+   "criteria": [
+    "W1",
+    "W2"
+   ],
+   "relation_guess": "unknown",
+   "bucket": "registered-pending-uv",
+   "note_space": "vertex",
+   "note_status": "pending-uv",
+   "triggers": {
+    "W3": null,
+    "G": null
+   },
+   "evidence": "            while par[x] != x:"
+  },
+  {
+   "file": "weld_remap.py",
+   "func": "distance_remap.find",
+   "line": 60,
+   "criteria": [
+    "W1",
+    "W2"
+   ],
+   "relation_guess": "unknown",
+   "bucket": "registered-pending-key",
+   "note_space": "vertex",
+   "note_status": "pending-key",
+   "triggers": {
+    "W3": null,
+    "G": null
+   },
+   "evidence": "        while parent[a] != a:"
+  },
+  {
+   "file": "defect_viewer/js/uv_islands.js",
+   "func": "(file-level)",
+   "line": 1,
+   "criteria": [
+    "JS-LEX"
+   ],
+   "relation_guess": "非 Python（前端）",
+   "bucket": "NEW-UNREGISTERED",
+   "note_space": null,
+   "note_status": null,
+   "triggers": {
+    "W3": null,
+    "G": "parent[ x7"
+   },
+   "canonical_call": false,
+   "evidence": "js parent[] union-find"
+  }
+ ],
+ "lexical": [
+  {
+   "file": "add_island_bones.py",
+   "n": 2,
+   "top": [
+    [
+     58,
+     "lab, n_comp = components(N, ed)          # rigcheck_util：返回稠密标签 + 块数"
+    ],
+    [
+     65,
+     "print(f\"ISLANDS(>= {args.min_verts}) {[(int(i), int(cnt[i])) for i in isl]}\")"
+    ]
+   ]
+  },
+  {
+   "file": "arm_torso_probe.py",
+   "n": 1,
+   "top": [
+    [
+     47,
+     "labels, sizes = topo.components(nv, E)"
+    ]
+   ]
+  },
+  {
+   "file": "asset_contract.py",
+   "n": 2,
+   "top": [
+    [
+     230,
+     "def check_islands(objs, a):"
+    ],
+    [
+     297,
+     "isl_detail, isl_fail = check_islands(tcs, a)"
+    ]
+   ]
+  },
+  {
+   "file": "asset_profile.py",
+   "n": 1,
+   "top": [
+    [
+     107,
+     "islands += uv_probe._islands(o.data, arr)"
+    ]
+   ]
+  },
+  {
+   "file": "atlas_batch.py",
+   "n": 2,
+   "top": [
+    [
+     65,
+     "uvl, fr = uv_islands(me, M)"
+    ],
+    [
+     93,
+     "lab_u, sz = components(n_u, Ew)"
+    ]
+   ]
+  },
+  {
+   "file": "back_panel_fix.py",
+   "n": 1,
+   "top": [
+    [
+     76,
+     "isl = islands(len(W), [tuple(e.vertices) for e in p.data.edges])"
+    ]
+   ]
+  },
+  {
+   "file": "bindlab.py",
+   "n": 1,
+   "top": [
+    [
+     247,
+     "labels_u, sizes_u = _components(n_u, wed) if n_u else (np.zeros(0, np.int64),"
+    ]
+   ]
+  },
+  {
+   "file": "bleed_diag.py",
+   "n": 6,
+   "top": [
+    [
+     70,
+     "def islands(vt, faces):"
+    ],
+    [
+     74,
+     "while parent[x] != x:"
+    ],
+    [
+     75,
+     "parent[x] = parent[parent[x]]"
+    ]
+   ]
+  },
+  {
+   "file": "bpy_piece.py",
+   "n": 1,
+   "top": [
+    [
+     37,
+     "bpy.ops.uv.pack_islands(rotate=True, margin=args.margin)"
+    ]
+   ]
+  },
+  {
+   "file": "cloth_bake_ssd.py",
+   "n": 1,
+   "top": [
+    [
+     81,
+     "nb.parent = eb[par[b.name]] if par[b.name] in eb else None"
+    ]
+   ]
+  },
+  {
+   "file": "component_audit.py",
+   "n": 3,
+   "top": [
+    [
+     29,
+     "def components(n, edges):"
+    ],
+    [
+     37,
+     "labels, _sizes = _components(int(n), edges)"
+    ],
+    [
+     72,
+     "roots = components(n, ed)"
+    ]
+   ]
+  },
+  {
+   "file": "composite_verdict.py",
+   "n": 1,
+   "top": [
+    [
+     71,
+     "comp = P.components(mask, min_px=1)"
+    ]
+   ]
+  },
+  {
+   "file": "defect_export.py",
+   "n": 1,
+   "top": [
+    [
+     253,
+     "comp_id, n_comp = components(nv, edges_g)"
+    ]
+   ]
+  },
+  {
+   "file": "deform_edge_forensics.py",
+   "n": 2,
+   "top": [
+    [
+     112,
+     "labels, _sizes = _components(int(nv), edges)"
+    ],
+    [
+     320,
+     "_PARENT[c] = i"
+    ]
+   ]
+  },
+  {
+   "file": "dojo.py",
+   "n": 3,
+   "top": [
+    [
+     172,
+     "def count_shells(V, F):"
+    ],
+    [
+     189,
+     "labels, _ = components(int(inv.max()) + 1 if len(inv) else 0, edges)"
+    ],
+    [
+     206,
+     "shells = count_shells(V, F)"
+    ]
+   ]
+  },
+  {
+   "file": "dupfunc_scan.py",
+   "n": 4,
+   "top": [
+    [
+     19,
+     "**嵌在别的函数里**的那类。core/topo.components() 内联的 find/union 就是这么漏的 ——"
+    ],
+    [
+     82,
+     "\"\"\"只认 `while par[v] != v`（路径折半找根）。"
+    ],
+    [
+     103,
+     "W1 只认「同索引自比」（`while x != par[x]`）；W2 补上「根变量与下标变量不同名」的"
+    ]
+   ]
+  },
+  {
+   "file": "e1_gate.py",
+   "n": 3,
+   "top": [
+    [
+     56,
+     "def _comparable_islands(d):"
+    ],
+    [
+     85,
+     "return _comparable_islands(j), j.get(\"materials\")"
+    ],
+    [
+     94,
+     "return _comparable_islands(j), j.get(\"materials\")"
+    ]
+   ]
+  },
+  {
+   "file": "e1_synthetic_test.py",
+   "n": 1,
+   "top": [
+    [
+     221,
+     "def case_welded_shells():"
+    ]
+   ]
+  },
+  {
+   "file": "finger_count.py",
+   "n": 1,
+   "top": [
+    [
+     240,
+     "par[w] = u"
+    ]
+   ]
+  },
+  {
+   "file": "image_metrics.py",
+   "n": 2,
+   "top": [
+    [
+     58,
+     "comp = P.components(m, min_px=max(8, int(total * COMP_MIN_FRAC)))"
+    ],
+    [
+     107,
+     "comp = P.components(m, min_px=max(8, int(m.sum() * COMP_MIN_FRAC)))"
+    ]
+   ]
+  },
+  {
+   "file": "isl_report.py",
+   "n": 1,
+   "top": [
+    [
+     15,
+     "lab, _isl_sizes = components(N, [(e.vertices[0], e.vertices[1]) for e in mesh.data.edges])"
+    ]
+   ]
+  },
+  {
+   "file": "island_pick.py",
+   "n": 1,
+   "top": [
+    [
+     36,
+     "lst, fr = islands(o.data, o.matrix_world)"
+    ]
+   ]
+  },
+  {
+   "file": "leak_preview.py",
+   "n": 3,
+   "top": [
+    [
+     101,
+     "def _islands(meshes):"
+    ],
+    [
+     102,
+     "return {ob.name: wr.vertex_islands(len(ob.data.vertices),"
+    ],
+    [
+     165,
+     "isl = _islands(meshes)"
+    ]
+   ]
+  },
+  {
+   "file": "multipart_audit.py",
+   "n": 4,
+   "top": [
+    [
+     44,
+     "from mesh.mesh_topo import lazy_union_find  # noqa: E402  UV 岛并查集（与 glb_uv_peek 同源）"
+    ],
+    [
+     215,
+     "def _uv_islands(wm, pos, uv, tris) -> int:"
+    ],
+    [
+     221,
+     "find, union, count_roots = lazy_union_find()"
+    ]
+   ]
+  },
+  {
+   "file": "obj_facing.py",
+   "n": 1,
+   "top": [
+    [
+     180,
+     "return components(len(P), edges)"
+    ]
+   ]
+  },
+  {
+   "file": "obj_scan.py",
+   "n": 2,
+   "top": [
+    [
+     6,
+     "壳    core.topo.components(n_unique, 焊接后边)"
+    ],
+    [
+     60,
+     "lab, sz = components(n_u, Ew)"
+    ]
+   ]
+  },
+  {
+   "file": "piece_texture.py",
+   "n": 7,
+   "top": [
+    [
+     65,
+     "def shells(V, F, eps=1e-4):"
+    ],
+    [
+     75,
+     "while par[x] != x:"
+    ],
+    [
+     76,
+     "par[x] = par[par[x]]"
+    ]
+   ]
+  },
+  {
+   "file": "pixlib.py",
+   "n": 7,
+   "top": [
+    [
+     59,
+     "def components(mask, min_px: int = 1, max_components: int = 64) -> dict:"
+    ],
+    [
+     77,
+     "while parent[i] != i:"
+    ],
+    [
+     78,
+     "parent[i] = parent[parent[i]]"
+    ]
+   ]
+  },
+  {
+   "file": "preview_parts.py",
+   "n": 1,
+   "top": [
+    [
+     30,
+     "from mesh.mesh_topo import union_find"
+    ]
+   ]
+  },
+  {
+   "file": "quad_seam.py",
+   "n": 5,
+   "top": [
+    [
+     176,
+     "dist[w] = dist[u] + 1; par[w] = u; q.append(w)"
+    ],
+    [
+     189,
+     "path.append(tuple(sorted((cur, par[cur]))))"
+    ],
+    [
+     190,
+     "cur = par[cur]"
+    ]
+   ]
+  },
+  {
+   "file": "region_rebind.py",
+   "n": 1,
+   "top": [
+    [
+     137,
+     "for y in (kids.get(x, []) + ([par[x]] if par.get(x) else [])):"
+    ]
+   ]
+  },
+  {
+   "file": "repack_scale_probe.py",
+   "n": 1,
+   "top": [
+    [
+     115,
+     "uv_bad = shrink_islands(V2, F2, np.asarray(uv), frac=bad_frac, scale=bad_scale, seed=3)"
+    ]
+   ]
+  },
+  {
+   "file": "rigcheck_tools.py",
+   "n": 2,
+   "top": [
+    [
+     442,
+     "\"file\": \"add_island_bones.py\", \"runner\": \"blender_file\", \"digest\": (\"ISLANDS(>= \", \"DRY_RU"
+    ],
+    [
+     1101,
+     "\"doc\": \"docs/1022\", \"what\": \"并查集唯一实现（union_find / component_labels），三处内联收口\","
+    ]
+   ]
+  },
+  {
+   "file": "rigcheck_util.py",
+   "n": 3,
+   "top": [
+    [
+     975,
+     "def components(nv: int, edges):"
+    ],
+    [
+     990,
+     "labels, sizes = _topo_components(nv, edges)"
+    ],
+    [
+     1052,
+     "`components()` 是边列表并查集，与「按量化键合并重复坐标」不是一件事，别混用。"
+    ]
+   ]
+  },
+  {
+   "file": "saliency.py",
+   "n": 1,
+   "top": [
+    [
+     87,
+     "par[w] = u"
+    ]
+   ]
+  },
+  {
+   "file": "shotlib.py",
+   "n": 3,
+   "top": [
+    [
+     361,
+     "def _mask_components(mask):"
+    ],
+    [
+     369,
+     "return pixlib.components(mask)[\"components\"]"
+    ],
+    [
+     391,
+     "for c in _mask_components(xor):"
+    ]
+   ]
+  },
+  {
+   "file": "skin_classify.py",
+   "n": 4,
+   "top": [
+    [
+     58,
+     "while par[a] != a:"
+    ],
+    [
+     59,
+     "par[a] = par[par[a]]"
+    ],
+    [
+     60,
+     "a = par[a]"
+    ]
+   ]
+  },
+  {
+   "file": "spine_probe.py",
+   "n": 1,
+   "top": [
+    [
+     39,
+     "labels, sizes = topo.components(nv, E)"
+    ]
+   ]
+  },
+  {
+   "file": "spring_inject.py",
+   "n": 3,
+   "top": [
+    [
+     97,
+     "parent[c] = i"
+    ],
+    [
+     105,
+     "m = mat_mul(world(parent[i]), m)"
+    ],
+    [
+     139,
+     "parent[c] = i"
+    ]
+   ]
+  },
+  {
+   "file": "texture_structure_probe.py",
+   "n": 4,
+   "top": [
+    [
+     86,
+     "n, lab = connected_components(adj, directed=False)"
+    ],
+    [
+     90,
+     "def uv_islands(verts, faces, uv) -> int:"
+    ],
+    [
+     94,
+     "def shrink_islands(verts, faces, uv, frac: float = 0.3, scale: float = 0.1, seed: int = 1)"
+    ]
+   ]
+  },
+  {
+   "file": "topology.py",
+   "n": 4,
+   "top": [
+    [
+     15,
+     "def union_find(n):"
+    ],
+    [
+     16,
+     "\"\"\"→ `(find, union)`；根挂向 `parent[ra]=rb`（历史口径，与 `lazy` / `list` 一致）。"
+    ],
+    [
+     43,
+     "find, union = union_find(len(me.polygons))"
+    ]
+   ]
+  },
+  {
+   "file": "vrm_inject.py",
+   "n": 1,
+   "top": [
+    [
+     174,
+     "parent[c] = i"
+    ]
+   ]
+  },
+  {
+   "file": "weld_remap.py",
+   "n": 4,
+   "top": [
+    [
+     61,
+     "while parent[a] != a:"
+    ],
+    [
+     62,
+     "parent[a] = parent[parent[a]]"
+    ],
+    [
+     63,
+     "a = parent[a]"
+    ]
+   ]
+  },
+  {
+   "file": "anim/anim_defect_export.py",
+   "n": 1,
+   "top": [
+    [
+     290,
+     "comp_id, n_comp = components(nv, edges_g)"
+    ]
+   ]
+  },
+  {
+   "file": "b1probe/repack.py",
+   "n": 2,
+   "top": [
+    [
+     82,
+     "def _assign_components(v, f, parts):"
+    ],
+    [
+     89,
+     "_lab, _ = _components(n, [(a, b) for ids in face_v for a, b in zip(ids, ids[1:])])"
+    ]
+   ]
+  },
+  {
+   "file": "body/body_metrics.py",
+   "n": 2,
+   "top": [
+    [
+     80,
+     "def islands(o):"
+    ],
+    [
+     176,
+     "comps = islands(o)"
+    ]
+   ]
+  },
+  {
+   "file": "core/actiongate.py",
+   "n": 1,
+   "top": [
+    [
+     77,
+     "labels, sizes = topo.components(len(used), E)"
+    ]
+   ]
+  },
+  {
+   "file": "core/actiongate_blender.py",
+   "n": 1,
+   "top": [
+    [
+     34,
+     "2026-12-13 踩过：自己写 len(topo.components(...))，而它返回 (labels, sizes)，"
+    ]
+   ]
+  },
+  {
+   "file": "core/domain.py",
+   "n": 1,
+   "top": [
+    [
+     18,
+     "def components(me):"
+    ]
+   ]
+  },
+  {
+   "file": "core/part_vote.py",
+   "n": 2,
+   "top": [
+    [
+     57,
+     "labels, sizes = components(n, edges)"
+    ],
+    [
+     110,
+     "labels, sizes = components(n, E[keep])"
+    ]
+   ]
+  },
+  {
+   "file": "core/topo.py",
+   "n": 13,
+   "top": [
+    [
+     19,
+     "def components(n, edges):"
+    ],
+    [
+     136,
+     "while parent[x] != x:"
+    ],
+    [
+     137,
+     "parent[x] = parent[parent[x]]"
+    ]
+   ]
+  },
+  {
+   "file": "core/uv_island.py",
+   "n": 8,
+   "top": [
+    [
+     8,
+     "lst = islands(me, M)              # [(id, verts, dmin, dmax, vmin, vmax, vthick, side, cen"
+    ],
+    [
+     32,
+     "def _raw_islands(me):"
+    ],
+    [
+     45,
+     "while parent[a] != a:"
+    ]
+   ]
+  },
+  {
+   "file": "glb/glb_rig_probe.py",
+   "n": 2,
+   "top": [
+    [
+     59,
+     "parent[c] = i"
+    ],
+    [
+     67,
+     "world[i] = W(parent[i]) @ trs(nodes[i])"
+    ]
+   ]
+  },
+  {
+   "file": "glb/glb_uv_peek.py",
+   "n": 2,
+   "top": [
+    [
+     32,
+     "from mesh.mesh_topo import lazy_union_find  # noqa: E402  UV 岛并查集（角键惰性建根）"
+    ],
+    [
+     268,
+     "find, union, count_roots = lazy_union_find()"
+    ]
+   ]
+  },
+  {
+   "file": "hair/hair_cut.py",
+   "n": 2,
+   "top": [
+    [
+     60,
+     "def _obj_shells(path):"
+    ],
+    [
+     139,
+     "P, faces, face_sh, shells = _obj_shells(src)"
+    ]
+   ]
+  },
+  {
+   "file": "hair/hair_seam.py",
+   "n": 3,
+   "top": [
+    [
+     36,
+     "while par[x] != x:"
+    ],
+    [
+     37,
+     "par[x] = par[par[x]]; x = par[x]"
+    ],
+    [
+     42,
+     "par[p] = q"
+    ]
+   ]
+  },
+  {
+   "file": "hair/hair_wind_test.py",
+   "n": 4,
+   "top": [
+    [
+     60,
+     "while par[x] != x:"
+    ],
+    [
+     61,
+     "par[x] = par[par[x]]"
+    ],
+    [
+     62,
+     "x = par[x]"
+    ]
+   ]
+  },
+  {
+   "file": "head/head_align_apply.py",
+   "n": 1,
+   "top": [
+    [
+     80,
+     "_lab, _ = _components(len(V), [(f[0], f[i]) for f in F for i in range(1, len(f))])"
+    ]
+   ]
+  },
+  {
+   "file": "head/head_split.py",
+   "n": 3,
+   "top": [
+    [
+     52,
+     "def face_shells(me):"
+    ],
+    [
+     317,
+     "shells = face_shells(me)"
+    ],
+    [
+     357,
+     "shells = face_shells(me)"
+    ]
+   ]
+  },
+  {
+   "file": "mesh/mesh_health.py",
+   "n": 1,
+   "top": [
+    [
+     53,
+     "_lab, _sizes = _components(n, [(e.vertices[0], e.vertices[1]) for e in me.edges])"
+    ]
+   ]
+  },
+  {
+   "file": "mesh/mesh_hygiene.py",
+   "n": 4,
+   "top": [
+    [
+     45,
+     "def _shells(me):"
+    ],
+    [
+     52,
+     "labels, _ = components(len(me.vertices),"
+    ],
+    [
+     70,
+     "sh = _shells(me)"
+    ]
+   ]
+  },
+  {
+   "file": "mesh/mesh_struct.py",
+   "n": 1,
+   "top": [
+    [
+     59,
+     "labels, sizes = topo.components(nv, E)"
+    ]
+   ]
+  },
+  {
+   "file": "mesh/mesh_topo.py",
+   "n": 7,
+   "top": [
+    [
+     8,
+     "find, union = union_find(n)"
+    ],
+    [
+     21,
+     "def union_find(n):"
+    ],
+    [
+     40,
+     "find, union = union_find(n)"
+    ]
+   ]
+  },
+  {
+   "file": "papers/sleeve_seam_probe.py",
+   "n": 6,
+   "top": [
+    [
+     66,
+     "def uv_islands(ob):"
+    ],
+    [
+     86,
+     "while parent[a] != a:"
+    ],
+    [
+     87,
+     "parent[a] = parent[parent[a]]"
+    ]
+   ]
+  },
+  {
+   "file": "part/part_color.py",
+   "n": 2,
+   "top": [
+    [
+     25,
+     "from mesh.mesh_topo import union_find  # noqa: E402"
+    ],
+    [
+     53,
+     "find, union = union_find(nv)"
+    ]
+   ]
+  },
+  {
+   "file": "part/part_join.py",
+   "n": 6,
+   "top": [
+    [
+     88,
+     "_lab, _sz = _components(n, [(e.vertices[0], e.vertices[1]) for e in me.edges])"
+    ],
+    [
+     94,
+     "def boundary_components(bm):"
+    ],
+    [
+     262,
+     "part_loops = [l for l in boundary_components(bm) if owner(l) == which]"
+    ]
+   ]
+  },
+  {
+   "file": "part/part_split.py",
+   "n": 4,
+   "top": [
+    [
+     360,
+     "while parent[x] != x:"
+    ],
+    [
+     361,
+     "parent[x] = parent[parent[x]]"
+    ],
+    [
+     362,
+     "x = parent[x]"
+    ]
+   ]
+  },
+  {
+   "file": "pmx/pmx_peek.py",
+   "n": 6,
+   "top": [
+    [
+     31,
+     "from mesh.mesh_topo import lazy_union_find  # noqa: E402  UV 岛并查集（与 uv_peek/uv_conncomp 同源"
+    ],
+    [
+     225,
+     "find, union, count = lazy_union_find()"
+    ],
+    [
+     256,
+     "while par[a] != a:"
+    ]
+   ]
+  },
+  {
+   "file": "probes/probe_b39_pose_sep.py",
+   "n": 1,
+   "top": [
+    [
+     37,
+     "par[b.name] = b.parent.name if b.parent else None"
+    ]
+   ]
+  },
+  {
+   "file": "rig/rig_arm_build.py",
+   "n": 1,
+   "top": [
+    [
+     40,
+     "comps = components(body.data)"
+    ]
+   ]
+  },
+  {
+   "file": "rig/rig_from_shell.py",
+   "n": 1,
+   "top": [
+    [
+     84,
+     "lab_u, sz = components(n_u, inv[E])"
+    ]
+   ]
+  },
+  {
+   "file": "rig/rig_from_uvisland.py",
+   "n": 1,
+   "top": [
+    [
+     36,
+     "info, fr = uv_islands(me, M)"
+    ]
+   ]
+  },
+  {
+   "file": "rig/rig_structure.py",
+   "n": 2,
+   "top": [
+    [
+     52,
+     "def islands(wb, thr=0.2):"
+    ],
+    [
+     74,
+     "isl, cnt = islands(wb) if wb else (0, 0)"
+    ]
+   ]
+  },
+  {
+   "file": "seam/seam_budget.py",
+   "n": 4,
+   "top": [
+    [
+     60,
+     "while par[x] != x:"
+    ],
+    [
+     61,
+     "par[x] = par[par[x]]"
+    ],
+    [
+     62,
+     "x = par[x]"
+    ]
+   ]
+  },
+  {
+   "file": "seam/seam_zones.py",
+   "n": 1,
+   "top": [
+    [
+     58,
+     "labels, sizes = components(len(P), edges)"
+    ]
+   ]
+  },
+  {
+   "file": "shell/shell_bbox_match.py",
+   "n": 6,
+   "top": [
+    [
+     36,
+     "def shells(V, F):"
+    ],
+    [
+     41,
+     "while parent[a] != a:"
+    ],
+    [
+     42,
+     "parent[a] = parent[parent[a]]"
+    ]
+   ]
+  },
+  {
+   "file": "shell/shell_key.py",
+   "n": 6,
+   "top": [
+    [
+     27,
+     "def shells(V, F):"
+    ],
+    [
+     31,
+     "while parent[a] != a:"
+    ],
+    [
+     32,
+     "parent[a] = parent[parent[a]]; a = parent[a]"
+    ]
+   ]
+  },
+  {
+   "file": "shell/shell_slice.py",
+   "n": 2,
+   "top": [
+    [
+     179,
+     "def match_shells(obj, rows):"
+    ],
+    [
+     277,
+     "table, stats, lab, remap = match_shells(obj, rows)"
+    ]
+   ]
+  },
+  {
+   "file": "shell/shell_weld_probe.py",
+   "n": 2,
+   "top": [
+    [
+     32,
+     "def components(bm):"
+    ],
+    [
+     54,
+     "comp = components(bm)"
+    ]
+   ]
+  },
+  {
+   "file": "shot/shot_diff.py",
+   "n": 1,
+   "top": [
+    [
+     157,
+     "hot_comp = P.components(hot, max_components=8)"
+    ]
+   ]
+  },
+  {
+   "file": "skirt/skirt_topo_pipeline.py",
+   "n": 2,
+   "top": [
+    [
+     41,
+     "def islands():"
+    ],
+    [
+     55,
+     "comps=islands()"
+    ]
+   ]
+  },
+  {
+   "file": "skirt/skirt_topology.py",
+   "n": 1,
+   "top": [
+    [
+     61,
+     "def components(seed_mask, pairs, n_faces):"
+    ]
+   ]
+  },
+  {
+   "file": "skirt/skirt_zero_cross.py",
+   "n": 1,
+   "top": [
+    [
+     169,
+     "comps = topology.components(seed, topo[\"pairs\"], n_faces)"
+    ]
+   ]
+  },
+  {
+   "file": "split/split_atlas.py",
+   "n": 3,
+   "top": [
+    [
+     62,
+     "lab_u, sizes_cc = components(n_u, edges)"
+    ],
+    [
+     69,
+     "lab_raw, sizes_raw = components(n, edges_raw)"
+    ],
+    [
+     73,
+     "uvl, fr = uv_islands(me, M)"
+    ]
+   ]
+  },
+  {
+   "file": "split/split_contract.py",
+   "n": 4,
+   "top": [
+    [
+     82,
+     "def poly_islands(me):"
+    ],
+    [
+     87,
+     "def diag_tiny_islands(objs, tiny_area=1.0):"
+    ],
+    [
+     92,
+     "groups = poly_islands(me)"
+    ]
+   ]
+  },
+  {
+   "file": "uv/uv_conncomp_probe.py",
+   "n": 3,
+   "top": [
+    [
+     43,
+     "from mesh.mesh_topo import lazy_union_find  # noqa: E402  UV 岛并查集"
+    ],
+    [
+     109,
+     "find, union, count = lazy_union_find()"
+    ],
+    [
+     194,
+     "bpy.ops.uv.pack_islands(rotate=True, margin=margin)"
+    ]
+   ]
+  },
+  {
+   "file": "uv/uv_pack_groups.py",
+   "n": 1,
+   "top": [
+    [
+     103,
+     "bpy.ops.uv.pack_islands(rotate=rotate, margin=margin)"
+    ]
+   ]
+  },
+  {
+   "file": "uv/uv_peek.py",
+   "n": 3,
+   "top": [
+    [
+     28,
+     "from mesh.mesh_topo import list_union_find, union_find  # noqa: E402"
+    ],
+    [
+     105,
+     "find, union = list_union_find(len(loops))"
+    ],
+    [
+     146,
+     "find, union = union_find(n_v + 1)"
+    ]
+   ]
+  },
+  {
+   "file": "uv/uv_probe.py",
+   "n": 8,
+   "top": [
+    [
+     41,
+     "def _islands(me, uv, eps=1e-4):"
+    ],
+    [
+     46,
+     "while par[x] != x:"
+    ],
+    [
+     47,
+     "par[x] = par[par[x]]"
+    ]
+   ]
+  },
+  {
+   "file": "uv/uv_regen.py",
+   "n": 1,
+   "top": [
+    [
+     245,
+     "bpy.ops.uv.pack_islands(rotate=True, margin=margin)"
+    ]
+   ]
+  },
+  {
+   "file": "uv/uv_seam_metrics.py",
+   "n": 4,
+   "top": [
+    [
+     92,
+     "while par[x] != x:"
+    ],
+    [
+     93,
+     "par[x] = par[par[x]]"
+    ],
+    [
+     94,
+     "x = par[x]"
+    ]
+   ]
+  },
+  {
+   "file": "uv/uv_swap_core.py",
+   "n": 4,
+   "top": [
+    [
+     69,
+     "while par[a] != a:"
+    ],
+    [
+     70,
+     "par[a] = par[par[a]]"
+    ],
+    [
+     71,
+     "a = par[a]"
+    ]
+   ]
+  },
+  {
+   "file": "uv/uv_topology.py",
+   "n": 10,
+   "top": [
+    [
+     63,
+     "def face_shells(vi, ef):"
+    ],
+    [
+     69,
+     "while par[x] != x:"
+    ],
+    [
+     70,
+     "par[x] = par[par[x]]"
+    ]
+   ]
+  },
+  {
+   "file": "uv/uv_weld_pack.py",
+   "n": 1,
+   "top": [
+    [
+     96,
+     "bpy.ops.uv.pack_islands(rotate=rotate, margin=margin)"
+    ]
+   ]
+  },
+  {
+   "file": "weight/weight_arm.py",
+   "n": 2,
+   "top": [
+    [
+     127,
+     "lab_u, sz = components(n_u, invp[E])"
+    ],
+    [
+     206,
+     "info, _fr = uv_islands(me, Mw)"
+    ]
+   ]
+  },
+  {
+   "file": "weight/weight_ops.py",
+   "n": 1,
+   "top": [
+    [
+     57,
+     "def islands(n, edges):"
+    ]
+   ]
+  },
+  {
+   "file": "weight/weight_rebind.py",
+   "n": 2,
+   "top": [
+    [
+     315,
+     "def vertex_islands(nverts, edges):"
+    ],
+    [
+     325,
+     "return components(int(nverts), edges)[0].astype(np.int32)"
+    ]
+   ]
+  }
+ ]
+}

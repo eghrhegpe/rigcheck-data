@@ -1,0 +1,277 @@
+{
+ "file": "rigcheck-assets/犹格索托斯的庭院-特莉波卡/夏日装扮/生成源（tripo3d-p2）/智能网格/特莉波卡-夏日装扮-v2.obj",
+ "src_sha": "1ca6fec2458db641",
+ "s3gate_rev": 3,
+ "ext": ".obj",
+ "readouts": {
+  "verts": 26873,
+  "faces": 29399,
+  "tri_equiv": 50756,
+  "components": 82,
+  "weld_components": 82,
+  "dup_verts": 0,
+  "boundary_edges": 3279,
+  "nonmanifold_edges": 240,
+  "flip_edges": 45,
+  "uv_vt": 0,
+  "uv_islands": null,
+  "parts_total": 82,
+  "shells": 82,
+  "shell_merges": 0,
+  "suspect": 3,
+  "lineage_guess": "tripo_split",
+  "strata": {
+   "lineage": "tripo_split",
+   "n_files": 115,
+   "n_parts": 8156,
+   "small_n": false,
+   "metrics": {
+    "shells_per_1k": {
+     "value": 1.62,
+     "p50": 1.77,
+     "p95": 3.54,
+     "p99": 10.41,
+     "max": 11.21
+    },
+    "bnd_per_1k": {
+     "value": 64.6,
+     "p50": 83.42,
+     "p95": 199.07,
+     "p99": 365.62,
+     "max": 458.87
+    },
+    "nm_per_1k": {
+     "value": 4.73,
+     "p50": 25.61,
+     "p95": 73.47,
+     "p99": 110.72,
+     "max": 246.23
+    }
+   }
+  }
+ },
+ "topk": [
+  {
+   "part": 3,
+   "score": 0.951,
+   "nm_pct": 0.95,
+   "hole_pct": 0.51,
+   "faces": 940,
+   "verts": 719,
+   "nm_edges": 86,
+   "hole_ratio": 0.19,
+   "suspect": "非流形12%",
+   "bbox": [
+    0.011,
+    0.1,
+    0.716,
+    0.8,
+    0.092,
+    0.173
+   ],
+   "y_band": 0.76
+  },
+  {
+   "part": 4,
+   "score": 0.923,
+   "nm_pct": 0.92,
+   "hole_pct": 0.51,
+   "faces": 931,
+   "verts": 711,
+   "nm_edges": 51,
+   "hole_ratio": 0.18,
+   "suspect": "非流形7%",
+   "bbox": [
+    0.011,
+    0.1,
+    0.716,
+    0.8,
+    -0.173,
+    -0.092
+   ],
+   "y_band": 0.76
+  },
+  {
+   "part": 14,
+   "score": 0.901,
+   "nm_pct": 0.9,
+   "hole_pct": 0.03,
+   "faces": 518,
+   "verts": 327,
+   "nm_edges": 14,
+   "hole_ratio": 0.01,
+   "suspect": "非流形4%",
+   "bbox": [
+    0.027,
+    0.077,
+    0.731,
+    0.774,
+    -0.325,
+    -0.273
+   ],
+   "y_band": 0.75
+  }
+ ],
+ "unverified": [
+  "FACE_BONE_RATIO",
+  "STRUCT_PARTS_PRESENT",
+  "STRUCT_HAND_SPLIT"
+ ],
+ "skipped": [
+  "STRUCT_HAND_COUNT"
+ ],
+ "verdict": "BLOCKED",
+ "rc": 1,
+ "checks": [
+  {
+   "code": "WELD_OK",
+   "level": "PASS",
+   "detail": "连通块 82（焊后 82）、重合顶点 0、边界边 3,279",
+   "action": "",
+   "exec": "OK"
+  },
+  {
+   "code": "PART_WARN",
+   "level": "PASS_WITH_LIMITS",
+   "detail": "需目检件 3/82（翻转3 非流形2）；另有接缝读数 4 件（INFO，开放薄面正常结构，不计缺陷）",
+   "action": "WARN 件按 s3-white-model-check 清单逐件看；碎件先定夺是否缺面",
+   "exec": "OK"
+  },
+  {
+   "code": "DUP_SHELL",
+   "level": "PASS",
+   "detail": "29399 片无重复面（坐标指纹量化 1e-5）",
+   "action": "",
+   "exec": "OK"
+  },
+  {
+   "code": "INNER_SHELL",
+   "level": "PASS",
+   "detail": "无「闭合件包住整件」的情况（开放薄片不参与）",
+   "action": "",
+   "exec": "OK"
+  },
+  {
+   "code": "UV_ABSENT",
+   "level": "PASS_WITH_LIMITS",
+   "detail": "零 vt（当前件未带 UV）",
+   "action": "单网格走 S4a 网页 Smart UV（Save 后导出 UV-only 件），拆分件直接 S5a（s4a-smart-uv/docs/730）",
+   "exec": "OK"
+  },
+  {
+   "code": "TRI_BUDGET",
+   "level": "PASS",
+   "detail": "三角≈50,756（面 29,399 = 三角 8,042 + 四边 21,357）｜pc 80,000 过 / mobile 35,000 超",
+   "action": "",
+   "exec": "OK"
+  },
+  {
+   "code": "FACE_BONE_RATIO",
+   "level": "PASS_WITH_LIMITS",
+   "detail": "预测 @150骨=338（顺）｜@60骨=846（可做）",
+   "action": "",
+   "exec": "UNVERIFIED"
+  },
+  {
+   "code": "FLIP_SHEET",
+   "level": "PASS_WITH_LIMITS",
+   "detail": "绕向冲突边 45、负体积块 14、零体积薄片块 0",
+   "action": "焊后仍非流形/翻面的话用 mesh_render --weld 目检",
+   "exec": "OK"
+  },
+  {
+   "code": "FACING",
+   "level": "PASS_WITH_LIMITS",
+   "detail": "面朝 +X（轴 MEDIUM·符号 HIGH，矢状面 θ=89.8° IoU 0.489 对比度 3.26，up=Y 身高 1.0m）",
+   "action": "候选 ['+X'] → run.py objface \"rigcheck-assets/犹格索托斯的庭院-特莉波卡/夏日装扮/生成源（tripo3d-p2）/智能网格/特莉波卡-夏日装扮-v2.obj\" --render 出两图，或绑骨后 facing.py 复核",
+   "exec": "OK"
+  },
+  {
+   "code": "JOINT_LOOPS",
+   "level": "PASS",
+   "detail": "全局四边面 72.6%，最差档 OK｜膝 L quad 73%/密度 57.3｜肘 L quad 38%/密度 78.0｜肩 L quad 75%/密度 412.3",
+   "action": "『≥3 圈循环边』的圈数需边环游走才能数，本行只判连通性与密度",
+   "exec": "OK"
+  },
+  {
+   "code": "SELF_INTERSECT",
+   "level": "BLOCKED",
+   "detail": "真穿模 6731 处；法向穿透 p50 0.106% 对角线、max 1.853%（交线长 max 1.423%，不是深度）（另有退化面 6 个，不计入穿模）；首处位置 [0.076775, 0.063079, 0.078555]（face_a=15）",
+   "action": "按 evidence 的 face_a/face_b 定位后改模或重生成",
+   "exec": "OK",
+   "evidence": [
+    {
+     "face_a": 15,
+     "face_b": 8353,
+     "type": "TRANSVERSE",
+     "position": [
+      0.076775,
+      0.063079,
+      0.078555
+     ]
+    },
+    {
+     "face_a": 15,
+     "face_b": 8355,
+     "type": "TRANSVERSE",
+     "position": [
+      0.077603,
+      0.061975,
+      0.078094
+     ]
+    },
+    {
+     "face_a": 18,
+     "face_b": 8353,
+     "type": "TRANSVERSE",
+     "position": [
+      0.076775,
+      0.063079,
+      0.078555
+     ]
+    },
+    {
+     "face_a": 18,
+     "face_b": 8355,
+     "type": "TRANSVERSE",
+     "position": [
+      0.077603,
+      0.061975,
+      0.078094
+     ]
+    },
+    {
+     "face_a": 24,
+     "face_b": 8353,
+     "type": "TRANSVERSE",
+     "position": [
+      0.073522,
+      0.067416,
+      0.078285
+     ]
+    }
+   ]
+  },
+  {
+   "code": "STRUCT_PARTS_PRESENT",
+   "level": "PASS_WITH_LIMITS",
+   "detail": "部件齐全（五官/耳/发饰/服饰）：无机器判据——读数只能证明「测到了什么」，证明不了「该有的件没生成」",
+   "action": "灰模正/背与参考图逐件对照（s3-white-model-check 清单 #1–#3 + viewcompare），缺肢缺件才回生成端（docs/704 §八）",
+   "exec": "UNVERIFIED"
+  },
+  {
+   "code": "STRUCT_HAND_COUNT",
+   "level": "PASS_WITH_LIMITS",
+   "detail": "手指数：白模无 DEF-hand.* 权重，finger_count/hand_views 两件都 SKIP → 本项不可测（SKIP ≠ PASS，别当已验过）",
+   "action": "U2 绑骨后 python _rigcheck/run.py raw finger_count -- <绑定.blend> --side both；S3 阶段只能出证据不能出结论",
+   "exec": "SKIPPED"
+  },
+  {
+   "code": "STRUCT_HAND_SPLIT",
+   "level": "PASS_WITH_LIMITS",
+   "detail": "指间分离：无机器判据（截面连通块/目视都只是旁证，判不了长短与关节）",
+   "action": "blender -b --factory-startup -P _rigcheck/hand_closeup.py -- --src <件> --outdir <dir> --tag <版本> --json <dir>/hand.json；按清单 #2 记 完整/有嫌疑/不确定",
+   "exec": "UNVERIFIED"
+  }
+ ]
+}

@@ -1,0 +1,671 @@
+[
+ {
+  "file": "bind_koharu_obj8k.blend",
+  "flags": [
+   "DRIVER",
+   "MULTI_RIG"
+  ],
+  "bones": 410,
+  "rig": "Rig",
+  "pose_drift": {
+   "max_translate_mm": 0.0,
+   "max_rotate_deg": 0.0,
+   "worst_bone": ""
+  },
+  "driver_on": "Rig",
+  "rigs": [
+   [
+    "Metarig",
+    67
+   ],
+   [
+    "Rig",
+    410
+   ]
+  ],
+  "verdict": "DRIVER"
+ },
+ {
+  "file": "bind_koharu_obj8k_split.blend",
+  "flags": [
+   "DRIVER",
+   "MULTI_RIG"
+  ],
+  "bones": 410,
+  "rig": "Rig",
+  "pose_drift": {
+   "max_translate_mm": 0.0,
+   "max_rotate_deg": 0.0,
+   "worst_bone": ""
+  },
+  "driver_on": "Rig",
+  "rigs": [
+   [
+    "Metarig",
+    67
+   ],
+   [
+    "Rig",
+    410
+   ]
+  ],
+  "hair": [
+   {
+    "obj": "hair_bun_L",
+    "verts": 647,
+    "hand_weighted": 0,
+    "sampled": 216,
+    "hand_nearest_sampled": 0
+   },
+   {
+    "obj": "hair_bun_R",
+    "verts": 647,
+    "hand_weighted": 0,
+    "sampled": 216,
+    "hand_nearest_sampled": 0
+   },
+   {
+    "obj": "hair_cap",
+    "verts": 561,
+    "hand_weighted": 0,
+    "sampled": 187,
+    "hand_nearest_sampled": 0
+   },
+   {
+    "obj": "hair_tail_L",
+    "verts": 387,
+    "hand_weighted": 0,
+    "sampled": 129,
+    "hand_nearest_sampled": 0
+   },
+   {
+    "obj": "hair_tail_R",
+    "verts": 382,
+    "hand_weighted": 0,
+    "sampled": 128,
+    "hand_nearest_sampled": 0
+   }
+  ],
+  "verdict": "DRIVER"
+ },
+ {
+  "file": "congyu_jindoufu_v4.blend",
+  "flags": [
+   "DRIVER",
+   "MULTI_RIG"
+  ],
+  "bones": 410,
+  "rig": "TRipo_Rig",
+  "pose_drift": {
+   "max_translate_mm": 0.0,
+   "max_rotate_deg": 0.0,
+   "worst_bone": ""
+  },
+  "driver_on": "TRipo_Rig",
+  "rigs": [
+   [
+    "Metarig",
+    67
+   ],
+   [
+    "TRipo_Rig",
+    410
+   ]
+  ],
+  "verdict": "DRIVER"
+ },
+ {
+  "file": "congyu_school_v4.blend",
+  "flags": [
+   "DRIVER",
+   "MULTI_RIG"
+  ],
+  "bones": 410,
+  "rig": "TRipo_Rig",
+  "pose_drift": {
+   "max_translate_mm": 0.0,
+   "max_rotate_deg": 0.0,
+   "worst_bone": ""
+  },
+  "driver_on": "TRipo_Rig",
+  "rigs": [
+   [
+    "Metarig",
+    67
+   ],
+   [
+    "TRipo_Rig",
+    410
+   ]
+  ],
+  "verdict": "DRIVER"
+ },
+ {
+  "file": "congyu_sym_animated.blend",
+  "flags": [
+   "DRIVER",
+   "MULTI_RIG",
+   "NLA",
+   "POSE_DRIFT"
+  ],
+  "bones": 501,
+  "rig": "Congyu_Rig",
+  "pose_drift": {
+   "max_translate_mm": 0.0,
+   "max_rotate_deg": 173.288,
+   "worst_bone": "DEF-hand.R"
+  },
+  "nla_on": "Congyu_Rig",
+  "driver_on": "Congyu_Rig",
+  "actions_unassigned": 5,
+  "rigs": [
+   [
+    "Congyu_Rig",
+    501
+   ],
+   [
+    "Metarig",
+    158
+   ]
+  ],
+  "verdict": "DRIVER"
+ },
+ {
+  "file": "congyu_tpose_p2_bind.blend",
+  "flags": [
+   "POSE_DRIFT"
+  ],
+  "bones": 79,
+  "rig": "DEF_Rig",
+  "pose_drift": {
+   "max_translate_mm": 0.0,
+   "max_rotate_deg": 15.5245,
+   "worst_bone": "DEF-hair_long_01.01.R"
+  },
+  "hair": [
+   {
+    "obj": "hair_long_L_01",
+    "verts": 1872,
+    "hand_weighted": 0,
+    "sampled": 624,
+    "hand_nearest_sampled": 0
+   },
+   {
+    "obj": "hair_long_L_02",
+    "verts": 142,
+    "hand_weighted": 0,
+    "sampled": 48,
+    "hand_nearest_sampled": 0
+   },
+   {
+    "obj": "hair_long_R_01",
+    "verts": 2262,
+    "hand_weighted": 0,
+    "sampled": 754,
+    "hand_nearest_sampled": 0
+   }
+  ],
+  "verdict": "POSE_DRIFT"
+ },
+ {
+  "file": "matsuri_tripo_animated.blend",
+  "flags": [
+   "DRIVER",
+   "MULTI_RIG",
+   "NLA",
+   "POSE_DRIFT"
+  ],
+  "bones": 410,
+  "rig": "RIG-Matsuri_Tripo_Rig",
+  "pose_drift": {
+   "max_translate_mm": 0.0,
+   "max_rotate_deg": 156.2112,
+   "worst_bone": "DEF-hand.L"
+  },
+  "nla_on": "RIG-Matsuri_Tripo_Rig",
+  "driver_on": "RIG-Matsuri_Tripo_Rig",
+  "actions_unassigned": 5,
+  "rigs": [
+   [
+    "Metarig",
+    67
+   ],
+   [
+    "RIG-Matsuri_Tripo_Rig",
+    410
+   ]
+  ],
+  "verdict": "DRIVER"
+ },
+ {
+  "file": "matsuri_ninja_v4_rigged.blend",
+  "flags": [
+   "DRIVER",
+   "MULTI_RIG"
+  ],
+  "bones": 412,
+  "rig": "Ninja_Rig",
+  "pose_drift": {
+   "max_translate_mm": 0.0,
+   "max_rotate_deg": 0.0,
+   "worst_bone": ""
+  },
+  "driver_on": "Ninja_Rig",
+  "rigs": [
+   [
+    "Matsuri_Rig",
+    67
+   ],
+   [
+    "Ninja_Rig",
+    412
+   ]
+  ],
+  "verdict": "DRIVER"
+ },
+ {
+  "file": "matsuri_casual_tripo.blend",
+  "flags": [
+   "DRIVER",
+   "MULTI_RIG"
+  ],
+  "bones": 410,
+  "rig": "v1su_Rig",
+  "pose_drift": {
+   "max_translate_mm": 0.0,
+   "max_rotate_deg": 0.0,
+   "worst_bone": ""
+  },
+  "driver_on": "v1su_Rig",
+  "rigs": [
+   [
+    "Metarig",
+    67
+   ],
+   [
+    "v1su_Rig",
+    410
+   ]
+  ],
+  "verdict": "DRIVER"
+ },
+ {
+  "file": "fangnai_sym_animated.blend",
+  "flags": [
+   "DRIVER",
+   "MULTI_RIG",
+   "NLA",
+   "POSE_DRIFT"
+  ],
+  "bones": 501,
+  "rig": "RIG-Fangnai_Sym_Rig",
+  "pose_drift": {
+   "max_translate_mm": 0.0,
+   "max_rotate_deg": 179.3729,
+   "worst_bone": "DEF-shin.R"
+  },
+  "nla_on": "RIG-Fangnai_Sym_Rig",
+  "driver_on": "RIG-Fangnai_Sym_Rig",
+  "actions_unassigned": 5,
+  "rigs": [
+   [
+    "Metarig",
+    158
+   ],
+   [
+    "RIG-Fangnai_Sym_Rig",
+    501
+   ]
+  ],
+  "verdict": "DRIVER"
+ },
+ {
+  "file": "朝武芳乃-居家服-v4-4k_rigged.blend",
+  "flags": [
+   "DRIVER",
+   "MULTI_RIG"
+  ],
+  "bones": 410,
+  "rig": "TRipo_Rig",
+  "pose_drift": {
+   "max_translate_mm": 0.0,
+   "max_rotate_deg": 0.0,
+   "worst_bone": ""
+  },
+  "driver_on": "TRipo_Rig",
+  "rigs": [
+   [
+    "Metarig",
+    67
+   ],
+   [
+    "TRipo_Rig",
+    410
+   ]
+  ],
+  "verdict": "DRIVER"
+ },
+ {
+  "file": "朝武芳乃-私服-v4-4k_rigged.blend",
+  "flags": [
+   "DRIVER",
+   "MULTI_RIG"
+  ],
+  "bones": 410,
+  "rig": "TRipo_Rig",
+  "pose_drift": {
+   "max_translate_mm": 0.0,
+   "max_rotate_deg": 0.0,
+   "worst_bone": ""
+  },
+  "driver_on": "TRipo_Rig",
+  "rigs": [
+   [
+    "Metarig",
+    67
+   ],
+   [
+    "TRipo_Rig",
+    410
+   ]
+  ],
+  "verdict": "DRIVER"
+ },
+ {
+  "file": "koharu_dessert_2k_refit_bind.blend",
+  "flags": [
+   "DRIVER",
+   "MULTI_RIG"
+  ],
+  "bones": 223,
+  "rig": "Koharu_Tripo_Refit_Rig",
+  "pose_drift": {
+   "max_translate_mm": 0.0,
+   "max_rotate_deg": 0.0,
+   "worst_bone": ""
+  },
+  "driver_on": "Koharu_Tripo_Refit_Rig",
+  "actions_unassigned": 2,
+  "rigs": [
+   [
+    "Koharu_Sym_Metarig",
+    29
+   ],
+   [
+    "Koharu_Tripo_Refit_Rig",
+    223
+   ]
+  ],
+  "verdict": "DRIVER"
+ },
+ {
+  "file": "_archive/binding-2026-12-11/rigcheck-dist/千恋万花-鞍马小春/私服/绑定工作区（obj-8K",
+  "error": "Error: Cannot read file \"/home/user/dev/AI-3d-model-library/_archive/binding-2026-12-11/rigcheck-dist/千恋万花-鞍马小春/私服/绑定工作区（obj-8K\": No such file or directory\n"
+ },
+ {
+  "file": "重绑）/bind_koharu_obj8k.blend",
+  "error": "Error: Cannot read file \"/home/user/dev/AI-3d-model-library/重绑）/bind_koharu_obj8k.blend\": No such file or directory\n"
+ },
+ {
+  "file": "重绑）/bind_koharu_obj8k_split.blend",
+  "error": "Error: Cannot read file \"/home/user/dev/AI-3d-model-library/重绑）/bind_koharu_obj8k_split.blend\": No such file or directory\n"
+ },
+ {
+  "file": "koharu_sym_animated.blend",
+  "flags": [
+   "DRIVER",
+   "MULTI_RIG",
+   "NLA",
+   "POSE_DRIFT"
+  ],
+  "bones": 501,
+  "rig": "Koharu_Sym_Rig",
+  "pose_drift": {
+   "max_translate_mm": 0.0,
+   "max_rotate_deg": 178.9407,
+   "worst_bone": "DEF-spine.002"
+  },
+  "nla_on": "Koharu_Sym_Rig",
+  "driver_on": "Koharu_Sym_Rig",
+  "actions_unassigned": 5,
+  "rigs": [
+   [
+    "Koharu_Sym_Metarig",
+    158
+   ],
+   [
+    "Koharu_Sym_Rig",
+    501
+   ]
+  ],
+  "verdict": "DRIVER"
+ },
+ {
+  "file": "koharu_tripo_refit_final_anim.blend",
+  "flags": [
+   "DRIVER",
+   "MULTI_RIG"
+  ],
+  "bones": 222,
+  "rig": "Koharu_Tripo_Refit_Rig",
+  "pose_drift": {
+   "max_translate_mm": 0.0,
+   "max_rotate_deg": 0.0,
+   "worst_bone": ""
+  },
+  "driver_on": "Koharu_Tripo_Refit_Rig",
+  "actions_unassigned": 2,
+  "rigs": [
+   [
+    "Koharu_Sym_Metarig",
+    29
+   ],
+   [
+    "Koharu_Tripo_Refit_Rig",
+    222
+   ]
+  ],
+  "verdict": "DRIVER"
+ },
+ {
+  "file": "koharu_tripo_refit_final.blend",
+  "flags": [
+   "DRIVER",
+   "MULTI_RIG"
+  ],
+  "bones": 222,
+  "rig": "Koharu_Tripo_Refit_Rig",
+  "pose_drift": {
+   "max_translate_mm": 0.0,
+   "max_rotate_deg": 0.0,
+   "worst_bone": ""
+  },
+  "driver_on": "Koharu_Tripo_Refit_Rig",
+  "actions_unassigned": 5,
+  "rigs": [
+   [
+    "Koharu_Sym_Metarig",
+    29
+   ],
+   [
+    "Koharu_Tripo_Refit_Rig",
+    222
+   ]
+  ],
+  "verdict": "DRIVER"
+ },
+ {
+  "file": "koharu_sym_animated_8ktex.blend",
+  "flags": [
+   "DRIVER",
+   "MULTI_RIG",
+   "NLA",
+   "POSE_DRIFT"
+  ],
+  "bones": 501,
+  "rig": "Koharu_Sym_Rig",
+  "pose_drift": {
+   "max_translate_mm": 0.0,
+   "max_rotate_deg": 178.9407,
+   "worst_bone": "DEF-spine.002"
+  },
+  "nla_on": "Koharu_Sym_Rig",
+  "driver_on": "Koharu_Sym_Rig",
+  "actions_unassigned": 5,
+  "rigs": [
+   [
+    "Koharu_Sym_Metarig",
+    158
+   ],
+   [
+    "Koharu_Sym_Rig",
+    501
+   ]
+  ],
+  "verdict": "DRIVER"
+ },
+ {
+  "file": "koharu_tripo_refit_final_8ktex.blend",
+  "flags": [
+   "DRIVER",
+   "MULTI_RIG"
+  ],
+  "bones": 222,
+  "rig": "Koharu_Tripo_Refit_Rig",
+  "pose_drift": {
+   "max_translate_mm": 0.0,
+   "max_rotate_deg": 0.0,
+   "worst_bone": ""
+  },
+  "driver_on": "Koharu_Tripo_Refit_Rig",
+  "actions_unassigned": 5,
+  "rigs": [
+   [
+    "Koharu_Sym_Metarig",
+    29
+   ],
+   [
+    "Koharu_Tripo_Refit_Rig",
+    222
+   ]
+  ],
+  "verdict": "DRIVER"
+ },
+ {
+  "file": "koharu_tripo_refit_final_anim_8ktex.blend",
+  "flags": [
+   "DRIVER",
+   "MULTI_RIG"
+  ],
+  "bones": 222,
+  "rig": "Koharu_Tripo_Refit_Rig",
+  "pose_drift": {
+   "max_translate_mm": 0.0,
+   "max_rotate_deg": 0.0,
+   "worst_bone": ""
+  },
+  "driver_on": "Koharu_Tripo_Refit_Rig",
+  "actions_unassigned": 2,
+  "rigs": [
+   [
+    "Koharu_Sym_Metarig",
+    29
+   ],
+   [
+    "Koharu_Tripo_Refit_Rig",
+    222
+   ]
+  ],
+  "verdict": "DRIVER"
+ },
+ {
+  "file": "luhua_sym_animated.blend",
+  "flags": [
+   "DRIVER",
+   "MULTI_RIG",
+   "NLA"
+  ],
+  "bones": 501,
+  "rig": "Luhua_Rig",
+  "pose_drift": {
+   "max_translate_mm": 0.0,
+   "max_rotate_deg": 0.0,
+   "worst_bone": ""
+  },
+  "nla_on": "Luhua_Rig",
+  "driver_on": "Luhua_Rig",
+  "actions_unassigned": 5,
+  "rigs": [
+   [
+    "Luhua_Rig",
+    501
+   ],
+   [
+    "Metarig",
+    158
+   ]
+  ],
+  "verdict": "DRIVER"
+ },
+ {
+  "file": "lian_tri_atlas_animated.blend",
+  "flags": [
+   "DRIVER",
+   "MULTI_RIG",
+   "NLA",
+   "POSE_DRIFT",
+   "WRONG_ARMATURE"
+  ],
+  "bones": 501,
+  "rig": "Lian_Rig",
+  "pose_drift": {
+   "max_translate_mm": 0.0,
+   "max_rotate_deg": 167.9474,
+   "worst_bone": "DEF-forearm.L"
+  },
+  "nla_on": "Lian_Rig",
+  "driver_on": "Lian_Rig",
+  "actions_unassigned": 5,
+  "rigs": [
+   [
+    "Armature",
+    42
+   ],
+   [
+    "Lian_Rig",
+    501
+   ],
+   [
+    "Metarig",
+    158
+   ]
+  ],
+  "wrong": [
+   [
+    "tripo_part_0",
+    "Armature"
+   ],
+   [
+    "tripo_part_1",
+    "Armature"
+   ],
+   [
+    "tripo_part_10",
+    "Armature"
+   ],
+   [
+    "tripo_part_101",
+    "Armature"
+   ],
+   [
+    "tripo_part_102",
+    "Armature"
+   ],
+   [
+    "tripo_part_103",
+    "Armature"
+   ]
+  ],
+  "verdict": "DRIVER"
+ }
+]

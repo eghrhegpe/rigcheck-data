@@ -1,6 +1,6 @@
 {
  "with_docs": false,
- "files": 604,
+ "files": 1077,
  "rows": [
   {
    "name": "action_probe.py",
@@ -12,8 +12,17 @@
    "from": []
   },
   {
-   "name": "align_workbench.py",
-   "stem": "align_workbench",
+   "name": "align_rig.py",
+   "stem": "align_rig",
+   "loc": 59,
+   "inbound": 0,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": []
+  },
+  {
+   "name": "anim_check.py",
+   "stem": "anim_check",
    "loc": 180,
    "inbound": 0,
    "tier": "DEAD",
@@ -41,7 +50,7 @@
   {
    "name": "animlib_apply.py",
    "stem": "animlib_apply",
-   "loc": 210,
+   "loc": 211,
    "inbound": 0,
    "tier": "DEAD",
    "docs": 0,
@@ -57,9 +66,9 @@
    "from": []
   },
   {
-   "name": "apply_align_card.py",
-   "stem": "apply_align_card",
-   "loc": 144,
+   "name": "arm_lab.py",
+   "stem": "arm_lab",
+   "loc": 94,
    "inbound": 0,
    "tier": "DEAD",
    "docs": 0,
@@ -77,16 +86,25 @@
   {
    "name": "arp_trial.py",
    "stem": "arp_trial",
-   "loc": 332,
+   "loc": 333,
    "inbound": 0,
    "tier": "DEAD",
    "docs": 0,
    "from": []
   },
   {
-   "name": "asset_index.py",
-   "stem": "asset_index",
-   "loc": 390,
+   "name": "atlas_class.py",
+   "stem": "atlas_class",
+   "loc": 97,
+   "inbound": 0,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": []
+  },
+  {
+   "name": "atlas_summary.py",
+   "stem": "atlas_summary",
+   "loc": 81,
    "inbound": 0,
    "tier": "DEAD",
    "docs": 0,
@@ -111,15 +129,6 @@
    "from": []
   },
   {
-   "name": "baseline_readings.py",
-   "stem": "baseline_readings",
-   "loc": 55,
-   "inbound": 0,
-   "tier": "DEAD",
-   "docs": 0,
-   "from": []
-  },
-  {
    "name": "bend_probe.py",
    "stem": "bend_probe",
    "loc": 176,
@@ -129,63 +138,135 @@
    "from": []
   },
   {
-   "name": "breadth_ab.py",
-   "stem": "breadth_ab",
-   "loc": 442,
+   "name": "bind_cov.py",
+   "stem": "bind_cov",
+   "loc": 31,
    "inbound": 0,
    "tier": "DEAD",
    "docs": 0,
    "from": []
   },
   {
-   "name": "build_head_crop.py",
-   "stem": "build_head_crop",
-   "loc": 84,
+   "name": "bind_sweep.py",
+   "stem": "bind_sweep",
+   "loc": 109,
    "inbound": 0,
    "tier": "DEAD",
    "docs": 0,
    "from": []
   },
   {
-   "name": "build_head_crop_shells.py",
-   "stem": "build_head_crop_shells",
-   "loc": 84,
+   "name": "bl_pose.py",
+   "stem": "bl_pose",
+   "loc": 80,
    "inbound": 0,
    "tier": "DEAD",
    "docs": 0,
    "from": []
   },
   {
-   "name": "cache_drift.py",
-   "stem": "cache_drift",
-   "loc": 235,
+   "name": "bone_ledger.py",
+   "stem": "bone_ledger",
+   "loc": 95,
    "inbound": 0,
    "tier": "DEAD",
    "docs": 0,
    "from": []
   },
   {
-   "name": "check_path_literals.py",
-   "stem": "check_path_literals",
-   "loc": 39,
+   "name": "bone_segment_param_transfer.py",
+   "stem": "bone_segment_param_transfer",
+   "loc": 474,
    "inbound": 0,
    "tier": "DEAD",
    "docs": 0,
    "from": []
   },
   {
-   "name": "dual_evidence_audit.py",
-   "stem": "dual_evidence_audit",
-   "loc": 124,
+   "name": "bone_span.py",
+   "stem": "bone_span",
+   "loc": 45,
    "inbound": 0,
    "tier": "DEAD",
    "docs": 0,
    "from": []
   },
   {
-   "name": "enrich_shot_manifest.py",
-   "stem": "enrich_shot_manifest",
-   "loc": 59,
+   "name": "case_c_cyl.py",
+   "stem": "case_c_cyl",
+   "loc": 165,
+   "inbound": 0,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": []
+  },
+  {
+   "name": "chain_cov.py",
+   "stem": "chain_cov",
+   "loc": 54,
+   "inbound": 0,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": []
+  },
+  {
+   "name": "ctrl_bind.py",
+   "stem": "ctrl_bind",
+   "loc": 55,
+   "inbound": 0,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": []
+  },
+  {
+   "name": "decomp_probe.py",
+   "stem": "decomp_probe",
+   "loc": 113,
+   "inbound": 0,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": []
+  },
+  {
+   "name": "densify_band.py",
+   "stem": "densify_band",
+   "loc": 98,
+   "inbound": 0,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": []
+  },
+  {
+   "name": "densify_strain.py",
+   "stem": "densify_strain",
+   "loc": 139,
+   "inbound": 0,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": []
+  },
+  {
+   "name": "disp_profile.py",
+   "stem": "disp_profile",
+   "loc": 88,
+   "inbound": 0,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": []
+  },
+  {
+   "name": "endpoint_probe.py",
+   "stem": "endpoint_probe",
+   "loc": 51,
+   "inbound": 0,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": []
+  },
+  {
+   "name": "export_glb_tmp.py",
+   "stem": "export_glb_tmp",
+   "loc": 25,
    "inbound": 0,
    "tier": "DEAD",
    "docs": 0,
@@ -203,7 +284,7 @@
   {
    "name": "fbx_rig_dump.py",
    "stem": "fbx_rig_dump",
-   "loc": 164,
+   "loc": 162,
    "inbound": 0,
    "tier": "DEAD",
    "docs": 0,
@@ -219,6 +300,15 @@
    "from": []
   },
   {
+   "name": "follow_rate.py",
+   "stem": "follow_rate",
+   "loc": 65,
+   "inbound": 0,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": []
+  },
+  {
    "name": "gen3d_fetch.py",
    "stem": "gen3d_fetch",
    "loc": 103,
@@ -228,81 +318,216 @@
    "from": []
   },
   {
-   "name": "group_color.py",
-   "stem": "group_color",
-   "loc": 139,
+   "name": "glb_lbs.py",
+   "stem": "glb_lbs",
+   "loc": 317,
    "inbound": 0,
    "tier": "DEAD",
    "docs": 0,
    "from": []
   },
   {
-   "name": "hair_attr.py",
-   "stem": "hair_attr",
-   "loc": 66,
+   "name": "glb_motion_probe.py",
+   "stem": "glb_motion_probe",
+   "loc": 75,
    "inbound": 0,
    "tier": "DEAD",
    "docs": 0,
    "from": []
   },
   {
-   "name": "head_align_apply.py",
-   "stem": "head_align_apply",
-   "loc": 291,
+   "name": "hair_bind.py",
+   "stem": "hair_bind",
+   "loc": 278,
    "inbound": 0,
    "tier": "DEAD",
    "docs": 0,
    "from": []
   },
   {
-   "name": "head_align_report.py",
-   "stem": "head_align_report",
-   "loc": 203,
+   "name": "hair_bind2.py",
+   "stem": "hair_bind2",
+   "loc": 313,
    "inbound": 0,
    "tier": "DEAD",
    "docs": 0,
    "from": []
   },
   {
-   "name": "head_align_search.py",
-   "stem": "head_align_search",
-   "loc": 147,
+   "name": "hair_cloth_ref.py",
+   "stem": "hair_cloth_ref",
+   "loc": 207,
    "inbound": 0,
    "tier": "DEAD",
    "docs": 0,
    "from": []
   },
   {
-   "name": "head_align_viz.py",
-   "stem": "head_align_viz",
-   "loc": 204,
+   "name": "hair_motion_shot.py",
+   "stem": "hair_motion_shot",
+   "loc": 124,
    "inbound": 0,
    "tier": "DEAD",
    "docs": 0,
    "from": []
   },
   {
-   "name": "head_hair_fit.py",
-   "stem": "head_hair_fit",
-   "loc": 161,
+   "name": "hair_spring_sweep.py",
+   "stem": "hair_spring_sweep",
+   "loc": 115,
    "inbound": 0,
    "tier": "DEAD",
    "docs": 0,
    "from": []
   },
   {
-   "name": "loc_budget.py",
-   "stem": "loc_budget",
-   "loc": 158,
+   "name": "hand_gate.py",
+   "stem": "hand_gate",
+   "loc": 167,
    "inbound": 0,
    "tier": "DEAD",
    "docs": 0,
    "from": []
   },
   {
-   "name": "manifest_check.py",
-   "stem": "manifest_check",
-   "loc": 95,
+   "name": "hand_viz.py",
+   "stem": "hand_viz",
+   "loc": 136,
+   "inbound": 0,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": []
+  },
+  {
+   "name": "hip_anchor_probe.py",
+   "stem": "hip_anchor_probe",
+   "loc": 131,
+   "inbound": 0,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": []
+  },
+  {
+   "name": "hip_shift.py",
+   "stem": "hip_shift",
+   "loc": 70,
+   "inbound": 0,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": []
+  },
+  {
+   "name": "ik_ref_mmd.py",
+   "stem": "ik_ref_mmd",
+   "loc": 148,
+   "inbound": 0,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": []
+  },
+  {
+   "name": "ik_shot.py",
+   "stem": "ik_shot",
+   "loc": 198,
+   "inbound": 0,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": []
+  },
+  {
+   "name": "ik_zprofile.py",
+   "stem": "ik_zprofile",
+   "loc": 121,
+   "inbound": 0,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": []
+  },
+  {
+   "name": "island_pick.py",
+   "stem": "island_pick",
+   "loc": 81,
+   "inbound": 0,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": []
+  },
+  {
+   "name": "island_plot.py",
+   "stem": "island_plot",
+   "loc": 86,
+   "inbound": 0,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": []
+  },
+  {
+   "name": "joint_band_probe.py",
+   "stem": "joint_band_probe",
+   "loc": 207,
+   "inbound": 0,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": []
+  },
+  {
+   "name": "joint_probe.py",
+   "stem": "joint_probe",
+   "loc": 218,
+   "inbound": 0,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": []
+  },
+  {
+   "name": "leg_axis.py",
+   "stem": "leg_axis",
+   "loc": 209,
+   "inbound": 0,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": []
+  },
+  {
+   "name": "leg_proportion.py",
+   "stem": "leg_proportion",
+   "loc": 55,
+   "inbound": 0,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": []
+  },
+  {
+   "name": "leg_strain.py",
+   "stem": "leg_strain",
+   "loc": 89,
+   "inbound": 0,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": []
+  },
+  {
+   "name": "luhua_cut.py",
+   "stem": "luhua_cut",
+   "loc": 58,
+   "inbound": 0,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": []
+  },
+  {
+   "name": "mat_scan.py",
+   "stem": "mat_scan",
+   "loc": 39,
+   "inbound": 0,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": []
+  },
+  {
+   "name": "neighbor_scan.py",
+   "stem": "neighbor_scan",
+   "loc": 171,
    "inbound": 0,
    "tier": "DEAD",
    "docs": 0,
@@ -318,6 +543,33 @@
    "from": []
   },
   {
+   "name": "obj_scan.py",
+   "stem": "obj_scan",
+   "loc": 80,
+   "inbound": 0,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": []
+  },
+  {
+   "name": "obj_xform.py",
+   "stem": "obj_xform",
+   "loc": 90,
+   "inbound": 0,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": []
+  },
+  {
+   "name": "p1_report.py",
+   "stem": "p1_report",
+   "loc": 70,
+   "inbound": 0,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": []
+  },
+  {
    "name": "paint_by_bone.py",
    "stem": "paint_by_bone",
    "loc": 104,
@@ -327,45 +579,72 @@
    "from": []
   },
   {
-   "name": "param_sweep.py",
-   "stem": "param_sweep",
-   "loc": 268,
+   "name": "pair_scan.py",
+   "stem": "pair_scan",
+   "loc": 122,
    "inbound": 0,
    "tier": "DEAD",
    "docs": 0,
    "from": []
   },
   {
-   "name": "part_join.py",
-   "stem": "part_join",
-   "loc": 538,
+   "name": "parts_handfix.py",
+   "stem": "parts_handfix",
+   "loc": 60,
    "inbound": 0,
    "tier": "DEAD",
    "docs": 0,
    "from": []
   },
   {
-   "name": "part_zone_rebind.py",
-   "stem": "part_zone_rebind",
-   "loc": 33,
+   "name": "parts_inherit.py",
+   "stem": "parts_inherit",
+   "loc": 146,
    "inbound": 0,
    "tier": "DEAD",
    "docs": 0,
    "from": []
   },
   {
-   "name": "plot_sweep.py",
-   "stem": "plot_sweep",
-   "loc": 28,
+   "name": "parts_probe.py",
+   "stem": "parts_probe",
+   "loc": 139,
    "inbound": 0,
    "tier": "DEAD",
    "docs": 0,
    "from": []
   },
   {
-   "name": "pmx_roundtrip.py",
-   "stem": "pmx_roundtrip",
-   "loc": 115,
+   "name": "pmx_band_run.py",
+   "stem": "pmx_band_run",
+   "loc": 183,
+   "inbound": 0,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": []
+  },
+  {
+   "name": "pmx_band_summary.py",
+   "stem": "pmx_band_summary",
+   "loc": 313,
+   "inbound": 0,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": []
+  },
+  {
+   "name": "pmx_fit.py",
+   "stem": "pmx_fit",
+   "loc": 748,
+   "inbound": 0,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": []
+  },
+  {
+   "name": "pmx_joint_band_summary.py",
+   "stem": "pmx_joint_band_summary",
+   "loc": 52,
    "inbound": 0,
    "tier": "DEAD",
    "docs": 0,
@@ -381,36 +660,108 @@
    "from": []
   },
   {
-   "name": "pose_evidence.py",
-   "stem": "pose_evidence",
-   "loc": 101,
+   "name": "pose_metrics.py",
+   "stem": "pose_metrics",
+   "loc": 174,
    "inbound": 0,
    "tier": "DEAD",
    "docs": 0,
    "from": []
   },
   {
-   "name": "preflight.py",
-   "stem": "preflight",
-   "loc": 47,
+   "name": "pose_scan.py",
+   "stem": "pose_scan",
+   "loc": 58,
    "inbound": 0,
    "tier": "DEAD",
    "docs": 0,
    "from": []
   },
   {
-   "name": "preview_parts.py",
-   "stem": "preview_parts",
-   "loc": 280,
+   "name": "probe_batch7_equiv.py",
+   "stem": "probe_batch7_equiv",
+   "loc": 197,
    "inbound": 0,
    "tier": "DEAD",
    "docs": 0,
    "from": []
   },
   {
-   "name": "proof_marks.py",
-   "stem": "proof_marks",
-   "loc": 79,
+   "name": "probe_batch8_equiv.py",
+   "stem": "probe_batch8_equiv",
+   "loc": 191,
+   "inbound": 0,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": []
+  },
+  {
+   "name": "probe_helpers_equiv.py",
+   "stem": "probe_helpers_equiv",
+   "loc": 217,
+   "inbound": 0,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": []
+  },
+  {
+   "name": "probe_pose_equiv.py",
+   "stem": "probe_pose_equiv",
+   "loc": 104,
+   "inbound": 0,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": []
+  },
+  {
+   "name": "probe_seg_dist_equiv.py",
+   "stem": "probe_seg_dist_equiv",
+   "loc": 133,
+   "inbound": 0,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": []
+  },
+  {
+   "name": "probe_snap_equiv.py",
+   "stem": "probe_snap_equiv",
+   "loc": 85,
+   "inbound": 0,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": []
+  },
+  {
+   "name": "probe_testkit_equiv.py",
+   "stem": "probe_testkit_equiv",
+   "loc": 119,
+   "inbound": 0,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": []
+  },
+  {
+   "name": "probe_verdict_batch2.py",
+   "stem": "probe_verdict_batch2",
+   "loc": 158,
+   "inbound": 0,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": []
+  },
+  {
+   "name": "probe_verdict_batch3.py",
+   "stem": "probe_verdict_batch3",
+   "loc": 118,
+   "inbound": 0,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": []
+  },
+  {
+   "name": "probe_verdict_equiv.py",
+   "stem": "probe_verdict_equiv",
+   "loc": 109,
    "inbound": 0,
    "tier": "DEAD",
    "docs": 0,
@@ -435,9 +786,27 @@
    "from": []
   },
   {
+   "name": "ref_pose.py",
+   "stem": "ref_pose",
+   "loc": 66,
+   "inbound": 0,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": []
+  },
+  {
    "name": "rig_anatomy.py",
    "stem": "rig_anatomy",
-   "loc": 133,
+   "loc": 134,
+   "inbound": 0,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": []
+  },
+  {
+   "name": "rig_arm_build.py",
+   "stem": "rig_arm_build",
+   "loc": 205,
    "inbound": 0,
    "tier": "DEAD",
    "docs": 0,
@@ -453,18 +822,9 @@
    "from": []
   },
   {
-   "name": "rig_gate.py",
-   "stem": "rig_gate",
-   "loc": 89,
-   "inbound": 0,
-   "tier": "DEAD",
-   "docs": 0,
-   "from": []
-  },
-  {
    "name": "rtt_tripo.py",
    "stem": "rtt_tripo",
-   "loc": 59,
+   "loc": 67,
    "inbound": 0,
    "tier": "DEAD",
    "docs": 0,
@@ -480,9 +840,36 @@
    "from": []
   },
   {
-   "name": "shell_list_audit.py",
-   "stem": "shell_list_audit",
-   "loc": 242,
+   "name": "seg_blend.py",
+   "stem": "seg_blend",
+   "loc": 140,
+   "inbound": 0,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": []
+  },
+  {
+   "name": "shared_check.py",
+   "stem": "shared_check",
+   "loc": 151,
+   "inbound": 0,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": []
+  },
+  {
+   "name": "shell_scan.py",
+   "stem": "shell_scan",
+   "loc": 26,
+   "inbound": 0,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": []
+  },
+  {
+   "name": "shoulder_probe.py",
+   "stem": "shoulder_probe",
+   "loc": 148,
    "inbound": 0,
    "tier": "DEAD",
    "docs": 0,
@@ -492,6 +879,141 @@
    "name": "show_island.py",
    "stem": "show_island",
    "loc": 97,
+   "inbound": 0,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": []
+  },
+  {
+   "name": "skirt_ab_qa.py",
+   "stem": "skirt_ab_qa",
+   "loc": 165,
+   "inbound": 0,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": []
+  },
+  {
+   "name": "skirt_calib.py",
+   "stem": "skirt_calib",
+   "loc": 136,
+   "inbound": 0,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": []
+  },
+  {
+   "name": "skirt_group_audit.py",
+   "stem": "skirt_group_audit",
+   "loc": 233,
+   "inbound": 0,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": []
+  },
+  {
+   "name": "skirt_gt_confuse.py",
+   "stem": "skirt_gt_confuse",
+   "loc": 89,
+   "inbound": 0,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": []
+  },
+  {
+   "name": "skirt_gt_eval.py",
+   "stem": "skirt_gt_eval",
+   "loc": 79,
+   "inbound": 0,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": []
+  },
+  {
+   "name": "skirt_gt_merged.py",
+   "stem": "skirt_gt_merged",
+   "loc": 110,
+   "inbound": 0,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": []
+  },
+  {
+   "name": "skirt_iso.py",
+   "stem": "skirt_iso",
+   "loc": 79,
+   "inbound": 0,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": []
+  },
+  {
+   "name": "skirt_mode_qa.py",
+   "stem": "skirt_mode_qa",
+   "loc": 147,
+   "inbound": 0,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": []
+  },
+  {
+   "name": "skirt_phys_probe.py",
+   "stem": "skirt_phys_probe",
+   "loc": 143,
+   "inbound": 0,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": []
+  },
+  {
+   "name": "skirt_push_panel.py",
+   "stem": "skirt_push_panel",
+   "loc": 85,
+   "inbound": 0,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": []
+  },
+  {
+   "name": "skirt_pushout.py",
+   "stem": "skirt_pushout",
+   "loc": 164,
+   "inbound": 0,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": []
+  },
+  {
+   "name": "skirt_rebind_island.py",
+   "stem": "skirt_rebind_island",
+   "loc": 94,
+   "inbound": 0,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": []
+  },
+  {
+   "name": "skirt_ring_bind.py",
+   "stem": "skirt_ring_bind",
+   "loc": 231,
+   "inbound": 0,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": []
+  },
+  {
+   "name": "skirt_thighbind.py",
+   "stem": "skirt_thighbind",
+   "loc": 121,
+   "inbound": 0,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": []
+  },
+  {
+   "name": "skirt_topo_pipeline.py",
+   "stem": "skirt_topo_pipeline",
+   "loc": 278,
    "inbound": 0,
    "tier": "DEAD",
    "docs": 0,
@@ -516,18 +1038,36 @@
    "from": []
   },
   {
-   "name": "split_head_body.py",
-   "stem": "split_head_body",
-   "loc": 127,
+   "name": "split_atlas.py",
+   "stem": "split_atlas",
+   "loc": 153,
    "inbound": 0,
    "tier": "DEAD",
    "docs": 0,
    "from": []
   },
   {
-   "name": "split_risk.py",
-   "stem": "split_risk",
-   "loc": 124,
+   "name": "split_atlas_plot.py",
+   "stem": "split_atlas_plot",
+   "loc": 73,
+   "inbound": 0,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": []
+  },
+  {
+   "name": "split_head_body.py",
+   "stem": "split_head_body",
+   "loc": 102,
+   "inbound": 0,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": []
+  },
+  {
+   "name": "strain_scan.py",
+   "stem": "strain_scan",
+   "loc": 63,
    "inbound": 0,
    "tier": "DEAD",
    "docs": 0,
@@ -545,7 +1085,7 @@
   {
    "name": "test_anim_limits.py",
    "stem": "test_anim_limits",
-   "loc": 71,
+   "loc": 73,
    "inbound": 0,
    "tier": "DEAD",
    "docs": 0,
@@ -554,7 +1094,7 @@
   {
    "name": "test_anim_playback.py",
    "stem": "test_anim_playback",
-   "loc": 79,
+   "loc": 81,
    "inbound": 0,
    "tier": "DEAD",
    "docs": 0,
@@ -572,16 +1112,7 @@
   {
    "name": "test_anim_walkgen.py",
    "stem": "test_anim_walkgen",
-   "loc": 91,
-   "inbound": 0,
-   "tier": "DEAD",
-   "docs": 0,
-   "from": []
-  },
-  {
-   "name": "test_archive.py",
-   "stem": "test_archive",
-   "loc": 62,
+   "loc": 93,
    "inbound": 0,
    "tier": "DEAD",
    "docs": 0,
@@ -600,6 +1131,15 @@
    "name": "test_area_weight.py",
    "stem": "test_area_weight",
    "loc": 41,
+   "inbound": 0,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": []
+  },
+  {
+   "name": "test_asset_perf.py",
+   "stem": "test_asset_perf",
+   "loc": 121,
    "inbound": 0,
    "tier": "DEAD",
    "docs": 0,
@@ -626,7 +1166,7 @@
   {
    "name": "test_b1probe_repack.py",
    "stem": "test_b1probe_repack",
-   "loc": 50,
+   "loc": 54,
    "inbound": 0,
    "tier": "DEAD",
    "docs": 0,
@@ -642,9 +1182,9 @@
    "from": []
   },
   {
-   "name": "test_baseline_store.py",
-   "stem": "test_baseline_store",
-   "loc": 94,
+   "name": "test_batch_guard.py",
+   "stem": "test_batch_guard",
+   "loc": 62,
    "inbound": 0,
    "tier": "DEAD",
    "docs": 0,
@@ -653,7 +1193,7 @@
   {
    "name": "test_bind_audit.py",
    "stem": "test_bind_audit",
-   "loc": 122,
+   "loc": 118,
    "inbound": 0,
    "tier": "DEAD",
    "docs": 0,
@@ -671,7 +1211,7 @@
   {
    "name": "test_bind_flow.py",
    "stem": "test_bind_flow",
-   "loc": 162,
+   "loc": 156,
    "inbound": 0,
    "tier": "DEAD",
    "docs": 0,
@@ -680,7 +1220,7 @@
   {
    "name": "test_bind_gate.py",
    "stem": "test_bind_gate",
-   "loc": 175,
+   "loc": 302,
    "inbound": 0,
    "tier": "DEAD",
    "docs": 0,
@@ -689,7 +1229,7 @@
   {
    "name": "test_bind_na.py",
    "stem": "test_bind_na",
-   "loc": 84,
+   "loc": 86,
    "inbound": 0,
    "tier": "DEAD",
    "docs": 0,
@@ -698,7 +1238,7 @@
   {
    "name": "test_bind_views.py",
    "stem": "test_bind_views",
-   "loc": 81,
+   "loc": 83,
    "inbound": 0,
    "tier": "DEAD",
    "docs": 0,
@@ -714,9 +1254,36 @@
    "from": []
   },
   {
+   "name": "test_blame_pick.py",
+   "stem": "test_blame_pick",
+   "loc": 21,
+   "inbound": 0,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": []
+  },
+  {
+   "name": "test_body_meter.py",
+   "stem": "test_body_meter",
+   "loc": 107,
+   "inbound": 0,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": []
+  },
+  {
+   "name": "test_bone_census.py",
+   "stem": "test_bone_census",
+   "loc": 93,
+   "inbound": 0,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": []
+  },
+  {
    "name": "test_bone_cover.py",
    "stem": "test_bone_cover",
-   "loc": 105,
+   "loc": 110,
    "inbound": 0,
    "tier": "DEAD",
    "docs": 0,
@@ -725,7 +1292,7 @@
   {
    "name": "test_bone_inside.py",
    "stem": "test_bone_inside",
-   "loc": 95,
+   "loc": 97,
    "inbound": 0,
    "tier": "DEAD",
    "docs": 0,
@@ -734,7 +1301,25 @@
   {
    "name": "test_bone_solid.py",
    "stem": "test_bone_solid",
-   "loc": 79,
+   "loc": 81,
+   "inbound": 0,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": []
+  },
+  {
+   "name": "test_bone_tags.py",
+   "stem": "test_bone_tags",
+   "loc": 86,
+   "inbound": 0,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": []
+  },
+  {
+   "name": "test_bone_views.py",
+   "stem": "test_bone_views",
+   "loc": 77,
    "inbound": 0,
    "tier": "DEAD",
    "docs": 0,
@@ -761,7 +1346,7 @@
   {
    "name": "test_cdp_gl.py",
    "stem": "test_cdp_gl",
-   "loc": 61,
+   "loc": 66,
    "inbound": 0,
    "tier": "DEAD",
    "docs": 0,
@@ -770,7 +1355,16 @@
   {
    "name": "test_cel_shader.py",
    "stem": "test_cel_shader",
-   "loc": 69,
+   "loc": 74,
+   "inbound": 0,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": []
+  },
+  {
+   "name": "test_chain.py",
+   "stem": "test_chain",
+   "loc": 70,
    "inbound": 0,
    "tier": "DEAD",
    "docs": 0,
@@ -806,7 +1400,7 @@
   {
    "name": "test_clayqa.py",
    "stem": "test_clayqa",
-   "loc": 69,
+   "loc": 81,
    "inbound": 0,
    "tier": "DEAD",
    "docs": 0,
@@ -824,25 +1418,7 @@
   {
    "name": "test_clip_util.py",
    "stem": "test_clip_util",
-   "loc": 86,
-   "inbound": 0,
-   "tier": "DEAD",
-   "docs": 0,
-   "from": []
-  },
-  {
-   "name": "test_code_index.py",
-   "stem": "test_code_index",
-   "loc": 117,
-   "inbound": 0,
-   "tier": "DEAD",
-   "docs": 0,
-   "from": []
-  },
-  {
-   "name": "test_comment_budget.py",
-   "stem": "test_comment_budget",
-   "loc": 82,
+   "loc": 88,
    "inbound": 0,
    "tier": "DEAD",
    "docs": 0,
@@ -867,9 +1443,18 @@
    "from": []
   },
   {
+   "name": "test_content_energy.py",
+   "stem": "test_content_energy",
+   "loc": 47,
+   "inbound": 0,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": []
+  },
+  {
    "name": "test_criterion_probe.py",
    "stem": "test_criterion_probe",
-   "loc": 61,
+   "loc": 66,
    "inbound": 0,
    "tier": "DEAD",
    "docs": 0,
@@ -905,7 +1490,7 @@
   {
    "name": "test_deform_forensics.py",
    "stem": "test_deform_forensics",
-   "loc": 146,
+   "loc": 148,
    "inbound": 0,
    "tier": "DEAD",
    "docs": 0,
@@ -914,7 +1499,25 @@
   {
    "name": "test_defrig_build.py",
    "stem": "test_defrig_build",
-   "loc": 88,
+   "loc": 84,
+   "inbound": 0,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": []
+  },
+  {
+   "name": "test_deliver_shots.py",
+   "stem": "test_deliver_shots",
+   "loc": 146,
+   "inbound": 0,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": []
+  },
+  {
+   "name": "test_deliver_shots_audit.py",
+   "stem": "test_deliver_shots_audit",
+   "loc": 130,
    "inbound": 0,
    "tier": "DEAD",
    "docs": 0,
@@ -923,7 +1526,16 @@
   {
    "name": "test_deliver_split_gate.py",
    "stem": "test_deliver_split_gate",
-   "loc": 78,
+   "loc": 83,
+   "inbound": 0,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": []
+  },
+  {
+   "name": "test_deliver_whitelist.py",
+   "stem": "test_deliver_whitelist",
+   "loc": 87,
    "inbound": 0,
    "tier": "DEAD",
    "docs": 0,
@@ -984,6 +1596,15 @@
    "from": []
   },
   {
+   "name": "test_docs_lint_staged.py",
+   "stem": "test_docs_lint_staged",
+   "loc": 129,
+   "inbound": 0,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": []
+  },
+  {
    "name": "test_docs_lint_work_ptr.py",
    "stem": "test_docs_lint_work_ptr",
    "loc": 115,
@@ -1013,7 +1634,7 @@
   {
    "name": "test_dominant.py",
    "stem": "test_dominant",
-   "loc": 77,
+   "loc": 79,
    "inbound": 0,
    "tier": "DEAD",
    "docs": 0,
@@ -1029,9 +1650,18 @@
    "from": []
   },
   {
+   "name": "test_edge_metrics.py",
+   "stem": "test_edge_metrics",
+   "loc": 96,
+   "inbound": 0,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": []
+  },
+  {
    "name": "test_evidence_stamp.py",
    "stem": "test_evidence_stamp",
-   "loc": 122,
+   "loc": 124,
    "inbound": 0,
    "tier": "DEAD",
    "docs": 0,
@@ -1040,7 +1670,7 @@
   {
    "name": "test_eye_island.py",
    "stem": "test_eye_island",
-   "loc": 173,
+   "loc": 161,
    "inbound": 0,
    "tier": "DEAD",
    "docs": 0,
@@ -1076,7 +1706,16 @@
   {
    "name": "test_face_pressure.py",
    "stem": "test_face_pressure",
-   "loc": 80,
+   "loc": 85,
+   "inbound": 0,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": []
+  },
+  {
+   "name": "test_finger_count.py",
+   "stem": "test_finger_count",
+   "loc": 67,
    "inbound": 0,
    "tier": "DEAD",
    "docs": 0,
@@ -1085,7 +1724,7 @@
   {
    "name": "test_flow_args.py",
    "stem": "test_flow_args",
-   "loc": 47,
+   "loc": 52,
    "inbound": 0,
    "tier": "DEAD",
    "docs": 0,
@@ -1095,6 +1734,24 @@
    "name": "test_flowcheck_target.py",
    "stem": "test_flowcheck_target",
    "loc": 139,
+   "inbound": 0,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": []
+  },
+  {
+   "name": "test_foot_rigid.py",
+   "stem": "test_foot_rigid",
+   "loc": 99,
+   "inbound": 0,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": []
+  },
+  {
+   "name": "test_freeze_prune.py",
+   "stem": "test_freeze_prune",
+   "loc": 96,
    "inbound": 0,
    "tier": "DEAD",
    "docs": 0,
@@ -1121,7 +1778,25 @@
   {
    "name": "test_gate_cache.py",
    "stem": "test_gate_cache",
-   "loc": 114,
+   "loc": 129,
+   "inbound": 0,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": []
+  },
+  {
+   "name": "test_gate_edge.py",
+   "stem": "test_gate_edge",
+   "loc": 97,
+   "inbound": 0,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": []
+  },
+  {
+   "name": "test_gate_nested_cache.py",
+   "stem": "test_gate_nested_cache",
+   "loc": 78,
    "inbound": 0,
    "tier": "DEAD",
    "docs": 0,
@@ -1184,7 +1859,7 @@
   {
    "name": "test_glb_cloud.py",
    "stem": "test_glb_cloud",
-   "loc": 131,
+   "loc": 133,
    "inbound": 0,
    "tier": "DEAD",
    "docs": 0,
@@ -1193,7 +1868,7 @@
   {
    "name": "test_glb_export.py",
    "stem": "test_glb_export",
-   "loc": 227,
+   "loc": 239,
    "inbound": 0,
    "tier": "DEAD",
    "docs": 0,
@@ -1211,7 +1886,7 @@
   {
    "name": "test_glb_morph.py",
    "stem": "test_glb_morph",
-   "loc": 210,
+   "loc": 199,
    "inbound": 0,
    "tier": "DEAD",
    "docs": 0,
@@ -1245,9 +1920,99 @@
    "from": []
   },
   {
+   "name": "test_hand_accept.py",
+   "stem": "test_hand_accept",
+   "loc": 46,
+   "inbound": 0,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": []
+  },
+  {
+   "name": "test_hand_finger_bones.py",
+   "stem": "test_hand_finger_bones",
+   "loc": 42,
+   "inbound": 0,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": []
+  },
+  {
+   "name": "test_hand_pose.py",
+   "stem": "test_hand_pose",
+   "loc": 33,
+   "inbound": 0,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": []
+  },
+  {
+   "name": "test_hand_views.py",
+   "stem": "test_hand_views",
+   "loc": 90,
+   "inbound": 0,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": []
+  },
+  {
+   "name": "test_hand_web_blend.py",
+   "stem": "test_hand_web_blend",
+   "loc": 33,
+   "inbound": 0,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": []
+  },
+  {
+   "name": "test_hand_web_cut.py",
+   "stem": "test_hand_web_cut",
+   "loc": 26,
+   "inbound": 0,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": []
+  },
+  {
    "name": "test_head_follow.py",
    "stem": "test_head_follow",
-   "loc": 48,
+   "loc": 42,
+   "inbound": 0,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": []
+  },
+  {
+   "name": "test_head_ratio.py",
+   "stem": "test_head_ratio",
+   "loc": 64,
+   "inbound": 0,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": []
+  },
+  {
+   "name": "test_humanoid_subtree.py",
+   "stem": "test_humanoid_subtree",
+   "loc": 95,
+   "inbound": 0,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": []
+  },
+  {
+   "name": "test_ik_dual_side.py",
+   "stem": "test_ik_dual_side",
+   "loc": 85,
+   "inbound": 0,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": []
+  },
+  {
+   "name": "test_ik_sampledge.py",
+   "stem": "test_ik_sampledge",
+   "loc": 64,
    "inbound": 0,
    "tier": "DEAD",
    "docs": 0,
@@ -1256,7 +2021,7 @@
   {
    "name": "test_image_size.py",
    "stem": "test_image_size",
-   "loc": 109,
+   "loc": 110,
    "inbound": 0,
    "tier": "DEAD",
    "docs": 0,
@@ -1265,7 +2030,7 @@
   {
    "name": "test_intake_refs.py",
    "stem": "test_intake_refs",
-   "loc": 113,
+   "loc": 115,
    "inbound": 0,
    "tier": "DEAD",
    "docs": 0,
@@ -1281,9 +2046,36 @@
    "from": []
   },
   {
+   "name": "test_joint_prior.py",
+   "stem": "test_joint_prior",
+   "loc": 74,
+   "inbound": 0,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": []
+  },
+  {
+   "name": "test_joint_warp.py",
+   "stem": "test_joint_warp",
+   "loc": 86,
+   "inbound": 0,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": []
+  },
+  {
+   "name": "test_joints_from_skeleton.py",
+   "stem": "test_joints_from_skeleton",
+   "loc": 212,
+   "inbound": 0,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": []
+  },
+  {
    "name": "test_layout_names.py",
    "stem": "test_layout_names",
-   "loc": 102,
+   "loc": 104,
    "inbound": 0,
    "tier": "DEAD",
    "docs": 0,
@@ -1292,7 +2084,25 @@
   {
    "name": "test_layout_scripts.py",
    "stem": "test_layout_scripts",
-   "loc": 37,
+   "loc": 72,
+   "inbound": 0,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": []
+  },
+  {
+   "name": "test_ledger.py",
+   "stem": "test_ledger",
+   "loc": 75,
+   "inbound": 0,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": []
+  },
+  {
+   "name": "test_ledger_growth.py",
+   "stem": "test_ledger_growth",
+   "loc": 132,
    "inbound": 0,
    "tier": "DEAD",
    "docs": 0,
@@ -1346,7 +2156,16 @@
   {
    "name": "test_measure_metrics.py",
    "stem": "test_measure_metrics",
-   "loc": 51,
+   "loc": 89,
+   "inbound": 0,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": []
+  },
+  {
+   "name": "test_mesh_guard.py",
+   "stem": "test_mesh_guard",
+   "loc": 103,
    "inbound": 0,
    "tier": "DEAD",
    "docs": 0,
@@ -1373,7 +2192,7 @@
   {
    "name": "test_metrics_pure.py",
    "stem": "test_metrics_pure",
-   "loc": 92,
+   "loc": 79,
    "inbound": 0,
    "tier": "DEAD",
    "docs": 0,
@@ -1409,7 +2228,16 @@
   {
    "name": "test_normals_audit.py",
    "stem": "test_normals_audit",
-   "loc": 77,
+   "loc": 79,
+   "inbound": 0,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": []
+  },
+  {
+   "name": "test_obj_contact.py",
+   "stem": "test_obj_contact",
+   "loc": 57,
    "inbound": 0,
    "tier": "DEAD",
    "docs": 0,
@@ -1419,6 +2247,15 @@
    "name": "test_obj_facing_rc.py",
    "stem": "test_obj_facing_rc",
    "loc": 62,
+   "inbound": 0,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": []
+  },
+  {
+   "name": "test_obj_resolution.py",
+   "stem": "test_obj_resolution",
+   "loc": 93,
    "inbound": 0,
    "tier": "DEAD",
    "docs": 0,
@@ -1445,7 +2282,7 @@
   {
    "name": "test_pair_readout_name.py",
    "stem": "test_pair_readout_name",
-   "loc": 57,
+   "loc": 62,
    "inbound": 0,
    "tier": "DEAD",
    "docs": 0,
@@ -1454,7 +2291,7 @@
   {
    "name": "test_palette_util.py",
    "stem": "test_palette_util",
-   "loc": 87,
+   "loc": 92,
    "inbound": 0,
    "tier": "DEAD",
    "docs": 0,
@@ -1470,9 +2307,27 @@
    "from": []
   },
   {
+   "name": "test_part_retarget.py",
+   "stem": "test_part_retarget",
+   "loc": 65,
+   "inbound": 0,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": []
+  },
+  {
    "name": "test_part_roles.py",
    "stem": "test_part_roles",
-   "loc": 115,
+   "loc": 120,
+   "inbound": 0,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": []
+  },
+  {
+   "name": "test_part_sheet.py",
+   "stem": "test_part_sheet",
+   "loc": 55,
    "inbound": 0,
    "tier": "DEAD",
    "docs": 0,
@@ -1481,7 +2336,7 @@
   {
    "name": "test_part_split.py",
    "stem": "test_part_split",
-   "loc": 215,
+   "loc": 209,
    "inbound": 0,
    "tier": "DEAD",
    "docs": 0,
@@ -1499,7 +2354,16 @@
   {
    "name": "test_part_table.py",
    "stem": "test_part_table",
-   "loc": 56,
+   "loc": 61,
+   "inbound": 0,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": []
+  },
+  {
+   "name": "test_part_vote.py",
+   "stem": "test_part_vote",
+   "loc": 78,
    "inbound": 0,
    "tier": "DEAD",
    "docs": 0,
@@ -1535,7 +2399,7 @@
   {
    "name": "test_pixlib.py",
    "stem": "test_pixlib",
-   "loc": 72,
+   "loc": 74,
    "inbound": 0,
    "tier": "DEAD",
    "docs": 0,
@@ -1571,7 +2435,7 @@
   {
    "name": "test_pose_sweep.py",
    "stem": "test_pose_sweep",
-   "loc": 67,
+   "loc": 73,
    "inbound": 0,
    "tier": "DEAD",
    "docs": 0,
@@ -1580,7 +2444,7 @@
   {
    "name": "test_pose_util.py",
    "stem": "test_pose_util",
-   "loc": 50,
+   "loc": 55,
    "inbound": 0,
    "tier": "DEAD",
    "docs": 0,
@@ -1596,9 +2460,18 @@
    "from": []
   },
   {
+   "name": "test_probe_blocked.py",
+   "stem": "test_probe_blocked",
+   "loc": 18,
+   "inbound": 0,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": []
+  },
+  {
    "name": "test_probe_policy.py",
    "stem": "test_probe_policy",
-   "loc": 28,
+   "loc": 29,
    "inbound": 0,
    "tier": "DEAD",
    "docs": 0,
@@ -1632,9 +2505,36 @@
    "from": []
   },
   {
+   "name": "test_ref_static_check.py",
+   "stem": "test_ref_static_check",
+   "loc": 60,
+   "inbound": 0,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": []
+  },
+  {
+   "name": "test_reference_green.py",
+   "stem": "test_reference_green",
+   "loc": 195,
+   "inbound": 0,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": []
+  },
+  {
    "name": "test_refgraph_liveness.py",
    "stem": "test_refgraph_liveness",
    "loc": 55,
+   "inbound": 0,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": []
+  },
+  {
+   "name": "test_regen_guard.py",
+   "stem": "test_regen_guard",
+   "loc": 90,
    "inbound": 0,
    "tier": "DEAD",
    "docs": 0,
@@ -1668,18 +2568,18 @@
    "from": []
   },
   {
-   "name": "test_repo_hygiene.py",
-   "stem": "test_repo_hygiene",
-   "loc": 128,
+   "name": "test_render_unify.py",
+   "stem": "test_render_unify",
+   "loc": 80,
    "inbound": 0,
    "tier": "DEAD",
    "docs": 0,
    "from": []
   },
   {
-   "name": "test_reports_root.py",
-   "stem": "test_reports_root",
-   "loc": 253,
+   "name": "test_repo_hygiene.py",
+   "stem": "test_repo_hygiene",
+   "loc": 128,
    "inbound": 0,
    "tier": "DEAD",
    "docs": 0,
@@ -1697,7 +2597,7 @@
   {
    "name": "test_resolution_plan.py",
    "stem": "test_resolution_plan",
-   "loc": 128,
+   "loc": 235,
    "inbound": 0,
    "tier": "DEAD",
    "docs": 0,
@@ -1706,7 +2606,7 @@
   {
    "name": "test_response_core.py",
    "stem": "test_response_core",
-   "loc": 80,
+   "loc": 85,
    "inbound": 0,
    "tier": "DEAD",
    "docs": 0,
@@ -1725,6 +2625,15 @@
    "name": "test_rewrite_stored_paths.py",
    "stem": "test_rewrite_stored_paths",
    "loc": 24,
+   "inbound": 0,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": []
+  },
+  {
+   "name": "test_rig_health.py",
+   "stem": "test_rig_health",
+   "loc": 114,
    "inbound": 0,
    "tier": "DEAD",
    "docs": 0,
@@ -1752,6 +2661,15 @@
    "name": "test_rule_rev.py",
    "stem": "test_rule_rev",
    "loc": 119,
+   "inbound": 0,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": []
+  },
+  {
+   "name": "test_run_hand.py",
+   "stem": "test_run_hand",
+   "loc": 41,
    "inbound": 0,
    "tier": "DEAD",
    "docs": 0,
@@ -1794,6 +2712,24 @@
    "from": []
   },
   {
+   "name": "test_saliency.py",
+   "stem": "test_saliency",
+   "loc": 81,
+   "inbound": 0,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": []
+  },
+  {
+   "name": "test_salvage_triage.py",
+   "stem": "test_salvage_triage",
+   "loc": 59,
+   "inbound": 0,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": []
+  },
+  {
    "name": "test_schema_constants.py",
    "stem": "test_schema_constants",
    "loc": 11,
@@ -1803,9 +2739,27 @@
    "from": []
   },
   {
+   "name": "test_script_audit.py",
+   "stem": "test_script_audit",
+   "loc": 149,
+   "inbound": 0,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": []
+  },
+  {
+   "name": "test_script_inventory.py",
+   "stem": "test_script_inventory",
+   "loc": 91,
+   "inbound": 0,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": []
+  },
+  {
    "name": "test_seam_channel_routing.py",
    "stem": "test_seam_channel_routing",
-   "loc": 115,
+   "loc": 117,
    "inbound": 0,
    "tier": "DEAD",
    "docs": 0,
@@ -1814,7 +2768,7 @@
   {
    "name": "test_seam_index_equiv.py",
    "stem": "test_seam_index_equiv",
-   "loc": 84,
+   "loc": 86,
    "inbound": 0,
    "tier": "DEAD",
    "docs": 0,
@@ -1832,7 +2786,7 @@
   {
    "name": "test_seam_null_sampling.py",
    "stem": "test_seam_null_sampling",
-   "loc": 138,
+   "loc": 140,
    "inbound": 0,
    "tier": "DEAD",
    "docs": 0,
@@ -1841,7 +2795,16 @@
   {
    "name": "test_seam_real_probe_integrity.py",
    "stem": "test_seam_real_probe_integrity",
-   "loc": 64,
+   "loc": 66,
+   "inbound": 0,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": []
+  },
+  {
+   "name": "test_seam_relax.py",
+   "stem": "test_seam_relax",
+   "loc": 79,
    "inbound": 0,
    "tier": "DEAD",
    "docs": 0,
@@ -1850,7 +2813,7 @@
   {
    "name": "test_seam_sampling_stats.py",
    "stem": "test_seam_sampling_stats",
-   "loc": 160,
+   "loc": 162,
    "inbound": 0,
    "tier": "DEAD",
    "docs": 0,
@@ -1869,6 +2832,15 @@
    "name": "test_seam_texture_source_gate.py",
    "stem": "test_seam_texture_source_gate",
    "loc": 115,
+   "inbound": 0,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": []
+  },
+  {
+   "name": "test_seam_zones.py",
+   "stem": "test_seam_zones",
+   "loc": 148,
    "inbound": 0,
    "tier": "DEAD",
    "docs": 0,
@@ -1911,6 +2883,15 @@
    "from": []
   },
   {
+   "name": "test_sheet_usage.py",
+   "stem": "test_sheet_usage",
+   "loc": 108,
+   "inbound": 0,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": []
+  },
+  {
    "name": "test_shell_bbox_match.py",
    "stem": "test_shell_bbox_match",
    "loc": 24,
@@ -1931,7 +2912,7 @@
   {
    "name": "test_shell_slice.py",
    "stem": "test_shell_slice",
-   "loc": 88,
+   "loc": 80,
    "inbound": 0,
    "tier": "DEAD",
    "docs": 0,
@@ -1958,7 +2939,7 @@
   {
    "name": "test_shot_contract.py",
    "stem": "test_shot_contract",
-   "loc": 355,
+   "loc": 421,
    "inbound": 0,
    "tier": "DEAD",
    "docs": 0,
@@ -1976,7 +2957,16 @@
   {
    "name": "test_shot_manifest.py",
    "stem": "test_shot_manifest",
-   "loc": 88,
+   "loc": 104,
+   "inbound": 0,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": []
+  },
+  {
+   "name": "test_shot_meta.py",
+   "stem": "test_shot_meta",
+   "loc": 65,
    "inbound": 0,
    "tier": "DEAD",
    "docs": 0,
@@ -1985,7 +2975,7 @@
   {
    "name": "test_shot_pixgate.py",
    "stem": "test_shot_pixgate",
-   "loc": 87,
+   "loc": 76,
    "inbound": 0,
    "tier": "DEAD",
    "docs": 0,
@@ -2003,7 +2993,16 @@
   {
    "name": "test_shot_track.py",
    "stem": "test_shot_track",
-   "loc": 148,
+   "loc": 140,
+   "inbound": 0,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": []
+  },
+  {
+   "name": "test_shot_turnaround.py",
+   "stem": "test_shot_turnaround",
+   "loc": 73,
    "inbound": 0,
    "tier": "DEAD",
    "docs": 0,
@@ -2019,9 +3018,18 @@
    "from": []
   },
   {
+   "name": "test_shots_compare_sheet.py",
+   "stem": "test_shots_compare_sheet",
+   "loc": 36,
+   "inbound": 0,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": []
+  },
+  {
    "name": "test_side.py",
    "stem": "test_side",
-   "loc": 78,
+   "loc": 80,
    "inbound": 0,
    "tier": "DEAD",
    "docs": 0,
@@ -2031,6 +3039,15 @@
    "name": "test_sidecar_contract.py",
    "stem": "test_sidecar_contract",
    "loc": 33,
+   "inbound": 0,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": []
+  },
+  {
+   "name": "test_skeleton_chain_check.py",
+   "stem": "test_skeleton_chain_check",
+   "loc": 38,
    "inbound": 0,
    "tier": "DEAD",
    "docs": 0,
@@ -2048,7 +3065,7 @@
   {
    "name": "test_skillxref.py",
    "stem": "test_skillxref",
-   "loc": 53,
+   "loc": 55,
    "inbound": 0,
    "tier": "DEAD",
    "docs": 0,
@@ -2057,7 +3074,7 @@
   {
    "name": "test_skin_classify.py",
    "stem": "test_skin_classify",
-   "loc": 87,
+   "loc": 88,
    "inbound": 0,
    "tier": "DEAD",
    "docs": 0,
@@ -2084,7 +3101,7 @@
   {
    "name": "test_split_gate.py",
    "stem": "test_split_gate",
-   "loc": 224,
+   "loc": 216,
    "inbound": 0,
    "tier": "DEAD",
    "docs": 0,
@@ -2129,7 +3146,7 @@
   {
    "name": "test_status_class.py",
    "stem": "test_status_class",
-   "loc": 75,
+   "loc": 77,
    "inbound": 0,
    "tier": "DEAD",
    "docs": 0,
@@ -2138,7 +3155,7 @@
   {
    "name": "test_status_refresh_rc.py",
    "stem": "test_status_refresh_rc",
-   "loc": 52,
+   "loc": 57,
    "inbound": 0,
    "tier": "DEAD",
    "docs": 0,
@@ -2157,6 +3174,15 @@
    "name": "test_stdio_guard.py",
    "stem": "test_stdio_guard",
    "loc": 39,
+   "inbound": 0,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": []
+  },
+  {
+   "name": "test_strain_pick.py",
+   "stem": "test_strain_pick",
+   "loc": 34,
    "inbound": 0,
    "tier": "DEAD",
    "docs": 0,
@@ -2201,7 +3227,7 @@
   {
    "name": "test_texture_source_ledger.py",
    "stem": "test_texture_source_ledger",
-   "loc": 81,
+   "loc": 83,
    "inbound": 0,
    "tier": "DEAD",
    "docs": 0,
@@ -2210,7 +3236,7 @@
   {
    "name": "test_texture_structure_probe.py",
    "stem": "test_texture_structure_probe",
-   "loc": 109,
+   "loc": 111,
    "inbound": 0,
    "tier": "DEAD",
    "docs": 0,
@@ -2235,6 +3261,33 @@
    "from": []
   },
   {
+   "name": "test_tool_registry.py",
+   "stem": "test_tool_registry",
+   "loc": 122,
+   "inbound": 0,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": []
+  },
+  {
+   "name": "test_toollint_banner.py",
+   "stem": "test_toollint_banner",
+   "loc": 72,
+   "inbound": 0,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": []
+  },
+  {
+   "name": "test_toollint_test_exit.py",
+   "stem": "test_toollint_test_exit",
+   "loc": 89,
+   "inbound": 0,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": []
+  },
+  {
    "name": "test_tools_api.py",
    "stem": "test_tools_api",
    "loc": 44,
@@ -2244,9 +3297,18 @@
    "from": []
   },
   {
+   "name": "test_topo_unionfind.py",
+   "stem": "test_topo_unionfind",
+   "loc": 80,
+   "inbound": 0,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": []
+  },
+  {
    "name": "test_topology.py",
    "stem": "test_topology",
-   "loc": 63,
+   "loc": 64,
    "inbound": 0,
    "tier": "DEAD",
    "docs": 0,
@@ -2264,7 +3326,16 @@
   {
    "name": "test_uv_density_calibration.py",
    "stem": "test_uv_density_calibration",
-   "loc": 130,
+   "loc": 132,
+   "inbound": 0,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": []
+  },
+  {
+   "name": "test_uv_gate.py",
+   "stem": "test_uv_gate",
+   "loc": 84,
    "inbound": 0,
    "tier": "DEAD",
    "docs": 0,
@@ -2282,7 +3353,7 @@
   {
    "name": "test_uv_hot_view.py",
    "stem": "test_uv_hot_view",
-   "loc": 221,
+   "loc": 211,
    "inbound": 0,
    "tier": "DEAD",
    "docs": 0,
@@ -2291,7 +3362,16 @@
   {
    "name": "test_uv_ledger_probe.py",
    "stem": "test_uv_ledger_probe",
-   "loc": 147,
+   "loc": 193,
+   "inbound": 0,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": []
+  },
+  {
+   "name": "test_uv_parity.py",
+   "stem": "test_uv_parity",
+   "loc": 52,
    "inbound": 0,
    "tier": "DEAD",
    "docs": 0,
@@ -2307,9 +3387,54 @@
    "from": []
   },
   {
+   "name": "test_uv_regen.py",
+   "stem": "test_uv_regen",
+   "loc": 108,
+   "inbound": 0,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": []
+  },
+  {
+   "name": "test_uv_seam_metrics.py",
+   "stem": "test_uv_seam_metrics",
+   "loc": 93,
+   "inbound": 0,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": []
+  },
+  {
+   "name": "test_uv_shot.py",
+   "stem": "test_uv_shot",
+   "loc": 77,
+   "inbound": 0,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": []
+  },
+  {
+   "name": "test_uv_swap.py",
+   "stem": "test_uv_swap",
+   "loc": 142,
+   "inbound": 0,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": []
+  },
+  {
+   "name": "test_uv_topology.py",
+   "stem": "test_uv_topology",
+   "loc": 88,
+   "inbound": 0,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": []
+  },
+  {
    "name": "test_uv_verdict.py",
    "stem": "test_uv_verdict",
-   "loc": 98,
+   "loc": 100,
    "inbound": 0,
    "tier": "DEAD",
    "docs": 0,
@@ -2318,7 +3443,7 @@
   {
    "name": "test_verdict.py",
    "stem": "test_verdict",
-   "loc": 107,
+   "loc": 109,
    "inbound": 0,
    "tier": "DEAD",
    "docs": 0,
@@ -2327,16 +3452,7 @@
   {
    "name": "test_verdict_audit.py",
    "stem": "test_verdict_audit",
-   "loc": 71,
-   "inbound": 0,
-   "tier": "DEAD",
-   "docs": 0,
-   "from": []
-  },
-  {
-   "name": "test_verdict_map.py",
-   "stem": "test_verdict_map",
-   "loc": 149,
+   "loc": 76,
    "inbound": 0,
    "tier": "DEAD",
    "docs": 0,
@@ -2361,18 +3477,54 @@
    "from": []
   },
   {
-   "name": "test_viewer_thumb.py",
-   "stem": "test_viewer_thumb",
-   "loc": 67,
+   "name": "test_viewer_stage_labels.py",
+   "stem": "test_viewer_stage_labels",
+   "loc": 57,
    "inbound": 0,
    "tier": "DEAD",
    "docs": 0,
    "from": []
   },
   {
-   "name": "test_vrt_report.py",
-   "stem": "test_vrt_report",
-   "loc": 131,
+   "name": "test_viewer_thumb.py",
+   "stem": "test_viewer_thumb",
+   "loc": 66,
+   "inbound": 0,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": []
+  },
+  {
+   "name": "test_vrm_humanoid.py",
+   "stem": "test_vrm_humanoid",
+   "loc": 56,
+   "inbound": 0,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": []
+  },
+  {
+   "name": "test_weight_cross.py",
+   "stem": "test_weight_cross",
+   "loc": 61,
+   "inbound": 0,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": []
+  },
+  {
+   "name": "test_weight_diff.py",
+   "stem": "test_weight_diff",
+   "loc": 62,
+   "inbound": 0,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": []
+  },
+  {
+   "name": "test_weight_ops.py",
+   "stem": "test_weight_ops",
+   "loc": 134,
    "inbound": 0,
    "tier": "DEAD",
    "docs": 0,
@@ -2390,7 +3542,7 @@
   {
    "name": "test_weight_rebind.py",
    "stem": "test_weight_rebind",
-   "loc": 316,
+   "loc": 320,
    "inbound": 0,
    "tier": "DEAD",
    "docs": 0,
@@ -2415,9 +3567,18 @@
    "from": []
   },
   {
-   "name": "test_xatlas_pack.py",
-   "stem": "test_xatlas_pack",
-   "loc": 53,
+   "name": "test_zone_split.py",
+   "stem": "test_zone_split",
+   "loc": 92,
+   "inbound": 0,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": []
+  },
+  {
+   "name": "torso_axis.py",
+   "stem": "torso_axis",
+   "loc": 191,
    "inbound": 0,
    "tier": "DEAD",
    "docs": 0,
@@ -2433,9 +3594,9 @@
    "from": []
   },
   {
-   "name": "tripo_stageb.py",
-   "stem": "tripo_stageb",
-   "loc": 175,
+   "name": "unify.py",
+   "stem": "unify",
+   "loc": 213,
    "inbound": 0,
    "tier": "DEAD",
    "docs": 0,
@@ -2460,18 +3621,135 @@
    "from": []
   },
   {
-   "name": "uv_pack_groups.py",
-   "stem": "uv_pack_groups",
-   "loc": 144,
+   "name": "v8_hit_target_probe.py",
+   "stem": "v8_hit_target_probe",
+   "loc": 53,
    "inbound": 0,
    "tier": "DEAD",
    "docs": 0,
    "from": []
   },
   {
-   "name": "uv_weld_pack.py",
-   "stem": "uv_weld_pack",
-   "loc": 133,
+   "name": "verdict_plan.py",
+   "stem": "verdict_plan",
+   "loc": 317,
+   "inbound": 0,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": []
+  },
+  {
+   "name": "verify_delivery.py",
+   "stem": "verify_delivery",
+   "loc": 110,
+   "inbound": 0,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": []
+  },
+  {
+   "name": "verify_weld_mapping.py",
+   "stem": "verify_weld_mapping",
+   "loc": 37,
+   "inbound": 0,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": []
+  },
+  {
+   "name": "vrt_calib.py",
+   "stem": "vrt_calib",
+   "loc": 176,
+   "inbound": 0,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": []
+  },
+  {
+   "name": "wclean_cross.py",
+   "stem": "wclean_cross",
+   "loc": 71,
+   "inbound": 0,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": []
+  },
+  {
+   "name": "wcompress.py",
+   "stem": "wcompress",
+   "loc": 79,
+   "inbound": 0,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": []
+  },
+  {
+   "name": "weight_bone_align.py",
+   "stem": "weight_bone_align",
+   "loc": 59,
+   "inbound": 0,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": []
+  },
+  {
+   "name": "weight_profile.py",
+   "stem": "weight_profile",
+   "loc": 59,
+   "inbound": 0,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": []
+  },
+  {
+   "name": "wfold_helper.py",
+   "stem": "wfold_helper",
+   "loc": 59,
+   "inbound": 0,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": []
+  },
+  {
+   "name": "wgrad_limit.py",
+   "stem": "wgrad_limit",
+   "loc": 91,
+   "inbound": 0,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": []
+  },
+  {
+   "name": "wprofile.py",
+   "stem": "wprofile",
+   "loc": 279,
+   "inbound": 0,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": []
+  },
+  {
+   "name": "wseam_ring.py",
+   "stem": "wseam_ring",
+   "loc": 148,
+   "inbound": 0,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": []
+  },
+  {
+   "name": "wshort_avg.py",
+   "stem": "wshort_avg",
+   "loc": 83,
+   "inbound": 0,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": []
+  },
+  {
+   "name": "wsmooth_worst.py",
+   "stem": "wsmooth_worst",
+   "loc": 145,
    "inbound": 0,
    "tier": "DEAD",
    "docs": 0,
@@ -2481,6 +3759,24 @@
    "name": "xfer_weights.py",
    "stem": "xfer_weights",
    "loc": 180,
+   "inbound": 0,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": []
+  },
+  {
+   "name": "xside_fix.py",
+   "stem": "xside_fix",
+   "loc": 82,
+   "inbound": 0,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": []
+  },
+  {
+   "name": "xside_scan.py",
+   "stem": "xside_scan",
+   "loc": 159,
    "inbound": 0,
    "tier": "DEAD",
    "docs": 0,
@@ -2509,6 +3805,61 @@
    ]
   },
   {
+   "name": "align_workbench.py",
+   "stem": "align_workbench",
+   "loc": 180,
+   "inbound": 1,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": [
+    "rigcheck_tools.py"
+   ]
+  },
+  {
+   "name": "anim_diag_suite.py",
+   "stem": "anim_diag_suite",
+   "loc": 273,
+   "inbound": 1,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": [
+    "rigcheck_tools.py"
+   ]
+  },
+  {
+   "name": "anim_idle_control.py",
+   "stem": "anim_idle_control",
+   "loc": 184,
+   "inbound": 1,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": [
+    "rigcheck_tools.py"
+   ]
+  },
+  {
+   "name": "anim_ik_run.py",
+   "stem": "anim_ik_run",
+   "loc": 498,
+   "inbound": 1,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": [
+    "probe_batch10_equiv.py"
+   ]
+  },
+  {
+   "name": "anim_min.py",
+   "stem": "anim_min",
+   "loc": 300,
+   "inbound": 1,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": [
+    "rigcheck_tools.py"
+   ]
+  },
+  {
    "name": "anim_render.py",
    "stem": "anim_render",
    "loc": 207,
@@ -2520,6 +3871,17 @@
    ]
   },
   {
+   "name": "anim_shots.py",
+   "stem": "anim_shots",
+   "loc": 86,
+   "inbound": 1,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": [
+    "rigcheck_tools.py"
+   ]
+  },
+  {
    "name": "animlib_extract.py",
    "stem": "animlib_extract",
    "loc": 165,
@@ -2528,6 +3890,138 @@
    "docs": 0,
    "from": [
     "test_anim_readout.py"
+   ]
+  },
+  {
+   "name": "ankle_blend.py",
+   "stem": "ankle_blend",
+   "loc": 100,
+   "inbound": 1,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": [
+    "rigcheck_tools.py"
+   ]
+  },
+  {
+   "name": "ankle_endpoints.py",
+   "stem": "ankle_endpoints",
+   "loc": 46,
+   "inbound": 1,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": [
+    "rigcheck_tools.py"
+   ]
+  },
+  {
+   "name": "ankle_reclaim.py",
+   "stem": "ankle_reclaim",
+   "loc": 69,
+   "inbound": 1,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": [
+    "rigcheck_tools.py"
+   ]
+  },
+  {
+   "name": "apply_align_card.py",
+   "stem": "apply_align_card",
+   "loc": 144,
+   "inbound": 1,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": [
+    "rigcheck_tools.py"
+   ]
+  },
+  {
+   "name": "arm_mirror_fix.py",
+   "stem": "arm_mirror_fix",
+   "loc": 82,
+   "inbound": 1,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": [
+    "rigcheck_tools.py"
+   ]
+  },
+  {
+   "name": "arm_pose_sweep.py",
+   "stem": "arm_pose_sweep",
+   "loc": 235,
+   "inbound": 1,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": [
+    "arm_lab.py"
+   ]
+  },
+  {
+   "name": "arm_sweep.py",
+   "stem": "arm_sweep",
+   "loc": 171,
+   "inbound": 1,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": [
+    "rigcheck_tools.py"
+   ]
+  },
+  {
+   "name": "arm_torso_probe.py",
+   "stem": "arm_torso_probe",
+   "loc": 130,
+   "inbound": 1,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": [
+    "rigcheck_tools.py"
+   ]
+  },
+  {
+   "name": "armpit_constraint_probe.py",
+   "stem": "armpit_constraint_probe",
+   "loc": 242,
+   "inbound": 1,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": [
+    "rigcheck_tools.py"
+   ]
+  },
+  {
+   "name": "asset_index.py",
+   "stem": "asset_index",
+   "loc": 390,
+   "inbound": 1,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": [
+    "rigcheck_tools.py"
+   ]
+  },
+  {
+   "name": "asset_perf.py",
+   "stem": "asset_perf",
+   "loc": 354,
+   "inbound": 1,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": [
+    "test_asset_perf.py"
+   ]
+  },
+  {
+   "name": "asset_precheck.py",
+   "stem": "asset_precheck",
+   "loc": 87,
+   "inbound": 1,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": [
+    "shared_check.py"
    ]
   },
   {
@@ -2553,14 +4047,91 @@
    ]
   },
   {
+   "name": "atlas_batch.py",
+   "stem": "atlas_batch",
+   "loc": 121,
+   "inbound": 1,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": [
+    "probe_batch11_equiv.py"
+   ]
+  },
+  {
+   "name": "back_panel_fix.py",
+   "stem": "back_panel_fix",
+   "loc": 137,
+   "inbound": 1,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": [
+    "rigcheck_tools.py"
+   ]
+  },
+  {
    "name": "backfill_shot_manifest.py",
    "stem": "backfill_shot_manifest",
-   "loc": 91,
+   "loc": 89,
    "inbound": 1,
    "tier": "DEAD",
    "docs": 0,
    "from": [
     "test_backfill_shot_manifest.py"
+   ]
+  },
+  {
+   "name": "baseline_readings.py",
+   "stem": "baseline_readings",
+   "loc": 57,
+   "inbound": 1,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": [
+    "rigcheck_tools.py"
+   ]
+  },
+  {
+   "name": "batch_guard.py",
+   "stem": "batch_guard",
+   "loc": 139,
+   "inbound": 1,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": [
+    "test_batch_guard.py"
+   ]
+  },
+  {
+   "name": "batch_link_probe.py",
+   "stem": "batch_link_probe",
+   "loc": 121,
+   "inbound": 1,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": [
+    "rigcheck_tools.py"
+   ]
+  },
+  {
+   "name": "bbone_strip_test.py",
+   "stem": "bbone_strip_test",
+   "loc": 102,
+   "inbound": 1,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": [
+    "rigcheck_tools.py"
+   ]
+  },
+  {
+   "name": "bind_remap.py",
+   "stem": "bind_remap",
+   "loc": 201,
+   "inbound": 1,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": [
+    "compact_glb.py"
    ]
   },
   {
@@ -2586,6 +4157,17 @@
    ]
   },
   {
+   "name": "bleed_diag.py",
+   "stem": "bleed_diag",
+   "loc": 226,
+   "inbound": 1,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": [
+    "rigcheck_tools.py"
+   ]
+  },
+  {
    "name": "blender_shim.py",
    "stem": "blender_shim",
    "loc": 68,
@@ -2597,14 +4179,234 @@
    ]
   },
   {
+   "name": "body_adjust.py",
+   "stem": "body_adjust",
+   "loc": 375,
+   "inbound": 1,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": [
+    "rigcheck_tools.py"
+   ]
+  },
+  {
+   "name": "body_meter_page.py",
+   "stem": "body_meter_page",
+   "loc": 291,
+   "inbound": 1,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": [
+    "rigcheck_tools.py"
+   ]
+  },
+  {
+   "name": "body_proportion.py",
+   "stem": "body_proportion",
+   "loc": 174,
+   "inbound": 1,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": [
+    "rigcheck_tools.py"
+   ]
+  },
+  {
+   "name": "body_sheet.py",
+   "stem": "body_sheet",
+   "loc": 188,
+   "inbound": 1,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": [
+    "rigcheck_tools.py"
+   ]
+  },
+  {
+   "name": "bone_align_audit.py",
+   "stem": "bone_align_audit",
+   "loc": 81,
+   "inbound": 1,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": [
+    "rigcheck_tools.py"
+   ]
+  },
+  {
+   "name": "bone_census.py",
+   "stem": "bone_census",
+   "loc": 107,
+   "inbound": 1,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": [
+    "test_bone_census.py"
+   ]
+  },
+  {
+   "name": "bone_fit.py",
+   "stem": "bone_fit",
+   "loc": 68,
+   "inbound": 1,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": [
+    "rigcheck_tools.py"
+   ]
+  },
+  {
+   "name": "bone_geom_audit.py",
+   "stem": "bone_geom_audit",
+   "loc": 77,
+   "inbound": 1,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": [
+    "rigcheck_tools.py"
+   ]
+  },
+  {
+   "name": "bone_liveness.py",
+   "stem": "bone_liveness",
+   "loc": 101,
+   "inbound": 1,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": [
+    "rigcheck_tools.py"
+   ]
+  },
+  {
+   "name": "bone_map_check.py",
+   "stem": "bone_map_check",
+   "loc": 450,
+   "inbound": 1,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": [
+    "rigcheck_tools.py"
+   ]
+  },
+  {
+   "name": "bone_trim.py",
+   "stem": "bone_trim",
+   "loc": 64,
+   "inbound": 1,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": [
+    "rigcheck_tools.py"
+   ]
+  },
+  {
    "name": "breadth_manifest.py",
    "stem": "breadth_manifest",
-   "loc": 76,
+   "loc": 78,
    "inbound": 1,
    "tier": "DEAD",
    "docs": 0,
    "from": [
     "weight_rebind.py"
+   ]
+  },
+  {
+   "name": "build_head_crop.py",
+   "stem": "build_head_crop",
+   "loc": 83,
+   "inbound": 1,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": [
+    "name_lint_baseline.py"
+   ]
+  },
+  {
+   "name": "build_head_crop_shells.py",
+   "stem": "build_head_crop_shells",
+   "loc": 83,
+   "inbound": 1,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": [
+    "name_lint_baseline.py"
+   ]
+  },
+  {
+   "name": "cache_drift.py",
+   "stem": "cache_drift",
+   "loc": 235,
+   "inbound": 1,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": [
+    "rigcheck_tools.py"
+   ]
+  },
+  {
+   "name": "chain_bones.py",
+   "stem": "chain_bones",
+   "loc": 154,
+   "inbound": 1,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": [
+    "shared_check.py"
+   ]
+  },
+  {
+   "name": "chain_gap.py",
+   "stem": "chain_gap",
+   "loc": 91,
+   "inbound": 1,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": [
+    "rigcheck_tools.py"
+   ]
+  },
+  {
+   "name": "chain_gate.py",
+   "stem": "chain_gate",
+   "loc": 221,
+   "inbound": 1,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": [
+    "rigcheck_tools.py"
+   ]
+  },
+  {
+   "name": "chain_parent_audit.py",
+   "stem": "chain_parent_audit",
+   "loc": 136,
+   "inbound": 1,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": [
+    "shared_check.py"
+   ]
+  },
+  {
+   "name": "chain_scan.py",
+   "stem": "chain_scan",
+   "loc": 26,
+   "inbound": 1,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": [
+    "asset_perf.py"
+   ]
+  },
+  {
+   "name": "check_path_literals.py",
+   "stem": "check_path_literals",
+   "loc": 41,
+   "inbound": 1,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": [
+    "rigcheck_tools.py"
    ]
   },
   {
@@ -2616,6 +4418,17 @@
    "docs": 0,
    "from": [
     "test_claim_scope.py"
+   ]
+  },
+  {
+   "name": "clavicle_lab.py",
+   "stem": "clavicle_lab",
+   "loc": 153,
+   "inbound": 1,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": [
+    "probe_batch11_equiv.py"
    ]
   },
   {
@@ -2641,9 +4454,9 @@
    ]
   },
   {
-   "name": "component_audit.py",
-   "stem": "component_audit",
-   "loc": 114,
+   "name": "compact_glb.py",
+   "stem": "compact_glb",
+   "loc": 141,
    "inbound": 1,
    "tier": "DEAD",
    "docs": 0,
@@ -2652,14 +4465,14 @@
    ]
   },
   {
-   "name": "composite_verdict.py",
-   "stem": "composite_verdict",
-   "loc": 186,
+   "name": "component_audit.py",
+   "stem": "component_audit",
+   "loc": 114,
    "inbound": 1,
    "tier": "DEAD",
    "docs": 0,
    "from": [
-    "test_composite_verdict.py"
+    "rigcheck_tools.py"
    ]
   },
   {
@@ -2674,6 +4487,50 @@
    ]
   },
   {
+   "name": "cross_contrib_probe.py",
+   "stem": "cross_contrib_probe",
+   "loc": 109,
+   "inbound": 1,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": [
+    "rigcheck_tools.py"
+   ]
+  },
+  {
+   "name": "cut_head.py",
+   "stem": "cut_head",
+   "loc": 126,
+   "inbound": 1,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": [
+    "rigcheck_tools.py"
+   ]
+  },
+  {
+   "name": "decimate_mobile.py",
+   "stem": "decimate_mobile",
+   "loc": 37,
+   "inbound": 1,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": [
+    "rigcheck_tools.py"
+   ]
+  },
+  {
+   "name": "deform_extreme_probe.py",
+   "stem": "deform_extreme_probe",
+   "loc": 122,
+   "inbound": 1,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": [
+    "rigcheck_tools.py"
+   ]
+  },
+  {
    "name": "deliver_layout.py",
    "stem": "deliver_layout",
    "loc": 156,
@@ -2682,6 +4539,39 @@
    "docs": 0,
    "from": [
     "run.py"
+   ]
+  },
+  {
+   "name": "deliver_snapshot.py",
+   "stem": "deliver_snapshot",
+   "loc": 134,
+   "inbound": 1,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": [
+    "rigcheck_tools.py"
+   ]
+  },
+  {
+   "name": "detach_hand.py",
+   "stem": "detach_hand",
+   "loc": 96,
+   "inbound": 1,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": [
+    "rigcheck_tools.py"
+   ]
+  },
+  {
+   "name": "dual_evidence_audit.py",
+   "stem": "dual_evidence_audit",
+   "loc": 122,
+   "inbound": 1,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": [
+    "rigcheck_tools.py"
    ]
   },
   {
@@ -2696,9 +4586,20 @@
    ]
   },
   {
+   "name": "dupfunc_scan.py",
+   "stem": "dupfunc_scan",
+   "loc": 99,
+   "inbound": 1,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": [
+    "rigcheck_tools.py"
+   ]
+  },
+  {
    "name": "e1_gate.py",
    "stem": "e1_gate",
-   "loc": 239,
+   "loc": 263,
    "inbound": 1,
    "tier": "DEAD",
    "docs": 0,
@@ -2707,14 +4608,47 @@
    ]
   },
   {
-   "name": "entry_check.py",
-   "stem": "entry_check",
-   "loc": 426,
+   "name": "edge_weights.py",
+   "stem": "edge_weights",
+   "loc": 62,
    "inbound": 1,
    "tier": "DEAD",
    "docs": 0,
    "from": [
-    "run.py"
+    "rigcheck_tools.py"
+   ]
+  },
+  {
+   "name": "enrich_shot_manifest.py",
+   "stem": "enrich_shot_manifest",
+   "loc": 59,
+   "inbound": 1,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": [
+    "rigcheck_tools.py"
+   ]
+  },
+  {
+   "name": "export_obj_solid.py",
+   "stem": "export_obj_solid",
+   "loc": 60,
+   "inbound": 1,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": [
+    "rigcheck_tools.py"
+   ]
+  },
+  {
+   "name": "eye_ruler.py",
+   "stem": "eye_ruler",
+   "loc": 205,
+   "inbound": 1,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": [
+    "rigcheck_tools.py"
    ]
   },
   {
@@ -2731,7 +4665,18 @@
   {
    "name": "eyediag_draw.py",
    "stem": "eyediag_draw",
-   "loc": 235,
+   "loc": 250,
+   "inbound": 1,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": [
+    "rigcheck_tools.py"
+   ]
+  },
+  {
+   "name": "fix_obj_yup.py",
+   "stem": "fix_obj_yup",
+   "loc": 23,
    "inbound": 1,
    "tier": "DEAD",
    "docs": 0,
@@ -2754,6 +4699,61 @@
    "name": "fix_weights.py",
    "stem": "fix_weights",
    "loc": 216,
+   "inbound": 1,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": [
+    "rigcheck_tools.py"
+   ]
+  },
+  {
+   "name": "foot_cross_repair.py",
+   "stem": "foot_cross_repair",
+   "loc": 237,
+   "inbound": 1,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": [
+    "rigcheck_tools.py"
+   ]
+  },
+  {
+   "name": "foot_dual_probe.py",
+   "stem": "foot_dual_probe",
+   "loc": 110,
+   "inbound": 1,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": [
+    "rigcheck_tools.py"
+   ]
+  },
+  {
+   "name": "foot_scale_probe.py",
+   "stem": "foot_scale_probe",
+   "loc": 132,
+   "inbound": 1,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": [
+    "rigcheck_tools.py"
+   ]
+  },
+  {
+   "name": "foreign_clean.py",
+   "stem": "foreign_clean",
+   "loc": 89,
+   "inbound": 1,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": [
+    "rigcheck_tools.py"
+   ]
+  },
+  {
+   "name": "frame_heat.py",
+   "stem": "frame_heat",
+   "loc": 154,
    "inbound": 1,
    "tier": "DEAD",
    "docs": 0,
@@ -2797,7 +4797,7 @@
   {
    "name": "geodesic_bind.py",
    "stem": "geodesic_bind",
-   "loc": 347,
+   "loc": 429,
    "inbound": 1,
    "tier": "DEAD",
    "docs": 0,
@@ -2817,6 +4817,28 @@
    ]
   },
   {
+   "name": "glb_rig_probe.py",
+   "stem": "glb_rig_probe",
+   "loc": 134,
+   "inbound": 1,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": [
+    "rigcheck_tools.py"
+   ]
+  },
+  {
+   "name": "glb_ruler.py",
+   "stem": "glb_ruler",
+   "loc": 182,
+   "inbound": 1,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": [
+    "rigcheck_tools.py"
+   ]
+  },
+  {
    "name": "glb_to_obj.py",
    "stem": "glb_to_obj",
    "loc": 71,
@@ -2828,17 +4850,6 @@
    ]
   },
   {
-   "name": "glb_uv_overlap_peek.py",
-   "stem": "glb_uv_overlap_peek",
-   "loc": 389,
-   "inbound": 1,
-   "tier": "DEAD",
-   "docs": 0,
-   "from": [
-    "test_geo_readout.py"
-   ]
-  },
-  {
    "name": "graft_summary.py",
    "stem": "graft_summary",
    "loc": 103,
@@ -2847,6 +4858,28 @@
    "docs": 0,
    "from": [
     "name_lint_baseline.py"
+   ]
+  },
+  {
+   "name": "group_color.py",
+   "stem": "group_color",
+   "loc": 143,
+   "inbound": 1,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": [
+    "rigcheck_tools.py"
+   ]
+  },
+  {
+   "name": "hair_attr.py",
+   "stem": "hair_attr",
+   "loc": 66,
+   "inbound": 1,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": [
+    "rigcheck_tools.py"
    ]
   },
   {
@@ -2872,6 +4905,182 @@
    ]
   },
   {
+   "name": "hair_lock.py",
+   "stem": "hair_lock",
+   "loc": 189,
+   "inbound": 1,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": [
+    "rigcheck_tools.py"
+   ]
+  },
+  {
+   "name": "hair_pen_shot.py",
+   "stem": "hair_pen_shot",
+   "loc": 250,
+   "inbound": 1,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": [
+    "rigcheck_tools.py"
+   ]
+  },
+  {
+   "name": "hair_spring.py",
+   "stem": "hair_spring",
+   "loc": 167,
+   "inbound": 1,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": [
+    "rigcheck_tools.py"
+   ]
+  },
+  {
+   "name": "hand_dead_probe.py",
+   "stem": "hand_dead_probe",
+   "loc": 140,
+   "inbound": 1,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": [
+    "rigcheck_tools.py"
+   ]
+  },
+  {
+   "name": "hand_fit.py",
+   "stem": "hand_fit",
+   "loc": 74,
+   "inbound": 1,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": [
+    "rigcheck_tools.py"
+   ]
+  },
+  {
+   "name": "hand_follow.py",
+   "stem": "hand_follow",
+   "loc": 158,
+   "inbound": 1,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": [
+    "rigcheck_tools.py"
+   ]
+  },
+  {
+   "name": "hand_joint_ring.py",
+   "stem": "hand_joint_ring",
+   "loc": 156,
+   "inbound": 1,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": [
+    "rigcheck_tools.py"
+   ]
+  },
+  {
+   "name": "hand_stub_del.py",
+   "stem": "hand_stub_del",
+   "loc": 109,
+   "inbound": 1,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": [
+    "rigcheck_tools.py"
+   ]
+  },
+  {
+   "name": "hand_stub_mound.py",
+   "stem": "hand_stub_mound",
+   "loc": 121,
+   "inbound": 1,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": [
+    "rigcheck_tools.py"
+   ]
+  },
+  {
+   "name": "head_align_apply.py",
+   "stem": "head_align_apply",
+   "loc": 291,
+   "inbound": 1,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": [
+    "rigcheck_tools.py"
+   ]
+  },
+  {
+   "name": "head_align_report.py",
+   "stem": "head_align_report",
+   "loc": 203,
+   "inbound": 1,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": [
+    "rigcheck_tools.py"
+   ]
+  },
+  {
+   "name": "head_align_search.py",
+   "stem": "head_align_search",
+   "loc": 147,
+   "inbound": 1,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": [
+    "rigcheck_tools.py"
+   ]
+  },
+  {
+   "name": "head_align_viz.py",
+   "stem": "head_align_viz",
+   "loc": 204,
+   "inbound": 1,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": [
+    "rigcheck_tools.py"
+   ]
+  },
+  {
+   "name": "head_hair_fit.py",
+   "stem": "head_hair_fit",
+   "loc": 161,
+   "inbound": 1,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": [
+    "rigcheck_tools.py"
+   ]
+  },
+  {
+   "name": "head_reclaim.py",
+   "stem": "head_reclaim",
+   "loc": 80,
+   "inbound": 1,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": [
+    "rigcheck_tools.py"
+   ]
+  },
+  {
+   "name": "head_split.py",
+   "stem": "head_split",
+   "loc": 526,
+   "inbound": 1,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": [
+    "rigcheck_tools.py"
+   ]
+  },
+  {
    "name": "head_split_scan.py",
    "stem": "head_split_scan",
    "loc": 141,
@@ -2880,6 +5089,28 @@
    "docs": 0,
    "from": [
     "run.py"
+   ]
+  },
+  {
+   "name": "heat_dump.py",
+   "stem": "heat_dump",
+   "loc": 56,
+   "inbound": 1,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": [
+    "rigcheck_tools.py"
+   ]
+  },
+  {
+   "name": "heat_figs.py",
+   "stem": "heat_figs",
+   "loc": 99,
+   "inbound": 1,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": [
+    "rigcheck_tools.py"
    ]
   },
   {
@@ -2916,14 +5147,58 @@
    ]
   },
   {
-   "name": "ikfk_wire.py",
-   "stem": "ikfk_wire",
-   "loc": 147,
+   "name": "ik_accept.py",
+   "stem": "ik_accept",
+   "loc": 190,
    "inbound": 1,
    "tier": "DEAD",
    "docs": 0,
    "from": [
     "rigcheck_tools.py"
+   ]
+  },
+  {
+   "name": "ik_cross_audit.py",
+   "stem": "ik_cross_audit",
+   "loc": 136,
+   "inbound": 1,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": [
+    "rigcheck_tools.py"
+   ]
+  },
+  {
+   "name": "ik_edge_field.py",
+   "stem": "ik_edge_field",
+   "loc": 110,
+   "inbound": 1,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": [
+    "rigcheck_tools.py"
+   ]
+  },
+  {
+   "name": "importability_audit.py",
+   "stem": "importability_audit",
+   "loc": 118,
+   "inbound": 1,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": [
+    "rigcheck_tools.py"
+   ]
+  },
+  {
+   "name": "influence_matrix.py",
+   "stem": "influence_matrix",
+   "loc": 95,
+   "inbound": 1,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": [
+    "probe_batch11_equiv.py"
    ]
   },
   {
@@ -2938,6 +5213,17 @@
    ]
   },
   {
+   "name": "isl_report.py",
+   "stem": "isl_report",
+   "loc": 41,
+   "inbound": 1,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": [
+    "rigcheck_tools.py"
+   ]
+  },
+  {
    "name": "island_motion_bind.py",
    "stem": "island_motion_bind",
    "loc": 251,
@@ -2946,6 +5232,28 @@
    "docs": 0,
    "from": [
     "test_regression.py"
+   ]
+  },
+  {
+   "name": "joint_warp.py",
+   "stem": "joint_warp",
+   "loc": 88,
+   "inbound": 1,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": [
+    "test_joint_warp.py"
+   ]
+  },
+  {
+   "name": "joints_from_skeleton.py",
+   "stem": "joints_from_skeleton",
+   "loc": 177,
+   "inbound": 1,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": [
+    "rigcheck_tools.py"
    ]
   },
   {
@@ -2960,9 +5268,119 @@
    ]
   },
   {
-   "name": "leak_preview.py",
-   "stem": "leak_preview",
-   "loc": 304,
+   "name": "lbs_bend.py",
+   "stem": "lbs_bend",
+   "loc": 114,
+   "inbound": 1,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": [
+    "rigcheck_tools.py"
+   ]
+  },
+  {
+   "name": "lbs_field.py",
+   "stem": "lbs_field",
+   "loc": 116,
+   "inbound": 1,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": [
+    "rigcheck_tools.py"
+   ]
+  },
+  {
+   "name": "leg_halo.py",
+   "stem": "leg_halo",
+   "loc": 58,
+   "inbound": 1,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": [
+    "rigcheck_tools.py"
+   ]
+  },
+  {
+   "name": "leg_probe.py",
+   "stem": "leg_probe",
+   "loc": 96,
+   "inbound": 1,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": [
+    "rigcheck_tools.py"
+   ]
+  },
+  {
+   "name": "loc_budget.py",
+   "stem": "loc_budget",
+   "loc": 160,
+   "inbound": 1,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": [
+    "rigcheck_tools.py"
+   ]
+  },
+  {
+   "name": "long_edge_probe.py",
+   "stem": "long_edge_probe",
+   "loc": 105,
+   "inbound": 1,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": [
+    "rigcheck_tools.py"
+   ]
+  },
+  {
+   "name": "make_pen_sheet.py",
+   "stem": "make_pen_sheet",
+   "loc": 46,
+   "inbound": 1,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": [
+    "hair_pen_shot.py"
+   ]
+  },
+  {
+   "name": "manifest_check.py",
+   "stem": "manifest_check",
+   "loc": 97,
+   "inbound": 1,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": [
+    "rigcheck_tools.py"
+   ]
+  },
+  {
+   "name": "measure_arm.py",
+   "stem": "measure_arm",
+   "loc": 45,
+   "inbound": 1,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": [
+    "rigcheck_tools.py"
+   ]
+  },
+  {
+   "name": "measure_joints.py",
+   "stem": "measure_joints",
+   "loc": 91,
+   "inbound": 1,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": [
+    "rigcheck_tools.py"
+   ]
+  },
+  {
+   "name": "mesh_si.py",
+   "stem": "mesh_si",
+   "loc": 142,
    "inbound": 1,
    "tier": "DEAD",
    "docs": 0,
@@ -2973,7 +5391,18 @@
   {
    "name": "mesh_stats.py",
    "stem": "mesh_stats",
-   "loc": 96,
+   "loc": 93,
+   "inbound": 1,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": [
+    "rigcheck_tools.py"
+   ]
+  },
+  {
+   "name": "mesh_struct.py",
+   "stem": "mesh_struct",
+   "loc": 163,
    "inbound": 1,
    "tier": "DEAD",
    "docs": 0,
@@ -2984,7 +5413,7 @@
   {
    "name": "mesh_sweep.py",
    "stem": "mesh_sweep",
-   "loc": 118,
+   "loc": 115,
    "inbound": 1,
    "tier": "DEAD",
    "docs": 0,
@@ -3004,9 +5433,42 @@
    ]
   },
   {
+   "name": "mirror_band.py",
+   "stem": "mirror_band",
+   "loc": 70,
+   "inbound": 1,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": [
+    "rigcheck_tools.py"
+   ]
+  },
+  {
+   "name": "neck_ramp.py",
+   "stem": "neck_ramp",
+   "loc": 104,
+   "inbound": 1,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": [
+    "rigcheck_tools.py"
+   ]
+  },
+  {
    "name": "pack_textures.py",
    "stem": "pack_textures",
-   "loc": 131,
+   "loc": 128,
+   "inbound": 1,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": [
+    "rigcheck_tools.py"
+   ]
+  },
+  {
+   "name": "part_join.py",
+   "stem": "part_join",
+   "loc": 541,
    "inbound": 1,
    "tier": "DEAD",
    "docs": 0,
@@ -3026,20 +5488,9 @@
    ]
   },
   {
-   "name": "pmx_peek.py",
-   "stem": "pmx_peek",
-   "loc": 845,
-   "inbound": 1,
-   "tier": "DEAD",
-   "docs": 0,
-   "from": [
-    "test_pmx_peek.py"
-   ]
-  },
-  {
-   "name": "postbind_suite.py",
-   "stem": "postbind_suite",
-   "loc": 280,
+   "name": "part_scan.py",
+   "stem": "part_scan",
+   "loc": 79,
    "inbound": 1,
    "tier": "DEAD",
    "docs": 0,
@@ -3048,14 +5499,201 @@
    ]
   },
   {
-   "name": "precommit_paths.py",
-   "stem": "precommit_paths",
-   "loc": 151,
+   "name": "part_zone_rebind.py",
+   "stem": "part_zone_rebind",
+   "loc": 33,
    "inbound": 1,
    "tier": "DEAD",
    "docs": 0,
    "from": [
-    "test_precommit_paths.py"
+    "rigcheck_tools.py"
+   ]
+  },
+  {
+   "name": "parts_rewight.py",
+   "stem": "parts_rewight",
+   "loc": 221,
+   "inbound": 1,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": [
+    "probe_seg_dist_equiv.py"
+   ]
+  },
+  {
+   "name": "peak_band.py",
+   "stem": "peak_band",
+   "loc": 143,
+   "inbound": 1,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": [
+    "rigcheck_tools.py"
+   ]
+  },
+  {
+   "name": "pis_probe.py",
+   "stem": "pis_probe",
+   "loc": 115,
+   "inbound": 1,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": [
+    "rigcheck_tools.py"
+   ]
+  },
+  {
+   "name": "plot_sweep.py",
+   "stem": "plot_sweep",
+   "loc": 28,
+   "inbound": 1,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": [
+    "rigcheck_tools.py"
+   ]
+  },
+  {
+   "name": "pmx_roundtrip.py",
+   "stem": "pmx_roundtrip",
+   "loc": 114,
+   "inbound": 1,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": [
+    "pmx_band_run.py"
+   ]
+  },
+  {
+   "name": "pose_evidence.py",
+   "stem": "pose_evidence",
+   "loc": 101,
+   "inbound": 1,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": [
+    "rigcheck_tools.py"
+   ]
+  },
+  {
+   "name": "pose_probe.py",
+   "stem": "pose_probe",
+   "loc": 201,
+   "inbound": 1,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": [
+    "rigcheck_tools.py"
+   ]
+  },
+  {
+   "name": "pose_report.py",
+   "stem": "pose_report",
+   "loc": 69,
+   "inbound": 1,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": [
+    "arm_lab.py"
+   ]
+  },
+  {
+   "name": "postbind_suite.py",
+   "stem": "postbind_suite",
+   "loc": 295,
+   "inbound": 1,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": [
+    "rigcheck_tools.py"
+   ]
+  },
+  {
+   "name": "preflight.py",
+   "stem": "preflight",
+   "loc": 47,
+   "inbound": 1,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": [
+    "rigcheck_tools.py"
+   ]
+  },
+  {
+   "name": "preview_parts.py",
+   "stem": "preview_parts",
+   "loc": 285,
+   "inbound": 1,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": [
+    "rigcheck_tools.py"
+   ]
+  },
+  {
+   "name": "probe_batch10_equiv.py",
+   "stem": "probe_batch10_equiv",
+   "loc": 155,
+   "inbound": 1,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": [
+    "probe_verdict_equiv.py"
+   ]
+  },
+  {
+   "name": "probe_batch11_equiv.py",
+   "stem": "probe_batch11_equiv",
+   "loc": 98,
+   "inbound": 1,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": [
+    "probe_verdict_equiv.py"
+   ]
+  },
+  {
+   "name": "probe_batch9_equiv.py",
+   "stem": "probe_batch9_equiv",
+   "loc": 235,
+   "inbound": 1,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": [
+    "probe_verdict_equiv.py"
+   ]
+  },
+  {
+   "name": "probe_glb.py",
+   "stem": "probe_glb",
+   "loc": 63,
+   "inbound": 1,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": [
+    "rigcheck_tools.py"
+   ]
+  },
+  {
+   "name": "proof_marks.py",
+   "stem": "proof_marks",
+   "loc": 79,
+   "inbound": 1,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": [
+    "rigcheck_tools.py"
+   ]
+  },
+  {
+   "name": "proportion_rings.py",
+   "stem": "proportion_rings",
+   "loc": 277,
+   "inbound": 1,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": [
+    "rigcheck_tools.py"
    ]
   },
   {
@@ -3070,9 +5708,20 @@
    ]
   },
   {
+   "name": "puff_lab.py",
+   "stem": "puff_lab",
+   "loc": 142,
+   "inbound": 1,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": [
+    "probe_batch11_equiv.py"
+   ]
+  },
+  {
    "name": "quad_seam.py",
    "stem": "quad_seam",
-   "loc": 286,
+   "loc": 279,
    "inbound": 1,
    "tier": "DEAD",
    "docs": 0,
@@ -3094,7 +5743,7 @@
   {
    "name": "redraw_candidates.py",
    "stem": "redraw_candidates",
-   "loc": 88,
+   "loc": 90,
    "inbound": 1,
    "tier": "DEAD",
    "docs": 0,
@@ -3103,14 +5752,36 @@
    ]
   },
   {
+   "name": "ref_proportions.py",
+   "stem": "ref_proportions",
+   "loc": 63,
+   "inbound": 1,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": [
+    "rigcheck_tools.py"
+   ]
+  },
+  {
    "name": "refgraph.py",
    "stem": "refgraph",
-   "loc": 182,
+   "loc": 185,
    "inbound": 1,
    "tier": "DEAD",
    "docs": 0,
    "from": [
     "test_refgraph_liveness.py"
+   ]
+  },
+  {
+   "name": "regen_guard.py",
+   "stem": "regen_guard",
+   "loc": 192,
+   "inbound": 1,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": [
+    "test_regen_guard.py"
    ]
   },
   {
@@ -3125,14 +5796,36 @@
    ]
   },
   {
-   "name": "repack_scale_probe.py",
-   "stem": "repack_scale_probe",
-   "loc": 163,
+   "name": "rename_apply.py",
+   "stem": "rename_apply",
+   "loc": 56,
    "inbound": 1,
    "tier": "DEAD",
    "docs": 0,
    "from": [
-    "test_resolution_plan.py"
+    "rigcheck_tools.py"
+   ]
+  },
+  {
+   "name": "render_ortho_views.py",
+   "stem": "render_ortho_views",
+   "loc": 66,
+   "inbound": 1,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": [
+    "rigcheck_tools.py"
+   ]
+  },
+  {
+   "name": "repack_export.py",
+   "stem": "repack_export",
+   "loc": 120,
+   "inbound": 1,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": [
+    "rigcheck_tools.py"
    ]
   },
   {
@@ -3169,6 +5862,171 @@
    ]
   },
   {
+   "name": "rig_build_lian.py",
+   "stem": "rig_build_lian",
+   "loc": 296,
+   "inbound": 1,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": [
+    "rigcheck_tools.py"
+   ]
+  },
+  {
+   "name": "rig_build_tpose.py",
+   "stem": "rig_build_tpose",
+   "loc": 195,
+   "inbound": 1,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": [
+    "rigcheck_tools.py"
+   ]
+  },
+  {
+   "name": "rig_from_component.py",
+   "stem": "rig_from_component",
+   "loc": 195,
+   "inbound": 1,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": [
+    "probe_helpers_equiv.py"
+   ]
+  },
+  {
+   "name": "rig_from_joints.py",
+   "stem": "rig_from_joints",
+   "loc": 93,
+   "inbound": 1,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": [
+    "rigcheck_tools.py"
+   ]
+  },
+  {
+   "name": "rig_from_shell.py",
+   "stem": "rig_from_shell",
+   "loc": 246,
+   "inbound": 1,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": [
+    "arm_lab.py"
+   ]
+  },
+  {
+   "name": "rig_gate.py",
+   "stem": "rig_gate",
+   "loc": 89,
+   "inbound": 1,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": [
+    "rigcheck_tools.py"
+   ]
+  },
+  {
+   "name": "rig_min_full.py",
+   "stem": "rig_min_full",
+   "loc": 190,
+   "inbound": 1,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": [
+    "probe_helpers_equiv.py"
+   ]
+  },
+  {
+   "name": "rig_parts.py",
+   "stem": "rig_parts",
+   "loc": 209,
+   "inbound": 1,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": [
+    "probe_helpers_equiv.py"
+   ]
+  },
+  {
+   "name": "rig_parts2.py",
+   "stem": "rig_parts2",
+   "loc": 267,
+   "inbound": 1,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": [
+    "arm_sweep.py"
+   ]
+  },
+  {
+   "name": "rig_view.py",
+   "stem": "rig_view",
+   "loc": 82,
+   "inbound": 1,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": [
+    "probe_batch11_equiv.py"
+   ]
+  },
+  {
+   "name": "ruler_compare.py",
+   "stem": "ruler_compare",
+   "loc": 123,
+   "inbound": 1,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": [
+    "rigcheck_tools.py"
+   ]
+  },
+  {
+   "name": "runtime_accept.py",
+   "stem": "runtime_accept",
+   "loc": 130,
+   "inbound": 1,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": [
+    "shared_check.py"
+   ]
+  },
+  {
+   "name": "samename_scan.py",
+   "stem": "samename_scan",
+   "loc": 181,
+   "inbound": 1,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": [
+    "rigcheck_tools.py"
+   ]
+  },
+  {
+   "name": "seam_audit.py",
+   "stem": "seam_audit",
+   "loc": 163,
+   "inbound": 1,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": [
+    "rigcheck_tools.py"
+   ]
+  },
+  {
+   "name": "seam_band_probe.py",
+   "stem": "seam_band_probe",
+   "loc": 359,
+   "inbound": 1,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": [
+    "rigcheck_tools.py"
+   ]
+  },
+  {
    "name": "seam_core.py",
    "stem": "seam_core",
    "loc": 80,
@@ -3180,14 +6038,80 @@
    ]
   },
   {
+   "name": "seam_weight_lock.py",
+   "stem": "seam_weight_lock",
+   "loc": 267,
+   "inbound": 1,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": [
+    "rigcheck_tools.py"
+   ]
+  },
+  {
+   "name": "section_snapshot.py",
+   "stem": "section_snapshot",
+   "loc": 76,
+   "inbound": 1,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": [
+    "rigcheck_tools.py"
+   ]
+  },
+  {
+   "name": "semantic_bind_audit.py",
+   "stem": "semantic_bind_audit",
+   "loc": 63,
+   "inbound": 1,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": [
+    "rigcheck_tools.py"
+   ]
+  },
+  {
+   "name": "shape_gate.py",
+   "stem": "shape_gate",
+   "loc": 127,
+   "inbound": 1,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": [
+    "probe_batch11_equiv.py"
+   ]
+  },
+  {
    "name": "shell_bbox_match.py",
    "stem": "shell_bbox_match",
-   "loc": 143,
+   "loc": 145,
    "inbound": 1,
    "tier": "DEAD",
    "docs": 0,
    "from": [
     "test_shell_bbox_match.py"
+   ]
+  },
+  {
+   "name": "shell_list_audit.py",
+   "stem": "shell_list_audit",
+   "loc": 243,
+   "inbound": 1,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": [
+    "rigcheck_tools.py"
+   ]
+  },
+  {
+   "name": "shell_map.py",
+   "stem": "shell_map",
+   "loc": 107,
+   "inbound": 1,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": [
+    "rigcheck_tools.py"
    ]
   },
   {
@@ -3202,9 +6126,42 @@
    ]
   },
   {
+   "name": "shell_render_blender.py",
+   "stem": "shell_render_blender",
+   "loc": 118,
+   "inbound": 1,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": [
+    "rigcheck_tools.py"
+   ]
+  },
+  {
+   "name": "shot_compare.py",
+   "stem": "shot_compare",
+   "loc": 206,
+   "inbound": 1,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": [
+    "rigcheck_tools.py"
+   ]
+  },
+  {
+   "name": "shot_report.py",
+   "stem": "shot_report",
+   "loc": 253,
+   "inbound": 1,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": [
+    "rigcheck_tools.py"
+   ]
+  },
+  {
    "name": "shot_shadow.py",
    "stem": "shot_shadow",
-   "loc": 154,
+   "loc": 155,
    "inbound": 1,
    "tier": "DEAD",
    "docs": 0,
@@ -3224,6 +6181,61 @@
    ]
   },
   {
+   "name": "shots_compare.py",
+   "stem": "shots_compare",
+   "loc": 658,
+   "inbound": 1,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": [
+    "rigcheck_tools.py"
+   ]
+  },
+  {
+   "name": "shoulder_rebind.py",
+   "stem": "shoulder_rebind",
+   "loc": 119,
+   "inbound": 1,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": [
+    "probe_seg_dist_equiv.py"
+   ]
+  },
+  {
+   "name": "side_audit.py",
+   "stem": "side_audit",
+   "loc": 111,
+   "inbound": 1,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": [
+    "rigcheck_tools.py"
+   ]
+  },
+  {
+   "name": "side_sanitize.py",
+   "stem": "side_sanitize",
+   "loc": 104,
+   "inbound": 1,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": [
+    "rigcheck_tools.py"
+   ]
+  },
+  {
+   "name": "skeleton_link.py",
+   "stem": "skeleton_link",
+   "loc": 88,
+   "inbound": 1,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": [
+    "rigcheck_tools.py"
+   ]
+  },
+  {
    "name": "skeleton_readout.py",
    "stem": "skeleton_readout",
    "loc": 187,
@@ -3235,9 +6247,108 @@
    ]
   },
   {
-   "name": "skill_cmd_check.py",
-   "stem": "skill_cmd_check",
-   "loc": 91,
+   "name": "skirt_autobone.py",
+   "stem": "skirt_autobone",
+   "loc": 78,
+   "inbound": 1,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": [
+    "rigcheck_tools.py"
+   ]
+  },
+  {
+   "name": "skirt_batch_recheck.py",
+   "stem": "skirt_batch_recheck",
+   "loc": 201,
+   "inbound": 1,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": [
+    "probe_seg_dist_equiv.py"
+   ]
+  },
+  {
+   "name": "skirt_collide.py",
+   "stem": "skirt_collide",
+   "loc": 171,
+   "inbound": 1,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": [
+    "rigcheck_tools.py"
+   ]
+  },
+  {
+   "name": "skirt_collide_isl.py",
+   "stem": "skirt_collide_isl",
+   "loc": 142,
+   "inbound": 1,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": [
+    "probe_seg_dist_equiv.py"
+   ]
+  },
+  {
+   "name": "skirt_constraint_probe.py",
+   "stem": "skirt_constraint_probe",
+   "loc": 206,
+   "inbound": 1,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": [
+    "rigcheck_tools.py"
+   ]
+  },
+  {
+   "name": "skirt_hit_audit.py",
+   "stem": "skirt_hit_audit",
+   "loc": 173,
+   "inbound": 1,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": [
+    "probe_seg_dist_equiv.py"
+   ]
+  },
+  {
+   "name": "skirt_hit_log.py",
+   "stem": "skirt_hit_log",
+   "loc": 293,
+   "inbound": 1,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": [
+    "probe_seg_dist_equiv.py"
+   ]
+  },
+  {
+   "name": "skirt_rig_min.py",
+   "stem": "skirt_rig_min",
+   "loc": 145,
+   "inbound": 1,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": [
+    "probe_helpers_equiv.py"
+   ]
+  },
+  {
+   "name": "skirt_rule_eval.py",
+   "stem": "skirt_rule_eval",
+   "loc": 159,
+   "inbound": 1,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": [
+    "skirt_gt_eval.py"
+   ]
+  },
+  {
+   "name": "skirt_weight_clip.py",
+   "stem": "skirt_weight_clip",
+   "loc": 132,
    "inbound": 1,
    "tier": "DEAD",
    "docs": 0,
@@ -3268,6 +6379,72 @@
    ]
   },
   {
+   "name": "source_scan.py",
+   "stem": "source_scan",
+   "loc": 158,
+   "inbound": 1,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": [
+    "shared_check.py"
+   ]
+  },
+  {
+   "name": "spike_saliency.py",
+   "stem": "spike_saliency",
+   "loc": 153,
+   "inbound": 1,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": [
+    "rigcheck_tools.py"
+   ]
+  },
+  {
+   "name": "spine_blend.py",
+   "stem": "spine_blend",
+   "loc": 92,
+   "inbound": 1,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": [
+    "rigcheck_tools.py"
+   ]
+  },
+  {
+   "name": "spine_chain.py",
+   "stem": "spine_chain",
+   "loc": 76,
+   "inbound": 1,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": [
+    "rigcheck_tools.py"
+   ]
+  },
+  {
+   "name": "spine_probe.py",
+   "stem": "spine_probe",
+   "loc": 86,
+   "inbound": 1,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": [
+    "rigcheck_tools.py"
+   ]
+  },
+  {
+   "name": "spine_split_probe.py",
+   "stem": "spine_split_probe",
+   "loc": 116,
+   "inbound": 1,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": [
+    "rigcheck_tools.py"
+   ]
+  },
+  {
    "name": "split_contract.py",
    "stem": "split_contract",
    "loc": 256,
@@ -3276,6 +6453,17 @@
    "docs": 0,
    "from": [
     "bind_flow.py"
+   ]
+  },
+  {
+   "name": "split_risk.py",
+   "stem": "split_risk",
+   "loc": 125,
+   "inbound": 1,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": [
+    "rigcheck_tools.py"
    ]
   },
   {
@@ -3290,6 +6478,61 @@
    ]
   },
   {
+   "name": "src_vs_bind.py",
+   "stem": "src_vs_bind",
+   "loc": 112,
+   "inbound": 1,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": [
+    "rigcheck_tools.py"
+   ]
+  },
+  {
+   "name": "stereo_pair.py",
+   "stem": "stereo_pair",
+   "loc": 63,
+   "inbound": 1,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": [
+    "rigcheck_tools.py"
+   ]
+  },
+  {
+   "name": "stress_shot.py",
+   "stem": "stress_shot",
+   "loc": 66,
+   "inbound": 1,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": [
+    "rigcheck_tools.py"
+   ]
+  },
+  {
+   "name": "stride_probe.py",
+   "stem": "stride_probe",
+   "loc": 133,
+   "inbound": 1,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": [
+    "rigcheck_tools.py"
+   ]
+  },
+  {
+   "name": "suspect_render.py",
+   "stem": "suspect_render",
+   "loc": 217,
+   "inbound": 1,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": [
+    "rigcheck_tools.py"
+   ]
+  },
+  {
    "name": "test_anim_side.py",
    "stem": "test_anim_side",
    "loc": 145,
@@ -3298,6 +6541,17 @@
    "docs": 0,
    "from": [
     "test_regression.py"
+   ]
+  },
+  {
+   "name": "test_archive.py",
+   "stem": "test_archive",
+   "loc": 62,
+   "inbound": 1,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": [
+    "testrun.py"
    ]
   },
   {
@@ -3312,6 +6566,17 @@
    ]
   },
   {
+   "name": "test_baseline_store.py",
+   "stem": "test_baseline_store",
+   "loc": 112,
+   "inbound": 1,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": [
+    "testrun.py"
+   ]
+  },
+  {
    "name": "test_binding_root.py",
    "stem": "test_binding_root",
    "loc": 263,
@@ -3323,6 +6588,28 @@
    ]
   },
   {
+   "name": "test_code_index.py",
+   "stem": "test_code_index",
+   "loc": 117,
+   "inbound": 1,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": [
+    "testrun.py"
+   ]
+  },
+  {
+   "name": "test_comment_budget.py",
+   "stem": "test_comment_budget",
+   "loc": 84,
+   "inbound": 1,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": [
+    "testrun.py"
+   ]
+  },
+  {
    "name": "test_deliver_rc.py",
    "stem": "test_deliver_rc",
    "loc": 405,
@@ -3331,6 +6618,17 @@
    "docs": 0,
    "from": [
     "toollint_rules_baseline.py"
+   ]
+  },
+  {
+   "name": "test_gate_snapshot.py",
+   "stem": "test_gate_snapshot",
+   "loc": 112,
+   "inbound": 1,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": [
+    "testrun.py"
    ]
   },
   {
@@ -3347,7 +6645,7 @@
   {
    "name": "test_limb_geom.py",
    "stem": "test_limb_geom",
-   "loc": 125,
+   "loc": 127,
    "inbound": 1,
    "tier": "DEAD",
    "docs": 0,
@@ -3369,7 +6667,7 @@
   {
    "name": "test_mesh_tint.py",
    "stem": "test_mesh_tint",
-   "loc": 45,
+   "loc": 47,
    "inbound": 1,
    "tier": "DEAD",
    "docs": 0,
@@ -3380,7 +6678,7 @@
   {
    "name": "test_mesh_topo.py",
    "stem": "test_mesh_topo",
-   "loc": 55,
+   "loc": 57,
    "inbound": 1,
    "tier": "DEAD",
    "docs": 0,
@@ -3391,7 +6689,7 @@
   {
    "name": "test_precommit_paths.py",
    "stem": "test_precommit_paths",
-   "loc": 63,
+   "loc": 69,
    "inbound": 1,
    "tier": "DEAD",
    "docs": 0,
@@ -3400,20 +6698,20 @@
    ]
   },
   {
-   "name": "test_regression.py",
-   "stem": "test_regression",
-   "loc": 6079,
+   "name": "test_reports_root.py",
+   "stem": "test_reports_root",
+   "loc": 253,
    "inbound": 1,
    "tier": "DEAD",
    "docs": 0,
    "from": [
-    "preflight.py"
+    "testrun.py"
    ]
   },
   {
    "name": "test_seam_ratio_normalization.py",
    "stem": "test_seam_ratio_normalization",
-   "loc": 160,
+   "loc": 162,
    "inbound": 1,
    "tier": "DEAD",
    "docs": 0,
@@ -3424,7 +6722,7 @@
   {
    "name": "test_shot_base.py",
    "stem": "test_shot_base",
-   "loc": 177,
+   "loc": 169,
    "inbound": 1,
    "tier": "DEAD",
    "docs": 0,
@@ -3466,9 +6764,75 @@
    ]
   },
   {
+   "name": "test_verdict_map.py",
+   "stem": "test_verdict_map",
+   "loc": 149,
+   "inbound": 1,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": [
+    "probe_verdict_equiv.py"
+   ]
+  },
+  {
+   "name": "test_vrt_report.py",
+   "stem": "test_vrt_report",
+   "loc": 198,
+   "inbound": 1,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": [
+    "testrun.py"
+   ]
+  },
+  {
    "name": "test_weight_util.py",
    "stem": "test_weight_util",
-   "loc": 63,
+   "loc": 65,
+   "inbound": 1,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": [
+    "rigcheck_tools.py"
+   ]
+  },
+  {
+   "name": "test_xatlas_pack.py",
+   "stem": "test_xatlas_pack",
+   "loc": 53,
+   "inbound": 1,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": [
+    "testrun.py"
+   ]
+  },
+  {
+   "name": "testrun.py",
+   "stem": "testrun",
+   "loc": 282,
+   "inbound": 1,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": [
+    "rigcheck_tools.py"
+   ]
+  },
+  {
+   "name": "tex_relink.py",
+   "stem": "tex_relink",
+   "loc": 78,
+   "inbound": 1,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": [
+    "shared_check.py"
+   ]
+  },
+  {
+   "name": "tex_render_blender.py",
+   "stem": "tex_render_blender",
+   "loc": 77,
    "inbound": 1,
    "tier": "DEAD",
    "docs": 0,
@@ -3479,7 +6843,7 @@
   {
    "name": "texture_transfer.py",
    "stem": "texture_transfer",
-   "loc": 412,
+   "loc": 413,
    "inbound": 1,
    "tier": "DEAD",
    "docs": 0,
@@ -3488,9 +6852,42 @@
    ]
   },
   {
+   "name": "thigh_release.py",
+   "stem": "thigh_release",
+   "loc": 105,
+   "inbound": 1,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": [
+    "rigcheck_tools.py"
+   ]
+  },
+  {
+   "name": "topo_probe.py",
+   "stem": "topo_probe",
+   "loc": 46,
+   "inbound": 1,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": [
+    "rigcheck_tools.py"
+   ]
+  },
+  {
+   "name": "tree_join.py",
+   "stem": "tree_join",
+   "loc": 83,
+   "inbound": 1,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": [
+    "shared_check.py"
+   ]
+  },
+  {
    "name": "tripo_anim_apply.py",
    "stem": "tripo_anim_apply",
-   "loc": 163,
+   "loc": 164,
    "inbound": 1,
    "tier": "DEAD",
    "docs": 0,
@@ -3501,12 +6898,23 @@
   {
    "name": "tripo_move_to_sym.py",
    "stem": "tripo_move_to_sym",
-   "loc": 105,
+   "loc": 106,
    "inbound": 1,
    "tier": "DEAD",
    "docs": 0,
    "from": [
     "test_regression.py"
+   ]
+  },
+  {
+   "name": "tripo_stageb.py",
+   "stem": "tripo_stageb",
+   "loc": 172,
+   "inbound": 1,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": [
+    "probe_seg_dist_equiv.py"
    ]
   },
   {
@@ -3521,6 +6929,28 @@
    ]
   },
   {
+   "name": "uv_atlas_match.py",
+   "stem": "uv_atlas_match",
+   "loc": 151,
+   "inbound": 1,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": [
+    "rigcheck_tools.py"
+   ]
+  },
+  {
+   "name": "uv_chart_shape.py",
+   "stem": "uv_chart_shape",
+   "loc": 153,
+   "inbound": 1,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": [
+    "rigcheck_tools.py"
+   ]
+  },
+  {
    "name": "uv_conncomp_probe.py",
    "stem": "uv_conncomp_probe",
    "loc": 194,
@@ -3532,6 +6962,17 @@
    ]
   },
   {
+   "name": "uv_diag_viz.py",
+   "stem": "uv_diag_viz",
+   "loc": 342,
+   "inbound": 1,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": [
+    "name_lint_baseline.py"
+   ]
+  },
+  {
    "name": "uv_island_stats.py",
    "stem": "uv_island_stats",
    "loc": 185,
@@ -3540,6 +6981,72 @@
    "docs": 0,
    "from": [
     "test_regression.py"
+   ]
+  },
+  {
+   "name": "uv_pack_groups.py",
+   "stem": "uv_pack_groups",
+   "loc": 136,
+   "inbound": 1,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": [
+    "rigcheck_tools.py"
+   ]
+  },
+  {
+   "name": "uv_swap.py",
+   "stem": "uv_swap",
+   "loc": 128,
+   "inbound": 1,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": [
+    "rigcheck_tools.py"
+   ]
+  },
+  {
+   "name": "uv_swap_blend.py",
+   "stem": "uv_swap_blend",
+   "loc": 234,
+   "inbound": 1,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": [
+    "uv_swap.py"
+   ]
+  },
+  {
+   "name": "uv_tex_check.py",
+   "stem": "uv_tex_check",
+   "loc": 107,
+   "inbound": 1,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": [
+    "rigcheck_tools.py"
+   ]
+  },
+  {
+   "name": "uv_transfer.py",
+   "stem": "uv_transfer",
+   "loc": 97,
+   "inbound": 1,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": [
+    "rigcheck_tools.py"
+   ]
+  },
+  {
+   "name": "uv_weld_pack.py",
+   "stem": "uv_weld_pack",
+   "loc": 128,
+   "inbound": 1,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": [
+    "rigcheck_tools.py"
    ]
   },
   {
@@ -3587,25 +7094,124 @@
    ]
   },
   {
-   "name": "vrm_inject.py",
-   "stem": "vrm_inject",
-   "loc": 241,
-   "inbound": 1,
-   "tier": "DEAD",
-   "docs": 0,
-   "from": [
-    "run.py"
-   ]
-  },
-  {
-   "name": "weight_inventory.py",
-   "stem": "weight_inventory",
-   "loc": 170,
+   "name": "vis_strain.py",
+   "stem": "vis_strain",
+   "loc": 105,
    "inbound": 1,
    "tier": "DEAD",
    "docs": 0,
    "from": [
     "rigcheck_tools.py"
+   ]
+  },
+  {
+   "name": "weight_fix_apply.py",
+   "stem": "weight_fix_apply",
+   "loc": 125,
+   "inbound": 1,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": [
+    "rigcheck_tools.py"
+   ]
+  },
+  {
+   "name": "weight_format_check.py",
+   "stem": "weight_format_check",
+   "loc": 117,
+   "inbound": 1,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": [
+    "rigcheck_tools.py"
+   ]
+  },
+  {
+   "name": "weight_group_audit.py",
+   "stem": "weight_group_audit",
+   "loc": 161,
+   "inbound": 1,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": [
+    "rigcheck_tools.py"
+   ]
+  },
+  {
+   "name": "weight_heat.py",
+   "stem": "weight_heat",
+   "loc": 155,
+   "inbound": 1,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": [
+    "rigcheck_tools.py"
+   ]
+  },
+  {
+   "name": "weight_hist_probe.py",
+   "stem": "weight_hist_probe",
+   "loc": 127,
+   "inbound": 1,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": [
+    "joint_band_probe.py"
+   ]
+  },
+  {
+   "name": "weight_move.py",
+   "stem": "weight_move",
+   "loc": 101,
+   "inbound": 1,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": [
+    "rigcheck_tools.py"
+   ]
+  },
+  {
+   "name": "weight_slot_fix.py",
+   "stem": "weight_slot_fix",
+   "loc": 250,
+   "inbound": 1,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": [
+    "rigcheck_tools.py"
+   ]
+  },
+  {
+   "name": "wgeo.py",
+   "stem": "wgeo",
+   "loc": 190,
+   "inbound": 1,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": [
+    "probe_batch9_equiv.py"
+   ]
+  },
+  {
+   "name": "wharmonic.py",
+   "stem": "wharmonic",
+   "loc": 123,
+   "inbound": 1,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": [
+    "probe_batch9_equiv.py"
+   ]
+  },
+  {
+   "name": "wsmooth_band.py",
+   "stem": "wsmooth_band",
+   "loc": 100,
+   "inbound": 1,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": [
+    "seam_relax.py"
    ]
   },
   {
@@ -3620,9 +7226,68 @@
    ]
   },
   {
+   "name": "xside_legs.py",
+   "stem": "xside_legs",
+   "loc": 157,
+   "inbound": 1,
+   "tier": "DEAD",
+   "docs": 0,
+   "from": [
+    "rigcheck_tools.py"
+   ]
+  },
+  {
+   "name": "anim_fkwalk.py",
+   "stem": "anim_fkwalk",
+   "loc": 268,
+   "inbound": 2,
+   "tier": "SEMI",
+   "docs": 0,
+   "from": [
+    "rigcheck_tools.py",
+    "run.py"
+   ]
+  },
+  {
+   "name": "anim_ik_walk.py",
+   "stem": "anim_ik_walk",
+   "loc": 457,
+   "inbound": 2,
+   "tier": "SEMI",
+   "docs": 0,
+   "from": [
+    "probe_batch10_equiv.py",
+    "rigcheck_tools.py"
+   ]
+  },
+  {
+   "name": "anim_probe_nonla.py",
+   "stem": "anim_probe_nonla",
+   "loc": 119,
+   "inbound": 2,
+   "tier": "SEMI",
+   "docs": 0,
+   "from": [
+    "probe_batch9_equiv.py",
+    "rigcheck_tools.py"
+   ]
+  },
+  {
+   "name": "anthropometry.py",
+   "stem": "anthropometry",
+   "loc": 248,
+   "inbound": 2,
+   "tier": "SEMI",
+   "docs": 0,
+   "from": [
+    "rig_stub.py",
+    "rigcheck_tools.py"
+   ]
+  },
+  {
    "name": "archive.py",
    "stem": "archive",
-   "loc": 203,
+   "loc": 201,
    "inbound": 2,
    "tier": "SEMI",
    "docs": 0,
@@ -3656,15 +7321,39 @@
    ]
   },
   {
-   "name": "bind_priority.py",
-   "stem": "bind_priority",
-   "loc": 162,
+   "name": "blame_pick.py",
+   "stem": "blame_pick",
+   "loc": 34,
    "inbound": 2,
    "tier": "SEMI",
    "docs": 0,
    "from": [
-    "postbind_suite.py",
-    "rigcheck_tools.py"
+    "part_suite.py",
+    "test_blame_pick.py"
+   ]
+  },
+  {
+   "name": "body_meter.py",
+   "stem": "body_meter",
+   "loc": 290,
+   "inbound": 2,
+   "tier": "SEMI",
+   "docs": 0,
+   "from": [
+    "rigcheck_tools.py",
+    "test_salvage_triage.py"
+   ]
+  },
+  {
+   "name": "body_meter_core.py",
+   "stem": "body_meter_core",
+   "loc": 203,
+   "inbound": 2,
+   "tier": "SEMI",
+   "docs": 0,
+   "from": [
+    "body_meter.py",
+    "test_body_meter.py"
    ]
   },
   {
@@ -3692,6 +7381,30 @@
    ]
   },
   {
+   "name": "boundary_step.py",
+   "stem": "boundary_step",
+   "loc": 103,
+   "inbound": 2,
+   "tier": "SEMI",
+   "docs": 0,
+   "from": [
+    "rigcheck_tools.py",
+    "run.py"
+   ]
+  },
+  {
+   "name": "breadth_ab.py",
+   "stem": "breadth_ab",
+   "loc": 431,
+   "inbound": 2,
+   "tier": "SEMI",
+   "docs": 0,
+   "from": [
+    "probe_helpers_equiv.py",
+    "rigcheck_tools.py"
+   ]
+  },
+  {
    "name": "cel_shader.py",
    "stem": "cel_shader",
    "loc": 241,
@@ -3704,15 +7417,15 @@
    ]
   },
   {
-   "name": "classify_shots.py",
-   "stem": "classify_shots",
-   "loc": 72,
+   "name": "claim_ledger.py",
+   "stem": "claim_ledger",
+   "loc": 261,
    "inbound": 2,
    "tier": "SEMI",
    "docs": 0,
    "from": [
-    "split_shots_tree.py",
-    "test_classify_shots.py"
+    "precommit_paths.py",
+    "rigcheck_tools.py"
    ]
   },
   {
@@ -3730,7 +7443,7 @@
   {
    "name": "clayqa.py",
    "stem": "clayqa",
-   "loc": 220,
+   "loc": 227,
    "inbound": 2,
    "tier": "SEMI",
    "docs": 0,
@@ -3754,7 +7467,7 @@
   {
    "name": "code_index.py",
    "stem": "code_index",
-   "loc": 261,
+   "loc": 266,
    "inbound": 2,
    "tier": "SEMI",
    "docs": 0,
@@ -3773,6 +7486,30 @@
    "from": [
     "rigcheck_tools.py",
     "test_comment_budget.py"
+   ]
+  },
+  {
+   "name": "composite_verdict.py",
+   "stem": "composite_verdict",
+   "loc": 189,
+   "inbound": 2,
+   "tier": "SEMI",
+   "docs": 0,
+   "from": [
+    "probe_verdict_batch3.py",
+    "test_composite_verdict.py"
+   ]
+  },
+  {
+   "name": "content_energy_probe.py",
+   "stem": "content_energy_probe",
+   "loc": 84,
+   "inbound": 2,
+   "tier": "SEMI",
+   "docs": 0,
+   "from": [
+    "test_content_energy.py",
+    "uv_ledger_probe.py"
    ]
   },
   {
@@ -3824,6 +7561,42 @@
    ]
   },
   {
+   "name": "deliver_shots.py",
+   "stem": "deliver_shots",
+   "loc": 145,
+   "inbound": 2,
+   "tier": "SEMI",
+   "docs": 0,
+   "from": [
+    "run.py",
+    "test_deliver_shots.py"
+   ]
+  },
+  {
+   "name": "deliver_shots_audit.py",
+   "stem": "deliver_shots_audit",
+   "loc": 189,
+   "inbound": 2,
+   "tier": "SEMI",
+   "docs": 0,
+   "from": [
+    "rigcheck_tools.py",
+    "test_deliver_shots_audit.py"
+   ]
+  },
+  {
+   "name": "deliver_whitelist.py",
+   "stem": "deliver_whitelist",
+   "loc": 170,
+   "inbound": 2,
+   "tier": "SEMI",
+   "docs": 0,
+   "from": [
+    "rigcheck_tools.py",
+    "test_deliver_whitelist.py"
+   ]
+  },
+  {
    "name": "dimension_check.py",
    "stem": "dimension_check",
    "loc": 206,
@@ -3860,6 +7633,54 @@
    ]
   },
   {
+   "name": "edge_diag.py",
+   "stem": "edge_diag",
+   "loc": 51,
+   "inbound": 2,
+   "tier": "SEMI",
+   "docs": 0,
+   "from": [
+    "obj_three.py",
+    "suspect_render.py"
+   ]
+  },
+  {
+   "name": "edge_metrics.py",
+   "stem": "edge_metrics",
+   "loc": 79,
+   "inbound": 2,
+   "tier": "SEMI",
+   "docs": 0,
+   "from": [
+    "shots_compare.py",
+    "test_edge_metrics.py"
+   ]
+  },
+  {
+   "name": "entry_check.py",
+   "stem": "entry_check",
+   "loc": 447,
+   "inbound": 2,
+   "tier": "SEMI",
+   "docs": 0,
+   "from": [
+    "precommit_paths.py",
+    "run.py"
+   ]
+  },
+  {
+   "name": "export_assert.py",
+   "stem": "export_assert",
+   "loc": 226,
+   "inbound": 2,
+   "tier": "SEMI",
+   "docs": 0,
+   "from": [
+    "rigcheck_tools.py",
+    "run.py"
+   ]
+  },
+  {
    "name": "eyediag.py",
    "stem": "eyediag",
    "loc": 433,
@@ -3869,6 +7690,18 @@
    "from": [
     "rigcheck_tools.py",
     "run.py"
+   ]
+  },
+  {
+   "name": "fit_probe.py",
+   "stem": "fit_probe",
+   "loc": 194,
+   "inbound": 2,
+   "tier": "SEMI",
+   "docs": 0,
+   "from": [
+    "probe_seg_dist_equiv.py",
+    "rigcheck_tools.py"
    ]
   },
   {
@@ -3896,6 +7729,18 @@
    ]
   },
   {
+   "name": "foot_claim.py",
+   "stem": "foot_claim",
+   "loc": 112,
+   "inbound": 2,
+   "tier": "SEMI",
+   "docs": 0,
+   "from": [
+    "asset_perf.py",
+    "seam_relax.py"
+   ]
+  },
+  {
    "name": "frame_worst.py",
    "stem": "frame_worst",
    "loc": 135,
@@ -3917,6 +7762,18 @@
    "from": [
     "clayqa.py",
     "shot_turnaround.py"
+   ]
+  },
+  {
+   "name": "gate_snapshot.py",
+   "stem": "gate_snapshot",
+   "loc": 312,
+   "inbound": 2,
+   "tier": "SEMI",
+   "docs": 0,
+   "from": [
+    "run.py",
+    "test_gate_snapshot.py"
    ]
   },
   {
@@ -3968,9 +7825,45 @@
    ]
   },
   {
+   "name": "hand_finger_bones.py",
+   "stem": "hand_finger_bones",
+   "loc": 215,
+   "inbound": 2,
+   "tier": "SEMI",
+   "docs": 0,
+   "from": [
+    "rigcheck_tools.py",
+    "test_hand_finger_bones.py"
+   ]
+  },
+  {
+   "name": "hand_web_cut.py",
+   "stem": "hand_web_cut",
+   "loc": 153,
+   "inbound": 2,
+   "tier": "SEMI",
+   "docs": 0,
+   "from": [
+    "rigcheck_tools.py",
+    "test_hand_web_cut.py"
+   ]
+  },
+  {
+   "name": "handskirt.py",
+   "stem": "handskirt",
+   "loc": 49,
+   "inbound": 2,
+   "tier": "SEMI",
+   "docs": 0,
+   "from": [
+    "asset_perf.py",
+    "rigcheck_tools.py"
+   ]
+  },
+  {
    "name": "head_follow.py",
    "stem": "head_follow",
-   "loc": 148,
+   "loc": 145,
    "inbound": 2,
    "tier": "SEMI",
    "docs": 0,
@@ -3980,9 +7873,57 @@
    ]
   },
   {
+   "name": "head_ratio.py",
+   "stem": "head_ratio",
+   "loc": 212,
+   "inbound": 2,
+   "tier": "SEMI",
+   "docs": 0,
+   "from": [
+    "rigcheck_tools.py",
+    "test_head_ratio.py"
+   ]
+  },
+  {
    "name": "hot_sidecar_backfill.py",
    "stem": "hot_sidecar_backfill",
    "loc": 144,
+   "inbound": 2,
+   "tier": "SEMI",
+   "docs": 0,
+   "from": [
+    "rigcheck_tools.py",
+    "toollint_rules_baseline.py"
+   ]
+  },
+  {
+   "name": "ik_mode_probe.py",
+   "stem": "ik_mode_probe",
+   "loc": 241,
+   "inbound": 2,
+   "tier": "SEMI",
+   "docs": 0,
+   "from": [
+    "asset_perf.py",
+    "seam_relax.py"
+   ]
+  },
+  {
+   "name": "ik_worst_edges.py",
+   "stem": "ik_worst_edges",
+   "loc": 97,
+   "inbound": 2,
+   "tier": "SEMI",
+   "docs": 0,
+   "from": [
+    "asset_perf.py",
+    "seam_relax.py"
+   ]
+  },
+  {
+   "name": "ikfk_wire.py",
+   "stem": "ikfk_wire",
+   "loc": 147,
    "inbound": 2,
    "tier": "SEMI",
    "docs": 0,
@@ -4004,9 +7945,33 @@
    ]
   },
   {
+   "name": "joint_prior.py",
+   "stem": "joint_prior",
+   "loc": 68,
+   "inbound": 2,
+   "tier": "SEMI",
+   "docs": 0,
+   "from": [
+    "rigcheck_tools.py",
+    "test_joint_prior.py"
+   ]
+  },
+  {
+   "name": "joints_from_skeleton_core.py",
+   "stem": "joints_from_skeleton_core",
+   "loc": 161,
+   "inbound": 2,
+   "tier": "SEMI",
+   "docs": 0,
+   "from": [
+    "joints_from_skeleton.py",
+    "test_joints_from_skeleton.py"
+   ]
+  },
+  {
    "name": "layout_audit.py",
    "stem": "layout_audit",
-   "loc": 375,
+   "loc": 373,
    "inbound": 2,
    "tier": "SEMI",
    "docs": 0,
@@ -4028,9 +7993,45 @@
    ]
   },
   {
+   "name": "leak_preview.py",
+   "stem": "leak_preview",
+   "loc": 304,
+   "inbound": 2,
+   "tier": "SEMI",
+   "docs": 0,
+   "from": [
+    "rigcheck_tools.py",
+    "toollint_rules_baseline.py"
+   ]
+  },
+  {
+   "name": "long_edge_cut.py",
+   "stem": "long_edge_cut",
+   "loc": 121,
+   "inbound": 2,
+   "tier": "SEMI",
+   "docs": 0,
+   "from": [
+    "probe_helpers_equiv.py",
+    "rigcheck_tools.py"
+   ]
+  },
+  {
+   "name": "mesh_health.py",
+   "stem": "mesh_health",
+   "loc": 87,
+   "inbound": 2,
+   "tier": "SEMI",
+   "docs": 0,
+   "from": [
+    "rigcheck_tools.py",
+    "run.py"
+   ]
+  },
+  {
    "name": "mesh_render.py",
    "stem": "mesh_render",
-   "loc": 155,
+   "loc": 156,
    "inbound": 2,
    "tier": "SEMI",
    "docs": 0,
@@ -4100,15 +8101,15 @@
    ]
   },
   {
-   "name": "obj_three.py",
-   "stem": "obj_three",
-   "loc": 389,
+   "name": "param_sweep.py",
+   "stem": "param_sweep",
+   "loc": 252,
    "inbound": 2,
    "tier": "SEMI",
    "docs": 0,
    "from": [
-    "test_obj_three_uv.py",
-    "viewer_serve.py"
+    "probe_helpers_equiv.py",
+    "rigcheck_tools.py"
    ]
   },
   {
@@ -4148,9 +8149,45 @@
    ]
   },
   {
+   "name": "part_retarget.py",
+   "stem": "part_retarget",
+   "loc": 172,
+   "inbound": 2,
+   "tier": "SEMI",
+   "docs": 0,
+   "from": [
+    "rigcheck_tools.py",
+    "run.py"
+   ]
+  },
+  {
+   "name": "part_sheet.py",
+   "stem": "part_sheet",
+   "loc": 166,
+   "inbound": 2,
+   "tier": "SEMI",
+   "docs": 0,
+   "from": [
+    "rigcheck_tools.py",
+    "test_part_sheet.py"
+   ]
+  },
+  {
+   "name": "part_suite.py",
+   "stem": "part_suite",
+   "loc": 681,
+   "inbound": 2,
+   "tier": "SEMI",
+   "docs": 0,
+   "from": [
+    "probe_seg_dist_equiv.py",
+    "rigcheck_tools.py"
+   ]
+  },
+  {
    "name": "parts_tab_check.py",
    "stem": "parts_tab_check",
-   "loc": 125,
+   "loc": 126,
    "inbound": 2,
    "tier": "SEMI",
    "docs": 0,
@@ -4162,7 +8199,7 @@
   {
    "name": "pathwarn.py",
    "stem": "pathwarn",
-   "loc": 133,
+   "loc": 134,
    "inbound": 2,
    "tier": "SEMI",
    "docs": 0,
@@ -4174,7 +8211,7 @@
   {
    "name": "penetration_util.py",
    "stem": "penetration_util",
-   "loc": 184,
+   "loc": 225,
    "inbound": 2,
    "tier": "SEMI",
    "docs": 0,
@@ -4186,13 +8223,25 @@
   {
    "name": "piece_texture.py",
    "stem": "piece_texture",
-   "loc": 426,
+   "loc": 416,
    "inbound": 2,
    "tier": "SEMI",
    "docs": 0,
    "from": [
     "build_head_crop.py",
     "build_head_crop_shells.py"
+   ]
+  },
+  {
+   "name": "pmx_peek.py",
+   "stem": "pmx_peek",
+   "loc": 857,
+   "inbound": 2,
+   "tier": "SEMI",
+   "docs": 0,
+   "from": [
+    "pmx_fit.py",
+    "test_pmx_peek.py"
    ]
   },
   {
@@ -4210,7 +8259,7 @@
   {
    "name": "pose_hash.py",
    "stem": "pose_hash",
-   "loc": 53,
+   "loc": 67,
    "inbound": 2,
    "tier": "SEMI",
    "docs": 0,
@@ -4220,15 +8269,39 @@
    ]
   },
   {
-   "name": "pose_render.py",
-   "stem": "pose_render",
-   "loc": 86,
+   "name": "pose_pair_delta.py",
+   "stem": "pose_pair_delta",
+   "loc": 111,
    "inbound": 2,
    "tier": "SEMI",
    "docs": 0,
    "from": [
-    "test_refgraph_liveness.py",
-    "test_regression.py"
+    "rigcheck_tools.py",
+    "shared_check.py"
+   ]
+  },
+  {
+   "name": "pose_transfer.py",
+   "stem": "pose_transfer",
+   "loc": 165,
+   "inbound": 2,
+   "tier": "SEMI",
+   "docs": 0,
+   "from": [
+    "rigcheck_tools.py",
+    "shared_check.py"
+   ]
+  },
+  {
+   "name": "precommit_paths.py",
+   "stem": "precommit_paths",
+   "loc": 329,
+   "inbound": 2,
+   "tier": "SEMI",
+   "docs": 0,
+   "from": [
+    "test_docs_lint_staged.py",
+    "test_precommit_paths.py"
    ]
   },
   {
@@ -4244,6 +8317,18 @@
    ]
   },
   {
+   "name": "procedural_weight_probe.py",
+   "stem": "procedural_weight_probe",
+   "loc": 146,
+   "inbound": 2,
+   "tier": "SEMI",
+   "docs": 0,
+   "from": [
+    "probe_helpers_equiv.py",
+    "rigcheck_tools.py"
+   ]
+  },
+  {
    "name": "ref_overlay_render.py",
    "stem": "ref_overlay_render",
    "loc": 257,
@@ -4253,6 +8338,18 @@
    "from": [
     "ref_overlay.py",
     "test_regression.py"
+   ]
+  },
+  {
+   "name": "region_rebind.py",
+   "stem": "region_rebind",
+   "loc": 265,
+   "inbound": 2,
+   "tier": "SEMI",
+   "docs": 0,
+   "from": [
+    "probe_seg_dist_equiv.py",
+    "rigcheck_tools.py"
    ]
   },
   {
@@ -4280,9 +8377,21 @@
    ]
   },
   {
+   "name": "repack_scale_probe.py",
+   "stem": "repack_scale_probe",
+   "loc": 260,
+   "inbound": 2,
+   "tier": "SEMI",
+   "docs": 0,
+   "from": [
+    "name_lint_baseline.py",
+    "test_resolution_plan.py"
+   ]
+  },
+  {
    "name": "repo_hygiene.py",
    "stem": "repo_hygiene",
-   "loc": 293,
+   "loc": 285,
    "inbound": 2,
    "tier": "SEMI",
    "docs": 0,
@@ -4292,27 +8401,51 @@
    ]
   },
   {
-   "name": "response_core.py",
-   "stem": "response_core",
-   "loc": 107,
-   "inbound": 2,
-   "tier": "SEMI",
-   "docs": 0,
-   "from": [
-    "response_probe.py",
-    "test_response_core.py"
-   ]
-  },
-  {
    "name": "response_probe.py",
    "stem": "response_probe",
-   "loc": 222,
+   "loc": 213,
    "inbound": 2,
    "tier": "SEMI",
    "docs": 0,
    "from": [
     "rigcheck_tools.py",
     "run.py"
+   ]
+  },
+  {
+   "name": "rig_from_obj.py",
+   "stem": "rig_from_obj",
+   "loc": 187,
+   "inbound": 2,
+   "tier": "SEMI",
+   "docs": 0,
+   "from": [
+    "probe_helpers_equiv.py",
+    "rigcheck_tools.py"
+   ]
+  },
+  {
+   "name": "rig_from_uvisland.py",
+   "stem": "rig_from_uvisland",
+   "loc": 199,
+   "inbound": 2,
+   "tier": "SEMI",
+   "docs": 0,
+   "from": [
+    "arm_lab.py",
+    "probe_helpers_equiv.py"
+   ]
+  },
+  {
+   "name": "rig_snapshot.py",
+   "stem": "rig_snapshot",
+   "loc": 114,
+   "inbound": 2,
+   "tier": "SEMI",
+   "docs": 0,
+   "from": [
+    "rigcheck_tools.py",
+    "shared_check.py"
    ]
   },
   {
@@ -4328,15 +8461,63 @@
    ]
   },
   {
-   "name": "scripts_root_baseline.py",
-   "stem": "scripts_root_baseline",
-   "loc": 216,
+   "name": "salvage_triage.py",
+   "stem": "salvage_triage",
+   "loc": 177,
    "inbound": 2,
    "tier": "SEMI",
    "docs": 0,
    "from": [
-    "refgraph.py",
-    "toollint.py"
+    "rigcheck_tools.py",
+    "test_salvage_triage.py"
+   ]
+  },
+  {
+   "name": "script_inventory.py",
+   "stem": "script_inventory",
+   "loc": 238,
+   "inbound": 2,
+   "tier": "SEMI",
+   "docs": 0,
+   "from": [
+    "rigcheck_tools.py",
+    "test_script_inventory.py"
+   ]
+  },
+  {
+   "name": "script_snapshot.py",
+   "stem": "script_snapshot",
+   "loc": 179,
+   "inbound": 2,
+   "tier": "SEMI",
+   "docs": 0,
+   "from": [
+    "probe_verdict_batch2.py",
+    "rigcheck_tools.py"
+   ]
+  },
+  {
+   "name": "seam_bone_audit.py",
+   "stem": "seam_bone_audit",
+   "loc": 130,
+   "inbound": 2,
+   "tier": "SEMI",
+   "docs": 0,
+   "from": [
+    "probe_seg_dist_equiv.py",
+    "rigcheck_tools.py"
+   ]
+  },
+  {
+   "name": "seam_relax.py",
+   "stem": "seam_relax",
+   "loc": 312,
+   "inbound": 2,
+   "tier": "SEMI",
+   "docs": 0,
+   "from": [
+    "postbind_suite.py",
+    "test_seam_relax.py"
    ]
   },
   {
@@ -4352,6 +8533,90 @@
    ]
   },
   {
+   "name": "seam_zones.py",
+   "stem": "seam_zones",
+   "loc": 319,
+   "inbound": 2,
+   "tier": "SEMI",
+   "docs": 0,
+   "from": [
+    "rigcheck_tools.py",
+    "test_seam_zones.py"
+   ]
+  },
+  {
+   "name": "sect_grid.py",
+   "stem": "sect_grid",
+   "loc": 59,
+   "inbound": 2,
+   "tier": "SEMI",
+   "docs": 0,
+   "from": [
+    "run.py",
+    "section_matrix.py"
+   ]
+  },
+  {
+   "name": "section_matrix.py",
+   "stem": "section_matrix",
+   "loc": 90,
+   "inbound": 2,
+   "tier": "SEMI",
+   "docs": 0,
+   "from": [
+    "bind_gate.py",
+    "rigcheck_tools.py"
+   ]
+  },
+  {
+   "name": "sheet_usage.py",
+   "stem": "sheet_usage",
+   "loc": 87,
+   "inbound": 2,
+   "tier": "SEMI",
+   "docs": 0,
+   "from": [
+    "rigcheck_tools.py",
+    "test_sheet_usage.py"
+   ]
+  },
+  {
+   "name": "shots_compare_sheet.py",
+   "stem": "shots_compare_sheet",
+   "loc": 133,
+   "inbound": 2,
+   "tier": "SEMI",
+   "docs": 0,
+   "from": [
+    "rigcheck_tools.py",
+    "test_shots_compare_sheet.py"
+   ]
+  },
+  {
+   "name": "skeleton_chain_check.py",
+   "stem": "skeleton_chain_check",
+   "loc": 122,
+   "inbound": 2,
+   "tier": "SEMI",
+   "docs": 0,
+   "from": [
+    "rigcheck_tools.py",
+    "test_skeleton_chain_check.py"
+   ]
+  },
+  {
+   "name": "skill_cmd_check.py",
+   "stem": "skill_cmd_check",
+   "loc": 91,
+   "inbound": 2,
+   "tier": "SEMI",
+   "docs": 0,
+   "from": [
+    "rigcheck_tools.py",
+    "toollint_rules_baseline.py"
+   ]
+  },
+  {
    "name": "skin_classify.py",
    "stem": "skin_classify",
    "loc": 159,
@@ -4364,15 +8629,39 @@
    ]
   },
   {
+   "name": "sleeve_isolate.py",
+   "stem": "sleeve_isolate",
+   "loc": 142,
+   "inbound": 2,
+   "tier": "SEMI",
+   "docs": 0,
+   "from": [
+    "probe_helpers_equiv.py",
+    "rigcheck_tools.py"
+   ]
+  },
+  {
    "name": "status_schema.py",
    "stem": "status_schema",
-   "loc": 360,
+   "loc": 362,
    "inbound": 2,
    "tier": "SEMI",
    "docs": 0,
    "from": [
     "run.py",
     "test_regression.py"
+   ]
+  },
+  {
+   "name": "strain_pick.py",
+   "stem": "strain_pick",
+   "loc": 28,
+   "inbound": 2,
+   "tier": "SEMI",
+   "docs": 0,
+   "from": [
+    "densify_strain.py",
+    "test_strain_pick.py"
    ]
   },
   {
@@ -4390,13 +8679,25 @@
   {
    "name": "tear_pred.py",
    "stem": "tear_pred",
-   "loc": 115,
+   "loc": 113,
    "inbound": 2,
    "tier": "SEMI",
    "docs": 0,
    "from": [
     "rigcheck_tools.py",
     "test_tear_pred.py"
+   ]
+  },
+  {
+   "name": "test_regression.py",
+   "stem": "test_regression",
+   "loc": 6105,
+   "inbound": 2,
+   "tier": "SEMI",
+   "docs": 0,
+   "from": [
+    "preflight.py",
+    "testrun.py"
    ]
   },
   {
@@ -4424,27 +8725,27 @@
    ]
   },
   {
-   "name": "toollint_rules.py",
-   "stem": "toollint_rules",
-   "loc": 671,
+   "name": "tool_registry.py",
+   "stem": "tool_registry",
+   "loc": 131,
    "inbound": 2,
    "tier": "SEMI",
    "docs": 0,
    "from": [
-    "test_regression.py",
-    "toollint.py"
+    "run.py",
+    "test_tool_registry.py"
    ]
   },
   {
-   "name": "toollint_rules_baseline.py",
-   "stem": "toollint_rules_baseline",
-   "loc": 68,
+   "name": "topo_gate.py",
+   "stem": "topo_gate",
+   "loc": 183,
    "inbound": 2,
    "tier": "SEMI",
    "docs": 0,
    "from": [
-    "refgraph.py",
-    "toollint.py"
+    "asset_perf.py",
+    "rigcheck_tools.py"
    ]
   },
   {
@@ -4462,25 +8763,13 @@
   {
    "name": "uv_hot_check.py",
    "stem": "uv_hot_check",
-   "loc": 142,
+   "loc": 143,
    "inbound": 2,
    "tier": "SEMI",
    "docs": 0,
    "from": [
     "name_lint_baseline.py",
     "test_regression.py"
-   ]
-  },
-  {
-   "name": "uv_ledger_probe.py",
-   "stem": "uv_ledger_probe",
-   "loc": 232,
-   "inbound": 2,
-   "tier": "SEMI",
-   "docs": 0,
-   "from": [
-    "repack_scale_probe.py",
-    "test_uv_ledger_probe.py"
    ]
   },
   {
@@ -4496,9 +8785,45 @@
    ]
   },
   {
+   "name": "uv_regen.py",
+   "stem": "uv_regen",
+   "loc": 341,
+   "inbound": 2,
+   "tier": "SEMI",
+   "docs": 0,
+   "from": [
+    "rigcheck_tools.py",
+    "test_uv_regen.py"
+   ]
+  },
+  {
+   "name": "uv_shot.py",
+   "stem": "uv_shot",
+   "loc": 399,
+   "inbound": 2,
+   "tier": "SEMI",
+   "docs": 0,
+   "from": [
+    "rigcheck_tools.py",
+    "test_uv_shot.py"
+   ]
+  },
+  {
+   "name": "uv_verdict.py",
+   "stem": "uv_verdict",
+   "loc": 259,
+   "inbound": 2,
+   "tier": "SEMI",
+   "docs": 0,
+   "from": [
+    "rigcheck_tools.py",
+    "test_uv_gate.py"
+   ]
+  },
+  {
    "name": "v3d_check.py",
    "stem": "v3d_check",
-   "loc": 99,
+   "loc": 100,
    "inbound": 2,
    "tier": "SEMI",
    "docs": 0,
@@ -4510,7 +8835,7 @@
   {
    "name": "variant_redesign_check.py",
    "stem": "variant_redesign_check",
-   "loc": 129,
+   "loc": 130,
    "inbound": 2,
    "tier": "SEMI",
    "docs": 0,
@@ -4544,21 +8869,21 @@
    ]
   },
   {
-   "name": "viewing_conditions.py",
-   "stem": "viewing_conditions",
-   "loc": 107,
+   "name": "verdictify.py",
+   "stem": "verdictify",
+   "loc": 247,
    "inbound": 2,
    "tier": "SEMI",
    "docs": 0,
    "from": [
-    "test_resolution_plan.py",
-    "uv_ledger_probe.py"
+    "probe_verdict_batch3.py",
+    "verdict_plan.py"
    ]
   },
   {
    "name": "vmode_check.py",
    "stem": "vmode_check",
-   "loc": 126,
+   "loc": 127,
    "inbound": 2,
    "tier": "SEMI",
    "docs": 0,
@@ -4568,9 +8893,21 @@
    ]
   },
   {
+   "name": "vrm_node_audit.py",
+   "stem": "vrm_node_audit",
+   "loc": 164,
+   "inbound": 2,
+   "tier": "SEMI",
+   "docs": 0,
+   "from": [
+    "shared_check.py",
+    "test_humanoid_subtree.py"
+   ]
+  },
+  {
    "name": "vrt_report.py",
    "stem": "vrt_report",
-   "loc": 433,
+   "loc": 478,
    "inbound": 2,
    "tier": "SEMI",
    "docs": 0,
@@ -4592,6 +8929,18 @@
    ]
   },
   {
+   "name": "weight_arm.py",
+   "stem": "weight_arm",
+   "loc": 451,
+   "inbound": 2,
+   "tier": "SEMI",
+   "docs": 0,
+   "from": [
+    "arm_lab.py",
+    "probe_batch11_equiv.py"
+   ]
+  },
+  {
    "name": "weight_audit.py",
    "stem": "weight_audit",
    "loc": 86,
@@ -4601,6 +8950,78 @@
    "from": [
     "rigcheck_tools.py",
     "run.py"
+   ]
+  },
+  {
+   "name": "weight_bind_probe.py",
+   "stem": "weight_bind_probe",
+   "loc": 245,
+   "inbound": 2,
+   "tier": "SEMI",
+   "docs": 0,
+   "from": [
+    "probe_helpers_equiv.py",
+    "rigcheck_tools.py"
+   ]
+  },
+  {
+   "name": "weight_diff.py",
+   "stem": "weight_diff",
+   "loc": 242,
+   "inbound": 2,
+   "tier": "SEMI",
+   "docs": 0,
+   "from": [
+    "rigcheck_tools.py",
+    "test_weight_diff.py"
+   ]
+  },
+  {
+   "name": "weight_fix_probe.py",
+   "stem": "weight_fix_probe",
+   "loc": 161,
+   "inbound": 2,
+   "tier": "SEMI",
+   "docs": 0,
+   "from": [
+    "probe_helpers_equiv.py",
+    "rigcheck_tools.py"
+   ]
+  },
+  {
+   "name": "weight_influence_audit.py",
+   "stem": "weight_influence_audit",
+   "loc": 74,
+   "inbound": 2,
+   "tier": "SEMI",
+   "docs": 0,
+   "from": [
+    "rigcheck_tools.py",
+    "shared_check.py"
+   ]
+  },
+  {
+   "name": "weight_inventory.py",
+   "stem": "weight_inventory",
+   "loc": 166,
+   "inbound": 2,
+   "tier": "SEMI",
+   "docs": 0,
+   "from": [
+    "probe_seg_dist_equiv.py",
+    "rigcheck_tools.py"
+   ]
+  },
+  {
+   "name": "weight_prune4.py",
+   "stem": "weight_prune4",
+   "loc": 109,
+   "inbound": 2,
+   "tier": "SEMI",
+   "docs": 0,
+   "from": [
+    "rigcheck_tools.py",
+    "shared_check.py"
    ]
   },
   {
@@ -4616,18 +9037,6 @@
    ]
   },
   {
-   "name": "weight_spatial.py",
-   "stem": "weight_spatial",
-   "loc": 115,
-   "inbound": 2,
-   "tier": "SEMI",
-   "docs": 0,
-   "from": [
-    "rigcheck_tools.py",
-    "run.py"
-   ]
-  },
-  {
    "name": "weld_remap.py",
    "stem": "weld_remap",
    "loc": 78,
@@ -4637,18 +9046,6 @@
    "from": [
     "test_weld_remap.py",
     "uv_weld_pack.py"
-   ]
-  },
-  {
-   "name": "xatlas_pack.py",
-   "stem": "xatlas_pack",
-   "loc": 107,
-   "inbound": 2,
-   "tier": "SEMI",
-   "docs": 0,
-   "from": [
-    "repack_scale_probe.py",
-    "test_xatlas_pack.py"
    ]
   },
   {
@@ -4667,7 +9064,7 @@
   {
    "name": "anim_limits.py",
    "stem": "anim_limits",
-   "loc": 269,
+   "loc": 293,
    "inbound": 3,
    "tier": "SEMI",
    "docs": 0,
@@ -4706,7 +9103,7 @@
   {
    "name": "baseline_store.py",
    "stem": "baseline_store",
-   "loc": 226,
+   "loc": 235,
    "inbound": 3,
    "tier": "SEMI",
    "docs": 0,
@@ -4719,7 +9116,7 @@
   {
    "name": "bind_audit.py",
    "stem": "bind_audit",
-   "loc": 545,
+   "loc": 531,
    "inbound": 3,
    "tier": "SEMI",
    "docs": 0,
@@ -4756,16 +9153,29 @@
    ]
   },
   {
-   "name": "bone_cover.py",
-   "stem": "bone_cover",
-   "loc": 247,
+   "name": "bind_priority.py",
+   "stem": "bind_priority",
+   "loc": 162,
+   "inbound": 3,
+   "tier": "SEMI",
+   "docs": 0,
+   "from": [
+    "postbind_suite.py",
+    "rigcheck_tools.py",
+    "toollint_rules_baseline.py"
+   ]
+  },
+  {
+   "name": "bone_views.py",
+   "stem": "bone_views",
+   "loc": 344,
    "inbound": 3,
    "tier": "SEMI",
    "docs": 0,
    "from": [
     "rigcheck_tools.py",
-    "run.py",
-    "test_bone_cover.py"
+    "test_bone_views.py",
+    "weight_cross.py"
    ]
   },
   {
@@ -4779,6 +9189,19 @@
     "rigcheck_tools.py",
     "run.py",
     "test_deliver_rc.py"
+   ]
+  },
+  {
+   "name": "classify_shots.py",
+   "stem": "classify_shots",
+   "loc": 72,
+   "inbound": 3,
+   "tier": "SEMI",
+   "docs": 0,
+   "from": [
+    "name_lint_baseline.py",
+    "split_shots_tree.py",
+    "test_classify_shots.py"
    ]
   },
   {
@@ -4810,7 +9233,7 @@
   {
    "name": "docdup.py",
    "stem": "docdup",
-   "loc": 210,
+   "loc": 211,
    "inbound": 3,
    "tier": "SEMI",
    "docs": 0,
@@ -4860,6 +9283,19 @@
    ]
   },
   {
+   "name": "freeze_prune.py",
+   "stem": "freeze_prune",
+   "loc": 172,
+   "inbound": 3,
+   "tier": "SEMI",
+   "docs": 0,
+   "from": [
+    "rigcheck_tools.py",
+    "run.py",
+    "test_freeze_prune.py"
+   ]
+  },
+  {
    "name": "fsmemo.py",
    "stem": "fsmemo",
    "loc": 223,
@@ -4886,16 +9322,16 @@
    ]
   },
   {
-   "name": "glb_export.py",
-   "stem": "glb_export",
-   "loc": 141,
+   "name": "glb_uv_overlap_peek.py",
+   "stem": "glb_uv_overlap_peek",
+   "loc": 197,
    "inbound": 3,
    "tier": "SEMI",
    "docs": 0,
    "from": [
-    "rigcheck_tools.py",
-    "run.py",
-    "test_glb_export.py"
+    "probe_batch8_equiv.py",
+    "test_geo_readout.py",
+    "test_uv_parity.py"
    ]
   },
   {
@@ -4909,6 +9345,45 @@
     "run.py",
     "status_scan.py",
     "test_guard_cache.py"
+   ]
+  },
+  {
+   "name": "hand_accept.py",
+   "stem": "hand_accept",
+   "loc": 171,
+   "inbound": 3,
+   "tier": "SEMI",
+   "docs": 0,
+   "from": [
+    "rigcheck_tools.py",
+    "run.py",
+    "test_hand_accept.py"
+   ]
+  },
+  {
+   "name": "hand_geo_guard.py",
+   "stem": "hand_geo_guard",
+   "loc": 110,
+   "inbound": 3,
+   "tier": "SEMI",
+   "docs": 0,
+   "from": [
+    "bind_gate.py",
+    "rigcheck_tools.py",
+    "test_mesh_guard.py"
+   ]
+  },
+  {
+   "name": "hand_web_blend.py",
+   "stem": "hand_web_blend",
+   "loc": 157,
+   "inbound": 3,
+   "tier": "SEMI",
+   "docs": 0,
+   "from": [
+    "hand_web_cut.py",
+    "rigcheck_tools.py",
+    "test_hand_web_blend.py"
    ]
   },
   {
@@ -4940,7 +9415,7 @@
   {
    "name": "joint_loops.py",
    "stem": "joint_loops",
-   "loc": 337,
+   "loc": 330,
    "inbound": 3,
    "tier": "SEMI",
    "docs": 0,
@@ -4951,22 +9426,9 @@
    ]
   },
   {
-   "name": "limb_probe.py",
-   "stem": "limb_probe",
-   "loc": 497,
-   "inbound": 3,
-   "tier": "SEMI",
-   "docs": 0,
-   "from": [
-    "rigcheck_tools.py",
-    "run.py",
-    "test_weight_probe.py"
-   ]
-  },
-  {
    "name": "long_shell_chain.py",
    "stem": "long_shell_chain",
-   "loc": 174,
+   "loc": 169,
    "inbound": 3,
    "tier": "SEMI",
    "docs": 0,
@@ -4990,19 +9452,6 @@
    ]
   },
   {
-   "name": "measure_metrics.py",
-   "stem": "measure_metrics",
-   "loc": 66,
-   "inbound": 3,
-   "tier": "SEMI",
-   "docs": 0,
-   "from": [
-    "breadth_ab.py",
-    "pose_sweep.py",
-    "test_measure_metrics.py"
-   ]
-  },
-  {
    "name": "misbind_audit.py",
    "stem": "misbind_audit",
    "loc": 143,
@@ -5018,7 +9467,7 @@
   {
    "name": "name_lint_baseline.py",
    "stem": "name_lint_baseline",
-   "loc": 75,
+   "loc": 89,
    "inbound": 3,
    "tier": "SEMI",
    "docs": 0,
@@ -5094,16 +9543,16 @@
    ]
   },
   {
-   "name": "pose_shot.py",
-   "stem": "pose_shot",
-   "loc": 457,
+   "name": "pose_render.py",
+   "stem": "pose_render",
+   "loc": 86,
    "inbound": 3,
    "tier": "SEMI",
    "docs": 0,
    "from": [
-    "bind_audit.py",
     "rigcheck_tools.py",
-    "test_refgraph_liveness.py"
+    "test_refgraph_liveness.py",
+    "test_regression.py"
    ]
   },
   {
@@ -5120,42 +9569,68 @@
    ]
   },
   {
-   "name": "readout_fp_baseline.py",
-   "stem": "readout_fp_baseline",
-   "loc": 124,
-   "inbound": 3,
-   "tier": "SEMI",
-   "docs": 0,
-   "from": [
-    "test_regression.py",
-    "toollint.py",
-    "toollint_rules.py"
-   ]
-  },
-  {
-   "name": "reports_root_baseline.py",
-   "stem": "reports_root_baseline",
-   "loc": 141,
-   "inbound": 3,
-   "tier": "SEMI",
-   "docs": 0,
-   "from": [
-    "test_regression.py",
-    "toollint.py",
-    "toollint_rules.py"
-   ]
-  },
-  {
-   "name": "repose.py",
-   "stem": "repose",
-   "loc": 410,
+   "name": "ref_static_check.py",
+   "stem": "ref_static_check",
+   "loc": 71,
    "inbound": 3,
    "tier": "SEMI",
    "docs": 0,
    "from": [
     "rigcheck_tools.py",
-    "run.py",
-    "test_repose.py"
+    "shared_check.py",
+    "test_ref_static_check.py"
+   ]
+  },
+  {
+   "name": "response_core.py",
+   "stem": "response_core",
+   "loc": 103,
+   "inbound": 3,
+   "tier": "SEMI",
+   "docs": 0,
+   "from": [
+    "probe_seg_dist_equiv.py",
+    "response_probe.py",
+    "test_response_core.py"
+   ]
+  },
+  {
+   "name": "rig_names.py",
+   "stem": "rig_names",
+   "loc": 56,
+   "inbound": 3,
+   "tier": "SEMI",
+   "docs": 0,
+   "from": [
+    "anim_fkwalk.py",
+    "anim_limits.py",
+    "ik_accept.py"
+   ]
+  },
+  {
+   "name": "rig_stub.py",
+   "stem": "rig_stub",
+   "loc": 926,
+   "inbound": 3,
+   "tier": "SEMI",
+   "docs": 0,
+   "from": [
+    "probe_seg_dist_equiv.py",
+    "rigcheck_tools.py",
+    "shared_check.py"
+   ]
+  },
+  {
+   "name": "scripts_root_baseline.py",
+   "stem": "scripts_root_baseline",
+   "loc": 246,
+   "inbound": 3,
+   "tier": "SEMI",
+   "docs": 0,
+   "from": [
+    "freeze_prune.py",
+    "refgraph.py",
+    "toollint.py"
    ]
   },
   {
@@ -5213,7 +9688,7 @@
   {
    "name": "shot_engine.py",
    "stem": "shot_engine",
-   "loc": 212,
+   "loc": 209,
    "inbound": 3,
    "tier": "SEMI",
    "docs": 0,
@@ -5224,9 +9699,22 @@
    ]
   },
   {
+   "name": "shot_framing.py",
+   "stem": "shot_framing",
+   "loc": 62,
+   "inbound": 3,
+   "tier": "SEMI",
+   "docs": 0,
+   "from": [
+    "shot_turnaround.py",
+    "shots_compare.py",
+    "test_shot_turnaround.py"
+   ]
+  },
+  {
    "name": "skirt_rig.py",
    "stem": "skirt_rig",
-   "loc": 343,
+   "loc": 352,
    "inbound": 3,
    "tier": "SEMI",
    "docs": 0,
@@ -5291,7 +9779,7 @@
   {
    "name": "texture_sources.py",
    "stem": "texture_sources",
-   "loc": 133,
+   "loc": 135,
    "inbound": 3,
    "tier": "SEMI",
    "docs": 0,
@@ -5299,6 +9787,58 @@
     "run.py",
     "test_seam_texture_source_gate.py",
     "test_texture_source_ledger.py"
+   ]
+  },
+  {
+   "name": "toollint_rules.py",
+   "stem": "toollint_rules",
+   "loc": 727,
+   "inbound": 3,
+   "tier": "SEMI",
+   "docs": 0,
+   "from": [
+    "test_regression.py",
+    "test_toollint_test_exit.py",
+    "toollint.py"
+   ]
+  },
+  {
+   "name": "toollint_rules_baseline.py",
+   "stem": "toollint_rules_baseline",
+   "loc": 85,
+   "inbound": 3,
+   "tier": "SEMI",
+   "docs": 0,
+   "from": [
+    "refgraph.py",
+    "test_toollint_banner.py",
+    "toollint.py"
+   ]
+  },
+  {
+   "name": "uv_overlap.py",
+   "stem": "uv_overlap",
+   "loc": 427,
+   "inbound": 3,
+   "tier": "SEMI",
+   "docs": 0,
+   "from": [
+    "glb_uv_overlap_peek.py",
+    "rigcheck_tools.py",
+    "test_uv_parity.py"
+   ]
+  },
+  {
+   "name": "uv_topology.py",
+   "stem": "uv_topology",
+   "loc": 305,
+   "inbound": 3,
+   "tier": "SEMI",
+   "docs": 0,
+   "from": [
+    "rigcheck_tools.py",
+    "test_uv_topology.py",
+    "uv_verdict.py"
    ]
   },
   {
@@ -5315,6 +9855,32 @@
    ]
   },
   {
+   "name": "weight_spatial.py",
+   "stem": "weight_spatial",
+   "loc": 105,
+   "inbound": 3,
+   "tier": "SEMI",
+   "docs": 0,
+   "from": [
+    "probe_helpers_equiv.py",
+    "rigcheck_tools.py",
+    "run.py"
+   ]
+  },
+  {
+   "name": "wnorm.py",
+   "stem": "wnorm",
+   "loc": 49,
+   "inbound": 3,
+   "tier": "SEMI",
+   "docs": 0,
+   "from": [
+    "bindlab.py",
+    "wprofile.py",
+    "wseam_ring.py"
+   ]
+  },
+  {
    "name": "worst_edges.py",
    "stem": "worst_edges",
    "loc": 299,
@@ -5325,6 +9891,19 @@
     "rigcheck_tools.py",
     "run.py",
     "test_regression.py"
+   ]
+  },
+  {
+   "name": "zone_split.py",
+   "stem": "zone_split",
+   "loc": 207,
+   "inbound": 3,
+   "tier": "SEMI",
+   "docs": 0,
+   "from": [
+    "rigcheck_tools.py",
+    "run.py",
+    "test_zone_split.py"
    ]
   },
   {
@@ -5356,6 +9935,20 @@
    ]
   },
   {
+   "name": "bone_cover.py",
+   "stem": "bone_cover",
+   "loc": 250,
+   "inbound": 4,
+   "tier": "SEMI",
+   "docs": 0,
+   "from": [
+    "rig_stub.py",
+    "rigcheck_tools.py",
+    "run.py",
+    "test_bone_cover.py"
+   ]
+  },
+  {
    "name": "bone_solid.py",
    "stem": "bone_solid",
    "loc": 225,
@@ -5370,9 +9963,37 @@
    ]
   },
   {
+   "name": "bone_tags.py",
+   "stem": "bone_tags",
+   "loc": 84,
+   "inbound": 4,
+   "tier": "SEMI",
+   "docs": 0,
+   "from": [
+    "bind_gate.py",
+    "shared_check.py",
+    "test_bone_tags.py",
+    "vrm_inject.py"
+   ]
+  },
+  {
+   "name": "chain.py",
+   "stem": "chain",
+   "loc": 64,
+   "inbound": 4,
+   "tier": "SEMI",
+   "docs": 0,
+   "from": [
+    "chain_scan.py",
+    "seg_blend.py",
+    "test_chain.py",
+    "wprofile.py"
+   ]
+  },
+  {
    "name": "dead_evidence_report.py",
    "stem": "dead_evidence_report",
-   "loc": 140,
+   "loc": 142,
    "inbound": 4,
    "tier": "SEMI",
    "docs": 0,
@@ -5412,59 +10033,115 @@
    ]
   },
   {
-   "name": "fastast.py",
-   "stem": "fastast",
-   "loc": 60,
+   "name": "glb_export.py",
+   "stem": "glb_export",
+   "loc": 145,
    "inbound": 4,
    "tier": "SEMI",
    "docs": 0,
    "from": [
-    "rigcheck_tools.py",
-    "toollint.py",
-    "toollint_rules.py",
-    "unbound_scan.py"
-   ]
-  },
-  {
-   "name": "gate_cache.py",
-   "stem": "gate_cache",
-   "loc": 172,
-   "inbound": 4,
-   "tier": "SEMI",
-   "docs": 0,
-   "from": [
-    "gate_snap.py",
     "rigcheck_tools.py",
     "run.py",
-    "test_gate_cache.py"
+    "shared_check.py",
+    "test_glb_export.py"
    ]
   },
   {
-   "name": "gate_rc.py",
-   "stem": "gate_rc",
-   "loc": 58,
+   "name": "hair_cross.py",
+   "stem": "hair_cross",
+   "loc": 199,
    "inbound": 4,
    "tier": "SEMI",
    "docs": 0,
    "from": [
-    "bind_flow.py",
-    "postbind_suite.py",
-    "split_contract.py",
-    "test_bind_flow.py"
+    "bind_views.py",
+    "hair_lock.py",
+    "hair_pen_shot.py",
+    "rigcheck_tools.py"
    ]
   },
   {
-   "name": "pose_sweep.py",
-   "stem": "pose_sweep",
-   "loc": 433,
+   "name": "hand_region.py",
+   "stem": "hand_region",
+   "loc": 136,
    "inbound": 4,
    "tier": "SEMI",
    "docs": 0,
    "from": [
-    "bind_gate.py",
-    "penetration_util.py",
-    "test_bind_gate.py",
-    "test_pose_sweep.py"
+    "bone_segment_param_transfer.py",
+    "hand_gate.py",
+    "rig_arm_build.py",
+    "unify.py"
+   ]
+  },
+  {
+   "name": "limb_probe.py",
+   "stem": "limb_probe",
+   "loc": 497,
+   "inbound": 4,
+   "tier": "SEMI",
+   "docs": 0,
+   "from": [
+    "rigcheck_tools.py",
+    "run.py",
+    "test_weight_probe.py",
+    "toollint_rules_baseline.py"
+   ]
+  },
+  {
+   "name": "obj_three.py",
+   "stem": "obj_three",
+   "loc": 524,
+   "inbound": 4,
+   "tier": "SEMI",
+   "docs": 0,
+   "from": [
+    "test_obj_contact.py",
+    "test_obj_resolution.py",
+    "test_obj_three_uv.py",
+    "viewer_serve.py"
+   ]
+  },
+  {
+   "name": "pose_shot.py",
+   "stem": "pose_shot",
+   "loc": 457,
+   "inbound": 4,
+   "tier": "SEMI",
+   "docs": 0,
+   "from": [
+    "bind_audit.py",
+    "rigcheck_tools.py",
+    "test_refgraph_liveness.py",
+    "toollint_rules_baseline.py"
+   ]
+  },
+  {
+   "name": "readout_fp_baseline.py",
+   "stem": "readout_fp_baseline",
+   "loc": 108,
+   "inbound": 4,
+   "tier": "SEMI",
+   "docs": 0,
+   "from": [
+    "freeze_prune.py",
+    "test_regression.py",
+    "toollint.py",
+    "toollint_rules.py"
+   ]
+  },
+  {
+   "name": "rebake_probe.py",
+   "stem": "rebake_probe",
+   "loc": 175,
+   "inbound": 4,
+   "tier": "SEMI",
+   "docs": 0,
+   "from": [
+    "bind_remap.py",
+    "name_lint_baseline.py",
+    "repack_export.py",
+    "test_resolution_plan.py"
    ]
   },
   {
@@ -5496,6 +10173,34 @@
    ]
   },
   {
+   "name": "reports_root_baseline.py",
+   "stem": "reports_root_baseline",
+   "loc": 46,
+   "inbound": 4,
+   "tier": "SEMI",
+   "docs": 0,
+   "from": [
+    "freeze_prune.py",
+    "test_regression.py",
+    "toollint.py",
+    "toollint_rules.py"
+   ]
+  },
+  {
+   "name": "repose.py",
+   "stem": "repose",
+   "loc": 410,
+   "inbound": 4,
+   "tier": "SEMI",
+   "docs": 0,
+   "from": [
+    "rigcheck_tools.py",
+    "run.py",
+    "test_repose.py",
+    "toollint_rules_baseline.py"
+   ]
+  },
+  {
    "name": "rig_families.py",
    "stem": "rig_families",
    "loc": 208,
@@ -5510,6 +10215,48 @@
    ]
   },
   {
+   "name": "rig_name_map.py",
+   "stem": "rig_name_map",
+   "loc": 122,
+   "inbound": 4,
+   "tier": "SEMI",
+   "docs": 0,
+   "from": [
+    "batch_link_probe.py",
+    "pose_probe.py",
+    "rename_apply.py",
+    "rigcheck_tools.py"
+   ]
+  },
+  {
+   "name": "saliency.py",
+   "stem": "saliency",
+   "loc": 199,
+   "inbound": 4,
+   "tier": "SEMI",
+   "docs": 0,
+   "from": [
+    "hand_views.py",
+    "spike_saliency.py",
+    "test_finger_count.py",
+    "test_saliency.py"
+   ]
+  },
+  {
+   "name": "script_audit.py",
+   "stem": "script_audit",
+   "loc": 355,
+   "inbound": 4,
+   "tier": "SEMI",
+   "docs": 0,
+   "from": [
+    "probe_batch10_equiv.py",
+    "rigcheck_tools.py",
+    "script_snapshot.py",
+    "test_script_audit.py"
+   ]
+  },
+  {
    "name": "seam_index.py",
    "stem": "seam_index",
    "loc": 86,
@@ -5521,20 +10268,6 @@
     "test_seam_index_equiv.py",
     "test_seam_metric_real_roc.py",
     "test_seam_texture_source_gate.py"
-   ]
-  },
-  {
-   "name": "shot.py",
-   "stem": "shot",
-   "loc": 619,
-   "inbound": 4,
-   "tier": "SEMI",
-   "docs": 0,
-   "from": [
-    "batch_shots_backfill.py",
-    "hits_audit.py",
-    "run.py",
-    "test_shot_contract.py"
    ]
   },
   {
@@ -5580,6 +10313,20 @@
    ]
   },
   {
+   "name": "stretch_view.py",
+   "stem": "stretch_view",
+   "loc": 149,
+   "inbound": 4,
+   "tier": "SEMI",
+   "docs": 0,
+   "from": [
+    "rigcheck_tools.py",
+    "run.py",
+    "test_render_unify.py",
+    "toollint.py"
+   ]
+  },
+  {
    "name": "topology.py",
    "stem": "topology",
    "loc": 72,
@@ -5608,9 +10355,23 @@
    ]
   },
   {
+   "name": "uv_ledger_probe.py",
+   "stem": "uv_ledger_probe",
+   "loc": 367,
+   "inbound": 4,
+   "tier": "SEMI",
+   "docs": 0,
+   "from": [
+    "repack_export.py",
+    "repack_scale_probe.py",
+    "test_resolution_plan.py",
+    "test_uv_ledger_probe.py"
+   ]
+  },
+  {
    "name": "anim_probe.py",
    "stem": "anim_probe",
-   "loc": 133,
+   "loc": 176,
    "inbound": 5,
    "tier": "SEMI",
    "docs": 0,
@@ -5638,24 +10399,54 @@
    ]
   },
   {
-   "name": "fbx_to_obj.py",
-   "stem": "fbx_to_obj",
-   "loc": 55,
+   "name": "foreign_weight_probe.py",
+   "stem": "foreign_weight_probe",
+   "loc": 326,
    "inbound": 5,
    "tier": "SEMI",
    "docs": 0,
    "from": [
-    "genintake.py",
+    "foreign_clean.py",
+    "hand_viz.py",
     "rigcheck_tools.py",
-    "test_genintake_layout.py",
-    "test_regression.py",
-    "test_s3gate.py"
+    "run.py",
+    "test_reference_green.py"
+   ]
+  },
+  {
+   "name": "gate_cache.py",
+   "stem": "gate_cache",
+   "loc": 198,
+   "inbound": 5,
+   "tier": "SEMI",
+   "docs": 0,
+   "from": [
+    "gate_snap.py",
+    "rigcheck_tools.py",
+    "run.py",
+    "test_gate_cache.py",
+    "test_gate_nested_cache.py"
+   ]
+  },
+  {
+   "name": "gate_rc.py",
+   "stem": "gate_rc",
+   "loc": 58,
+   "inbound": 5,
+   "tier": "SEMI",
+   "docs": 0,
+   "from": [
+    "bind_flow.py",
+    "postbind_suite.py",
+    "probe_verdict_equiv.py",
+    "split_contract.py",
+    "test_bind_flow.py"
    ]
   },
   {
    "name": "glb_texture_peek.py",
    "stem": "glb_texture_peek",
-   "loc": 224,
+   "loc": 223,
    "inbound": 5,
    "tier": "SEMI",
    "docs": 0,
@@ -5698,6 +10489,21 @@
    ]
   },
   {
+   "name": "registry.py",
+   "stem": "registry",
+   "loc": 85,
+   "inbound": 5,
+   "tier": "SEMI",
+   "docs": 0,
+   "from": [
+    "archive.py",
+    "code_index.py",
+    "docgen.py",
+    "refgraph.py",
+    "toollint.py"
+   ]
+  },
+  {
    "name": "rigfit.py",
    "stem": "rigfit",
    "loc": 272,
@@ -5715,7 +10521,7 @@
   {
    "name": "schema_constants.py",
    "stem": "schema_constants",
-   "loc": 15,
+   "loc": 16,
    "inbound": 5,
    "tier": "SEMI",
    "docs": 0,
@@ -5728,24 +10534,24 @@
    ]
   },
   {
-   "name": "shot_audit.py",
-   "stem": "shot_audit",
-   "loc": 322,
+   "name": "shot.py",
+   "stem": "shot",
+   "loc": 745,
    "inbound": 5,
    "tier": "SEMI",
    "docs": 0,
    "from": [
-    "postbind_suite.py",
-    "prune_compat_links.py",
-    "rigcheck_tools.py",
-    "test_layout_scripts.py",
-    "test_shot_audit.py"
+    "batch_shots_backfill.py",
+    "deliver_shots.py",
+    "hits_audit.py",
+    "run.py",
+    "test_shot_contract.py"
    ]
   },
   {
    "name": "shot_manifest.py",
    "stem": "shot_manifest",
-   "loc": 220,
+   "loc": 225,
    "inbound": 5,
    "tier": "SEMI",
    "docs": 0,
@@ -5758,18 +10564,18 @@
    ]
   },
   {
-   "name": "texture_structure_probe.py",
-   "stem": "texture_structure_probe",
-   "loc": 202,
+   "name": "uv_swap_core.py",
+   "stem": "uv_swap_core",
+   "loc": 418,
    "inbound": 5,
    "tier": "SEMI",
    "docs": 0,
    "from": [
-    "repack_scale_probe.py",
-    "test_texture_structure_probe.py",
-    "test_uv_density_calibration.py",
-    "test_uv_ledger_probe.py",
-    "uv_ledger_probe.py"
+    "test_uv_swap.py",
+    "uv_shot.py",
+    "uv_swap_blend.py",
+    "uv_topology.py",
+    "uv_verdict.py"
    ]
   },
   {
@@ -5788,34 +10594,65 @@
    ]
   },
   {
-   "name": "view_compare.py",
-   "stem": "view_compare",
-   "loc": 358,
+   "name": "vrm_inject.py",
+   "stem": "vrm_inject",
+   "loc": 607,
    "inbound": 5,
    "tier": "SEMI",
    "docs": 0,
    "from": [
-    "rigcheck_tools.py",
     "run.py",
-    "test_regression.py",
-    "test_view_contract.py",
-    "toollint.py"
+    "shared_check.py",
+    "test_humanoid_subtree.py",
+    "test_vrm_humanoid.py",
+    "vrm_node_audit.py"
    ]
   },
   {
-   "name": "bind_gate.py",
-   "stem": "bind_gate",
-   "loc": 577,
+   "name": "weight_ops.py",
+   "stem": "weight_ops",
+   "loc": 179,
+   "inbound": 5,
+   "tier": "SEMI",
+   "docs": 0,
+   "from": [
+    "back_panel_fix.py",
+    "rigcheck_tools.py",
+    "test_weight_ops.py",
+    "weight_influence_audit.py",
+    "weight_prune4.py"
+   ]
+  },
+  {
+   "name": "bindlab.py",
+   "stem": "bindlab",
+   "loc": 296,
    "inbound": 6,
    "tier": "LIVE",
    "docs": 0,
    "from": [
-    "bind_flow.py",
+    "bind_cov.py",
+    "bind_sweep.py",
+    "ctrl_bind.py",
+    "pair_scan.py",
+    "probe_batch11_equiv.py",
+    "weight_arm.py"
+   ]
+  },
+  {
+   "name": "body_metrics.py",
+   "stem": "body_metrics",
+   "loc": 282,
+   "inbound": 6,
+   "tier": "LIVE",
+   "docs": 0,
+   "from": [
+    "anthropometry.py",
+    "body_adjust.py",
+    "body_sheet.py",
+    "ref_proportions.py",
     "rigcheck_tools.py",
-    "rigcheck_util.py",
-    "run.py",
-    "test_bind_gate.py",
-    "test_part_merge.py"
+    "src_vs_bind.py"
    ]
   },
   {
@@ -5851,6 +10688,38 @@
    ]
   },
   {
+   "name": "fastast.py",
+   "stem": "fastast",
+   "loc": 90,
+   "inbound": 6,
+   "tier": "LIVE",
+   "docs": 0,
+   "from": [
+    "docgen.py",
+    "rigcheck_tools.py",
+    "test_regression.py",
+    "toollint.py",
+    "toollint_rules.py",
+    "unbound_scan.py"
+   ]
+  },
+  {
+   "name": "fbx_to_obj.py",
+   "stem": "fbx_to_obj",
+   "loc": 55,
+   "inbound": 6,
+   "tier": "LIVE",
+   "docs": 0,
+   "from": [
+    "genintake.py",
+    "rigcheck_tools.py",
+    "test_genintake_layout.py",
+    "test_regression.py",
+    "test_s3gate.py",
+    "toollint_rules_baseline.py"
+   ]
+  },
+  {
    "name": "genintake.py",
    "stem": "genintake",
    "loc": 546,
@@ -5864,6 +10733,38 @@
     "test_intake_refs.py",
     "test_regression.py",
     "toollint_rules_baseline.py"
+   ]
+  },
+  {
+   "name": "hand_views.py",
+   "stem": "hand_views",
+   "loc": 278,
+   "inbound": 6,
+   "tier": "LIVE",
+   "docs": 0,
+   "from": [
+    "bone_views.py",
+    "hand_finger_bones.py",
+    "hand_stub_del.py",
+    "hand_stub_mound.py",
+    "rigcheck_tools.py",
+    "test_hand_views.py"
+   ]
+  },
+  {
+   "name": "ledger.py",
+   "stem": "ledger",
+   "loc": 212,
+   "inbound": 6,
+   "tier": "LIVE",
+   "docs": 0,
+   "from": [
+    "gate_snapshot.py",
+    "rigcheck_tools.py",
+    "run.py",
+    "test_ledger.py",
+    "test_ledger_growth.py",
+    "toollint.py"
    ]
   },
   {
@@ -5899,35 +10800,19 @@
    ]
   },
   {
-   "name": "probe_deform.py",
-   "stem": "probe_deform",
-   "loc": 639,
+   "name": "shot_audit.py",
+   "stem": "shot_audit",
+   "loc": 343,
    "inbound": 6,
    "tier": "LIVE",
    "docs": 0,
    "from": [
-    "glb_probe.py",
+    "postbind_suite.py",
+    "prune_compat_links.py",
     "rigcheck_tools.py",
-    "rigcheck_util.py",
-    "run.py",
-    "test_deliver_rc.py",
-    "test_regression.py"
-   ]
-  },
-  {
-   "name": "sheet.py",
-   "stem": "sheet",
-   "loc": 568,
-   "inbound": 6,
-   "tier": "LIVE",
-   "docs": 0,
-   "from": [
-    "bind_views.py",
-    "preview_parts.py",
-    "test_bind_views.py",
-    "test_sheet.py",
-    "test_vrt_report.py",
-    "vrt_report.py"
+    "shot.py",
+    "test_layout_scripts.py",
+    "test_shot_audit.py"
    ]
   },
   {
@@ -5963,43 +10848,57 @@
    ]
   },
   {
-   "name": "bind_views.py",
-   "stem": "bind_views",
-   "loc": 559,
-   "inbound": 7,
+   "name": "view_compare.py",
+   "stem": "view_compare",
+   "loc": 358,
+   "inbound": 6,
    "tier": "LIVE",
    "docs": 0,
    "from": [
-    "bind_flow.py",
-    "postbind_suite.py",
     "rigcheck_tools.py",
     "run.py",
-    "test_bind_views.py",
-    "test_bind_views_iso.py",
-    "test_view_contract.py"
+    "test_regression.py",
+    "test_view_contract.py",
+    "toollint.py",
+    "toollint_rules_baseline.py"
    ]
   },
   {
-   "name": "bone_inside.py",
-   "stem": "bone_inside",
-   "loc": 524,
-   "inbound": 7,
+   "name": "viewing_conditions.py",
+   "stem": "viewing_conditions",
+   "loc": 152,
+   "inbound": 6,
    "tier": "LIVE",
    "docs": 0,
    "from": [
-    "bone_solid.py",
-    "defrig_build.py",
-    "normals_audit.py",
-    "pose_sweep.py",
-    "rigcheck_tools.py",
-    "run.py",
-    "test_bone_inside.py"
+    "repack_export.py",
+    "repack_scale_probe.py",
+    "test_resolution_plan.py",
+    "test_uv_ledger_probe.py",
+    "uv_diag_viz.py",
+    "uv_ledger_probe.py"
+   ]
+  },
+  {
+   "name": "xatlas_pack.py",
+   "stem": "xatlas_pack",
+   "loc": 107,
+   "inbound": 6,
+   "tier": "LIVE",
+   "docs": 0,
+   "from": [
+    "bind_remap.py",
+    "rebake_probe.py",
+    "repack_export.py",
+    "repack_scale_probe.py",
+    "test_resolution_plan.py",
+    "test_xatlas_pack.py"
    ]
   },
   {
    "name": "docgen.py",
    "stem": "docgen",
-   "loc": 1146,
+   "loc": 1144,
    "inbound": 7,
    "tier": "LIVE",
    "docs": 0,
@@ -6011,23 +10910,6 @@
     "test_reports_root.py",
     "test_tool_count_source.py",
     "toollint_rules_baseline.py"
-   ]
-  },
-  {
-   "name": "glb_probe.py",
-   "stem": "glb_probe",
-   "loc": 133,
-   "inbound": 7,
-   "tier": "LIVE",
-   "docs": 0,
-   "from": [
-    "hy31_bind_lab.py",
-    "rigcheck_tools.py",
-    "rigcheck_util.py",
-    "run.py",
-    "test_deliver_rc.py",
-    "test_regression.py",
-    "test_spring_skip.py"
    ]
   },
   {
@@ -6045,6 +10927,23 @@
     "test_pixlib.py",
     "test_pixlib_fragments.py",
     "view_selfcheck.py"
+   ]
+  },
+  {
+   "name": "probe_deform.py",
+   "stem": "probe_deform",
+   "loc": 697,
+   "inbound": 7,
+   "tier": "LIVE",
+   "docs": 0,
+   "from": [
+    "glb_probe.py",
+    "rigcheck_tools.py",
+    "rigcheck_util.py",
+    "run.py",
+    "test_deliver_rc.py",
+    "test_regression.py",
+    "toollint_rules_baseline.py"
    ]
   },
   {
@@ -6067,7 +10966,7 @@
   {
    "name": "rig_profile.py",
    "stem": "rig_profile",
-   "loc": 101,
+   "loc": 103,
    "inbound": 7,
    "tier": "LIVE",
    "docs": 0,
@@ -6099,9 +10998,26 @@
    ]
   },
   {
+   "name": "sheet.py",
+   "stem": "sheet",
+   "loc": 687,
+   "inbound": 7,
+   "tier": "LIVE",
+   "docs": 0,
+   "from": [
+    "bind_views.py",
+    "preview_parts.py",
+    "test_bind_views.py",
+    "test_sheet.py",
+    "test_sheet_usage.py",
+    "test_vrt_report.py",
+    "vrt_report.py"
+   ]
+  },
+  {
    "name": "shot_turnaround.py",
    "stem": "shot_turnaround",
-   "loc": 409,
+   "loc": 428,
    "inbound": 7,
    "tier": "LIVE",
    "docs": 0,
@@ -6116,61 +11032,98 @@
    ]
   },
   {
-   "name": "split_gate.py",
-   "stem": "split_gate",
-   "loc": 396,
+   "name": "texture_structure_probe.py",
+   "stem": "texture_structure_probe",
+   "loc": 202,
    "inbound": 7,
    "tier": "LIVE",
    "docs": 0,
    "from": [
-    "part_split.py",
-    "rigcheck_tools.py",
-    "rigcheck_util.py",
-    "run.py",
-    "split_audit.py",
-    "test_deliver_rc.py",
-    "test_split_gate.py"
+    "repack_export.py",
+    "repack_scale_probe.py",
+    "test_texture_structure_probe.py",
+    "test_uv_density_calibration.py",
+    "test_uv_ledger_probe.py",
+    "uv_diag_viz.py",
+    "uv_ledger_probe.py"
    ]
   },
   {
-   "name": "verdict_map.py",
-   "stem": "verdict_map",
-   "loc": 327,
-   "inbound": 7,
-   "tier": "LIVE",
-   "docs": 0,
-   "from": [
-    "asset_contract.py",
-    "bind_flow.py",
-    "postbind_suite.py",
-    "rigcheck_tools.py",
-    "split_contract.py",
-    "test_verdict_map.py",
-    "view_selfcheck.py"
-   ]
-  },
-  {
-   "name": "docs_lint.py",
-   "stem": "docs_lint",
-   "loc": 1020,
+   "name": "bind_views.py",
+   "stem": "bind_views",
+   "loc": 855,
    "inbound": 8,
    "tier": "LIVE",
    "docs": 0,
    "from": [
-    "dead_evidence_report.py",
+    "bind_flow.py",
+    "pose_metrics.py",
+    "postbind_suite.py",
+    "rigcheck_tools.py",
     "run.py",
-    "test_dead_evidence_report.py",
-    "test_docs_lint_evidence.py",
-    "test_docs_lint_naming.py",
-    "test_docs_lint_work_ptr.py",
+    "test_bind_views.py",
+    "test_bind_views_iso.py",
+    "test_view_contract.py"
+   ]
+  },
+  {
+   "name": "bone_inside.py",
+   "stem": "bone_inside",
+   "loc": 524,
+   "inbound": 8,
+   "tier": "LIVE",
+   "docs": 0,
+   "from": [
+    "bone_solid.py",
+    "defrig_build.py",
+    "normals_audit.py",
+    "pose_sweep.py",
+    "rigcheck_tools.py",
+    "run.py",
+    "test_bone_inside.py",
+    "toollint_rules_baseline.py"
+   ]
+  },
+  {
+   "name": "glb_probe.py",
+   "stem": "glb_probe",
+   "loc": 133,
+   "inbound": 8,
+   "tier": "LIVE",
+   "docs": 0,
+   "from": [
+    "hy31_bind_lab.py",
+    "pmx_band_run.py",
+    "rigcheck_tools.py",
+    "rigcheck_util.py",
+    "run.py",
+    "test_deliver_rc.py",
     "test_regression.py",
-    "test_reports_root.py"
+    "test_spring_skip.py"
+   ]
+  },
+  {
+   "name": "hand_pose.py",
+   "stem": "hand_pose",
+   "loc": 182,
+   "inbound": 8,
+   "tier": "LIVE",
+   "docs": 0,
+   "from": [
+    "hand_accept.py",
+    "hand_follow.py",
+    "hand_joint_ring.py",
+    "hand_web_blend.py",
+    "hand_web_cut.py",
+    "mesh_si.py",
+    "rigcheck_tools.py",
+    "test_hand_pose.py"
    ]
   },
   {
    "name": "part_split.py",
    "stem": "part_split",
-   "loc": 751,
+   "loc": 1146,
    "inbound": 8,
    "tier": "LIVE",
    "docs": 0,
@@ -6204,21 +11157,113 @@
    ]
   },
   {
-   "name": "toollint.py",
-   "stem": "toollint",
-   "loc": 1965,
+   "name": "section_compare.py",
+   "stem": "section_compare",
+   "loc": 314,
    "inbound": 8,
    "tier": "LIVE",
    "docs": 0,
    "from": [
-    "name_lint_baseline.py",
+    "bind_gate.py",
+    "heat_dump.py",
+    "rigcheck_tools.py",
     "run.py",
-    "test_path_portability.py",
-    "test_regression.py",
-    "test_reports_root.py",
-    "test_stdio_guard.py",
-    "toollint_rules.py",
-    "toollint_rules_baseline.py"
+    "section_matrix.py",
+    "section_snapshot.py",
+    "test_render_unify.py",
+    "toollint.py"
+   ]
+  },
+  {
+   "name": "split_gate.py",
+   "stem": "split_gate",
+   "loc": 396,
+   "inbound": 8,
+   "tier": "LIVE",
+   "docs": 0,
+   "from": [
+    "deliver_whitelist.py",
+    "part_split.py",
+    "rigcheck_tools.py",
+    "rigcheck_util.py",
+    "run.py",
+    "split_audit.py",
+    "test_deliver_rc.py",
+    "test_split_gate.py"
+   ]
+  },
+  {
+   "name": "uv_seam_metrics.py",
+   "stem": "uv_seam_metrics",
+   "loc": 409,
+   "inbound": 8,
+   "tier": "LIVE",
+   "docs": 0,
+   "from": [
+    "rigcheck_tools.py",
+    "seam_zones.py",
+    "test_uv_seam_metrics.py",
+    "uv_regen.py",
+    "uv_shot.py",
+    "uv_swap.py",
+    "uv_tex_check.py",
+    "uv_verdict.py"
+   ]
+  },
+  {
+   "name": "verdict_map.py",
+   "stem": "verdict_map",
+   "loc": 358,
+   "inbound": 8,
+   "tier": "LIVE",
+   "docs": 0,
+   "from": [
+    "asset_contract.py",
+    "bind_flow.py",
+    "postbind_suite.py",
+    "probe_verdict_equiv.py",
+    "rigcheck_tools.py",
+    "split_contract.py",
+    "test_verdict_map.py",
+    "view_selfcheck.py"
+   ]
+  },
+  {
+   "name": "mesh_guard.py",
+   "stem": "mesh_guard",
+   "loc": 79,
+   "inbound": 9,
+   "tier": "LIVE",
+   "docs": 0,
+   "from": [
+    "hand_geo_guard.py",
+    "hand_joint_ring.py",
+    "hand_pose.py",
+    "hand_stub_mound.py",
+    "hand_web_blend.py",
+    "hand_web_cut.py",
+    "mesh_si.py",
+    "test_mesh_guard.py",
+    "uv_verdict.py"
+   ]
+  },
+  {
+   "name": "shot_meta.py",
+   "stem": "shot_meta",
+   "loc": 84,
+   "inbound": 9,
+   "tier": "LIVE",
+   "docs": 0,
+   "from": [
+    "bind_views.py",
+    "eyediag_draw.py",
+    "part_sheet.py",
+    "part_suite.py",
+    "preview_parts.py",
+    "shot_turnaround.py",
+    "shots_compare_sheet.py",
+    "test_shot_meta.py",
+    "vrt_report.py"
    ]
   },
   {
@@ -6241,23 +11286,62 @@
    ]
   },
   {
-   "name": "rigcheck_tools.py",
-   "stem": "rigcheck_tools",
-   "loc": 561,
+   "name": "weight_cross.py",
+   "stem": "weight_cross",
+   "loc": 416,
+   "inbound": 9,
+   "tier": "LIVE",
+   "docs": 0,
+   "from": [
+    "hand_accept.py",
+    "hand_follow.py",
+    "hand_joint_ring.py",
+    "hand_pose.py",
+    "hand_web_blend.py",
+    "hand_web_cut.py",
+    "mesh_si.py",
+    "rigcheck_tools.py",
+    "test_weight_cross.py"
+   ]
+  },
+  {
+   "name": "bind_gate.py",
+   "stem": "bind_gate",
+   "loc": 1368,
    "inbound": 10,
    "tier": "LIVE",
    "docs": 0,
    "from": [
-    "archive.py",
-    "code_index.py",
-    "refgraph.py",
+    "bind_flow.py",
+    "rigcheck_tools.py",
+    "rigcheck_util.py",
     "run.py",
-    "test_anim_side.py",
-    "test_deliver_split_gate.py",
-    "test_raw.py",
+    "shared_check.py",
+    "test_bind_gate.py",
+    "test_gate_edge.py",
+    "test_part_merge.py",
+    "test_toollint_banner.py",
+    "toollint_rules_baseline.py"
+   ]
+  },
+  {
+   "name": "docs_lint.py",
+   "stem": "docs_lint",
+   "loc": 1203,
+   "inbound": 10,
+   "tier": "LIVE",
+   "docs": 0,
+   "from": [
+    "dead_evidence_report.py",
+    "precommit_paths.py",
+    "run.py",
+    "test_dead_evidence_report.py",
+    "test_docs_lint_evidence.py",
+    "test_docs_lint_naming.py",
+    "test_docs_lint_staged.py",
+    "test_docs_lint_work_ptr.py",
     "test_regression.py",
-    "toollint.py",
-    "toollint_rules.py"
+    "test_reports_root.py"
    ]
   },
   {
@@ -6283,7 +11367,7 @@
   {
    "name": "glb_gate.py",
    "stem": "glb_gate",
-   "loc": 476,
+   "loc": 486,
    "inbound": 11,
    "tier": "LIVE",
    "docs": 0,
@@ -6304,7 +11388,7 @@
   {
    "name": "weight_rebind.py",
    "stem": "weight_rebind",
-   "loc": 1019,
+   "loc": 1201,
    "inbound": 11,
    "tier": "LIVE",
    "docs": 0,
@@ -6325,7 +11409,7 @@
   {
    "name": "facing.py",
    "stem": "facing",
-   "loc": 302,
+   "loc": 295,
    "inbound": 12,
    "tier": "LIVE",
    "docs": 0,
@@ -6367,6 +11451,28 @@
    ]
   },
   {
+   "name": "rig_health.py",
+   "stem": "rig_health",
+   "loc": 607,
+   "inbound": 12,
+   "tier": "LIVE",
+   "docs": 0,
+   "from": [
+    "bbone_strip_test.py",
+    "cross_contrib_probe.py",
+    "decomp_probe.py",
+    "foot_cross_repair.py",
+    "foot_dual_probe.py",
+    "foot_scale_probe.py",
+    "foreign_weight_probe.py",
+    "hand_dead_probe.py",
+    "stride_probe.py",
+    "test_foot_rigid.py",
+    "test_reference_green.py",
+    "test_rig_health.py"
+   ]
+  },
+  {
    "name": "target_pick.py",
    "stem": "target_pick",
    "loc": 148,
@@ -6389,55 +11495,9 @@
    ]
   },
   {
-   "name": "obj_peek.py",
-   "stem": "obj_peek",
-   "loc": 109,
-   "inbound": 13,
-   "tier": "LIVE",
-   "docs": 0,
-   "from": [
-    "criterion_probe.py",
-    "docgen.py",
-    "flowcheck.py",
-    "genintake.py",
-    "intake_watch.py",
-    "obj_diff.py",
-    "rigcheck_tools.py",
-    "rigfit.py",
-    "s3gate.py",
-    "test_mesh_topology.py",
-    "test_mesh_view.py",
-    "test_regression.py",
-    "test_rigfit_readout.py"
-   ]
-  },
-  {
-   "name": "pose_util.py",
-   "stem": "pose_util",
-   "loc": 77,
-   "inbound": 13,
-   "tier": "LIVE",
-   "docs": 0,
-   "from": [
-    "bind_views.py",
-    "breadth_ab.py",
-    "hair_follow_sweep.py",
-    "leak_preview.py",
-    "param_sweep.py",
-    "pose_evidence.py",
-    "pose_shot.py",
-    "pose_sweep.py",
-    "proof_marks.py",
-    "response_probe.py",
-    "shotlib.py",
-    "test_pose_util.py",
-    "weight_rebind.py"
-   ]
-  },
-  {
    "name": "blender_path.py",
    "stem": "blender_path",
-   "loc": 97,
+   "loc": 108,
    "inbound": 14,
    "tier": "LIVE",
    "docs": 0,
@@ -6449,10 +11509,10 @@
     "genintake.py",
     "hy31_bind_lab.py",
     "obj_facing.py",
+    "pmx_band_run.py",
     "ref_overlay.py",
+    "riglib.py",
     "run.py",
-    "shot.py",
-    "shot_shadow.py",
     "test_regression.py",
     "toollint.py",
     "viewer_serve.py"
@@ -6461,7 +11521,7 @@
   {
    "name": "glb_uv_peek.py",
    "stem": "glb_uv_peek",
-   "loc": 563,
+   "loc": 559,
    "inbound": 14,
    "tier": "LIVE",
    "docs": 0,
@@ -6480,6 +11540,30 @@
     "toollint.py",
     "uvmap_backfill.py",
     "variant_scan.py"
+   ]
+  },
+  {
+   "name": "obj_peek.py",
+   "stem": "obj_peek",
+   "loc": 109,
+   "inbound": 14,
+   "tier": "LIVE",
+   "docs": 0,
+   "from": [
+    "criterion_probe.py",
+    "docgen.py",
+    "flowcheck.py",
+    "genintake.py",
+    "intake_watch.py",
+    "obj_diff.py",
+    "rigcheck_tools.py",
+    "rigfit.py",
+    "s3gate.py",
+    "source_scan.py",
+    "test_mesh_topology.py",
+    "test_mesh_view.py",
+    "test_regression.py",
+    "test_rigfit_readout.py"
    ]
   },
   {
@@ -6507,34 +11591,9 @@
    ]
   },
   {
-   "name": "manifest.py",
-   "stem": "manifest",
-   "loc": 1780,
-   "inbound": 15,
-   "tier": "LIVE",
-   "docs": 0,
-   "from": [
-    "rigcheck_tools.py",
-    "run.py",
-    "test_bind_na.py",
-    "test_deliver_rc.py",
-    "test_deliver_split_gate.py",
-    "test_gate_refreeze.py",
-    "test_ledger_metrics.py",
-    "test_ledger_reach.py",
-    "test_manifest_selfcheck.py",
-    "test_regression.py",
-    "test_s3gate_freeze.py",
-    "test_stage_ledger.py",
-    "toollint.py",
-    "toollint_rules.py",
-    "toollint_rules_baseline.py"
-   ]
-  },
-  {
    "name": "obj_facing.py",
    "stem": "obj_facing",
-   "loc": 744,
+   "loc": 737,
    "inbound": 15,
    "tier": "LIVE",
    "docs": 0,
@@ -6557,28 +11616,80 @@
    ]
   },
   {
-   "name": "viewer_serve.py",
-   "stem": "viewer_serve",
-   "loc": 2748,
+   "name": "rigcheck_tools.py",
+   "stem": "rigcheck_tools",
+   "loc": 1327,
    "inbound": 15,
    "tier": "LIVE",
    "docs": 0,
    "from": [
-    "cdp_harness.py",
-    "hot_sidecar_backfill.py",
+    "refgraph.py",
+    "registry.py",
+    "run.py",
+    "salvage_triage.py",
+    "script_audit.py",
+    "script_inventory.py",
+    "test_anim_side.py",
+    "test_deliver_split_gate.py",
+    "test_raw.py",
+    "test_regression.py",
+    "test_salvage_triage.py",
+    "tool_registry.py",
+    "toollint.py",
+    "toollint_rules.py",
+    "viewer_serve.py"
+   ]
+  },
+  {
+   "name": "finger_count.py",
+   "stem": "finger_count",
+   "loc": 313,
+   "inbound": 16,
+   "tier": "LIVE",
+   "docs": 0,
+   "from": [
+    "bind_gate.py",
+    "bone_views.py",
+    "hand_accept.py",
+    "hand_finger_bones.py",
+    "hand_follow.py",
+    "hand_geo_guard.py",
+    "hand_joint_ring.py",
+    "hand_pose.py",
+    "hand_stub_del.py",
+    "hand_stub_mound.py",
+    "hand_views.py",
+    "hand_web_blend.py",
+    "hand_web_cut.py",
+    "rigcheck_tools.py",
+    "test_finger_count.py",
+    "weight_cross.py"
+   ]
+  },
+  {
+   "name": "manifest.py",
+   "stem": "manifest",
+   "loc": 1812,
+   "inbound": 16,
+   "tier": "LIVE",
+   "docs": 0,
+   "from": [
     "rigcheck_tools.py",
     "run.py",
-    "test_comment_budget.py",
+    "test_bind_na.py",
+    "test_deliver_rc.py",
+    "test_deliver_shots.py",
+    "test_deliver_split_gate.py",
+    "test_gate_refreeze.py",
     "test_ledger_metrics.py",
+    "test_ledger_reach.py",
+    "test_manifest_selfcheck.py",
     "test_regression.py",
-    "test_status_refresh_rc.py",
-    "test_texture_verdict.py",
-    "test_tools_api.py",
-    "test_uv_hot_view.py",
-    "test_viewer_thumb.py",
+    "test_s3gate_freeze.py",
+    "test_stage_ledger.py",
     "toollint.py",
-    "toollint_rules_baseline.py",
-    "uvmap_backfill.py"
+    "toollint_rules.py",
+    "toollint_rules_baseline.py"
    ]
   },
   {
@@ -6634,6 +11745,58 @@
    ]
   },
   {
+   "name": "toollint.py",
+   "stem": "toollint",
+   "loc": 2151,
+   "inbound": 16,
+   "tier": "LIVE",
+   "docs": 0,
+   "from": [
+    "freeze_prune.py",
+    "gate_snapshot.py",
+    "name_lint_baseline.py",
+    "precommit_paths.py",
+    "run.py",
+    "test_docs_lint_staged.py",
+    "test_path_portability.py",
+    "test_regression.py",
+    "test_render_unify.py",
+    "test_reports_root.py",
+    "test_stdio_guard.py",
+    "test_tool_registry.py",
+    "test_toollint_banner.py",
+    "tool_registry.py",
+    "toollint_rules.py",
+    "toollint_rules_baseline.py"
+   ]
+  },
+  {
+   "name": "viewer_serve.py",
+   "stem": "viewer_serve",
+   "loc": 2772,
+   "inbound": 16,
+   "tier": "LIVE",
+   "docs": 0,
+   "from": [
+    "cdp_harness.py",
+    "hot_sidecar_backfill.py",
+    "probe_batch10_equiv.py",
+    "rigcheck_tools.py",
+    "run.py",
+    "test_comment_budget.py",
+    "test_ledger_metrics.py",
+    "test_regression.py",
+    "test_status_refresh_rc.py",
+    "test_texture_verdict.py",
+    "test_tools_api.py",
+    "test_uv_hot_view.py",
+    "test_viewer_thumb.py",
+    "toollint.py",
+    "toollint_rules_baseline.py",
+    "uvmap_backfill.py"
+   ]
+  },
+  {
    "name": "cdp_harness.py",
    "stem": "cdp_harness",
    "loc": 391,
@@ -6664,7 +11827,7 @@
    "name": "glbchunk.py",
    "stem": "glbchunk",
    "loc": 264,
-   "inbound": 17,
+   "inbound": 19,
    "tier": "LIVE",
    "docs": 0,
    "from": [
@@ -6680,18 +11843,49 @@
     "obj_facing.py",
     "obj_three.py",
     "part_peek.py",
+    "riglib.py",
     "run.py",
     "split_gate.py",
     "test_glb_cloud.py",
     "test_glb_meshopt.py",
+    "uv_overlap.py",
     "viewer_serve.py"
+   ]
+  },
+  {
+   "name": "measure_metrics.py",
+   "stem": "measure_metrics",
+   "loc": 136,
+   "inbound": 19,
+   "tier": "LIVE",
+   "docs": 0,
+   "from": [
+    "breadth_ab.py",
+    "chain_gate.py",
+    "glb_ruler.py",
+    "heat_dump.py",
+    "long_edge_cut.py",
+    "pose_sweep.py",
+    "procedural_weight_probe.py",
+    "riglib.py",
+    "ruler_compare.py",
+    "seam_band_probe.py",
+    "spike_saliency.py",
+    "spine_split_probe.py",
+    "stretch_view.py",
+    "test_bind_gate.py",
+    "test_measure_metrics.py",
+    "weight_bind_probe.py",
+    "weight_fix_probe.py",
+    "weight_heat.py",
+    "weight_slot_fix.py"
    ]
   },
   {
    "name": "mesh_topo.py",
    "stem": "mesh_topo",
    "loc": 88,
-   "inbound": 17,
+   "inbound": 19,
    "tier": "LIVE",
    "docs": 0,
    "from": [
@@ -6706,8 +11900,10 @@
     "pmx_peek.py",
     "preview_parts.py",
     "rigcheck_tools.py",
+    "shell_map.py",
     "shell_slice.py",
     "show_island.py",
+    "sleeve_isolate.py",
     "test_mesh_topo.py",
     "test_regression.py",
     "uv_conncomp_probe.py",
@@ -6715,37 +11911,40 @@
    ]
   },
   {
-   "name": "render_common.py",
-   "stem": "render_common",
-   "loc": 270,
-   "inbound": 17,
+   "name": "part_peek.py",
+   "stem": "part_peek",
+   "loc": 638,
+   "inbound": 20,
    "tier": "LIVE",
    "docs": 0,
    "from": [
-    "anim_render.py",
-    "bind_views.py",
-    "bone_inside.py",
-    "mesh_render.py",
-    "pack_textures.py",
-    "pose_shot.py",
-    "pose_sweep.py",
-    "preview_parts.py",
-    "ref_overlay_render.py",
-    "shot_engine.py",
-    "shot_turnaround.py",
-    "shotlib.py",
-    "smart_render.py",
-    "test_shot_contract.py",
-    "toollint.py",
-    "turntable_render.py",
-    "view_compare.py"
+    "e1_gate.py",
+    "e1_synthetic_test.py",
+    "genintake.py",
+    "obj_three.py",
+    "rigcheck_tools.py",
+    "rigfit.py",
+    "s3gate.py",
+    "selfint_peek.py",
+    "suspect_render.py",
+    "test_face_pressure.py",
+    "test_freshness_states.py",
+    "test_glb_cloud.py",
+    "test_mesh_topology.py",
+    "test_part_table.py",
+    "test_raw.py",
+    "test_regression.py",
+    "test_rigfit_readout.py",
+    "test_s3gate.py",
+    "variant_scan.py",
+    "variant_select.py"
    ]
   },
   {
    "name": "uv_peek.py",
    "stem": "uv_peek",
    "loc": 370,
-   "inbound": 18,
+   "inbound": 20,
    "tier": "LIVE",
    "docs": 0,
    "from": [
@@ -6764,45 +11963,50 @@
     "test_freshness_states.py",
     "test_regression.py",
     "test_uv_peek.py",
+    "uv_chart_shape.py",
     "uv_island_stats.py",
+    "uv_seam_metrics.py",
     "variant_scan.py",
     "variant_select.py"
    ]
   },
   {
-   "name": "part_peek.py",
-   "stem": "part_peek",
-   "loc": 537,
-   "inbound": 19,
+   "name": "render_common.py",
+   "stem": "render_common",
+   "loc": 324,
+   "inbound": 22,
    "tier": "LIVE",
    "docs": 0,
    "from": [
-    "e1_gate.py",
-    "e1_synthetic_test.py",
-    "genintake.py",
-    "obj_three.py",
-    "rigcheck_tools.py",
-    "rigfit.py",
-    "s3gate.py",
-    "selfint_peek.py",
-    "test_face_pressure.py",
-    "test_freshness_states.py",
-    "test_glb_cloud.py",
-    "test_mesh_topology.py",
-    "test_part_table.py",
-    "test_raw.py",
-    "test_regression.py",
-    "test_rigfit_readout.py",
-    "test_s3gate.py",
-    "variant_scan.py",
-    "variant_select.py"
+    "anim_render.py",
+    "bind_views.py",
+    "bone_inside.py",
+    "ik_shot.py",
+    "mesh_render.py",
+    "pack_textures.py",
+    "pose_shot.py",
+    "pose_sweep.py",
+    "preview_parts.py",
+    "ref_overlay_render.py",
+    "riglib.py",
+    "section_compare.py",
+    "shot_engine.py",
+    "shot_turnaround.py",
+    "shotlib.py",
+    "smart_render.py",
+    "stretch_view.py",
+    "test_render_unify.py",
+    "test_shot_contract.py",
+    "toollint.py",
+    "turntable_render.py",
+    "view_compare.py"
    ]
   },
   {
    "name": "shotlib.py",
    "stem": "shotlib",
    "loc": 789,
-   "inbound": 21,
+   "inbound": 22,
    "tier": "LIVE",
    "docs": 0,
    "from": [
@@ -6812,6 +12016,7 @@
     "hair_cut.py",
     "leak_preview.py",
     "mesh_render.py",
+    "part_suite.py",
     "pose_shot.py",
     "render_common.py",
     "rigcheck_tools.py",
@@ -6832,7 +12037,7 @@
   {
    "name": "status_scan.py",
    "stem": "status_scan",
-   "loc": 2571,
+   "loc": 2586,
    "inbound": 27,
    "tier": "LIVE",
    "docs": 0,
@@ -6867,17 +12072,141 @@
    ]
   },
   {
+   "name": "pose_sweep.py",
+   "stem": "pose_sweep",
+   "loc": 550,
+   "inbound": 30,
+   "tier": "LIVE",
+   "docs": 0,
+   "from": [
+    "bind_gate.py",
+    "bone_views.py",
+    "chain_gate.py",
+    "glb_ruler.py",
+    "hand_finger_bones.py",
+    "hand_pose.py",
+    "hand_stub_del.py",
+    "hand_stub_mound.py",
+    "heat_dump.py",
+    "long_edge_cut.py",
+    "long_edge_probe.py",
+    "penetration_util.py",
+    "probe_helpers_equiv.py",
+    "procedural_weight_probe.py",
+    "riglib.py",
+    "ruler_compare.py",
+    "seam_audit.py",
+    "section_matrix.py",
+    "spike_saliency.py",
+    "spine_split_probe.py",
+    "stretch_view.py",
+    "test_bind_gate.py",
+    "test_gate_edge.py",
+    "test_pose_sweep.py",
+    "weight_bind_probe.py",
+    "weight_cross.py",
+    "weight_diff.py",
+    "weight_fix_apply.py",
+    "weight_fix_probe.py",
+    "weight_heat.py"
+   ]
+  },
+  {
+   "name": "pose_util.py",
+   "stem": "pose_util",
+   "loc": 78,
+   "inbound": 30,
+   "tier": "LIVE",
+   "docs": 0,
+   "from": [
+    "bind_views.py",
+    "breadth_ab.py",
+    "glb_ruler.py",
+    "hair_follow_sweep.py",
+    "leak_preview.py",
+    "leg_probe.py",
+    "long_edge_cut.py",
+    "param_sweep.py",
+    "part_suite.py",
+    "pis_probe.py",
+    "pose_evidence.py",
+    "pose_shot.py",
+    "pose_sweep.py",
+    "probe_helpers_equiv.py",
+    "procedural_weight_probe.py",
+    "proof_marks.py",
+    "response_probe.py",
+    "riglib.py",
+    "seam_band_probe.py",
+    "section_compare.py",
+    "section_matrix.py",
+    "shotlib.py",
+    "shots_compare.py",
+    "stress_shot.py",
+    "stretch_view.py",
+    "test_pose_util.py",
+    "weight_bind_probe.py",
+    "weight_fix_probe.py",
+    "weight_rebind.py",
+    "weight_slot_fix.py"
+   ]
+  },
+  {
+   "name": "testkit.py",
+   "stem": "testkit",
+   "loc": 146,
+   "inbound": 31,
+   "tier": "LIVE",
+   "docs": 0,
+   "from": [
+    "test_bind_audit.py",
+    "test_bind_flow.py",
+    "test_body_meter.py",
+    "test_bone_views.py",
+    "test_defrig_build.py",
+    "test_eye_island.py",
+    "test_gate_cache.py",
+    "test_gate_snapshot.py",
+    "test_glb_morph.py",
+    "test_hand_accept.py",
+    "test_hand_finger_bones.py",
+    "test_hand_pose.py",
+    "test_hand_views.py",
+    "test_hand_web_blend.py",
+    "test_hand_web_cut.py",
+    "test_head_follow.py",
+    "test_mesh_guard.py",
+    "test_metrics_pure.py",
+    "test_part_split.py",
+    "test_probe_policy.py",
+    "test_run_hand.py",
+    "test_script_audit.py",
+    "test_shell_slice.py",
+    "test_shot_base.py",
+    "test_shot_pixgate.py",
+    "test_shot_track.py",
+    "test_split_gate.py",
+    "test_tool_registry.py",
+    "test_uv_hot_view.py",
+    "test_weight_cross.py",
+    "test_weight_rebind.py"
+   ]
+  },
+  {
    "name": "run.py",
    "stem": "run",
-   "loc": 5504,
-   "inbound": 40,
+   "loc": 6394,
+   "inbound": 48,
    "tier": "LIVE",
    "docs": 0,
    "from": [
     "archive.py",
     "code_index.py",
+    "deliver_shots.py",
+    "deliver_whitelist.py",
     "docs_lint.py",
     "gate_snap.py",
+    "gate_snapshot.py",
     "hot_sidecar_backfill.py",
     "name_lint_baseline.py",
     "postbind_suite.py",
@@ -6891,24 +12220,29 @@
     "test_code_index.py",
     "test_consumer_ledger.py",
     "test_deliver_rc.py",
+    "test_deliver_shots.py",
     "test_deliver_split_gate.py",
     "test_die.py",
     "test_doctor_readonly.py",
     "test_eyediag_render.py",
     "test_eyediag_snapshot.py",
+    "test_gate_nested_cache.py",
     "test_layout_names.py",
     "test_ledger_metrics.py",
     "test_ledger_reach.py",
     "test_ledgerdrift.py",
     "test_magnitude.py",
+    "test_probe_blocked.py",
     "test_raw.py",
     "test_regression.py",
     "test_relink.py",
     "test_relink_stamp.py",
+    "test_run_hand.py",
     "test_skillnum.py",
     "test_skillxref.py",
     "test_texlink.py",
     "test_texstamp.py",
+    "test_tool_registry.py",
     "test_view_contract.py",
     "toollint.py",
     "toollint_rules.py",
@@ -6919,22 +12253,28 @@
   {
    "name": "riglib.py",
    "stem": "riglib",
-   "loc": 661,
-   "inbound": 71,
+   "loc": 1046,
+   "inbound": 134,
    "tier": "LIVE",
    "docs": 0,
    "from": [
     "add_island_bones.py",
     "anim_defect_export.py",
+    "anim_ik_run.py",
+    "anim_ik_walk.py",
     "anim_limits.py",
+    "anim_min.py",
     "anim_playback.py",
     "anim_probe.py",
+    "anim_probe_nonla.py",
     "anim_render.py",
     "anim_rot_probe.py",
     "anim_walkgen.py",
     "animlib_export.py",
     "animlib_extract.py",
+    "arm_torso_probe.py",
     "asset_rig_frame.py",
+    "backfill_shot_manifest.py",
     "bend_probe.py",
     "bind_audit.py",
     "bind_contract.py",
@@ -6943,45 +12283,96 @@
     "bone_cover.py",
     "bone_extent.py",
     "bone_inside.py",
+    "bone_map_check.py",
     "bone_solid.py",
+    "build_head_crop.py",
+    "build_head_crop_shells.py",
+    "chain_gate.py",
     "component_audit.py",
+    "cut_head.py",
     "defect_export.py",
     "deform_controls_sweep.py",
+    "deliver_shots.py",
+    "deliver_shots_audit.py",
+    "deliver_snapshot.py",
+    "dual_evidence_audit.py",
+    "dupfunc_scan.py",
+    "edge_weights.py",
+    "facing.py",
+    "fbx_rig_dump.py",
     "fix_weights.py",
+    "follow_rate.py",
+    "frame_heat.py",
     "frame_worst.py",
+    "gate_cache.py",
+    "gate_snapshot.py",
     "geo_rig.py",
     "geodesic_bind.py",
     "glb_export.py",
     "glb_probe.py",
+    "glb_ruler.py",
+    "glb_texture_peek.py",
+    "glb_uv_peek.py",
     "group_color.py",
     "hair_follow_sweep.py",
     "head_follow.py",
     "hilite_render.py",
+    "ik_accept.py",
     "ikfk_wire.py",
     "island_motion_bind.py",
+    "joint_loops.py",
+    "joints_from_skeleton.py",
+    "layout_audit.py",
     "leak_preview.py",
+    "ledger.py",
+    "leg_probe.py",
     "limb_probe.py",
+    "long_edge_cut.py",
+    "long_edge_probe.py",
     "mesh_render.py",
+    "mesh_stats.py",
+    "mesh_struct.py",
+    "mesh_sweep.py",
     "misbind_audit.py",
     "normals_audit.py",
     "obj_facing.py",
+    "pack_textures.py",
     "paint_by_bone.py",
+    "pair_scan.py",
     "part_color.py",
     "part_split.py",
+    "part_suite.py",
+    "peak_band.py",
     "pose_check.py",
     "pose_edge_by_obj.py",
     "pose_render.py",
     "pose_shot.py",
+    "pose_sweep.py",
     "preview_parts.py",
     "probe_deform.py",
+    "probe_helpers_equiv.py",
+    "procedural_weight_probe.py",
+    "puff_lab.py",
     "redo_idlewalk.py",
     "ref_overlay_render.py",
+    "repo_hygiene.py",
     "rig_anatomy.py",
     "rtt_tripo.py",
+    "seam_band_probe.py",
     "seam_slip.py",
+    "shape_gate.py",
+    "shot.py",
+    "shot_audit.py",
+    "shot_engine.py",
+    "shot_shadow.py",
     "show_island.py",
+    "spike_saliency.py",
+    "spine_split_probe.py",
+    "split_head_body.py",
+    "tear_pred.py",
     "test_anim_readout.py",
     "test_regression.py",
+    "test_render_unify.py",
     "test_weight_probe.py",
     "toollint.py",
     "tripo_anim_apply.py",
@@ -6991,8 +12382,14 @@
     "turntable_render.py",
     "uv_conncomp_probe.py",
     "uv_layout_png.py",
+    "uv_pack_groups.py",
+    "uv_weld_pack.py",
     "view_compare.py",
+    "weight_bind_probe.py",
+    "weight_fix_apply.py",
+    "weight_fix_probe.py",
     "weight_probe.py",
+    "weight_slot_fix.py",
     "worst_edges.py",
     "xfer_weights.py"
    ]
@@ -7000,8 +12397,8 @@
   {
    "name": "rigcheck_util.py",
    "stem": "rigcheck_util",
-   "loc": 1414,
-   "inbound": 319,
+   "loc": 1615,
+   "inbound": 387,
    "tier": "LIVE",
    "docs": 0,
    "from": [
@@ -7015,13 +12412,17 @@
     "archive.py",
     "arp_headless_patch.py",
     "attribute_deform.py",
+    "back_panel_fix.py",
     "backup_manifest.py",
+    "baseline_readings.py",
     "batch_shots_backfill.py",
     "bend_probe.py",
     "bind_audit.py",
+    "bind_cov.py",
     "bind_flow.py",
     "bind_gate.py",
     "bind_priority.py",
+    "bind_sweep.py",
     "bind_views.py",
     "binding_sanity.py",
     "bl_bridge.py",
@@ -7030,6 +12431,7 @@
     "bone_extent.py",
     "bone_inside.py",
     "bone_solid.py",
+    "bone_views.py",
     "bootstrap_assets.py",
     "cdp_harness.py",
     "claim_scope.py",
@@ -7041,6 +12443,8 @@
     "component_audit.py",
     "criterion_probe.py",
     "critique_log.py",
+    "cross_contrib_probe.py",
+    "ctrl_bind.py",
     "dead_evidence_report.py",
     "defect_export.py",
     "defect_inv.py",
@@ -7048,6 +12452,9 @@
     "deform_edge_forensics.py",
     "defrig_build.py",
     "deliver_layout.py",
+    "deliver_shots_audit.py",
+    "deliver_whitelist.py",
+    "detach_hand.py",
     "dimension_check.py",
     "discrim_power.py",
     "docdup.py",
@@ -7063,12 +12470,18 @@
     "eyediag_draw.py",
     "face_crop.py",
     "file_dedup.py",
+    "finger_count.py",
     "fix_joints_sym.py",
     "fix_weights.py",
     "flowcheck.py",
+    "follow_rate.py",
+    "foot_cross_repair.py",
+    "foreign_weight_probe.py",
     "frame_worst.py",
+    "freeze_prune.py",
     "gap_offset.py",
     "gate_snap.py",
+    "gate_snapshot.py",
     "gen3d_fetch.py",
     "gen_into_outfit.py",
     "genintake.py",
@@ -7086,15 +12499,30 @@
     "guard.py",
     "hair_cut.py",
     "hair_follow_sweep.py",
+    "hair_spring.py",
+    "hand_accept.py",
+    "hand_dead_probe.py",
+    "hand_follow.py",
+    "hand_geo_guard.py",
+    "hand_joint_ring.py",
+    "hand_pose.py",
+    "hand_stub_del.py",
+    "hand_stub_mound.py",
+    "hand_views.py",
+    "hand_web_blend.py",
+    "hand_web_cut.py",
+    "handskirt.py",
     "head_align_apply.py",
     "head_align_report.py",
     "head_align_search.py",
     "head_align_viz.py",
     "head_follow.py",
     "head_split_scan.py",
+    "heat_dump.py",
     "hilite_render.py",
     "home_shot.py",
     "hot_sidecar_backfill.py",
+    "ik_accept.py",
     "ikfk_wire.py",
     "intake_watch.py",
     "island_motion_bind.py",
@@ -7103,10 +12531,14 @@
     "layout_audit.py",
     "layout_scan.py",
     "leak_preview.py",
+    "ledger.py",
     "limb_geom.py",
     "limb_probe.py",
+    "loc_budget.py",
     "magnitude.py",
     "manifest.py",
+    "manifest_check.py",
+    "mesh_si.py",
     "mesh_stats.py",
     "mesh_sweep.py",
     "mesh_topo.py",
@@ -7114,6 +12546,7 @@
     "mesh_view.py",
     "misbind_audit.py",
     "multipart_audit.py",
+    "neck_ramp.py",
     "new_asset.py",
     "nla_diag.py",
     "normalize_asset_paths.py",
@@ -7124,11 +12557,18 @@
     "obj_peek.py",
     "obj_three.py",
     "paint_by_bone.py",
+    "pair_scan.py",
     "part_features.py",
     "part_peek.py",
+    "part_retarget.py",
+    "part_sheet.py",
     "part_split.py",
+    "part_suite.py",
     "part_zone_rebind.py",
     "parts_tab_check.py",
+    "peak_band.py",
+    "pmx_band_summary.py",
+    "pmx_joint_band_summary.py",
     "pmx_peek.py",
     "pose_audit.py",
     "pose_check.py",
@@ -7137,12 +12577,15 @@
     "pose_render.py",
     "pose_shot.py",
     "pose_sweep.py",
+    "probe_batch7_equiv.py",
     "probe_deform.py",
+    "probe_seg_dist_equiv.py",
     "proof_marks.py",
     "readout_audit.py",
     "ref_audit.py",
     "ref_overlay.py",
     "ref_overlay_render.py",
+    "refgraph.py",
     "relocate_paths.py",
     "rename_ref_slots.py",
     "render_registry_check.py",
@@ -7153,26 +12596,37 @@
     "rigfit.py",
     "run.py",
     "s3gate.py",
+    "seam_band_probe.py",
     "seam_core.py",
     "seam_real_probe.py",
     "seam_slip.py",
+    "section_compare.py",
+    "section_matrix.py",
+    "section_snapshot.py",
     "selfint_peek.py",
+    "sheet_usage.py",
     "shell_list_audit.py",
     "shell_slice.py",
     "shot_audit.py",
     "shot_base.py",
+    "shot_shadow.py",
     "shot_turnaround.py",
     "shotlib.py",
     "show_island.py",
+    "side_sanitize.py",
     "skill_cmd_check.py",
     "skirt_rig.py",
     "smart_joints.py",
+    "source_scan.py",
     "spec.py",
+    "spike_saliency.py",
     "split_audit.py",
     "split_gate.py",
     "spring_probe.py",
     "status_scan.py",
     "status_schema.py",
+    "stretch_view.py",
+    "suspect_render.py",
     "tab_insights_check.py",
     "target_pick.py",
     "tear_pred.py",
@@ -7185,6 +12639,7 @@
     "test_archived_refs.py",
     "test_area3d.py",
     "test_area_weight.py",
+    "test_batch_guard.py",
     "test_bind_audit.py",
     "test_bind_flow.py",
     "test_bind_gate.py",
@@ -7196,6 +12651,7 @@
     "test_clayqa.py",
     "test_cli_json.py",
     "test_consumer_ledger.py",
+    "test_content_energy.py",
     "test_defect_guard.py",
     "test_defect_inv.py",
     "test_deform_forensics.py",
@@ -7214,7 +12670,6 @@
     "test_flowcheck_target.py",
     "test_freshness_states.py",
     "test_fsmemo.py",
-    "test_gate_cache.py",
     "test_gate_refreeze.py",
     "test_gen_into_outfit.py",
     "test_geo_readout.py",
@@ -7222,9 +12677,12 @@
     "test_glb_export.py",
     "test_glb_morph.py",
     "test_glb_tex_dump.py",
-    "test_head_follow.py",
+    "test_ik_dual_side.py",
+    "test_ik_sampledge.py",
     "test_image_size.py",
     "test_intake_refs.py",
+    "test_joint_prior.py",
+    "test_joint_warp.py",
     "test_layout_audit.py",
     "test_layout_names.py",
     "test_ledger_metrics.py",
@@ -7238,15 +12696,17 @@
     "test_obj_three_uv.py",
     "test_outfit_scope.py",
     "test_pair_readout_name.py",
-    "test_part_split.py",
+    "test_part_retarget.py",
     "test_path_portability.py",
     "test_pmx_peek.py",
     "test_raw.py",
+    "test_regen_guard.py",
     "test_regression.py",
     "test_relink.py",
     "test_relink_stamp.py",
     "test_reports_root.py",
     "test_resolution_plan.py",
+    "test_rig_health.py",
     "test_rig_task.py",
     "test_rule_rev.py",
     "test_s3gate.py",
@@ -7263,7 +12723,6 @@
     "test_seam_texture_source_gate.py",
     "test_selfint_fast.py",
     "test_sha256_of.py",
-    "test_shell_slice.py",
     "test_side.py",
     "test_skillnum.py",
     "test_skillxref.py",
@@ -7285,8 +12744,8 @@
     "test_variant_scan.py",
     "test_verdict.py",
     "test_weight_probe.py",
-    "test_weight_rebind.py",
     "test_weight_util.py",
+    "testkit.py",
     "tex_probe.py",
     "texture_sources.py",
     "texture_structure_probe.py",
@@ -7297,6 +12756,7 @@
     "turntable_render.py",
     "unbound_scan.py",
     "uv_area_budget.py",
+    "uv_diag_viz.py",
     "uv_hot_check.py",
     "uv_island_stats.py",
     "uv_ledger_probe.py",
@@ -7317,13 +12777,18 @@
     "vrm_inject.py",
     "vtabs_config_check.py",
     "weight_audit.py",
+    "weight_cross.py",
+    "weight_heat.py",
     "weight_inventory.py",
+    "weight_ops.py",
     "weight_probe.py",
     "weight_rebind.py",
+    "weight_slot_fix.py",
     "weight_smooth.py",
     "weight_spatial.py",
     "weld_remap.py",
-    "worst_edges.py"
+    "worst_edges.py",
+    "xside_legs.py"
    ]
   }
  ]

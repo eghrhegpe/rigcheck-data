@@ -1,0 +1,77 @@
+{
+ "file": "cross.blend",
+ "region": "foot",
+ "muted_actions": [],
+ "sides": {
+  "L": {
+   "n": 480,
+   "n_box": 480,
+   "box_chain_med": 1.0,
+   "low_n": 0,
+   "S_mm": 269.3,
+   "how": "IK平移 323.2+80.8mm",
+   "p99_mm": 266.658,
+   "p99_over_chain": 0.80621,
+   "max_mm": 266.708,
+   "mass_max": 0.8,
+   "cross_max": 0.8,
+   "cross_verts": 15,
+   "limb_max": 0.0,
+   "limb_verts_gt2": 0,
+   "torso_max": 0.0,
+   "cloth_max": 0.0,
+   "cloth_verts_gt5": 0,
+   "torso_verts_gt5": 0,
+   "other_max": 0.8,
+   "mass_med": 0.0,
+   "verts_over": 15,
+   "verts_gt2": 15,
+   "verts_gt5": 15,
+   "chain_med": 1.0,
+   "hand_med": null,
+   "top_foreign": [
+    [
+     "DEF-foot.R",
+     6.250741199769456
+    ],
+    [
+     "DEF-shin.R.001",
+     5.74925879784636
+    ]
+   ]
+  },
+  "R": {
+   "n": 306,
+   "n_box": 306,
+   "box_chain_med": 1.0,
+   "low_n": 0,
+   "S_mm": 132.7,
+   "how": "IK平移 159.2+39.8mm",
+   "p99_mm": 32.823,
+   "p99_over_chain": 0.09881,
+   "max_mm": 32.885,
+   "mass_max": 0.2,
+   "cross_max": 0.2,
+   "cross_verts": 15,
+   "limb_max": 0.0,
+   "limb_verts_gt2": 0,
+   "torso_max": 0.0,
+   "cloth_max": 0.0,
+   "cloth_verts_gt5": 0,
+   "torso_verts_gt5": 0,
+   "other_max": 0.2,
+   "mass_med": 0.0,
+   "verts_over": 15,
+   "verts_gt2": 15,
+   "verts_gt5": 15,
+   "chain_med": 1.0,
+   "hand_med": null,
+   "top_foreign": [
+    [
+     "DEF-foot.L",
+     3.000000002384187
+    ]
+   ]
+  }
+ }
+}

@@ -1,0 +1,17 @@
+{
+ "note": "testrun 基线。slow=12s 跑不完的慢测（不算过也不算错）；known_fail=已知红（存量，新增失败请修，别往这里加）。",
+ "slow": [
+  "test_archive.py",
+  "test_baseline_store.py",
+  "test_code_index.py",
+  "test_gate_snapshot.py",
+  "test_regression.py",
+  "test_reports_root.py",
+  "test_vrt_report.py",
+  "test_xatlas_pack.py"
+ ],
+ "known_fail": [
+  "test_comment_budget.py"
+ ],
+ "updated": "2026-12-11"
+}

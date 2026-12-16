@@ -1,3 +1,5 @@
+import os as _os, sys as _sys
+_sys.path.insert(0, _os.path.dirname(_os.path.abspath(__file__)))
 import bpy, sys, math
 glb, bone_name, deg, out = sys.argv[-4], sys.argv[-3], float(sys.argv[-2]), sys.argv[-1]
 bpy.ops.wm.read_factory_settings(use_empty=True)

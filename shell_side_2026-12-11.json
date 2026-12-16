@@ -1,0 +1,3039 @@
+{
+ "strong": 0.5,
+ "assets": [
+  {
+   "asset": "bind_koharu_obj8k__linked.glb",
+   "path": "_archive/work-2026-12-10/.work/linkfix_2026-12-10/bind_koharu_obj8k__linked.glb",
+   "tier": "A",
+   "bones": 73,
+   "sided_bones": 66,
+   "meshes": [
+    {
+     "mesh": "body",
+     "verts": 57905,
+     "cls": "BILATERAL",
+     "shareL": 0.476,
+     "shareR": 0.524,
+     "judged": 27986,
+     "wrong_v": 242,
+     "wrong": null,
+     "wrong_strong": null
+    }
+   ],
+   "axis": [
+    1.0,
+    0.0
+   ],
+   "mid_xy": [
+    0.0,
+    -0.2
+   ],
+   "axis_src": "pairs33",
+   "meshes_total": 1,
+   "meshes_one_sided": 0,
+   "verts": 0,
+   "wrong": 0,
+   "wrong_pct": 0.0,
+   "wrong_strong": 0,
+   "judged_v": 27986,
+   "wrong_v": 242,
+   "wrong_v_pct": 0.42
+  },
+  {
+   "asset": "bind_koharu_obj8k_split__linked.glb",
+   "path": "_archive/work-2026-12-10/.work/linkfix_2026-12-10/bind_koharu_obj8k_split__linked.glb",
+   "tier": "A",
+   "bones": 73,
+   "sided_bones": 66,
+   "meshes": [
+    {
+     "mesh": "arm_L",
+     "verts": 3117,
+     "cls": "ONE_SIDED",
+     "shareL": 1.0,
+     "shareR": 0.0,
+     "judged": 3023,
+     "wrong_v": 0,
+     "wrong": 0,
+     "wrong_strong": 0
+    },
+    {
+     "mesh": "arm_R",
+     "verts": 3166,
+     "cls": "ONE_SIDED",
+     "shareL": 0.0,
+     "shareR": 1.0,
+     "judged": 3072,
+     "wrong_v": 0,
+     "wrong": 0,
+     "wrong_strong": 0
+    },
+    {
+     "mesh": "body",
+     "verts": 7525,
+     "cls": "BILATERAL",
+     "shareL": 0.516,
+     "shareR": 0.484,
+     "judged": 6022,
+     "wrong_v": 2,
+     "wrong": null,
+     "wrong_strong": null
+    },
+    {
+     "mesh": "brow_L",
+     "verts": 172,
+     "cls": "NO_SIDE_W",
+     "shareL": 1.0,
+     "shareR": 0.0,
+     "judged": 0,
+     "wrong_v": 0,
+     "wrong": 0,
+     "wrong_strong": 0
+    },
+    {
+     "mesh": "brow_R",
+     "verts": 213,
+     "cls": "NO_SIDE_W",
+     "shareL": 0.0,
+     "shareR": 1.0,
+     "judged": 0,
+     "wrong_v": 0,
+     "wrong": 0,
+     "wrong_strong": 0
+    },
+    {
+     "mesh": "brow_tail_R",
+     "verts": 57,
+     "cls": "NO_SIDE_W",
+     "shareL": 0.0,
+     "shareR": 1.0,
+     "judged": 0,
+     "wrong_v": 0,
+     "wrong": 0,
+     "wrong_strong": 0
+    },
+    {
+     "mesh": "eyelid_L",
+     "verts": 513,
+     "cls": "NO_SIDE_W",
+     "shareL": 1.0,
+     "shareR": 0.0,
+     "judged": 0,
+     "wrong_v": 0,
+     "wrong": 0,
+     "wrong_strong": 0
+    },
+    {
+     "mesh": "eyelid_R",
+     "verts": 422,
+     "cls": "NO_SIDE_W",
+     "shareL": 0.0,
+     "shareR": 1.0,
+     "judged": 0,
+     "wrong_v": 0,
+     "wrong": 0,
+     "wrong_strong": 0
+    },
+    {
+     "mesh": "face",
+     "verts": 2718,
+     "cls": "BILATERAL",
+     "shareL": 0.51,
+     "shareR": 0.49,
+     "judged": 0,
+     "wrong_v": 0,
+     "wrong": null,
+     "wrong_strong": null
+    },
+    {
+     "mesh": "glint_L_01",
+     "verts": 22,
+     "cls": "NO_SIDE_W",
+     "shareL": 1.0,
+     "shareR": 0.0,
+     "judged": 0,
+     "wrong_v": 0,
+     "wrong": 0,
+     "wrong_strong": 0
+    },
+    {
+     "mesh": "glint_L_02",
+     "verts": 32,
+     "cls": "NO_SIDE_W",
+     "shareL": 1.0,
+     "shareR": 0.0,
+     "judged": 0,
+     "wrong_v": 0,
+     "wrong": 0,
+     "wrong_strong": 0
+    },
+    {
+     "mesh": "glint_R_01",
+     "verts": 26,
+     "cls": "NO_SIDE_W",
+     "shareL": 0.0,
+     "shareR": 1.0,
+     "judged": 0,
+     "wrong_v": 0,
+     "wrong": 0,
+     "wrong_strong": 0
+    },
+    {
+     "mesh": "glint_R_02",
+     "verts": 36,
+     "cls": "NO_SIDE_W",
+     "shareL": 0.0,
+     "shareR": 1.0,
+     "judged": 0,
+     "wrong_v": 0,
+     "wrong": 0,
+     "wrong_strong": 0
+    },
+    {
+     "mesh": "hair_bun_L",
+     "verts": 1386,
+     "cls": "NO_SIDE_W",
+     "shareL": 1.0,
+     "shareR": 0.0,
+     "judged": 0,
+     "wrong_v": 0,
+     "wrong": 0,
+     "wrong_strong": 0
+    },
+    {
+     "mesh": "hair_bun_R",
+     "verts": 1356,
+     "cls": "NO_SIDE_W",
+     "shareL": 0.0,
+     "shareR": 1.0,
+     "judged": 0,
+     "wrong_v": 0,
+     "wrong": 0,
+     "wrong_strong": 0
+    },
+    {
+     "mesh": "hair_cap",
+     "verts": 1179,
+     "cls": "BILATERAL",
+     "shareL": 0.521,
+     "shareR": 0.479,
+     "judged": 0,
+     "wrong_v": 0,
+     "wrong": null,
+     "wrong_strong": null
+    },
+    {
+     "mesh": "hair_tail_L",
+     "verts": 932,
+     "cls": "ONE_SIDED",
+     "shareL": 1.0,
+     "shareR": 0.0,
+     "judged": 326,
+     "wrong_v": 0,
+     "wrong": 0,
+     "wrong_strong": 0
+    },
+    {
+     "mesh": "hair_tail_R",
+     "verts": 865,
+     "cls": "ONE_SIDED",
+     "shareL": 0.0,
+     "shareR": 1.0,
+     "judged": 290,
+     "wrong_v": 0,
+     "wrong": 0,
+     "wrong_strong": 0
+    },
+    {
+     "mesh": "iris_L",
+     "verts": 42,
+     "cls": "NO_SIDE_W",
+     "shareL": 1.0,
+     "shareR": 0.0,
+     "judged": 0,
+     "wrong_v": 0,
+     "wrong": 0,
+     "wrong_strong": 0
+    },
+    {
+     "mesh": "iris_R",
+     "verts": 40,
+     "cls": "NO_SIDE_W",
+     "shareL": 0.0,
+     "shareR": 1.0,
+     "judged": 0,
+     "wrong_v": 0,
+     "wrong": 0,
+     "wrong_strong": 0
+    },
+    {
+     "mesh": "kimono_01",
+     "verts": 5505,
+     "cls": "BILATERAL",
+     "shareL": 0.484,
+     "shareR": 0.516,
+     "judged": 2928,
+     "wrong_v": 17,
+     "wrong": null,
+     "wrong_strong": null
+    },
+    {
+     "mesh": "kimono_02",
+     "verts": 3509,
+     "cls": "BILATERAL",
+     "shareL": 0.414,
+     "shareR": 0.586,
+     "judged": 95,
+     "wrong_v": 28,
+     "wrong": null,
+     "wrong_strong": null
+    },
+    {
+     "mesh": "kimono_03",
+     "verts": 3004,
+     "cls": "BILATERAL",
+     "shareL": 0.472,
+     "shareR": 0.528,
+     "judged": 535,
+     "wrong_v": 55,
+     "wrong": null,
+     "wrong_strong": null
+    },
+    {
+     "mesh": "lash_L",
+     "verts": 183,
+     "cls": "NO_SIDE_W",
+     "shareL": 1.0,
+     "shareR": 0.0,
+     "judged": 0,
+     "wrong_v": 0,
+     "wrong": 0,
+     "wrong_strong": 0
+    },
+    {
+     "mesh": "lash_lower_L",
+     "verts": 44,
+     "cls": "NO_SIDE_W",
+     "shareL": 1.0,
+     "shareR": 0.0,
+     "judged": 0,
+     "wrong_v": 0,
+     "wrong": 0,
+     "wrong_strong": 0
+    },
+    {
+     "mesh": "lash_lower_R",
+     "verts": 54,
+     "cls": "NO_SIDE_W",
+     "shareL": 0.0,
+     "shareR": 1.0,
+     "judged": 0,
+     "wrong_v": 0,
+     "wrong": 0,
+     "wrong_strong": 0
+    },
+    {
+     "mesh": "lash_R",
+     "verts": 162,
+     "cls": "NO_SIDE_W",
+     "shareL": 0.0,
+     "shareR": 1.0,
+     "judged": 0,
+     "wrong_v": 0,
+     "wrong": 0,
+     "wrong_strong": 0
+    },
+    {
+     "mesh": "lash_upper_L",
+     "verts": 47,
+     "cls": "NO_SIDE_W",
+     "shareL": 1.0,
+     "shareR": 0.0,
+     "judged": 0,
+     "wrong_v": 0,
+     "wrong": 0,
+     "wrong_strong": 0
+    },
+    {
+     "mesh": "lash_upper_R",
+     "verts": 54,
+     "cls": "NO_SIDE_W",
+     "shareL": 0.0,
+     "shareR": 1.0,
+     "judged": 0,
+     "wrong_v": 0,
+     "wrong": 0,
+     "wrong_strong": 0
+    },
+    {
+     "mesh": "mouth_inner",
+     "verts": 162,
+     "cls": "BILATERAL",
+     "shareL": 0.5,
+     "shareR": 0.5,
+     "judged": 0,
+     "wrong_v": 0,
+     "wrong": null,
+     "wrong_strong": null
+    },
+    {
+     "mesh": "mouth_lower",
+     "verts": 349,
+     "cls": "BILATERAL",
+     "shareL": 0.542,
+     "shareR": 0.458,
+     "judged": 0,
+     "wrong_v": 0,
+     "wrong": null,
+     "wrong_strong": null
+    },
+    {
+     "mesh": "mouth_upper",
+     "verts": 740,
+     "cls": "NO_SIDE_W",
+     "shareL": 0.088,
+     "shareR": 0.912,
+     "judged": 0,
+     "wrong_v": 0,
+     "wrong": 0,
+     "wrong_strong": 0
+    },
+    {
+     "mesh": "neck_head",
+     "verts": 2878,
+     "cls": "BILATERAL",
+     "shareL": 0.482,
+     "shareR": 0.518,
+     "judged": 3,
+     "wrong_v": 0,
+     "wrong": null,
+     "wrong_strong": null
+    },
+    {
+     "mesh": "obi_band",
+     "verts": 866,
+     "cls": "BILATERAL",
+     "shareL": 0.499,
+     "shareR": 0.501,
+     "judged": 0,
+     "wrong_v": 0,
+     "wrong": null,
+     "wrong_strong": null
+    },
+    {
+     "mesh": "obi_bow_01",
+     "verts": 2416,
+     "cls": "NO_SIDE_W",
+     "shareL": 0.1,
+     "shareR": 0.9,
+     "judged": 0,
+     "wrong_v": 0,
+     "wrong": 0,
+     "wrong_strong": 0
+    },
+    {
+     "mesh": "obi_bow_02",
+     "verts": 648,
+     "cls": "NO_SIDE_W",
+     "shareL": 1.0,
+     "shareR": 0.0,
+     "judged": 0,
+     "wrong_v": 0,
+     "wrong": 0,
+     "wrong_strong": 0
+    },
+    {
+     "mesh": "shoe_L_01",
+     "verts": 657,
+     "cls": "ONE_SIDED",
+     "shareL": 1.0,
+     "shareR": 0.0,
+     "judged": 657,
+     "wrong_v": 0,
+     "wrong": 0,
+     "wrong_strong": 0
+    },
+    {
+     "mesh": "shoe_L_02",
+     "verts": 493,
+     "cls": "ONE_SIDED",
+     "shareL": 1.0,
+     "shareR": 0.0,
+     "judged": 493,
+     "wrong_v": 0,
+     "wrong": 0,
+     "wrong_strong": 0
+    },
+    {
+     "mesh": "shoe_L_03",
+     "verts": 433,
+     "cls": "ONE_SIDED",
+     "shareL": 1.0,
+     "shareR": 0.0,
+     "judged": 433,
+     "wrong_v": 0,
+     "wrong": 0,
+     "wrong_strong": 0
+    },
+    {
+     "mesh": "shoe_L_04",
+     "verts": 303,
+     "cls": "ONE_SIDED",
+     "shareL": 1.0,
+     "shareR": 0.0,
+     "judged": 303,
+     "wrong_v": 0,
+     "wrong": 0,
+     "wrong_strong": 0
+    },
+    {
+     "mesh": "shoe_L_05",
+     "verts": 212,
+     "cls": "ONE_SIDED",
+     "shareL": 1.0,
+     "shareR": 0.0,
+     "judged": 212,
+     "wrong_v": 0,
+     "wrong": 0,
+     "wrong_strong": 0
+    },
+    {
+     "mesh": "shoe_L_06",
+     "verts": 211,
+     "cls": "ONE_SIDED",
+     "shareL": 1.0,
+     "shareR": 0.0,
+     "judged": 211,
+     "wrong_v": 0,
+     "wrong": 0,
+     "wrong_strong": 0
+    },
+    {
+     "mesh": "shoe_R_01",
+     "verts": 1020,
+     "cls": "ONE_SIDED",
+     "shareL": 0.0,
+     "shareR": 1.0,
+     "judged": 1020,
+     "wrong_v": 0,
+     "wrong": 0,
+     "wrong_strong": 0
+    },
+    {
+     "mesh": "shoe_R_02",
+     "verts": 487,
+     "cls": "ONE_SIDED",
+     "shareL": 0.0,
+     "shareR": 1.0,
+     "judged": 487,
+     "wrong_v": 0,
+     "wrong": 0,
+     "wrong_strong": 0
+    },
+    {
+     "mesh": "shoe_R_03",
+     "verts": 364,
+     "cls": "ONE_SIDED",
+     "shareL": 0.0,
+     "shareR": 1.0,
+     "judged": 364,
+     "wrong_v": 0,
+     "wrong": 0,
+     "wrong_strong": 0
+    },
+    {
+     "mesh": "shoe_R_04",
+     "verts": 421,
+     "cls": "ONE_SIDED",
+     "shareL": 0.0,
+     "shareR": 1.0,
+     "judged": 421,
+     "wrong_v": 0,
+     "wrong": 0,
+     "wrong_strong": 0
+    },
+    {
+     "mesh": "shoe_R_05",
+     "verts": 314,
+     "cls": "ONE_SIDED",
+     "shareL": 0.0,
+     "shareR": 1.0,
+     "judged": 314,
+     "wrong_v": 0,
+     "wrong": 0,
+     "wrong_strong": 0
+    },
+    {
+     "mesh": "shoe_R_06",
+     "verts": 221,
+     "cls": "ONE_SIDED",
+     "shareL": 0.0,
+     "shareR": 1.0,
+     "judged": 221,
+     "wrong_v": 0,
+     "wrong": 0,
+     "wrong_strong": 0
+    },
+    {
+     "mesh": "skirt",
+     "verts": 4392,
+     "cls": "BILATERAL",
+     "shareL": 0.448,
+     "shareR": 0.552,
+     "judged": 2061,
+     "wrong_v": 140,
+     "wrong": null,
+     "wrong_strong": null
+    },
+    {
+     "mesh": "sleeve_trim_L_01",
+     "verts": 1015,
+     "cls": "ONE_SIDED",
+     "shareL": 1.0,
+     "shareR": 0.0,
+     "judged": 591,
+     "wrong_v": 0,
+     "wrong": 0,
+     "wrong_strong": 0
+    },
+    {
+     "mesh": "sleeve_trim_L_02",
+     "verts": 706,
+     "cls": "ONE_SIDED",
+     "shareL": 1.0,
+     "shareR": 0.0,
+     "judged": 706,
+     "wrong_v": 0,
+     "wrong": 0,
+     "wrong_strong": 0
+    },
+    {
+     "mesh": "sleeve_trim_L_03",
+     "verts": 544,
+     "cls": "ONE_SIDED",
+     "shareL": 1.0,
+     "shareR": 0.0,
+     "judged": 544,
+     "wrong_v": 0,
+     "wrong": 0,
+     "wrong_strong": 0
+    },
+    {
+     "mesh": "sleeve_trim_L_04",
+     "verts": 258,
+     "cls": "ONE_SIDED",
+     "shareL": 1.0,
+     "shareR": 0.0,
+     "judged": 258,
+     "wrong_v": 0,
+     "wrong": 0,
+     "wrong_strong": 0
+    },
+    {
+     "mesh": "sleeve_trim_L_05",
+     "verts": 240,
+     "cls": "ONE_SIDED",
+     "shareL": 1.0,
+     "shareR": 0.0,
+     "judged": 240,
+     "wrong_v": 0,
+     "wrong": 0,
+     "wrong_strong": 0
+    },
+    {
+     "mesh": "sleeve_trim_R_01",
+     "verts": 1175,
+     "cls": "ONE_SIDED",
+     "shareL": 0.0,
+     "shareR": 1.0,
+     "judged": 713,
+     "wrong_v": 0,
+     "wrong": 0,
+     "wrong_strong": 0
+    },
+    {
+     "mesh": "sleeve_trim_R_02",
+     "verts": 724,
+     "cls": "ONE_SIDED",
+     "shareL": 0.0,
+     "shareR": 1.0,
+     "judged": 724,
+     "wrong_v": 0,
+     "wrong": 0,
+     "wrong_strong": 0
+    },
+    {
+     "mesh": "sleeve_trim_R_03",
+     "verts": 445,
+     "cls": "ONE_SIDED",
+     "shareL": 0.0,
+     "shareR": 1.0,
+     "judged": 445,
+     "wrong_v": 0,
+     "wrong": 0,
+     "wrong_strong": 0
+    },
+    {
+     "mesh": "sleeve_trim_R_04",
+     "verts": 275,
+     "cls": "ONE_SIDED",
+     "shareL": 0.0,
+     "shareR": 1.0,
+     "judged": 275,
+     "wrong_v": 0,
+     "wrong": 0,
+     "wrong_strong": 0
+    }
+   ],
+   "axis": [
+    1.0,
+    0.0
+   ],
+   "mid_xy": [
+    0.0,
+    -0.2
+   ],
+   "axis_src": "pairs33",
+   "meshes_total": 58,
+   "meshes_one_sided": 47,
+   "verts": 27263,
+   "wrong": 0,
+   "wrong_pct": 0.0,
+   "wrong_strong": 0,
+   "judged_v": 27987,
+   "wrong_v": 242,
+   "wrong_v_pct": 0.41,
+   "worst": {
+    "mesh": "arm_L",
+    "verts": 3117,
+    "cls": "ONE_SIDED",
+    "shareL": 1.0,
+    "shareR": 0.0,
+    "judged": 3023,
+    "wrong_v": 0,
+    "wrong": 0,
+    "wrong_strong": 0
+   }
+  },
+  {
+   "asset": "congyu_jindoufu_v4__linked.glb",
+   "path": "_archive/work-2026-12-10/.work/linkfix_2026-12-10/congyu_jindoufu_v4__linked.glb",
+   "tier": "A",
+   "bones": 73,
+   "sided_bones": 66,
+   "meshes": [
+    {
+     "mesh": "Body",
+     "verts": 32270,
+     "cls": "BILATERAL",
+     "shareL": 0.473,
+     "shareR": 0.527,
+     "judged": 19323,
+     "wrong_v": 110,
+     "wrong": null,
+     "wrong_strong": null
+    }
+   ],
+   "axis": [
+    1.0,
+    0.0
+   ],
+   "mid_xy": [
+    2.1,
+    46.9
+   ],
+   "axis_src": "pairs33",
+   "meshes_total": 1,
+   "meshes_one_sided": 0,
+   "verts": 0,
+   "wrong": 0,
+   "wrong_pct": 0.0,
+   "wrong_strong": 0,
+   "judged_v": 19323,
+   "wrong_v": 110,
+   "wrong_v_pct": 0.34
+  },
+  {
+   "asset": "congyu_school_v4__linked.glb",
+   "path": "_archive/work-2026-12-10/.work/linkfix_2026-12-10/congyu_school_v4__linked.glb",
+   "tier": "A",
+   "bones": 73,
+   "sided_bones": 66,
+   "meshes": [
+    {
+     "mesh": "Body",
+     "verts": 32430,
+     "cls": "BILATERAL",
+     "shareL": 0.541,
+     "shareR": 0.459,
+     "judged": 16750,
+     "wrong_v": 20,
+     "wrong": null,
+     "wrong_strong": null
+    }
+   ],
+   "axis": [
+    1.0,
+    0.0
+   ],
+   "mid_xy": [
+    -17.1,
+    67.8
+   ],
+   "axis_src": "pairs33",
+   "meshes_total": 1,
+   "meshes_one_sided": 0,
+   "verts": 0,
+   "wrong": 0,
+   "wrong_pct": 0.0,
+   "wrong_strong": 0,
+   "judged_v": 16750,
+   "wrong_v": 20,
+   "wrong_v_pct": 0.06
+  },
+  {
+   "asset": "congyu_sym_animated__linked.glb",
+   "path": "_archive/work-2026-12-10/.work/linkfix_2026-12-10/congyu_sym_animated__linked.glb",
+   "tier": "A",
+   "bones": 73,
+   "sided_bones": 66,
+   "meshes": [
+    {
+     "mesh": "Body",
+     "verts": 31883,
+     "cls": "BILATERAL",
+     "shareL": 0.424,
+     "shareR": 0.576,
+     "judged": 15756,
+     "wrong_v": 167,
+     "wrong": null,
+     "wrong_strong": null
+    }
+   ],
+   "axis": [
+    1.0,
+    0.0
+   ],
+   "mid_xy": [
+    -1.4,
+    101.4
+   ],
+   "axis_src": "pairs33",
+   "meshes_total": 1,
+   "meshes_one_sided": 0,
+   "verts": 0,
+   "wrong": 0,
+   "wrong_pct": 0.0,
+   "wrong_strong": 0,
+   "judged_v": 15756,
+   "wrong_v": 167,
+   "wrong_v_pct": 0.52
+  },
+  {
+   "asset": "fangnai_sym_animated__linked.glb",
+   "path": "_archive/work-2026-12-10/.work/linkfix_2026-12-10/fangnai_sym_animated__linked.glb",
+   "tier": "A",
+   "bones": 73,
+   "sided_bones": 66,
+   "meshes": [
+    {
+     "mesh": "Fangnai_Sym_Body",
+     "verts": 50069,
+     "cls": "BILATERAL",
+     "shareL": 0.613,
+     "shareR": 0.387,
+     "judged": 29120,
+     "wrong_v": 1880,
+     "wrong": null,
+     "wrong_strong": null
+    }
+   ],
+   "axis": [
+    1.0,
+    -0.004
+   ],
+   "mid_xy": [
+    9.9,
+    -65.2
+   ],
+   "axis_src": "pairs33",
+   "meshes_total": 1,
+   "meshes_one_sided": 0,
+   "verts": 0,
+   "wrong": 0,
+   "wrong_pct": 0.0,
+   "wrong_strong": 0,
+   "judged_v": 29120,
+   "wrong_v": 1880,
+   "wrong_v_pct": 3.75
+  },
+  {
+   "asset": "koharu_dessert_2k_refit_bind__linked.glb",
+   "path": "_archive/work-2026-12-10/.work/linkfix_2026-12-10/koharu_dessert_2k_refit_bind__linked.glb",
+   "tier": "A",
+   "bones": 36,
+   "sided_bones": 28,
+   "meshes": [
+    {
+     "mesh": "tripo_284eccec_dd81_4e39_8777_7f02b57148fb",
+     "verts": 1058,
+     "cls": "ONE_SIDED",
+     "shareL": 0.0,
+     "shareR": 1.0,
+     "judged": 1058,
+     "wrong_v": 0,
+     "wrong": 0,
+     "wrong_strong": 0
+    },
+    {
+     "mesh": "tripo_284eccec_dd81_4e39_8777_7f02b57148fb.001",
+     "verts": 12,
+     "cls": "ONE_SIDED",
+     "shareL": 0.0,
+     "shareR": 1.0,
+     "judged": 12,
+     "wrong_v": 0,
+     "wrong": 0,
+     "wrong_strong": 0
+    },
+    {
+     "mesh": "tripo_284eccec_dd81_4e39_8777_7f02b57148fb.002",
+     "verts": 67,
+     "cls": "ONE_SIDED",
+     "shareL": 0.0,
+     "shareR": 1.0,
+     "judged": 67,
+     "wrong_v": 0,
+     "wrong": 0,
+     "wrong_strong": 0
+    },
+    {
+     "mesh": "tripo_284eccec_dd81_4e39_8777_7f02b57148fb.003",
+     "verts": 340,
+     "cls": "ONE_SIDED",
+     "shareL": 0.0,
+     "shareR": 1.0,
+     "judged": 340,
+     "wrong_v": 0,
+     "wrong": 0,
+     "wrong_strong": 0
+    },
+    {
+     "mesh": "tripo_284eccec_dd81_4e39_8777_7f02b57148fb.004",
+     "verts": 12,
+     "cls": "ONE_SIDED",
+     "shareL": 0.0,
+     "shareR": 1.0,
+     "judged": 12,
+     "wrong_v": 0,
+     "wrong": 0,
+     "wrong_strong": 0
+    },
+    {
+     "mesh": "tripo_284eccec_dd81_4e39_8777_7f02b57148fb.005",
+     "verts": 13,
+     "cls": "ONE_SIDED",
+     "shareL": 0.0,
+     "shareR": 1.0,
+     "judged": 13,
+     "wrong_v": 0,
+     "wrong": 0,
+     "wrong_strong": 0
+    },
+    {
+     "mesh": "tripo_284eccec_dd81_4e39_8777_7f02b57148fb.006",
+     "verts": 12,
+     "cls": "ONE_SIDED",
+     "shareL": 0.0,
+     "shareR": 1.0,
+     "judged": 12,
+     "wrong_v": 0,
+     "wrong": 0,
+     "wrong_strong": 0
+    },
+    {
+     "mesh": "tripo_284eccec_dd81_4e39_8777_7f02b57148fb.007",
+     "verts": 13,
+     "cls": "ONE_SIDED",
+     "shareL": 0.0,
+     "shareR": 1.0,
+     "judged": 13,
+     "wrong_v": 0,
+     "wrong": 0,
+     "wrong_strong": 0
+    },
+    {
+     "mesh": "tripo_284eccec_dd81_4e39_8777_7f02b57148fb.008",
+     "verts": 12,
+     "cls": "ONE_SIDED",
+     "shareL": 0.0,
+     "shareR": 1.0,
+     "judged": 12,
+     "wrong_v": 0,
+     "wrong": 0,
+     "wrong_strong": 0
+    },
+    {
+     "mesh": "tripo_284eccec_dd81_4e39_8777_7f02b57148fb.009",
+     "verts": 14,
+     "cls": "ONE_SIDED",
+     "shareL": 0.0,
+     "shareR": 1.0,
+     "judged": 14,
+     "wrong_v": 0,
+     "wrong": 0,
+     "wrong_strong": 0
+    },
+    {
+     "mesh": "tripo_284eccec_dd81_4e39_8777_7f02b57148fb.010",
+     "verts": 72,
+     "cls": "ONE_SIDED",
+     "shareL": 0.0,
+     "shareR": 1.0,
+     "judged": 72,
+     "wrong_v": 0,
+     "wrong": 0,
+     "wrong_strong": 0
+    },
+    {
+     "mesh": "tripo_284eccec_dd81_4e39_8777_7f02b57148fb.011",
+     "verts": 96,
+     "cls": "ONE_SIDED",
+     "shareL": 0.0,
+     "shareR": 1.0,
+     "judged": 96,
+     "wrong_v": 0,
+     "wrong": 0,
+     "wrong_strong": 0
+    },
+    {
+     "mesh": "tripo_284eccec_dd81_4e39_8777_7f02b57148fb.012",
+     "verts": 78,
+     "cls": "ONE_SIDED",
+     "shareL": 0.0,
+     "shareR": 1.0,
+     "judged": 78,
+     "wrong_v": 0,
+     "wrong": 0,
+     "wrong_strong": 0
+    },
+    {
+     "mesh": "tripo_284eccec_dd81_4e39_8777_7f02b57148fb.013",
+     "verts": 96,
+     "cls": "ONE_SIDED",
+     "shareL": 0.0,
+     "shareR": 1.0,
+     "judged": 96,
+     "wrong_v": 0,
+     "wrong": 0,
+     "wrong_strong": 0
+    },
+    {
+     "mesh": "tripo_284eccec_dd81_4e39_8777_7f02b57148fb.014",
+     "verts": 12,
+     "cls": "ONE_SIDED",
+     "shareL": 0.0,
+     "shareR": 1.0,
+     "judged": 12,
+     "wrong_v": 0,
+     "wrong": 0,
+     "wrong_strong": 0
+    },
+    {
+     "mesh": "tripo_284eccec_dd81_4e39_8777_7f02b57148fb.015",
+     "verts": 13,
+     "cls": "ONE_SIDED",
+     "shareL": 0.0,
+     "shareR": 1.0,
+     "judged": 13,
+     "wrong_v": 0,
+     "wrong": 0,
+     "wrong_strong": 0
+    },
+    {
+     "mesh": "tripo_284eccec_dd81_4e39_8777_7f02b57148fb.016",
+     "verts": 13811,
+     "cls": "BILATERAL",
+     "shareL": 0.63,
+     "shareR": 0.37,
+     "judged": 10075,
+     "wrong_v": 404,
+     "wrong": null,
+     "wrong_strong": null
+    },
+    {
+     "mesh": "tripo_284eccec_dd81_4e39_8777_7f02b57148fb.017",
+     "verts": 16136,
+     "cls": "BILATERAL",
+     "shareL": 0.566,
+     "shareR": 0.434,
+     "judged": 4903,
+     "wrong_v": 126,
+     "wrong": null,
+     "wrong_strong": null
+    },
+    {
+     "mesh": "tripo_284eccec_dd81_4e39_8777_7f02b57148fb.018",
+     "verts": 503,
+     "cls": "ONE_SIDED",
+     "shareL": 0.006,
+     "shareR": 0.994,
+     "judged": 503,
+     "wrong_v": 2,
+     "wrong": 2,
+     "wrong_strong": 2
+    },
+    {
+     "mesh": "tripo_284eccec_dd81_4e39_8777_7f02b57148fb.019",
+     "verts": 1470,
+     "cls": "ONE_SIDED",
+     "shareL": 0.0,
+     "shareR": 1.0,
+     "judged": 1470,
+     "wrong_v": 0,
+     "wrong": 0,
+     "wrong_strong": 0
+    },
+    {
+     "mesh": "tripo_284eccec_dd81_4e39_8777_7f02b57148fb.020",
+     "verts": 582,
+     "cls": "ONE_SIDED",
+     "shareL": 1.0,
+     "shareR": 0.0,
+     "judged": 582,
+     "wrong_v": 0,
+     "wrong": 0,
+     "wrong_strong": 0
+    },
+    {
+     "mesh": "tripo_284eccec_dd81_4e39_8777_7f02b57148fb.021",
+     "verts": 112,
+     "cls": "ONE_SIDED",
+     "shareL": 0.0,
+     "shareR": 1.0,
+     "judged": 112,
+     "wrong_v": 0,
+     "wrong": 0,
+     "wrong_strong": 0
+    },
+    {
+     "mesh": "tripo_284eccec_dd81_4e39_8777_7f02b57148fb.022",
+     "verts": 1212,
+     "cls": "ONE_SIDED",
+     "shareL": 0.0,
+     "shareR": 1.0,
+     "judged": 486,
+     "wrong_v": 0,
+     "wrong": 0,
+     "wrong_strong": 0
+    },
+    {
+     "mesh": "tripo_284eccec_dd81_4e39_8777_7f02b57148fb.023",
+     "verts": 216,
+     "cls": "NO_SIDE_W",
+     "shareL": 1.0,
+     "shareR": 0.0,
+     "judged": 0,
+     "wrong_v": 0,
+     "wrong": 0,
+     "wrong_strong": 0
+    },
+    {
+     "mesh": "tripo_284eccec_dd81_4e39_8777_7f02b57148fb.024",
+     "verts": 3837,
+     "cls": "BILATERAL",
+     "shareL": 0.672,
+     "shareR": 0.328,
+     "judged": 0,
+     "wrong_v": 0,
+     "wrong": null,
+     "wrong_strong": null
+    },
+    {
+     "mesh": "tripo_284eccec_dd81_4e39_8777_7f02b57148fb.025",
+     "verts": 2661,
+     "cls": "BILATERAL",
+     "shareL": 0.672,
+     "shareR": 0.328,
+     "judged": 27,
+     "wrong_v": 0,
+     "wrong": null,
+     "wrong_strong": null
+    },
+    {
+     "mesh": "tripo_284eccec_dd81_4e39_8777_7f02b57148fb.026",
+     "verts": 37,
+     "cls": "NO_SIDE_W",
+     "shareL": 0.0,
+     "shareR": 1.0,
+     "judged": 0,
+     "wrong_v": 0,
+     "wrong": 0,
+     "wrong_strong": 0
+    },
+    {
+     "mesh": "tripo_284eccec_dd81_4e39_8777_7f02b57148fb.027",
+     "verts": 59,
+     "cls": "NO_SIDE_W",
+     "shareL": 0.0,
+     "shareR": 1.0,
+     "judged": 0,
+     "wrong_v": 0,
+     "wrong": 0,
+     "wrong_strong": 0
+    },
+    {
+     "mesh": "tripo_284eccec_dd81_4e39_8777_7f02b57148fb.028",
+     "verts": 32,
+     "cls": "NO_SIDE_W",
+     "shareL": 0.0,
+     "shareR": 1.0,
+     "judged": 0,
+     "wrong_v": 0,
+     "wrong": 0,
+     "wrong_strong": 0
+    },
+    {
+     "mesh": "tripo_284eccec_dd81_4e39_8777_7f02b57148fb.029",
+     "verts": 48,
+     "cls": "NO_SIDE_W",
+     "shareL": 0.0,
+     "shareR": 1.0,
+     "judged": 0,
+     "wrong_v": 0,
+     "wrong": 0,
+     "wrong_strong": 0
+    },
+    {
+     "mesh": "tripo_284eccec_dd81_4e39_8777_7f02b57148fb.030",
+     "verts": 396,
+     "cls": "BILATERAL",
+     "shareL": 0.297,
+     "shareR": 0.703,
+     "judged": 0,
+     "wrong_v": 0,
+     "wrong": null,
+     "wrong_strong": null
+    },
+    {
+     "mesh": "tripo_284eccec_dd81_4e39_8777_7f02b57148fb.031",
+     "verts": 219,
+     "cls": "NO_SIDE_W",
+     "shareL": 1.0,
+     "shareR": 0.0,
+     "judged": 0,
+     "wrong_v": 0,
+     "wrong": 0,
+     "wrong_strong": 0
+    },
+    {
+     "mesh": "tripo_284eccec_dd81_4e39_8777_7f02b57148fb.032",
+     "verts": 673,
+     "cls": "ONE_SIDED",
+     "shareL": 1.0,
+     "shareR": 0.0,
+     "judged": 673,
+     "wrong_v": 0,
+     "wrong": 0,
+     "wrong_strong": 0
+    },
+    {
+     "mesh": "tripo_284eccec_dd81_4e39_8777_7f02b57148fb.033",
+     "verts": 82,
+     "cls": "ONE_SIDED",
+     "shareL": 1.0,
+     "shareR": 0.0,
+     "judged": 82,
+     "wrong_v": 0,
+     "wrong": 0,
+     "wrong_strong": 0
+    },
+    {
+     "mesh": "tripo_284eccec_dd81_4e39_8777_7f02b57148fb.034",
+     "verts": 535,
+     "cls": "ONE_SIDED",
+     "shareL": 1.0,
+     "shareR": 0.0,
+     "judged": 535,
+     "wrong_v": 0,
+     "wrong": 0,
+     "wrong_strong": 0
+    },
+    {
+     "mesh": "tripo_284eccec_dd81_4e39_8777_7f02b57148fb.035",
+     "verts": 12,
+     "cls": "ONE_SIDED",
+     "shareL": 1.0,
+     "shareR": 0.0,
+     "judged": 12,
+     "wrong_v": 0,
+     "wrong": 0,
+     "wrong_strong": 0
+    },
+    {
+     "mesh": "tripo_284eccec_dd81_4e39_8777_7f02b57148fb.036",
+     "verts": 13,
+     "cls": "ONE_SIDED",
+     "shareL": 1.0,
+     "shareR": 0.0,
+     "judged": 13,
+     "wrong_v": 0,
+     "wrong": 0,
+     "wrong_strong": 0
+    },
+    {
+     "mesh": "tripo_284eccec_dd81_4e39_8777_7f02b57148fb.037",
+     "verts": 309,
+     "cls": "ONE_SIDED",
+     "shareL": 1.0,
+     "shareR": 0.0,
+     "judged": 309,
+     "wrong_v": 0,
+     "wrong": 0,
+     "wrong_strong": 0
+    },
+    {
+     "mesh": "tripo_284eccec_dd81_4e39_8777_7f02b57148fb.038",
+     "verts": 13,
+     "cls": "ONE_SIDED",
+     "shareL": 1.0,
+     "shareR": 0.0,
+     "judged": 13,
+     "wrong_v": 0,
+     "wrong": 0,
+     "wrong_strong": 0
+    },
+    {
+     "mesh": "tripo_284eccec_dd81_4e39_8777_7f02b57148fb.039",
+     "verts": 109,
+     "cls": "ONE_SIDED",
+     "shareL": 1.0,
+     "shareR": 0.0,
+     "judged": 109,
+     "wrong_v": 0,
+     "wrong": 0,
+     "wrong_strong": 0
+    },
+    {
+     "mesh": "tripo_284eccec_dd81_4e39_8777_7f02b57148fb.040",
+     "verts": 79,
+     "cls": "ONE_SIDED",
+     "shareL": 1.0,
+     "shareR": 0.0,
+     "judged": 79,
+     "wrong_v": 0,
+     "wrong": 0,
+     "wrong_strong": 0
+    },
+    {
+     "mesh": "tripo_284eccec_dd81_4e39_8777_7f02b57148fb.041",
+     "verts": 96,
+     "cls": "ONE_SIDED",
+     "shareL": 1.0,
+     "shareR": 0.0,
+     "judged": 96,
+     "wrong_v": 0,
+     "wrong": 0,
+     "wrong_strong": 0
+    },
+    {
+     "mesh": "tripo_284eccec_dd81_4e39_8777_7f02b57148fb.042",
+     "verts": 12,
+     "cls": "ONE_SIDED",
+     "shareL": 1.0,
+     "shareR": 0.0,
+     "judged": 12,
+     "wrong_v": 0,
+     "wrong": 0,
+     "wrong_strong": 0
+    },
+    {
+     "mesh": "tripo_284eccec_dd81_4e39_8777_7f02b57148fb.043",
+     "verts": 12,
+     "cls": "ONE_SIDED",
+     "shareL": 1.0,
+     "shareR": 0.0,
+     "judged": 12,
+     "wrong_v": 0,
+     "wrong": 0,
+     "wrong_strong": 0
+    },
+    {
+     "mesh": "tripo_284eccec_dd81_4e39_8777_7f02b57148fb.044",
+     "verts": 12,
+     "cls": "ONE_SIDED",
+     "shareL": 1.0,
+     "shareR": 0.0,
+     "judged": 12,
+     "wrong_v": 0,
+     "wrong": 0,
+     "wrong_strong": 0
+    },
+    {
+     "mesh": "tripo_284eccec_dd81_4e39_8777_7f02b57148fb.045",
+     "verts": 13,
+     "cls": "ONE_SIDED",
+     "shareL": 1.0,
+     "shareR": 0.0,
+     "judged": 13,
+     "wrong_v": 0,
+     "wrong": 0,
+     "wrong_strong": 0
+    },
+    {
+     "mesh": "tripo_284eccec_dd81_4e39_8777_7f02b57148fb.046",
+     "verts": 798,
+     "cls": "NO_SIDE_W",
+     "shareL": 1.0,
+     "shareR": 0.0,
+     "judged": 0,
+     "wrong_v": 0,
+     "wrong": 0,
+     "wrong_strong": 0
+    },
+    {
+     "mesh": "tripo_284eccec_dd81_4e39_8777_7f02b57148fb.047",
+     "verts": 338,
+     "cls": "NO_SIDE_W",
+     "shareL": 1.0,
+     "shareR": 0.0,
+     "judged": 0,
+     "wrong_v": 0,
+     "wrong": 0,
+     "wrong_strong": 0
+    },
+    {
+     "mesh": "tripo_284eccec_dd81_4e39_8777_7f02b57148fb.048",
+     "verts": 1227,
+     "cls": "ONE_SIDED",
+     "shareL": 1.0,
+     "shareR": 0.0,
+     "judged": 1227,
+     "wrong_v": 0,
+     "wrong": 0,
+     "wrong_strong": 0
+    },
+    {
+     "mesh": "tripo_284eccec_dd81_4e39_8777_7f02b57148fb.049",
+     "verts": 117,
+     "cls": "ONE_SIDED",
+     "shareL": 1.0,
+     "shareR": 0.0,
+     "judged": 117,
+     "wrong_v": 0,
+     "wrong": 0,
+     "wrong_strong": 0
+    },
+    {
+     "mesh": "tripo_284eccec_dd81_4e39_8777_7f02b57148fb.050",
+     "verts": 37,
+     "cls": "NO_SIDE_W",
+     "shareL": 1.0,
+     "shareR": 0.0,
+     "judged": 0,
+     "wrong_v": 0,
+     "wrong": 0,
+     "wrong_strong": 0
+    },
+    {
+     "mesh": "tripo_284eccec_dd81_4e39_8777_7f02b57148fb.051",
+     "verts": 601,
+     "cls": "NO_SIDE_W",
+     "shareL": 1.0,
+     "shareR": 0.0,
+     "judged": 0,
+     "wrong_v": 0,
+     "wrong": 0,
+     "wrong_strong": 0
+    },
+    {
+     "mesh": "tripo_284eccec_dd81_4e39_8777_7f02b57148fb.052",
+     "verts": 27,
+     "cls": "NO_SIDE_W",
+     "shareL": 1.0,
+     "shareR": 0.0,
+     "judged": 0,
+     "wrong_v": 0,
+     "wrong": 0,
+     "wrong_strong": 0
+    },
+    {
+     "mesh": "tripo_284eccec_dd81_4e39_8777_7f02b57148fb.053",
+     "verts": 61,
+     "cls": "NO_SIDE_W",
+     "shareL": 1.0,
+     "shareR": 0.0,
+     "judged": 0,
+     "wrong_v": 0,
+     "wrong": 0,
+     "wrong_strong": 0
+    },
+    {
+     "mesh": "tripo_284eccec_dd81_4e39_8777_7f02b57148fb.054",
+     "verts": 46,
+     "cls": "NO_SIDE_W",
+     "shareL": 1.0,
+     "shareR": 0.0,
+     "judged": 0,
+     "wrong_v": 0,
+     "wrong": 0,
+     "wrong_strong": 0
+    },
+    {
+     "mesh": "tripo_284eccec_dd81_4e39_8777_7f02b57148fb.055",
+     "verts": 1420,
+     "cls": "ONE_SIDED",
+     "shareL": 1.0,
+     "shareR": 0.0,
+     "judged": 1420,
+     "wrong_v": 0,
+     "wrong": 0,
+     "wrong_strong": 0
+    },
+    {
+     "mesh": "tripo_284eccec_dd81_4e39_8777_7f02b57148fb.056",
+     "verts": 200,
+     "cls": "ONE_SIDED",
+     "shareL": 1.0,
+     "shareR": 0.0,
+     "judged": 200,
+     "wrong_v": 0,
+     "wrong": 0,
+     "wrong_strong": 0
+    },
+    {
+     "mesh": "tripo_284eccec_dd81_4e39_8777_7f02b57148fb.057",
+     "verts": 54,
+     "cls": "ONE_SIDED",
+     "shareL": 0.0,
+     "shareR": 1.0,
+     "judged": 54,
+     "wrong_v": 0,
+     "wrong": 0,
+     "wrong_strong": 0
+    },
+    {
+     "mesh": "tripo_284eccec_dd81_4e39_8777_7f02b57148fb.058",
+     "verts": 44,
+     "cls": "NO_SIDE_W",
+     "shareL": 1.0,
+     "shareR": 0.0,
+     "judged": 0,
+     "wrong_v": 0,
+     "wrong": 0,
+     "wrong_strong": 0
+    },
+    {
+     "mesh": "tripo_284eccec_dd81_4e39_8777_7f02b57148fb.059",
+     "verts": 92,
+     "cls": "NO_SIDE_W",
+     "shareL": 1.0,
+     "shareR": 0.0,
+     "judged": 0,
+     "wrong_v": 0,
+     "wrong": 0,
+     "wrong_strong": 0
+    },
+    {
+     "mesh": "tripo_284eccec_dd81_4e39_8777_7f02b57148fb.060",
+     "verts": 44,
+     "cls": "NO_SIDE_W",
+     "shareL": 1.0,
+     "shareR": 0.0,
+     "judged": 0,
+     "wrong_v": 0,
+     "wrong": 0,
+     "wrong_strong": 0
+    },
+    {
+     "mesh": "tripo_284eccec_dd81_4e39_8777_7f02b57148fb.061",
+     "verts": 49,
+     "cls": "ONE_SIDED",
+     "shareL": 1.0,
+     "shareR": 0.0,
+     "judged": 49,
+     "wrong_v": 0,
+     "wrong": 0,
+     "wrong_strong": 0
+    }
+   ],
+   "axis": [
+    1.0,
+    -0.001
+   ],
+   "mid_xy": [
+    -0.6,
+    7.8
+   ],
+   "axis_src": "pairs14",
+   "meshes_total": 62,
+   "meshes_one_sided": 57,
+   "verts": 13535,
+   "wrong": 2,
+   "wrong_pct": 0.01,
+   "wrong_strong": 2,
+   "judged_v": 25115,
+   "wrong_v": 532,
+   "wrong_v_pct": 1.06,
+   "worst": {
+    "mesh": "tripo_284eccec_dd81_4e39_8777_7f02b57148fb.018",
+    "verts": 503,
+    "cls": "ONE_SIDED",
+    "shareL": 0.006,
+    "shareR": 0.994,
+    "judged": 503,
+    "wrong_v": 2,
+    "wrong": 2,
+    "wrong_strong": 2
+   }
+  },
+  {
+   "asset": "koharu_tripo_refit_final_anim__linked.glb",
+   "path": "_archive/work-2026-12-10/.work/linkfix_2026-12-10/koharu_tripo_refit_final_anim__linked.glb",
+   "tier": "A",
+   "bones": 35,
+   "sided_bones": 28,
+   "meshes": [
+    {
+     "mesh": "Koharu_Refit_Body",
+     "verts": 179874,
+     "cls": "BILATERAL",
+     "shareL": 0.5,
+     "shareR": 0.5,
+     "judged": 87460,
+     "wrong_v": 0,
+     "wrong": null,
+     "wrong_strong": null
+    }
+   ],
+   "axis": [
+    1.0,
+    -0.001
+   ],
+   "mid_xy": [
+    -0.6,
+    7.8
+   ],
+   "axis_src": "pairs14",
+   "meshes_total": 1,
+   "meshes_one_sided": 0,
+   "verts": 0,
+   "wrong": 0,
+   "wrong_pct": 0.0,
+   "wrong_strong": 0,
+   "judged_v": 87460,
+   "wrong_v": 0,
+   "wrong_v_pct": 0.0
+  },
+  {
+   "asset": "lian_tri_atlas_animated__linked.glb",
+   "path": "_archive/work-2026-12-10/.work/linkfix_2026-12-10/lian_tri_atlas_animated__linked.glb",
+   "tier": "A",
+   "bones": 73,
+   "sided_bones": 66,
+   "meshes": [
+    {
+     "mesh": "LianBody",
+     "verts": 54658,
+     "cls": "BILATERAL",
+     "shareL": 0.502,
+     "shareR": 0.498,
+     "judged": 24388,
+     "wrong_v": 192,
+     "wrong": null,
+     "wrong_strong": null
+    }
+   ],
+   "axis": [
+    1.0,
+    -0.0
+   ],
+   "mid_xy": [
+    -1.2,
+    -18.7
+   ],
+   "axis_src": "pairs33",
+   "meshes_total": 1,
+   "meshes_one_sided": 0,
+   "verts": 0,
+   "wrong": 0,
+   "wrong_pct": 0.0,
+   "wrong_strong": 0,
+   "judged_v": 24388,
+   "wrong_v": 192,
+   "wrong_v_pct": 0.35
+  },
+  {
+   "asset": "luhua_sym_animated__linked.glb",
+   "path": "_archive/work-2026-12-10/.work/linkfix_2026-12-10/luhua_sym_animated__linked.glb",
+   "tier": "A",
+   "bones": 73,
+   "sided_bones": 66,
+   "meshes": [
+    {
+     "mesh": "Body",
+     "verts": 35116,
+     "cls": "BILATERAL",
+     "shareL": 0.485,
+     "shareR": 0.515,
+     "judged": 23735,
+     "wrong_v": 455,
+     "wrong": null,
+     "wrong_strong": null
+    }
+   ],
+   "axis": [
+    1.0,
+    -0.0
+   ],
+   "mid_xy": [
+    6.6,
+    2.4
+   ],
+   "axis_src": "pairs33",
+   "meshes_total": 1,
+   "meshes_one_sided": 0,
+   "verts": 0,
+   "wrong": 0,
+   "wrong_pct": 0.0,
+   "wrong_strong": 0,
+   "judged_v": 23735,
+   "wrong_v": 455,
+   "wrong_v_pct": 1.3
+  },
+  {
+   "asset": "matsuri_casual_tripo__linked.glb",
+   "path": "_archive/work-2026-12-10/.work/linkfix_2026-12-10/matsuri_casual_tripo__linked.glb",
+   "tier": "A",
+   "bones": 73,
+   "sided_bones": 66,
+   "meshes": [
+    {
+     "mesh": "Body",
+     "verts": 29379,
+     "cls": "BILATERAL",
+     "shareL": 0.551,
+     "shareR": 0.449,
+     "judged": 15258,
+     "wrong_v": 227,
+     "wrong": null,
+     "wrong_strong": null
+    }
+   ],
+   "axis": [
+    1.0,
+    0.002
+   ],
+   "mid_xy": [
+    4.1,
+    -21.1
+   ],
+   "axis_src": "pairs33",
+   "meshes_total": 1,
+   "meshes_one_sided": 0,
+   "verts": 0,
+   "wrong": 0,
+   "wrong_pct": 0.0,
+   "wrong_strong": 0,
+   "judged_v": 15258,
+   "wrong_v": 227,
+   "wrong_v_pct": 0.77
+  },
+  {
+   "asset": "matsuri_ninja_v4_rigged__linked.glb",
+   "path": "_archive/work-2026-12-10/.work/linkfix_2026-12-10/matsuri_ninja_v4_rigged__linked.glb",
+   "tier": "A",
+   "bones": 75,
+   "sided_bones": 66,
+   "meshes": [
+    {
+     "mesh": "Body",
+     "verts": 29947,
+     "cls": "BILATERAL",
+     "shareL": 0.479,
+     "shareR": 0.521,
+     "judged": 16724,
+     "wrong_v": 0,
+     "wrong": null,
+     "wrong_strong": null
+    }
+   ],
+   "axis": [
+    1.0,
+    -0.0
+   ],
+   "mid_xy": [
+    -0.5,
+    63.8
+   ],
+   "axis_src": "pairs33",
+   "meshes_total": 1,
+   "meshes_one_sided": 0,
+   "verts": 0,
+   "wrong": 0,
+   "wrong_pct": 0.0,
+   "wrong_strong": 0,
+   "judged_v": 16724,
+   "wrong_v": 0,
+   "wrong_v_pct": 0.0
+  },
+  {
+   "asset": "matsuri_tripo_animated__linked.glb",
+   "path": "_archive/work-2026-12-10/.work/linkfix_2026-12-10/matsuri_tripo_animated__linked.glb",
+   "tier": "A",
+   "bones": 73,
+   "sided_bones": 66,
+   "meshes": [
+    {
+     "mesh": "Matsuri_Tripo_Body",
+     "verts": 30904,
+     "cls": "BILATERAL",
+     "shareL": 0.488,
+     "shareR": 0.512,
+     "judged": 19169,
+     "wrong_v": 399,
+     "wrong": null,
+     "wrong_strong": null
+    }
+   ],
+   "axis": [
+    1.0,
+    -0.008
+   ],
+   "mid_xy": [
+    12.8,
+    -61.3
+   ],
+   "axis_src": "pairs33",
+   "meshes_total": 1,
+   "meshes_one_sided": 0,
+   "verts": 0,
+   "wrong": 0,
+   "wrong_pct": 0.0,
+   "wrong_strong": 0,
+   "judged_v": 19169,
+   "wrong_v": 399,
+   "wrong_v_pct": 1.29
+  },
+  {
+   "asset": "朝武芳乃-居家服-v4-4k_rigged__linked.glb",
+   "path": "_archive/work-2026-12-10/.work/linkfix_2026-12-10/朝武芳乃-居家服-v4-4k_rigged__linked.glb",
+   "tier": "A",
+   "bones": 73,
+   "sided_bones": 66,
+   "meshes": [
+    {
+     "mesh": "Body",
+     "verts": 31290,
+     "cls": "BILATERAL",
+     "shareL": 0.521,
+     "shareR": 0.479,
+     "judged": 17739,
+     "wrong_v": 50,
+     "wrong": null,
+     "wrong_strong": null
+    }
+   ],
+   "axis": [
+    1.0,
+    0.001
+   ],
+   "mid_xy": [
+    -0.4,
+    12.7
+   ],
+   "axis_src": "pairs33",
+   "meshes_total": 1,
+   "meshes_one_sided": 0,
+   "verts": 0,
+   "wrong": 0,
+   "wrong_pct": 0.0,
+   "wrong_strong": 0,
+   "judged_v": 17739,
+   "wrong_v": 50,
+   "wrong_v_pct": 0.16
+  },
+  {
+   "asset": "朝武芳乃-私服-v4-4k_rigged__linked.glb",
+   "path": "_archive/work-2026-12-10/.work/linkfix_2026-12-10/朝武芳乃-私服-v4-4k_rigged__linked.glb",
+   "tier": "A",
+   "bones": 73,
+   "sided_bones": 66,
+   "meshes": [
+    {
+     "mesh": "Body",
+     "verts": 32505,
+     "cls": "BILATERAL",
+     "shareL": 0.484,
+     "shareR": 0.516,
+     "judged": 20412,
+     "wrong_v": 21,
+     "wrong": null,
+     "wrong_strong": null
+    }
+   ],
+   "axis": [
+    1.0,
+    -0.002
+   ],
+   "mid_xy": [
+    -6.4,
+    2.9
+   ],
+   "axis_src": "pairs33",
+   "meshes_total": 1,
+   "meshes_one_sided": 0,
+   "verts": 0,
+   "wrong": 0,
+   "wrong_pct": 0.0,
+   "wrong_strong": 0,
+   "judged_v": 20412,
+   "wrong_v": 21,
+   "wrong_v_pct": 0.06
+  },
+  {
+   "asset": "莲-水手服三角面_带动作.glb",
+   "path": "rigcheck-assets/永不枯萎的世界与终焉之花-莲/常服/生成源（tripo3d-p2）/原始/莲-水手服三角面_带动作.glb",
+   "tier": "C",
+   "bones": 42,
+   "sided_bones": 0,
+   "meshes": [],
+   "skip": "NO_SIDED_BONE"
+  },
+  {
+   "asset": "莲-常服-绑定基线v17.glb",
+   "path": "rigcheck-assets/永不枯萎的世界与终焉之花-莲/常服/绑定基线/莲-常服-绑定基线v17.glb",
+   "tier": "A",
+   "bones": 83,
+   "sided_bones": 14,
+   "meshes": [
+    {
+     "mesh": "tripo_part_0",
+     "verts": 54384,
+     "cls": "BILATERAL",
+     "shareL": 0.499,
+     "shareR": 0.501,
+     "judged": 15046,
+     "wrong_v": 0,
+     "wrong": null,
+     "wrong_strong": null
+    }
+   ],
+   "axis": [
+    0.001,
+    1.0
+   ],
+   "mid_xy": [
+    -11.8,
+    1.1
+   ],
+   "axis_src": "pairs7",
+   "meshes_total": 1,
+   "meshes_one_sided": 0,
+   "verts": 0,
+   "wrong": 0,
+   "wrong_pct": 0.0,
+   "wrong_strong": 0,
+   "judged_v": 15046,
+   "wrong_v": 0,
+   "wrong_v_pct": 0.0
+  },
+  {
+   "asset": "常陆茉子-制服-绑定-v1.glb",
+   "path": "rigcheck-binding/千恋万花-常陆茉子/制服/绑定输出/常陆茉子-制服-绑定-v1.glb",
+   "tier": "B",
+   "bones": 32,
+   "sided_bones": 18,
+   "meshes": [
+    {
+     "mesh": "outfit",
+     "verts": 32027,
+     "cls": "BILATERAL",
+     "shareL": 0.487,
+     "shareR": 0.513,
+     "judged": 14645,
+     "wrong_v": 0,
+     "wrong": null,
+     "wrong_strong": null
+    }
+   ],
+   "axis": [
+    0.002,
+    1.0
+   ],
+   "mid_xy": [
+    29.9,
+    1.5
+   ],
+   "axis_src": "pairs9",
+   "meshes_total": 1,
+   "meshes_one_sided": 0,
+   "verts": 0,
+   "wrong": 0,
+   "wrong_pct": 0.0,
+   "wrong_strong": 0,
+   "judged_v": 14645,
+   "wrong_v": 0,
+   "wrong_v_pct": 0.0
+  },
+  {
+   "asset": "常陆茉子-制服-绑定-v2.glb",
+   "path": "rigcheck-binding/千恋万花-常陆茉子/制服/绑定输出/常陆茉子-制服-绑定-v2.glb",
+   "tier": "B",
+   "bones": 34,
+   "sided_bones": 20,
+   "meshes": [
+    {
+     "mesh": "outfit",
+     "verts": 32027,
+     "cls": "BILATERAL",
+     "shareL": 0.487,
+     "shareR": 0.513,
+     "judged": 14548,
+     "wrong_v": 0,
+     "wrong": null,
+     "wrong_strong": null
+    }
+   ],
+   "axis": [
+    0.003,
+    1.0
+   ],
+   "mid_xy": [
+    28.9,
+    1.5
+   ],
+   "axis_src": "pairs10",
+   "meshes_total": 1,
+   "meshes_one_sided": 0,
+   "verts": 0,
+   "wrong": 0,
+   "wrong_pct": 0.0,
+   "wrong_strong": 0,
+   "judged_v": 14548,
+   "wrong_v": 0,
+   "wrong_v_pct": 0.0
+  },
+  {
+   "asset": "bind_koharu_obj8k.glb",
+   "path": "rigcheck-binding/千恋万花-鞍马小春/绑定过程（obj-8K）/bind_koharu_obj8k.glb",
+   "tier": "A",
+   "bones": 73,
+   "sided_bones": 66,
+   "meshes": [
+    {
+     "mesh": "body",
+     "verts": 57834,
+     "cls": "BILATERAL",
+     "shareL": 0.476,
+     "shareR": 0.524,
+     "judged": 27952,
+     "wrong_v": 240,
+     "wrong": null,
+     "wrong_strong": null
+    }
+   ],
+   "axis": [
+    1.0,
+    0.0
+   ],
+   "mid_xy": [
+    0.0,
+    -0.2
+   ],
+   "axis_src": "pairs33",
+   "meshes_total": 1,
+   "meshes_one_sided": 0,
+   "verts": 0,
+   "wrong": 0,
+   "wrong_pct": 0.0,
+   "wrong_strong": 0,
+   "judged_v": 27952,
+   "wrong_v": 240,
+   "wrong_v_pct": 0.41
+  },
+  {
+   "asset": "bind_koharu_obj8k_split.glb",
+   "path": "rigcheck-binding/千恋万花-鞍马小春/绑定过程（obj-8K）/bind_koharu_obj8k_split.glb",
+   "tier": "A",
+   "bones": 73,
+   "sided_bones": 66,
+   "meshes": [
+    {
+     "mesh": "arm_L",
+     "verts": 3114,
+     "cls": "ONE_SIDED",
+     "shareL": 1.0,
+     "shareR": 0.0,
+     "judged": 3020,
+     "wrong_v": 0,
+     "wrong": 0,
+     "wrong_strong": 0
+    },
+    {
+     "mesh": "arm_R",
+     "verts": 3159,
+     "cls": "ONE_SIDED",
+     "shareL": 0.0,
+     "shareR": 1.0,
+     "judged": 3065,
+     "wrong_v": 0,
+     "wrong": 0,
+     "wrong_strong": 0
+    },
+    {
+     "mesh": "body",
+     "verts": 7518,
+     "cls": "BILATERAL",
+     "shareL": 0.516,
+     "shareR": 0.484,
+     "judged": 6015,
+     "wrong_v": 2,
+     "wrong": null,
+     "wrong_strong": null
+    },
+    {
+     "mesh": "brow_L",
+     "verts": 168,
+     "cls": "NO_SIDE_W",
+     "shareL": 1.0,
+     "shareR": 0.0,
+     "judged": 0,
+     "wrong_v": 0,
+     "wrong": 0,
+     "wrong_strong": 0
+    },
+    {
+     "mesh": "brow_R",
+     "verts": 213,
+     "cls": "NO_SIDE_W",
+     "shareL": 0.0,
+     "shareR": 1.0,
+     "judged": 0,
+     "wrong_v": 0,
+     "wrong": 0,
+     "wrong_strong": 0
+    },
+    {
+     "mesh": "brow_tail_R",
+     "verts": 57,
+     "cls": "NO_SIDE_W",
+     "shareL": 0.0,
+     "shareR": 1.0,
+     "judged": 0,
+     "wrong_v": 0,
+     "wrong": 0,
+     "wrong_strong": 0
+    },
+    {
+     "mesh": "eyelid_L",
+     "verts": 367,
+     "cls": "NO_SIDE_W",
+     "shareL": 1.0,
+     "shareR": 0.0,
+     "judged": 0,
+     "wrong_v": 0,
+     "wrong": 0,
+     "wrong_strong": 0
+    },
+    {
+     "mesh": "eyelid_R",
+     "verts": 295,
+     "cls": "NO_SIDE_W",
+     "shareL": 0.0,
+     "shareR": 1.0,
+     "judged": 0,
+     "wrong_v": 0,
+     "wrong": 0,
+     "wrong_strong": 0
+    },
+    {
+     "mesh": "face",
+     "verts": 2715,
+     "cls": "BILATERAL",
+     "shareL": 0.51,
+     "shareR": 0.49,
+     "judged": 0,
+     "wrong_v": 0,
+     "wrong": null,
+     "wrong_strong": null
+    },
+    {
+     "mesh": "glint_L_01",
+     "verts": 22,
+     "cls": "NO_SIDE_W",
+     "shareL": 1.0,
+     "shareR": 0.0,
+     "judged": 0,
+     "wrong_v": 0,
+     "wrong": 0,
+     "wrong_strong": 0
+    },
+    {
+     "mesh": "glint_L_02",
+     "verts": 32,
+     "cls": "NO_SIDE_W",
+     "shareL": 1.0,
+     "shareR": 0.0,
+     "judged": 0,
+     "wrong_v": 0,
+     "wrong": 0,
+     "wrong_strong": 0
+    },
+    {
+     "mesh": "glint_R_01",
+     "verts": 26,
+     "cls": "NO_SIDE_W",
+     "shareL": 0.0,
+     "shareR": 1.0,
+     "judged": 0,
+     "wrong_v": 0,
+     "wrong": 0,
+     "wrong_strong": 0
+    },
+    {
+     "mesh": "glint_R_02",
+     "verts": 36,
+     "cls": "NO_SIDE_W",
+     "shareL": 0.0,
+     "shareR": 1.0,
+     "judged": 0,
+     "wrong_v": 0,
+     "wrong": 0,
+     "wrong_strong": 0
+    },
+    {
+     "mesh": "hair_bun_L",
+     "verts": 1383,
+     "cls": "NO_SIDE_W",
+     "shareL": 1.0,
+     "shareR": 0.0,
+     "judged": 0,
+     "wrong_v": 0,
+     "wrong": 0,
+     "wrong_strong": 0
+    },
+    {
+     "mesh": "hair_bun_R",
+     "verts": 1355,
+     "cls": "NO_SIDE_W",
+     "shareL": 0.0,
+     "shareR": 1.0,
+     "judged": 0,
+     "wrong_v": 0,
+     "wrong": 0,
+     "wrong_strong": 0
+    },
+    {
+     "mesh": "hair_cap",
+     "verts": 1179,
+     "cls": "BILATERAL",
+     "shareL": 0.521,
+     "shareR": 0.479,
+     "judged": 0,
+     "wrong_v": 0,
+     "wrong": null,
+     "wrong_strong": null
+    },
+    {
+     "mesh": "hair_tail_L",
+     "verts": 931,
+     "cls": "ONE_SIDED",
+     "shareL": 1.0,
+     "shareR": 0.0,
+     "judged": 325,
+     "wrong_v": 0,
+     "wrong": 0,
+     "wrong_strong": 0
+    },
+    {
+     "mesh": "hair_tail_R",
+     "verts": 865,
+     "cls": "ONE_SIDED",
+     "shareL": 0.0,
+     "shareR": 1.0,
+     "judged": 290,
+     "wrong_v": 0,
+     "wrong": 0,
+     "wrong_strong": 0
+    },
+    {
+     "mesh": "iris_L",
+     "verts": 42,
+     "cls": "NO_SIDE_W",
+     "shareL": 1.0,
+     "shareR": 0.0,
+     "judged": 0,
+     "wrong_v": 0,
+     "wrong": 0,
+     "wrong_strong": 0
+    },
+    {
+     "mesh": "iris_R",
+     "verts": 40,
+     "cls": "NO_SIDE_W",
+     "shareL": 0.0,
+     "shareR": 1.0,
+     "judged": 0,
+     "wrong_v": 0,
+     "wrong": 0,
+     "wrong_strong": 0
+    },
+    {
+     "mesh": "kimono_01",
+     "verts": 5503,
+     "cls": "BILATERAL",
+     "shareL": 0.484,
+     "shareR": 0.516,
+     "judged": 2927,
+     "wrong_v": 17,
+     "wrong": null,
+     "wrong_strong": null
+    },
+    {
+     "mesh": "kimono_02",
+     "verts": 3503,
+     "cls": "BILATERAL",
+     "shareL": 0.413,
+     "shareR": 0.587,
+     "judged": 94,
+     "wrong_v": 27,
+     "wrong": null,
+     "wrong_strong": null
+    },
+    {
+     "mesh": "kimono_03",
+     "verts": 2999,
+     "cls": "BILATERAL",
+     "shareL": 0.471,
+     "shareR": 0.529,
+     "judged": 534,
+     "wrong_v": 54,
+     "wrong": null,
+     "wrong_strong": null
+    },
+    {
+     "mesh": "lash_L",
+     "verts": 137,
+     "cls": "NO_SIDE_W",
+     "shareL": 1.0,
+     "shareR": 0.0,
+     "judged": 0,
+     "wrong_v": 0,
+     "wrong": 0,
+     "wrong_strong": 0
+    },
+    {
+     "mesh": "lash_lower_L",
+     "verts": 44,
+     "cls": "NO_SIDE_W",
+     "shareL": 1.0,
+     "shareR": 0.0,
+     "judged": 0,
+     "wrong_v": 0,
+     "wrong": 0,
+     "wrong_strong": 0
+    },
+    {
+     "mesh": "lash_lower_R",
+     "verts": 54,
+     "cls": "NO_SIDE_W",
+     "shareL": 0.0,
+     "shareR": 1.0,
+     "judged": 0,
+     "wrong_v": 0,
+     "wrong": 0,
+     "wrong_strong": 0
+    },
+    {
+     "mesh": "lash_R",
+     "verts": 131,
+     "cls": "NO_SIDE_W",
+     "shareL": 0.0,
+     "shareR": 1.0,
+     "judged": 0,
+     "wrong_v": 0,
+     "wrong": 0,
+     "wrong_strong": 0
+    },
+    {
+     "mesh": "lash_upper_L",
+     "verts": 47,
+     "cls": "NO_SIDE_W",
+     "shareL": 1.0,
+     "shareR": 0.0,
+     "judged": 0,
+     "wrong_v": 0,
+     "wrong": 0,
+     "wrong_strong": 0
+    },
+    {
+     "mesh": "lash_upper_R",
+     "verts": 54,
+     "cls": "NO_SIDE_W",
+     "shareL": 0.0,
+     "shareR": 1.0,
+     "judged": 0,
+     "wrong_v": 0,
+     "wrong": 0,
+     "wrong_strong": 0
+    },
+    {
+     "mesh": "mouth_inner",
+     "verts": 126,
+     "cls": "BILATERAL",
+     "shareL": 0.5,
+     "shareR": 0.5,
+     "judged": 0,
+     "wrong_v": 0,
+     "wrong": null,
+     "wrong_strong": null
+    },
+    {
+     "mesh": "mouth_lower",
+     "verts": 348,
+     "cls": "BILATERAL",
+     "shareL": 0.545,
+     "shareR": 0.455,
+     "judged": 0,
+     "wrong_v": 0,
+     "wrong": null,
+     "wrong_strong": null
+    },
+    {
+     "mesh": "mouth_upper",
+     "verts": 733,
+     "cls": "NO_SIDE_W",
+     "shareL": 0.089,
+     "shareR": 0.911,
+     "judged": 0,
+     "wrong_v": 0,
+     "wrong": 0,
+     "wrong_strong": 0
+    },
+    {
+     "mesh": "neck_head",
+     "verts": 2873,
+     "cls": "BILATERAL",
+     "shareL": 0.482,
+     "shareR": 0.518,
+     "judged": 3,
+     "wrong_v": 0,
+     "wrong": null,
+     "wrong_strong": null
+    },
+    {
+     "mesh": "obi_band",
+     "verts": 865,
+     "cls": "BILATERAL",
+     "shareL": 0.498,
+     "shareR": 0.502,
+     "judged": 0,
+     "wrong_v": 0,
+     "wrong": null,
+     "wrong_strong": null
+    },
+    {
+     "mesh": "obi_bow_01",
+     "verts": 2414,
+     "cls": "NO_SIDE_W",
+     "shareL": 0.1,
+     "shareR": 0.9,
+     "judged": 0,
+     "wrong_v": 0,
+     "wrong": 0,
+     "wrong_strong": 0
+    },
+    {
+     "mesh": "obi_bow_02",
+     "verts": 648,
+     "cls": "NO_SIDE_W",
+     "shareL": 1.0,
+     "shareR": 0.0,
+     "judged": 0,
+     "wrong_v": 0,
+     "wrong": 0,
+     "wrong_strong": 0
+    },
+    {
+     "mesh": "shoe_L_01",
+     "verts": 657,
+     "cls": "ONE_SIDED",
+     "shareL": 1.0,
+     "shareR": 0.0,
+     "judged": 657,
+     "wrong_v": 0,
+     "wrong": 0,
+     "wrong_strong": 0
+    },
+    {
+     "mesh": "shoe_L_02",
+     "verts": 493,
+     "cls": "ONE_SIDED",
+     "shareL": 1.0,
+     "shareR": 0.0,
+     "judged": 493,
+     "wrong_v": 0,
+     "wrong": 0,
+     "wrong_strong": 0
+    },
+    {
+     "mesh": "shoe_L_03",
+     "verts": 433,
+     "cls": "ONE_SIDED",
+     "shareL": 1.0,
+     "shareR": 0.0,
+     "judged": 433,
+     "wrong_v": 0,
+     "wrong": 0,
+     "wrong_strong": 0
+    },
+    {
+     "mesh": "shoe_L_04",
+     "verts": 303,
+     "cls": "ONE_SIDED",
+     "shareL": 1.0,
+     "shareR": 0.0,
+     "judged": 303,
+     "wrong_v": 0,
+     "wrong": 0,
+     "wrong_strong": 0
+    },
+    {
+     "mesh": "shoe_L_05",
+     "verts": 211,
+     "cls": "ONE_SIDED",
+     "shareL": 1.0,
+     "shareR": 0.0,
+     "judged": 211,
+     "wrong_v": 0,
+     "wrong": 0,
+     "wrong_strong": 0
+    },
+    {
+     "mesh": "shoe_L_06",
+     "verts": 211,
+     "cls": "ONE_SIDED",
+     "shareL": 1.0,
+     "shareR": 0.0,
+     "judged": 211,
+     "wrong_v": 0,
+     "wrong": 0,
+     "wrong_strong": 0
+    },
+    {
+     "mesh": "shoe_R_01",
+     "verts": 1019,
+     "cls": "ONE_SIDED",
+     "shareL": 0.0,
+     "shareR": 1.0,
+     "judged": 1019,
+     "wrong_v": 0,
+     "wrong": 0,
+     "wrong_strong": 0
+    },
+    {
+     "mesh": "shoe_R_02",
+     "verts": 487,
+     "cls": "ONE_SIDED",
+     "shareL": 0.0,
+     "shareR": 1.0,
+     "judged": 487,
+     "wrong_v": 0,
+     "wrong": 0,
+     "wrong_strong": 0
+    },
+    {
+     "mesh": "shoe_R_03",
+     "verts": 364,
+     "cls": "ONE_SIDED",
+     "shareL": 0.0,
+     "shareR": 1.0,
+     "judged": 364,
+     "wrong_v": 0,
+     "wrong": 0,
+     "wrong_strong": 0
+    },
+    {
+     "mesh": "shoe_R_04",
+     "verts": 421,
+     "cls": "ONE_SIDED",
+     "shareL": 0.0,
+     "shareR": 1.0,
+     "judged": 421,
+     "wrong_v": 0,
+     "wrong": 0,
+     "wrong_strong": 0
+    },
+    {
+     "mesh": "shoe_R_05",
+     "verts": 314,
+     "cls": "ONE_SIDED",
+     "shareL": 0.0,
+     "shareR": 1.0,
+     "judged": 314,
+     "wrong_v": 0,
+     "wrong": 0,
+     "wrong_strong": 0
+    },
+    {
+     "mesh": "shoe_R_06",
+     "verts": 221,
+     "cls": "ONE_SIDED",
+     "shareL": 0.0,
+     "shareR": 1.0,
+     "judged": 221,
+     "wrong_v": 0,
+     "wrong": 0,
+     "wrong_strong": 0
+    },
+    {
+     "mesh": "skirt",
+     "verts": 4390,
+     "cls": "BILATERAL",
+     "shareL": 0.448,
+     "shareR": 0.552,
+     "judged": 2059,
+     "wrong_v": 140,
+     "wrong": null,
+     "wrong_strong": null
+    },
+    {
+     "mesh": "sleeve_trim_L_01",
+     "verts": 1015,
+     "cls": "ONE_SIDED",
+     "shareL": 1.0,
+     "shareR": 0.0,
+     "judged": 591,
+     "wrong_v": 0,
+     "wrong": 0,
+     "wrong_strong": 0
+    },
+    {
+     "mesh": "sleeve_trim_L_02",
+     "verts": 706,
+     "cls": "ONE_SIDED",
+     "shareL": 1.0,
+     "shareR": 0.0,
+     "judged": 706,
+     "wrong_v": 0,
+     "wrong": 0,
+     "wrong_strong": 0
+    },
+    {
+     "mesh": "sleeve_trim_L_03",
+     "verts": 541,
+     "cls": "ONE_SIDED",
+     "shareL": 1.0,
+     "shareR": 0.0,
+     "judged": 541,
+     "wrong_v": 0,
+     "wrong": 0,
+     "wrong_strong": 0
+    },
+    {
+     "mesh": "sleeve_trim_L_04",
+     "verts": 258,
+     "cls": "ONE_SIDED",
+     "shareL": 1.0,
+     "shareR": 0.0,
+     "judged": 258,
+     "wrong_v": 0,
+     "wrong": 0,
+     "wrong_strong": 0
+    },
+    {
+     "mesh": "sleeve_trim_L_05",
+     "verts": 238,
+     "cls": "ONE_SIDED",
+     "shareL": 1.0,
+     "shareR": 0.0,
+     "judged": 238,
+     "wrong_v": 0,
+     "wrong": 0,
+     "wrong_strong": 0
+    },
+    {
+     "mesh": "sleeve_trim_R_01",
+     "verts": 1175,
+     "cls": "ONE_SIDED",
+     "shareL": 0.0,
+     "shareR": 1.0,
+     "judged": 713,
+     "wrong_v": 0,
+     "wrong": 0,
+     "wrong_strong": 0
+    },
+    {
+     "mesh": "sleeve_trim_R_02",
+     "verts": 724,
+     "cls": "ONE_SIDED",
+     "shareL": 0.0,
+     "shareR": 1.0,
+     "judged": 724,
+     "wrong_v": 0,
+     "wrong": 0,
+     "wrong_strong": 0
+    },
+    {
+     "mesh": "sleeve_trim_R_03",
+     "verts": 444,
+     "cls": "ONE_SIDED",
+     "shareL": 0.0,
+     "shareR": 1.0,
+     "judged": 444,
+     "wrong_v": 0,
+     "wrong": 0,
+     "wrong_strong": 0
+    },
+    {
+     "mesh": "sleeve_trim_R_04",
+     "verts": 275,
+     "cls": "ONE_SIDED",
+     "shareL": 0.0,
+     "shareR": 1.0,
+     "judged": 275,
+     "wrong_v": 0,
+     "wrong": 0,
+     "wrong_strong": 0
+    }
+   ],
+   "axis": [
+    1.0,
+    0.0
+   ],
+   "mid_xy": [
+    0.0,
+    -0.2
+   ],
+   "axis_src": "pairs33",
+   "meshes_total": 58,
+   "meshes_one_sided": 47,
+   "verts": 26877,
+   "wrong": 0,
+   "wrong_pct": 0.0,
+   "wrong_strong": 0,
+   "judged_v": 27956,
+   "wrong_v": 240,
+   "wrong_v_pct": 0.41,
+   "worst": {
+    "mesh": "arm_L",
+    "verts": 3114,
+    "cls": "ONE_SIDED",
+    "shareL": 1.0,
+    "shareR": 0.0,
+    "judged": 3020,
+    "wrong_v": 0,
+    "wrong": 0,
+    "wrong_strong": 0
+   }
+  },
+  {
+   "asset": "koharu_glb_classes.glb",
+   "path": "_rigcheck/reports/ruler_2026-12-09/koharu_glb_classes.glb",
+   "tier": "A",
+   "bones": 222,
+   "sided_bones": 180,
+   "meshes": [
+    {
+     "mesh": "arm_L",
+     "verts": 15668,
+     "cls": "ONE_SIDED",
+     "shareL": 1.0,
+     "shareR": 0.0,
+     "judged": 15209,
+     "wrong_v": 0,
+     "wrong": 0,
+     "wrong_strong": 0
+    },
+    {
+     "mesh": "arm_R",
+     "verts": 15230,
+     "cls": "ONE_SIDED",
+     "shareL": 0.0,
+     "shareR": 1.0,
+     "judged": 15180,
+     "wrong_v": 0,
+     "wrong": 0,
+     "wrong_strong": 0
+    },
+    {
+     "mesh": "body",
+     "verts": 49178,
+     "cls": "BILATERAL",
+     "shareL": 0.509,
+     "shareR": 0.491,
+     "judged": 11747,
+     "wrong_v": 0,
+     "wrong": null,
+     "wrong_strong": null
+    },
+    {
+     "mesh": "cloth_skirt",
+     "verts": 6966,
+     "cls": "BILATERAL",
+     "shareL": 0.545,
+     "shareR": 0.455,
+     "judged": 0,
+     "wrong_v": 0,
+     "wrong": null,
+     "wrong_strong": null
+    },
+    {
+     "mesh": "head",
+     "verts": 25524,
+     "cls": "BILATERAL",
+     "shareL": 0.507,
+     "shareR": 0.493,
+     "judged": 720,
+     "wrong_v": 0,
+     "wrong": null,
+     "wrong_strong": null
+    },
+    {
+     "mesh": "hip",
+     "verts": 1386,
+     "cls": "BILATERAL",
+     "shareL": 0.502,
+     "shareR": 0.498,
+     "judged": 1363,
+     "wrong_v": 0,
+     "wrong": null,
+     "wrong_strong": null
+    },
+    {
+     "mesh": "leg_L",
+     "verts": 32508,
+     "cls": "ONE_SIDED",
+     "shareL": 1.0,
+     "shareR": 0.0,
+     "judged": 21352,
+     "wrong_v": 0,
+     "wrong": 0,
+     "wrong_strong": 0
+    },
+    {
+     "mesh": "leg_R",
+     "verts": 33418,
+     "cls": "ONE_SIDED",
+     "shareL": 0.0,
+     "shareR": 1.0,
+     "judged": 22258,
+     "wrong_v": 0,
+     "wrong": 0,
+     "wrong_strong": 0
+    }
+   ],
+   "axis": [
+    1.0,
+    -0.001
+   ],
+   "mid_xy": [
+    -2.2,
+    12.9
+   ],
+   "axis_src": "pairs90",
+   "meshes_total": 8,
+   "meshes_one_sided": 4,
+   "verts": 96824,
+   "wrong": 0,
+   "wrong_pct": 0.0,
+   "wrong_strong": 0,
+   "judged_v": 87829,
+   "wrong_v": 0,
+   "wrong_v_pct": 0.0,
+   "worst": {
+    "mesh": "arm_L",
+    "verts": 15668,
+    "cls": "ONE_SIDED",
+    "shareL": 1.0,
+    "shareR": 0.0,
+    "judged": 15209,
+    "wrong_v": 0,
+    "wrong": 0,
+    "wrong_strong": 0
+   }
+  },
+  {
+   "asset": "matsuri_angles.glb",
+   "path": "_rigcheck/reports/weight_bind_2026-12-09/matsuri_angles.glb",
+   "tier": "A",
+   "bones": 706,
+   "sided_bones": 608,
+   "meshes": [
+    {
+     "mesh": "arm_L",
+     "verts": 180,
+     "cls": "ONE_SIDED",
+     "shareL": 1.0,
+     "shareR": 0.0,
+     "judged": 180,
+     "wrong_v": 0,
+     "wrong": 0,
+     "wrong_strong": 0
+    },
+    {
+     "mesh": "arm_R",
+     "verts": 184,
+     "cls": "ONE_SIDED",
+     "shareL": 0.0,
+     "shareR": 1.0,
+     "judged": 184,
+     "wrong_v": 0,
+     "wrong": 0,
+     "wrong_strong": 0
+    },
+    {
+     "mesh": "body",
+     "verts": 183,
+     "cls": "NO_SIDE_W",
+     "shareL": 1.0,
+     "shareR": 0.0,
+     "judged": 0,
+     "wrong_v": 0,
+     "wrong": 0,
+     "wrong_strong": 0
+    },
+    {
+     "mesh": "cloth_long",
+     "verts": 2700,
+     "cls": "BILATERAL",
+     "shareL": 0.478,
+     "shareR": 0.522,
+     "judged": 2289,
+     "wrong_v": 0,
+     "wrong": null,
+     "wrong_strong": null
+    },
+    {
+     "mesh": "cloth_top",
+     "verts": 569,
+     "cls": "ONE_SIDED",
+     "shareL": 1.0,
+     "shareR": 0.0,
+     "judged": 523,
+     "wrong_v": 0,
+     "wrong": 0,
+     "wrong_strong": 0
+    },
+    {
+     "mesh": "foot_L",
+     "verts": 1405,
+     "cls": "ONE_SIDED",
+     "shareL": 1.0,
+     "shareR": 0.0,
+     "judged": 1391,
+     "wrong_v": 0,
+     "wrong": 0,
+     "wrong_strong": 0
+    },
+    {
+     "mesh": "foot_R",
+     "verts": 1436,
+     "cls": "ONE_SIDED",
+     "shareL": 0.0,
+     "shareR": 1.0,
+     "judged": 1420,
+     "wrong_v": 0,
+     "wrong": 0,
+     "wrong_strong": 0
+    },
+    {
+     "mesh": "hair_long_L",
+     "verts": 13765,
+     "cls": "BILATERAL",
+     "shareL": 0.503,
+     "shareR": 0.497,
+     "judged": 9113,
+     "wrong_v": 0,
+     "wrong": null,
+     "wrong_strong": null
+    },
+    {
+     "mesh": "hand_L",
+     "verts": 2222,
+     "cls": "ONE_SIDED",
+     "shareL": 1.0,
+     "shareR": 0.0,
+     "judged": 2222,
+     "wrong_v": 0,
+     "wrong": 0,
+     "wrong_strong": 0
+    },
+    {
+     "mesh": "hand_R",
+     "verts": 2271,
+     "cls": "ONE_SIDED",
+     "shareL": 0.0,
+     "shareR": 1.0,
+     "judged": 2271,
+     "wrong_v": 0,
+     "wrong": 0,
+     "wrong_strong": 0
+    },
+    {
+     "mesh": "leg_L",
+     "verts": 582,
+     "cls": "ONE_SIDED",
+     "shareL": 1.0,
+     "shareR": 0.0,
+     "judged": 576,
+     "wrong_v": 0,
+     "wrong": 0,
+     "wrong_strong": 0
+    },
+    {
+     "mesh": "leg_R",
+     "verts": 592,
+     "cls": "ONE_SIDED",
+     "shareL": 0.0,
+     "shareR": 1.0,
+     "judged": 582,
+     "wrong_v": 0,
+     "wrong": 0,
+     "wrong_strong": 0
+    },
+    {
+     "mesh": "other",
+     "verts": 10622,
+     "cls": "BILATERAL",
+     "shareL": 0.53,
+     "shareR": 0.47,
+     "judged": 7600,
+     "wrong_v": 0,
+     "wrong": null,
+     "wrong_strong": null
+    }
+   ],
+   "axis": [
+    1.0,
+    -0.0
+   ],
+   "mid_xy": [
+    -0.1,
+    9.1
+   ],
+   "axis_src": "pairs304",
+   "meshes_total": 13,
+   "meshes_one_sided": 10,
+   "verts": 9624,
+   "wrong": 0,
+   "wrong_pct": 0.0,
+   "wrong_strong": 0,
+   "judged_v": 28351,
+   "wrong_v": 0,
+   "wrong_v_pct": 0.0,
+   "worst": {
+    "mesh": "arm_L",
+    "verts": 180,
+    "cls": "ONE_SIDED",
+    "shareL": 1.0,
+    "shareR": 0.0,
+    "judged": 180,
+    "wrong_v": 0,
+    "wrong": 0,
+    "wrong_strong": 0
+   }
+  }
+ ]
+}

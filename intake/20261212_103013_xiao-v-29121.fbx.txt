@@ -1,0 +1,9 @@
+intake 进门分析: /home/user/Downloads/xiao-v-29121.fbx
+============================================================
+⚠ FBX 纯 Python 读不了 (docs/114), 快速层跳过。深检命令:
+  blender -b --factory-startup --python-expr "import bpy;bpy.ops.import_scene.fbx(filepath=r'/home/user/Downloads/xiao-v-29121.fbx')"
+  教训121: zip/FBX 里可能藏着 mesh+UV+贴图+动作, 先开一眼再定性
+
+深检命令(需要时):
+  python _rigcheck/run.py shots --glb /home/user/Downloads/xiao-v-29121.fbx
+  python _rigcheck/run.py rigfit /home/user/Downloads/xiao-v-29121.fbx

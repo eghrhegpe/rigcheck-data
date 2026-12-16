@@ -1,0 +1,328 @@
+{
+ "verts": 27400,
+ "faces": 29324,
+ "h_mm": 7.824122388569037,
+ "edge_length_cv": 1.0019879794824542,
+ "faces_quad": 21903,
+ "faces_tri": 7421,
+ "faces_ngon": 0,
+ "quad_ratio": 0.7469308416314282,
+ "quad": {
+  "count": 21903,
+  "sj_min": -0.6708416880224759,
+  "sj_p05": 0.7455376577794741,
+  "flipped": 17,
+  "bowtie": 15,
+  "bowtie_area_pct": 0.035,
+  "bowtie_big": 6,
+  "bowtie_needle": 2,
+  "bowtie_widest": 20.29,
+  "bowtie_hot": [
+   {
+    "face": 17722,
+    "area_mm2": 309.533,
+    "c_mm": [
+     -16.37,
+     811.31,
+     49.22
+    ]
+   },
+   {
+    "face": 24273,
+    "area_mm2": 87.761,
+    "c_mm": [
+     28.58,
+     763.8,
+     -143.75
+    ]
+   },
+   {
+    "face": 10189,
+    "area_mm2": 65.372,
+    "c_mm": [
+     135.08,
+     536.27,
+     20.03
+    ]
+   },
+   {
+    "face": 12117,
+    "area_mm2": 34.581,
+    "c_mm": [
+     44.33,
+     789.45,
+     147.17
+    ]
+   },
+   {
+    "face": 26357,
+    "area_mm2": 15.009,
+    "c_mm": [
+     50.93,
+     919.39,
+     -77.8
+    ]
+   },
+   {
+    "face": 8842,
+    "area_mm2": 11.581,
+    "c_mm": [
+     105.4,
+     427.82,
+     45.43
+    ]
+   },
+   {
+    "face": 8128,
+    "area_mm2": 9.686,
+    "c_mm": [
+     44.33,
+     107.84,
+     60.7
+    ]
+   },
+   {
+    "face": 25679,
+    "area_mm2": 2.387,
+    "c_mm": [
+     47.75,
+     989.37,
+     -39.81
+    ]
+   },
+   {
+    "face": 15139,
+    "area_mm2": 2.139,
+    "c_mm": [
+     6.23,
+     918.3,
+     114.19
+    ]
+   },
+   {
+    "face": 24905,
+    "area_mm2": 1.559,
+    "c_mm": [
+     115.9,
+     902.91,
+     -25.4
+    ]
+   }
+  ],
+  "aspect_p95": 7.96100499108934,
+  "ortho_cos_p95": 0.4262544789659143,
+  "angle_dev_p95": 39.22194233730844,
+  "warp_p95": 34.15412823175204,
+  "opp_edge_ratio_p95": 1.9999989523638015,
+  "warp_max": 180.0,
+  "warp_gt30": 1423,
+  "warp_gt90": 46,
+  "warp_fold_area_pct": 0.05,
+  "warp_fold_big": 12,
+  "warp_bands": [
+   {
+    "band": 0,
+    "quads": 1029,
+    "gt30": 76,
+    "gt90": 0,
+    "warp_mean": 9.0,
+    "warp_max": 64.7
+   },
+   {
+    "band": 1,
+    "quads": 841,
+    "gt30": 95,
+    "gt90": 4,
+    "warp_mean": 13.1,
+    "warp_max": 180.0
+   },
+   {
+    "band": 3,
+    "quads": 697,
+    "gt30": 69,
+    "gt90": 2,
+    "warp_mean": 8.7,
+    "warp_max": 98.6
+   },
+   {
+    "band": 4,
+    "quads": 1280,
+    "gt30": 33,
+    "gt90": 1,
+    "warp_mean": 5.6,
+    "warp_max": 129.9
+   },
+   {
+    "band": 5,
+    "quads": 2396,
+    "gt30": 55,
+    "gt90": 1,
+    "warp_mean": 7.0,
+    "warp_max": 102.7
+   },
+   {
+    "band": 6,
+    "quads": 2057,
+    "gt30": 79,
+    "gt90": 1,
+    "warp_mean": 7.8,
+    "warp_max": 95.5
+   },
+   {
+    "band": 7,
+    "quads": 5789,
+    "gt30": 491,
+    "gt90": 7,
+    "warp_mean": 10.9,
+    "warp_max": 159.8
+   },
+   {
+    "band": 8,
+    "quads": 3932,
+    "gt30": 268,
+    "gt90": 13,
+    "warp_mean": 10.2,
+    "warp_max": 144.8
+   },
+   {
+    "band": 9,
+    "quads": 3752,
+    "gt30": 257,
+    "gt90": 17,
+    "warp_mean": 10.1,
+    "warp_max": 174.6
+   }
+  ],
+  "warp_hot": [
+   {
+    "face": 18358,
+    "warp": 180.0,
+    "band": 1
+   },
+   {
+    "face": 15015,
+    "warp": 174.6,
+    "band": 9
+   },
+   {
+    "face": 8128,
+    "warp": 169.9,
+    "band": 1
+   },
+   {
+    "face": 26357,
+    "warp": 161.1,
+    "band": 9
+   },
+   {
+    "face": 12598,
+    "warp": 159.8,
+    "band": 7
+   },
+   {
+    "face": 12117,
+    "warp": 149.3,
+    "band": 7
+   },
+   {
+    "face": 25523,
+    "warp": 149.1,
+    "band": 9
+   },
+   {
+    "face": 14175,
+    "warp": 144.8,
+    "band": 8
+   }
+  ]
+ },
+ "density": {
+  "area_ratio_p95": 10.369368685847132,
+  "neighbor_pairs": 52604
+ },
+ "singular": {
+  "count": 79,
+  "max_cluster": 1,
+  "top_clusters": [
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1
+  ],
+  "boundary_verts": 27319
+ },
+ "file": "rigcheck-assets/犹格索托斯的庭院-特莉波卡/夏日装扮/生成源（tripo3d-p2）/智能网格/特莉波卡-夏日装扮-v1.obj",
+ "gates": [
+  {
+   "gate": "quad.flipped",
+   "op": "<=",
+   "limit": 0,
+   "value": 17,
+   "pass": false,
+   "hard": true,
+   "note": "凹角/翻转四边面（sj<0）：覆盖不全，见下一行"
+  },
+  {
+   "gate": "quad.bowtie",
+   "op": "<=",
+   "limit": 0,
+   "value": 15,
+   "pass": false,
+   "hard": true,
+   "note": "真蝶形（边相交）⊇自交；sj<0 只抓到其中 113%"
+  },
+  {
+   "gate": "quad.sj_min",
+   "op": ">=",
+   "limit": 0.0,
+   "value": -0.6708416880224759,
+   "pass": false,
+   "hard": true,
+   "note": "只判符号；人工线 0.30 不适用于生成件"
+  },
+  {
+   "gate": "quad.warp_fold",
+   "op": "<=",
+   "limit": 0,
+   "value": 46,
+   "pass": false,
+   "hard": false,
+   "note": "折叠面（>90°）⊇翻转面（17 是它的子集，件级同集）"
+  },
+  {
+   "gate": "singular.max_cluster",
+   "op": "<=",
+   "limit": 9,
+   "value": 1,
+   "pass": true,
+   "hard": false,
+   "note": "连片 valence≠4：该区弯曲方向不可预测"
+  },
+  {
+   "gate": "density.area_ratio_p95",
+   "op": "<=",
+   "limit": 6.5,
+   "value": 10.369368685847132,
+   "pass": false,
+   "hard": false,
+   "note": "相邻面大小突变"
+  },
+  {
+   "gate": "density.edge_length_cv",
+   "op": "<=",
+   "limit": 1.05,
+   "value": 1.0019879794824542,
+   "pass": true,
+   "hard": false,
+   "note": "边长变异：顶点密度不均"
+  }
+ ],
+ "verdict": "fail",
+ "sec": 1.0
+}

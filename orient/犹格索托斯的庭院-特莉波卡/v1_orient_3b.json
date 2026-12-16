@@ -1,0 +1,181 @@
+{
+ "file": "rigcheck-assets/犹格索托斯的庭院-特莉波卡/夏日装扮/生成源（tripo3d-p2）/智能网格/特莉波卡-夏日装扮-v1.obj",
+ "orient_rev": 2,
+ "mode": "subshell",
+ "faces": 29324,
+ "verts": 27400,
+ "boundary_edges": 3896,
+ "nonmanifold_edges": 248,
+ "junction_candidate_count": 1629,
+ "nonmanifold_blocks": 51,
+ "classes": {
+  "ORIENTED_VALID": 27682,
+  "INVERTED_FACE": 3,
+  "FLIP_AT_JUNCTION": 1629,
+  "FLIP_UNRESOLVED": 10
+ },
+ "coverage_ratio": 0.999659,
+ "reference_conflict_count": 0,
+ "shell_inside_out_count": 0,
+ "closed_components": 18,
+ "reference_sources": {
+  "volume": 18,
+  "volume_sealed": 0,
+  "majority": 147
+ },
+ "reference_faces": {
+  "volume": 2245,
+  "volume_sealed": 0,
+  "majority": 25450
+ },
+ "absolute_reference_face_ratio": 0.076558,
+ "coverage_strict_ratio": 0.944107,
+ "lining_pairs": 1,
+ "max_hole_edge_ratio": 1.0,
+ "components": 165,
+ "inverted_patches": {
+  "max": 2,
+  "count": 2,
+  "ge10": 0
+ },
+ "largest_inverted_block": 2,
+ "inverted_block_ratio": [
+  {
+   "block": 2,
+   "subshell": 750,
+   "ratio": 0.0027,
+   "near_tie": false
+  },
+  {
+   "block": 1,
+   "subshell": 574,
+   "ratio": 0.0017,
+   "near_tie": false
+  }
+ ],
+ "sheet_splits": [],
+ "faces_without_manifold_neighbor": 1637,
+ "mesh_welded_ratio": 0.944175,
+ "inverted_block_count": 2,
+ "quads": 21903,
+ "jacobian": {
+  "folded_quads": 8,
+  "min_det": -3.7e-05
+ },
+ "evidence": {
+  "inverted": [
+   {
+    "face": 1654,
+    "position": [
+     0.0217,
+     0.519,
+     0.0996
+    ],
+    "reason": "与同子壳邻面绕向相反"
+   },
+   {
+    "face": 6243,
+    "position": [
+     0.0439,
+     0.7851,
+     -0.1424
+    ],
+    "reason": "与同子壳邻面绕向相反"
+   },
+   {
+    "face": 6311,
+    "position": [
+     0.0437,
+     0.786,
+     -0.1422
+    ],
+    "reason": "与同子壳邻面绕向相反"
+   }
+  ],
+  "at_junction": [
+   {
+    "face": 26,
+    "position": [
+     0.0605,
+     0.1128,
+     0.0916
+    ],
+    "reason": "贴着非流形边/顶点（拓扑判据），方向歧义不裁决"
+   },
+   {
+    "face": 27,
+    "position": [
+     0.0595,
+     0.115,
+     0.0921
+    ],
+    "reason": "贴着非流形边/顶点（拓扑判据），方向歧义不裁决"
+   },
+   {
+    "face": 118,
+    "position": [
+     0.0639,
+     0.1125,
+     0.0862
+    ],
+    "reason": "贴着非流形边/顶点（拓扑判据），方向歧义不裁决"
+   },
+   {
+    "face": 119,
+    "position": [
+     0.0628,
+     0.1155,
+     0.0839
+    ],
+    "reason": "贴着非流形边/顶点（拓扑判据），方向歧义不裁决"
+   },
+   {
+    "face": 120,
+    "position": [
+     0.0616,
+     0.1168,
+     0.0826
+    ],
+    "reason": "贴着非流形边/顶点（拓扑判据），方向歧义不裁决"
+   },
+   {
+    "face": 121,
+    "position": [
+     0.062,
+     0.1145,
+     0.0848
+    ],
+    "reason": "贴着非流形边/顶点（拓扑判据），方向歧义不裁决"
+   },
+   {
+    "face": 123,
+    "position": [
+     0.062,
+     0.1153,
+     0.087
+    ],
+    "reason": "贴着非流形边/顶点（拓扑判据），方向歧义不裁决"
+   },
+   {
+    "face": 124,
+    "position": [
+     0.0626,
+     0.1137,
+     0.0879
+    ],
+    "reason": "贴着非流形边/顶点（拓扑判据），方向歧义不裁决"
+   }
+  ],
+  "folded_quads": [
+   8128,
+   8842,
+   12598,
+   15015,
+   15832,
+   18358,
+   25523,
+   26357
+  ]
+ },
+ "verdict": "MEASURED_ONLY"
+}

@@ -1,29 +1,59 @@
 {
  "tool_rev": 2,
  "source": "split_gate",
- "gate_rev": 1,
- "verdict": "SPLIT_FAIL",
- "parts": 105,
- "materials": 2,
- "max_part_share": 0.314,
- "max_tri_share": 0.499,
- "unbound": 1,
+ "gate_rev": 3,
+ "file": "rigcheck-dist/永不枯萎的世界与终焉之花-莲/常服/绑定工作区（tripo3d-p2）/莲-常服-绑定基线v20.blend",
+ "src_sha": "ba552abdf7cd4138",
+ "verdict": "SPLIT_FAIL_REGEN",
+ "parts": 1,
+ "materials": 103,
+ "max_part_share": 1.0,
+ "max_tri_share": 1.0,
+ "unbound": 0,
  "named_parts": 0,
  "codes": [
   {
-   "code": "G3",
+   "code": "G1",
    "level": "ERROR",
-   "msg": "材质数 2 < 3：材质没分开，换皮要整件重做"
+   "msg": "件数 1 < 8：这不是部件拆分形态"
+  },
+  {
+   "code": "G2",
+   "level": "INFO",
+   "msg": "最大件顶点占比 1.00 > 0.45：留了一块大头，拆了等于没拆（G1 的连带：件数不足时这条不独立成立）",
+   "cause": "G1"
+  },
+  {
+   "code": "G3",
+   "level": "INFO",
+   "msg": "UV 分离 SKIP：1 件有有效 UV（<2 件无从谈分离），重叠判定无意义"
+  },
+  {
+   "code": "G6",
+   "level": "INFO",
+   "msg": "单件面数占比 1.00 > 0.6：存在整模级大件（G1 的连带：件数不足时这条不独立成立）",
+   "cause": "G1"
   },
   {
    "code": "G4",
-   "level": "ERROR",
-   "msg": "眼部件不齐（命中 []）：左/右各至少一件"
+   "level": "INFO",
+   "msg": "EYE_PAINTED_NO_ISLAND：没有独立眼件（眼睛画在脸贴图上）；本闸不拦交付形态，开合/表情另由 `run.py eyeprobe` + S5 观感判（G1 的连带：件数不足时这条不独立成立）",
+   "cause": "G1"
   },
   {
-   "code": "G5",
-   "level": "ERROR",
-   "msg": "1/105 件无绑定（1%），且不全是眼部卡片：['Icosphere']"
+   "code": "G9",
+   "level": "INFO",
+   "msg": "边界边 47331/96045（49.3%）：开放壳常态，不判破洞"
+  },
+  {
+   "code": "G10",
+   "level": "INFO",
+   "msg": "非流形边 57/96045（0.1%）：低于 5%，记数不拦"
+  },
+  {
+   "code": "G11",
+   "level": "INFO",
+   "msg": "零面积面 30/48273（0.1%）：低于 2%，记数不拦"
   }
  ]
 }

@@ -1,0 +1,249 @@
+{
+ "file": "rigcheck-assets/犹格索托斯的庭院-特莉波卡/夏日装扮/生成源（tripo3d-p2）/智能网格/特莉波卡-夏日装扮-v3.obj",
+ "orient_rev": 2,
+ "mode": "subshell",
+ "faces": 28831,
+ "verts": 27123,
+ "boundary_edges": 2997,
+ "nonmanifold_edges": 310,
+ "junction_candidate_count": 1483,
+ "nonmanifold_blocks": 45,
+ "classes": {
+  "ORIENTED_VALID": 27333,
+  "INVERTED_FACE": 12,
+  "FLIP_AT_JUNCTION": 1483,
+  "FLIP_UNRESOLVED": 3
+ },
+ "coverage_ratio": 0.999896,
+ "reference_conflict_count": 0,
+ "shell_inside_out_count": 0,
+ "closed_components": 27,
+ "reference_sources": {
+  "volume": 27,
+  "volume_sealed": 0,
+  "majority": 98
+ },
+ "reference_faces": {
+  "volume": 3287,
+  "volume_sealed": 0,
+  "majority": 24061
+ },
+ "absolute_reference_face_ratio": 0.114009,
+ "coverage_strict_ratio": 0.948458,
+ "lining_pairs": 0,
+ "max_hole_edge_ratio": 1.0,
+ "components": 125,
+ "inverted_patches": {
+  "max": 2,
+  "count": 9,
+  "ge10": 0
+ },
+ "largest_inverted_block": 2,
+ "inverted_block_ratio": [
+  {
+   "block": 2,
+   "subshell": 1398,
+   "ratio": 0.0014,
+   "near_tie": false
+  },
+  {
+   "block": 2,
+   "subshell": 1398,
+   "ratio": 0.0014,
+   "near_tie": false
+  },
+  {
+   "block": 2,
+   "subshell": 1398,
+   "ratio": 0.0014,
+   "near_tie": false
+  },
+  {
+   "block": 1,
+   "subshell": 63,
+   "ratio": 0.0159,
+   "near_tie": false
+  },
+  {
+   "block": 1,
+   "subshell": 1398,
+   "ratio": 0.0007,
+   "near_tie": false
+  }
+ ],
+ "sheet_splits": [
+  {
+   "subshell_faces": 1398,
+   "inverted": 10,
+   "disagreement": 10,
+   "split_ratio": 0.0072,
+   "reference": "majority"
+  }
+ ],
+ "faces_without_manifold_neighbor": 1486,
+ "mesh_welded_ratio": 0.948458,
+ "inverted_block_count": 9,
+ "quads": 22769,
+ "jacobian": {
+  "folded_quads": 5,
+  "min_det": -0.000106
+ },
+ "evidence": {
+  "inverted": [
+   {
+    "face": 197,
+    "position": [
+     0.0553,
+     0.1127,
+     0.0918
+    ],
+    "reason": "与同子壳邻面绕向相反"
+   },
+   {
+    "face": 1310,
+    "position": [
+     0.0356,
+     0.5896,
+     0.0631
+    ],
+    "reason": "与同子壳邻面绕向相反"
+   },
+   {
+    "face": 1311,
+    "position": [
+     0.0393,
+     0.5942,
+     0.0563
+    ],
+    "reason": "与同子壳邻面绕向相反"
+   },
+   {
+    "face": 1423,
+    "position": [
+     0.0141,
+     0.5877,
+     0.0092
+    ],
+    "reason": "与同子壳邻面绕向相反"
+   },
+   {
+    "face": 3212,
+    "position": [
+     0.055,
+     0.1127,
+     -0.0916
+    ],
+    "reason": "与同子壳邻面绕向相反"
+   },
+   {
+    "face": 3661,
+    "position": [
+     0.1308,
+     0.5703,
+     -0.0204
+    ],
+    "reason": "与同子壳邻面绕向相反"
+   },
+   {
+    "face": 3692,
+    "position": [
+     0.1116,
+     0.5769,
+     -0.0579
+    ],
+    "reason": "与同子壳邻面绕向相反"
+   },
+   {
+    "face": 3932,
+    "position": [
+     0.0129,
+     0.5885,
+     -0.0201
+    ],
+    "reason": "与同子壳邻面绕向相反"
+   }
+  ],
+  "at_junction": [
+   {
+    "face": 4,
+    "position": [
+     0.0598,
+     0.0389,
+     0.1007
+    ],
+    "reason": "贴着非流形边/顶点（拓扑判据），方向歧义不裁决"
+   },
+   {
+    "face": 6,
+    "position": [
+     0.0439,
+     0.0459,
+     0.0996
+    ],
+    "reason": "贴着非流形边/顶点（拓扑判据），方向歧义不裁决"
+   },
+   {
+    "face": 16,
+    "position": [
+     0.0607,
+     0.0373,
+     0.0628
+    ],
+    "reason": "贴着非流形边/顶点（拓扑判据），方向歧义不裁决"
+   },
+   {
+    "face": 17,
+    "position": [
+     0.044,
+     0.0456,
+     0.0633
+    ],
+    "reason": "贴着非流形边/顶点（拓扑判据），方向歧义不裁决"
+   },
+   {
+    "face": 862,
+    "position": [
+     0.069,
+     0.7439,
+     0.2881
+    ],
+    "reason": "贴着非流形边/顶点（拓扑判据），方向歧义不裁决"
+   },
+   {
+    "face": 863,
+    "position": [
+     0.0673,
+     0.7443,
+     0.2868
+    ],
+    "reason": "贴着非流形边/顶点（拓扑判据），方向歧义不裁决"
+   },
+   {
+    "face": 870,
+    "position": [
+     0.0706,
+     0.7455,
+     0.2886
+    ],
+    "reason": "贴着非流形边/顶点（拓扑判据），方向歧义不裁决"
+   },
+   {
+    "face": 871,
+    "position": [
+     0.0724,
+     0.7496,
+     0.2886
+    ],
+    "reason": "贴着非流形边/顶点（拓扑判据），方向歧义不裁决"
+   }
+  ],
+  "folded_quads": [
+   8936,
+   9494,
+   9636,
+   17725,
+   23974
+  ]
+ },
+ "verdict": "MEASURED_ONLY"
+}

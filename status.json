@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14T00:09:18+08:00",
+ "generated": "2026-12-16T17:32:53+08:00",
  "root": ".",
  "invar": false,
  "binding_root": "rigcheck-dist",
@@ -1287,7 +1287,7 @@
     {
      "level": "yellow",
      "code": "S35_FV_OPEN",
-     "msg": "贴图观感五项未结清：fv_seam_slip, fv_color_shift, fv_crosstalk, fv_blur_area, fv_fourview_consist（S5贴图观感.json 共 2/12 通过）——观感结论是人工出口，交付前逐项问用户并写回对应 fv_* 项"
+     "msg": "贴图观感五项未结清：fv_seam_slip, fv_color_shift, fv_crosstalk, fv_blur_area, fv_fourview_consist（S5贴图观感.json 共 3/12 通过）——观感结论是人工出口，交付前逐项问用户并写回对应 fv_* 项"
     },
     {
      "level": "yellow",
@@ -1574,7 +1574,7 @@
       "智能网格/v4/朝武芳乃-私服-v4.obj",
       "贴图生成（2Kpbr）/朝武芳乃-私服-v4_2K.obj",
       "贴图生成（2K）/朝武芳乃-私服-v4-2k.obj",
-      "贴图生成（4Kpbr）/朝武芳乃-居家服-v4_4K.obj",
+      "贴图生成（4Kpbr）/朝武芳乃-私服-v4-4k.obj",
       "贴图生成（4K）/朝武芳乃-私服-v4-4k.obj"
      ],
      "glbs": []
@@ -2244,7 +2244,7 @@
     {
      "level": "yellow",
      "code": "RULE_REV_OLD",
-     "msg": "checks.s3gate 记的判据版本 1 与当前工具不一致（当前 s3gate=2）——这份读数的**数值**仍有效，但**判词**（红绿）可能已过期；重跑该读数即可"
+     "msg": "checks.s3gate 记的判据版本 1 与当前工具不一致（当前 s3gate=4）——这份读数的**数值**仍有效，但**判词**（红绿）可能已过期；重跑该读数即可"
     },
     {
      "level": "yellow",
@@ -3789,7 +3789,7 @@
     {
      "level": "yellow",
      "code": "RULE_REV_OLD",
-     "msg": "checks.s3gate 记的判据版本 1 与当前工具不一致（当前 s3gate=2）——这份读数的**数值**仍有效，但**判词**（红绿）可能已过期；重跑该读数即可"
+     "msg": "checks.s3gate 记的判据版本 1 与当前工具不一致（当前 s3gate=4）——这份读数的**数值**仍有效，但**判词**（红绿）可能已过期；重跑该读数即可"
     },
     {
      "level": "yellow",
@@ -4029,7 +4029,26 @@
    "tri": 82413,
    "joints": 110,
    "morph": 0,
-   "refs": null,
+   "refs": {
+    "character_art": "常服/参考图/权威源立绘/莲-水手服.png",
+    "outfits": {
+     "常服": {
+      "character_art": "常服/参考图/权威源立绘/莲-水手服.png",
+      "views": {
+       "front": "常服/参考图/三视图输入源/front.png",
+       "left": "常服/参考图/三视图输入源/left.png",
+       "back": "常服/参考图/三视图输入源/back.png",
+       "tpose": "常服/参考图/三视图输入源/tpose.png"
+      }
+     },
+     "休闲裙": {
+      "character_art": "休闲裙/参考图/权威源立绘/莲-休闲裙.png"
+     },
+     "蛋糕店员": {
+      "character_art": "蛋糕店员/参考图/权威源立绘/莲-蛋糕店员.png"
+     }
+    }
+   },
    "material": null,
    "primary_outfit": "常服",
    "files": {
@@ -4639,10 +4658,10 @@
      "stage": "S0",
      "role": "design_basis",
      "label": "基准立绘（设计意图）",
-     "path": null,
-     "url": null,
-     "available": false,
-     "note": "无登记立绘，也无三视图目录候选"
+     "path": "永不枯萎的世界与终焉之花-莲/常服/参考图/权威源立绘/莲-水手服.png",
+     "url": "/永不枯萎的世界与终焉之花-莲/常服/参考图/权威源立绘/莲-水手服.png",
+     "available": true,
+     "note": null
     },
     {
      "stage": "S1",
@@ -4705,11 +4724,27 @@
    "outfits": [
     {
      "name": "常服",
-     "art": null,
-     "url": null,
-     "has_art": false,
+     "art": "常服/参考图/权威源立绘/莲-水手服.png",
+     "url": "/永不枯萎的世界与终焉之花-莲/常服/参考图/权威源立绘/莲-水手服.png",
+     "has_art": true,
      "delivered": true,
      "source": "asset.json"
+    },
+    {
+     "name": "休闲裙",
+     "art": "休闲裙/参考图/权威源立绘/莲-休闲裙.png",
+     "url": "/永不枯萎的世界与终焉之花-莲/休闲裙/参考图/权威源立绘/莲-休闲裙.png",
+     "has_art": true,
+     "delivered": false,
+     "source": "derived:refs"
+    },
+    {
+     "name": "蛋糕店员",
+     "art": "蛋糕店员/参考图/权威源立绘/莲-蛋糕店员.png",
+     "url": "/永不枯萎的世界与终焉之花-莲/蛋糕店员/参考图/权威源立绘/莲-蛋糕店员.png",
+     "has_art": true,
+     "delivered": false,
+     "source": "derived:refs"
     }
    ],
    "generations": [
@@ -4741,6 +4776,202 @@
     "note": "现测：单体网格 tripo_part_0；zone_split 试拆 8 件后仍 FAIL（G2 head 51% + G3 UV 62883 格跨件）"
    },
    "verdict": "SPLIT_BLOCKED"
+  },
+  {
+   "dir": "犹格索托斯的庭院-特莉波卡",
+   "flags": [
+    {
+     "level": "yellow",
+     "code": "NOT_DELIVERED",
+     "msg": "有外来 GLB（智能UV/ 等 1 个）但无 asset.json：未过闸门"
+    },
+    {
+     "level": "yellow",
+     "code": "POINTER_MISSING",
+     "msg": "说明.md 无 S0-S6 阶段指针（AGENTS 要求写当前 S 几 + 下一步入口）"
+    }
+   ],
+   "actions": [
+    "外来件未过闸门：S1 起验收（obj_peek / glb_gate），或标为素材：python _rigcheck\\run.py material --asset 犹格索托斯的庭院-特莉波卡"
+   ],
+   "out_of_layer": 0,
+   "asset_id": "-",
+   "status": null,
+   "generated": null,
+   "known_limits_n": null,
+   "tri": null,
+   "joints": null,
+   "morph": null,
+   "refs": null,
+   "material": null,
+   "primary_outfit": null,
+   "files": {
+    "blend": {
+     "raw": null,
+     "exists": null,
+     "mb": null,
+     "mtime": null,
+     "path": null,
+     "stale": null
+    },
+    "glb": {
+     "raw": null,
+     "exists": null,
+     "mb": null,
+     "mtime": null,
+     "path": null,
+     "stale": null
+    },
+    "vrm": {
+     "raw": null,
+     "exists": null,
+     "mb": null,
+     "mtime": null,
+     "path": null,
+     "stale": null
+    },
+    "outfits": {}
+   },
+   "outfit_files": {},
+   "outfit_limits_n": {},
+   "outfit_stages": {},
+   "gate_verdict": "—",
+   "gate_checks": {},
+   "versions": [],
+   "candidates": [],
+   "pending_decisions": [],
+   "uv_reports": 6,
+   "texture_reports": 0,
+   "obj_count": 5,
+   "obj_by_outfit": [
+    {
+     "name": "夏日装扮",
+     "obj_count": 5
+    }
+   ],
+   "model_dirs": [
+    {
+     "dir": "犹格索托斯的庭院-特莉波卡/夏日装扮/生成源（tripo3d-p2）",
+     "objs": [
+      "智能网格/特莉波卡-夏日装扮-v1.obj",
+      "智能网格/特莉波卡-夏日装扮-v2.obj",
+      "智能网格/特莉波卡-夏日装扮-v3.obj",
+      "智能网格/特莉波卡-夏日装扮-v4.obj",
+      "贴图生成（2K）/特莉波卡-夏日装扮-v3-2k.obj"
+     ],
+     "glbs": [
+      "智能UV/特莉波卡-夏日装扮-v3-uv.glb"
+     ]
+    }
+   ],
+   "upstream_glb": 1,
+   "has_work": true,
+   "views": [],
+   "pointer": null,
+   "pointer_src": null,
+   "next_step": null,
+   "dir_path": "rigcheck-assets/犹格索托斯的庭院-特莉波卡",
+   "diary": "rigcheck-assets/犹格索托斯的庭院-特莉波卡/说明.md",
+   "ledger": "rigcheck-assets/犹格索托斯的庭院-特莉波卡/asset.json",
+   "stage_gen": null,
+   "stage_ledger": null,
+   "evidence": [],
+   "known_limits": [],
+   "reasons": [],
+   "bone_axis": [],
+   "glb_gate_brief": null,
+   "seam_slip": null,
+   "seam_slip_all": null,
+   "renders": [
+    {
+     "stage": "S0",
+     "role": "design_basis",
+     "label": "基准立绘（设计意图）",
+     "path": null,
+     "url": null,
+     "available": false,
+     "note": "无登记立绘，也无三视图目录候选"
+    },
+    {
+     "stage": "S1",
+     "role": "cover",
+     "label": "3D 分色正面（封面主图）",
+     "path": null,
+     "url": null,
+     "available": false,
+     "note": "无 part_color 分色图：变体页点「渲这版」生成（需 Blender）",
+     "views": []
+    },
+    {
+     "stage": "S1-S2",
+     "role": "part",
+     "label": "分件读数 JSON",
+     "path": "_rigcheck/reports/part/犹格索托斯的庭院-特莉波卡/特莉波卡-夏日装扮-v1_parts.json",
+     "url": "/_rigcheck/reports/part/犹格索托斯的庭院-特莉波卡/特莉波卡-夏日装扮-v1_parts.json",
+     "available": true,
+     "note": null,
+     "count": 4
+    },
+    {
+     "stage": "S2-S3",
+     "role": "defect",
+     "label": "形变读数 JSON",
+     "path": null,
+     "url": null,
+     "available": false,
+     "note": "无 defect 读数：defect 目录为空"
+    },
+    {
+     "stage": "S5",
+     "role": "uv",
+     "label": "UV 读数 JSON",
+     "path": "_rigcheck/reports/uv/犹格索托斯的庭院-特莉波卡/特莉波卡-夏日装扮-v1_uv.json",
+     "url": "/_rigcheck/reports/uv/犹格索托斯的庭院-特莉波卡/特莉波卡-夏日装扮-v1_uv.json",
+     "available": true,
+     "note": null,
+     "count": 6
+    },
+    {
+     "stage": "S4",
+     "role": "anim",
+     "label": "动作最坏形变",
+     "path": null,
+     "url": null,
+     "available": false,
+     "note": "无落点：逐帧读数在 anim_summary，最坏帧仅供 3D 复核；序列帧见 reports/anim_video（非专图）"
+    },
+    {
+     "stage": "S6",
+     "role": "deliver",
+     "label": "交付 GLB",
+     "path": null,
+     "url": null,
+     "available": false,
+     "note": "交付 GLB 不在资产目录（见 files.glb 指针）"
+    }
+   ],
+   "outfits": [
+    {
+     "name": "默认",
+     "art": null,
+     "url": null,
+     "has_art": false,
+     "delivered": false,
+     "source": "derived:default"
+    }
+   ],
+   "generations": [
+    {
+     "name": "夏日装扮·tripo3d-p2",
+     "dir": "犹格索托斯的庭院-特莉波卡/夏日装扮/生成源（tripo3d-p2）",
+     "outfit": "夏日装扮",
+     "obj_count": 5
+    }
+   ],
+   "status_class": "NOT_EVALUATED",
+   "deform": null,
+   "split": null,
+   "verdict": "NOT_DELIVERED"
   },
   {
    "dir": "碧蓝航线-独角兽",
@@ -5551,7 +5782,6 @@
   "ANGLES=30,45",
   "bind-studio",
   "docs",
-  "reports",
   "rigcheck-binding",
   "sheets",
   "upstream",
@@ -5559,7 +5789,7 @@
  ],
  "md_dangling": [],
  "red": 30,
- "yellow": 58,
+ "yellow": 60,
  "partial": false,
  "pending_adrs": [
   {
