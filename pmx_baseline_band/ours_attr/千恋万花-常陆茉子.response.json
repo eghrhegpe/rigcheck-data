@@ -1,0 +1,37 @@
+{
+ "tool_rev": "response_probe/2",
+ "near_k": 1.1,
+ "rmin": 0.5,
+ "deg": 90.0,
+ "parts": [
+  {
+   "part": "Matsuri_Body",
+   "n": 26745,
+   "dominant": "DEF-spine.006",
+   "dominant_share": 0.102,
+   "anchor": [
+    "DEF-breast.L",
+    "DEF-breast.R",
+    "DEF-shoulder.L"
+   ],
+   "anchor_mm": [
+    260.4,
+    261.9,
+    259.5
+   ],
+   "owner_off": false,
+   "owner_mm": 256.3,
+   "p95_mm": 88.3,
+   "arc_mm": 290.4,
+   "r": 0.304,
+   "rigid": "True"
+  }
+ ],
+ "class_hint": [],
+ "summary": {
+  "owner_off": 0,
+  "rigid": 1,
+  "class_hint": 0,
+  "parts": 1
+ }
+}
