@@ -13,7 +13,7 @@ import numpy as np
 
 ROOT = "/home/user/dev/AI-3d-model-library/_rigcheck"
 sys.path.insert(0, ROOT)
-sys.path.insert(0, ROOT + "/uv")
+sys.path.insert(0, ROOT + "/" + "uv")
 import rigcheck_util
 import uv_area_budget as AB
 

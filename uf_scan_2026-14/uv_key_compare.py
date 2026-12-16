@@ -10,7 +10,7 @@ from collections import Counter
 
 ROOT = "/home/user/dev/AI-3d-model-library/_rigcheck"
 sys.path.insert(0, ROOT)
-sys.path.insert(0, ROOT + "/uv")
+sys.path.insert(0, ROOT + "/" + "uv")
 import uv_peek as UP
 import uv_seam_metrics as M
 
