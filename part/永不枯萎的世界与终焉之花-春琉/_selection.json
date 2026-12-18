@@ -1,0 +1,326 @@
+{
+ "schema": 3,
+ "asset": "永不枯萎的世界与终焉之花-春琉",
+ "level": "topology",
+ "layers": [
+  {
+   "id": "P0",
+   "label": "结构层/硬阻断"
+  },
+  {
+   "id": "P1",
+   "label": "几何可用性（深穿/非流形/绕向）"
+  },
+  {
+   "id": "P2",
+   "label": "布线拓扑"
+  },
+  {
+   "id": "P3",
+   "label": "可迁移性（碎件/块/边界）"
+  }
+ ],
+ "recommendations": {
+  "永不枯萎的世界与终焉之花-春琉/休闲裙/生成源（tripo3d-p2）": {
+   "stem": "春琉-休闲裙-v2",
+   "wording": "候选基准版 春琉-休闲裙-v2（不构成推荐）",
+   "reasons": [
+    "缺 s3gate 读数（reports/gate/ 无此版），P0 只能按旧口径判",
+    "P0 结构硬裁未过（L1-08，s3_pick 口径）：H1_body_whole、H3_hand_on_body——按矩阵此版不能当基准版，须先焊/切件再比",
+    "缺 si_deep_same、singular 读数，该层未参与比较"
+   ],
+   "layers": [
+    "P0 结构层/硬阻断：最优 春琉-休闲裙-v2、春琉-休闲裙-v3、春琉-休闲裙-v4、春琉-休闲裙-v1",
+    "P1 几何可用性（深穿/非流形/绕向）：全组无读数，本层未参与",
+    "P2 布线拓扑：全组无读数，本层未参与",
+    "P3 可迁移性（碎件/块/边界）：最优 春琉-休闲裙-v1"
+   ],
+   "dimensions": [
+    {
+     "dimension": "可迁移性",
+     "winner": "春琉-休闲裙-v1",
+     "value": "可疑 8 / 块 55 / 边界 2027"
+    }
+   ],
+   "conflicts": [
+    "可迁移性 指向 春琉-休闲裙-v1（可疑 8 / 块 55 / 边界 2027）"
+   ],
+   "needs_human": true
+  }
+ },
+ "freshness_tally": {
+  "fresh": 4,
+  "stale": 0,
+  "missing": 0,
+  "unpinned": 0,
+  "rev_skew": 0,
+  "rev_retyped": 0
+ },
+ "warn": [
+  "永不枯萎的世界与终焉之花-春琉/休闲裙/生成源（tripo3d-p2）: 春琉-休闲裙-v2 结构硬裁未过 H1_body_whole、H3_hand_on_body——按 L1-08 不能当基准版（焊腰/切脚这类操作不可逆，须先做）",
+  "永不枯萎的世界与终焉之花-春琉/休闲裙/生成源（tripo3d-p2）: 春琉-休闲裙-v3 结构硬裁未过 H1_body_whole、H3_hand_on_body——按 L1-08 不能当基准版（焊腰/切脚这类操作不可逆，须先做）",
+  "永不枯萎的世界与终焉之花-春琉/休闲裙/生成源（tripo3d-p2）: 春琉-休闲裙-v4 结构硬裁未过 H1_body_whole、H3_hand_on_body——按 L1-08 不能当基准版（焊腰/切脚这类操作不可逆，须先做）",
+  "永不枯萎的世界与终焉之花-春琉/休闲裙/生成源（tripo3d-p2）: 春琉-休闲裙-v1 结构硬裁未过 H1_body_whole、H3_hand_on_body——按 L1-08 不能当基准版（焊腰/切脚这类操作不可逆，须先做）",
+  "永不枯萎的世界与终焉之花-春琉/休闲裙/生成源（tripo3d-p2）: 可迁移性 指向 春琉-休闲裙-v1（可疑 8 / 块 55 / 边界 2027）"
+ ],
+ "metrics": [
+  {
+   "key": "n_suspect",
+   "label": "可疑件",
+   "lower_better": true
+  },
+  {
+   "key": "nonmanifold",
+   "label": "非流形边",
+   "lower_better": true
+  },
+  {
+   "key": "flip",
+   "label": "绕向冲突边",
+   "lower_better": true
+  },
+  {
+   "key": "components",
+   "label": "焊后块",
+   "lower_better": true
+  },
+  {
+   "key": "boundary",
+   "label": "边界边",
+   "lower_better": true
+  }
+ ],
+ "order": [
+  "nonmanifold",
+  "flip",
+  "n_suspect",
+  "components"
+ ],
+ "tie_break": [
+  "boundary",
+  "name"
+ ],
+ "caveat": "同批互比，不对其他资产外推；碎≠碎，可疑件多为发丝/裙褶薄壳（docs/712）。基准版 = 当前批次加工起点，非最终版、非最优版，可替换（docs/717）。名次带 freshness 标注：非 fresh 的读数不参与「可信冠军」口径（docs/720、1091）。",
+ "variants": [
+  {
+   "name": "智能网格/春琉-休闲裙-v1.obj",
+   "group": "永不枯萎的世界与终焉之花-春琉/休闲裙/生成源（tripo3d-p2）",
+   "source": "/_rigcheck/reports/part/永不枯萎的世界与终焉之花-春琉/春琉-休闲裙-v1_parts.json",
+   "metrics": {
+    "parts": 55,
+    "n_suspect": 8,
+    "nonmanifold": 568,
+    "flip": 99,
+    "boundary": 2027,
+    "components": 55,
+    "verts": 27051,
+    "faces": 30443
+   },
+   "struct_h": {
+    "body": 1,
+    "dom": {
+     "foot": 10,
+     "knee": 3,
+     "skirt": 1,
+     "chest": 1
+    },
+    "covers": {
+     "foot": false,
+     "knee": false,
+     "skirt": true,
+     "chest": true
+    },
+    "fingertip_part": 4,
+    "H1_body_whole": false,
+    "H2_foot_loose": true,
+    "H3_hand_on_body": false,
+    "skirt_loose": false
+   },
+   "gate_freshness": "missing",
+   "topo_freshness": "missing",
+   "si_freshness": "missing",
+   "sidecar_missing": [
+    "gate",
+    "topo",
+    "si"
+   ],
+   "freshness": "fresh",
+   "freshness_note": "",
+   "dup_n": 1,
+   "dup_of": "春琉-休闲裙-v1",
+   "rank": 4,
+   "legacy_rank": 4,
+   "is_baseline": false,
+   "rank_trusted": 4,
+   "trusted": true,
+   "registered_baseline": "",
+   "pointer_matches": false,
+   "basis": "按 ADR-016 分层：P0 结构/硬阻断 → P1 自交深穿 → P2 布线拓扑 → P3 焊接/碎件（同批互比，无加权分）；缺读数的层取 INF 沉底并标注"
+  },
+  {
+   "name": "智能网格/春琉-休闲裙-v2.obj",
+   "group": "永不枯萎的世界与终焉之花-春琉/休闲裙/生成源（tripo3d-p2）",
+   "source": "/_rigcheck/reports/part/永不枯萎的世界与终焉之花-春琉/春琉-休闲裙-v2_parts.json",
+   "metrics": {
+    "parts": 80,
+    "n_suspect": 11,
+    "nonmanifold": 436,
+    "flip": 140,
+    "boundary": 5710,
+    "components": 80,
+    "verts": 26095,
+    "faces": 27057
+   },
+   "struct_h": {
+    "body": 0,
+    "dom": {
+     "foot": 8,
+     "knee": 11,
+     "skirt": 2,
+     "chest": 0
+    },
+    "covers": {
+     "foot": false,
+     "knee": false,
+     "skirt": false,
+     "chest": true
+    },
+    "fingertip_part": 12,
+    "H1_body_whole": false,
+    "H2_foot_loose": true,
+    "H3_hand_on_body": false,
+    "skirt_loose": true
+   },
+   "gate_freshness": "missing",
+   "topo_freshness": "missing",
+   "si_freshness": "missing",
+   "sidecar_missing": [
+    "gate",
+    "topo",
+    "si"
+   ],
+   "freshness": "fresh",
+   "freshness_note": "",
+   "dup_n": 1,
+   "dup_of": "春琉-休闲裙-v2",
+   "rank": 1,
+   "legacy_rank": 1,
+   "is_baseline": true,
+   "rank_trusted": 1,
+   "trusted": true,
+   "registered_baseline": "",
+   "pointer_matches": false,
+   "basis": "按 ADR-016 分层：P0 结构/硬阻断 → P1 自交深穿 → P2 布线拓扑 → P3 焊接/碎件（同批互比，无加权分）；缺读数的层取 INF 沉底并标注"
+  },
+  {
+   "name": "智能网格/春琉-休闲裙-v3.obj",
+   "group": "永不枯萎的世界与终焉之花-春琉/休闲裙/生成源（tripo3d-p2）",
+   "source": "/_rigcheck/reports/part/永不枯萎的世界与终焉之花-春琉/春琉-休闲裙-v3_parts.json",
+   "metrics": {
+    "parts": 100,
+    "n_suspect": 17,
+    "nonmanifold": 441,
+    "flip": 176,
+    "boundary": 3918,
+    "components": 100,
+    "verts": 27111,
+    "faces": 31615
+   },
+   "struct_h": {
+    "body": 0,
+    "dom": {
+     "foot": 5,
+     "knee": 2,
+     "skirt": 1,
+     "chest": 0
+    },
+    "covers": {
+     "foot": false,
+     "knee": false,
+     "skirt": true,
+     "chest": true
+    },
+    "fingertip_part": 4,
+    "H1_body_whole": false,
+    "H2_foot_loose": true,
+    "H3_hand_on_body": false,
+    "skirt_loose": true
+   },
+   "gate_freshness": "missing",
+   "topo_freshness": "missing",
+   "si_freshness": "missing",
+   "sidecar_missing": [
+    "gate",
+    "topo",
+    "si"
+   ],
+   "freshness": "fresh",
+   "freshness_note": "",
+   "dup_n": 1,
+   "dup_of": "春琉-休闲裙-v3",
+   "rank": 2,
+   "legacy_rank": 2,
+   "is_baseline": false,
+   "rank_trusted": 2,
+   "trusted": true,
+   "registered_baseline": "",
+   "pointer_matches": false,
+   "basis": "按 ADR-016 分层：P0 结构/硬阻断 → P1 自交深穿 → P2 布线拓扑 → P3 焊接/碎件（同批互比，无加权分）；缺读数的层取 INF 沉底并标注"
+  },
+  {
+   "name": "智能网格/春琉-休闲裙-v4.obj",
+   "group": "永不枯萎的世界与终焉之花-春琉/休闲裙/生成源（tripo3d-p2）",
+   "source": "/_rigcheck/reports/part/永不枯萎的世界与终焉之花-春琉/春琉-休闲裙-v4_parts.json",
+   "metrics": {
+    "parts": 60,
+    "n_suspect": 10,
+    "nonmanifold": 484,
+    "flip": 217,
+    "boundary": 3655,
+    "components": 60,
+    "verts": 27190,
+    "faces": 29164
+   },
+   "struct_h": {
+    "body": 1,
+    "dom": {
+     "foot": 6,
+     "knee": 0,
+     "skirt": 3,
+     "chest": 1
+    },
+    "covers": {
+     "foot": false,
+     "knee": false,
+     "skirt": false,
+     "chest": true
+    },
+    "fingertip_part": 10,
+    "H1_body_whole": false,
+    "H2_foot_loose": true,
+    "H3_hand_on_body": false,
+    "skirt_loose": true
+   },
+   "gate_freshness": "missing",
+   "topo_freshness": "missing",
+   "si_freshness": "missing",
+   "sidecar_missing": [
+    "gate",
+    "topo",
+    "si"
+   ],
+   "freshness": "fresh",
+   "freshness_note": "",
+   "dup_n": 1,
+   "dup_of": "春琉-休闲裙-v4",
+   "rank": 3,
+   "legacy_rank": 3,
+   "is_baseline": false,
+   "rank_trusted": 3,
+   "trusted": true,
+   "registered_baseline": "",
+   "pointer_matches": false,
+   "basis": "按 ADR-016 分层：P0 结构/硬阻断 → P1 自交深穿 → P2 布线拓扑 → P3 焊接/碎件（同批互比，无加权分）；缺读数的层取 INF 沉底并标注"
+  }
+ ]
+}

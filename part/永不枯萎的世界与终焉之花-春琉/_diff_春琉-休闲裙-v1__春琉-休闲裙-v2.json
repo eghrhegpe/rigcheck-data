@@ -1,0 +1,147 @@
+{
+ "a": "春琉-休闲裙-v1.obj",
+ "b": "春琉-休闲裙-v2.obj",
+ "src_sha_a": "aa4a5884e484ae0b",
+ "src_sha_b": "e269b624819d83dd",
+ "tool_rev": 2,
+ "metric_rev": 2,
+ "mode": "rev",
+ "metrics": [
+  {
+   "key": "verts",
+   "label": "顶点",
+   "a": 27051,
+   "b": 26095,
+   "delta": -956,
+   "dir": "↓",
+   "direction": 0,
+   "worse": null
+  },
+  {
+   "key": "faces",
+   "label": "面数",
+   "a": 30443,
+   "b": 27057,
+   "delta": -3386,
+   "dir": "↓",
+   "direction": 0,
+   "worse": null
+  },
+  {
+   "key": "tri_equiv",
+   "label": "三角≈",
+   "a": 52832,
+   "b": 47108,
+   "delta": -5724,
+   "dir": "↓",
+   "direction": -1,
+   "worse": null
+  },
+  {
+   "key": "components",
+   "label": "连通块",
+   "a": 55,
+   "b": 80,
+   "delta": 25,
+   "dir": "↑",
+   "direction": -1,
+   "worse": null
+  },
+  {
+   "key": "weld_components",
+   "label": "焊后块数",
+   "a": 55,
+   "b": 80,
+   "delta": 25,
+   "dir": "↑",
+   "direction": -1,
+   "worse": null
+  },
+  {
+   "key": "dup_verts",
+   "label": "重合顶点",
+   "a": 0,
+   "b": 0,
+   "delta": 0,
+   "dir": "",
+   "direction": -1,
+   "worse": null
+  },
+  {
+   "key": "boundary_edges",
+   "label": "边界边",
+   "a": 2027,
+   "b": 5710,
+   "delta": 3683,
+   "dir": "↑",
+   "direction": -1,
+   "worse": null
+  },
+  {
+   "key": "weld_boundary_edges",
+   "label": "焊后边界边",
+   "a": 2027,
+   "b": 5710,
+   "delta": 3683,
+   "dir": "↑",
+   "direction": -1,
+   "worse": null
+  },
+  {
+   "key": "nonmanifold_edges",
+   "label": "非流形边",
+   "a": 568,
+   "b": 436,
+   "delta": -132,
+   "dir": "↓",
+   "direction": -1,
+   "worse": null
+  },
+  {
+   "key": "flip_edges",
+   "label": "绕向冲突边",
+   "a": 99,
+   "b": 140,
+   "delta": 41,
+   "dir": "↑",
+   "direction": -1,
+   "worse": null
+  },
+  {
+   "key": "sheet_comps",
+   "label": "薄片块",
+   "a": 0,
+   "b": 1,
+   "delta": 1,
+   "dir": "↑",
+   "direction": -1,
+   "worse": null
+  },
+  {
+   "key": "uv",
+   "label": "vt 条数",
+   "a": 0,
+   "b": 0,
+   "delta": 0,
+   "dir": "",
+   "direction": 1,
+   "worse": null
+  }
+ ],
+ "size_m_a": [
+  0.324,
+  1.0,
+  0.746
+ ],
+ "size_m_b": [
+  0.345,
+  1.0,
+  0.745
+ ],
+ "axes_swapped": false,
+ "mb_a": 1.42,
+ "mb_b": 1.33,
+ "mtllib_a": false,
+ "mtllib_b": false,
+ "same_topology": false
+}
