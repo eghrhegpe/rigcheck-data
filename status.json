@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-18T19:01:21+08:00",
+ "generated": "2026-12-18T19:13:18+08:00",
  "root": "rigcheck-assets",
  "invar": true,
  "binding_root": "rigcheck-dist",
@@ -5568,9 +5568,9 @@
    "versions": [],
    "candidates": [],
    "pending_decisions": [],
-   "uv_reports": 8,
+   "uv_reports": 12,
    "texture_reports": 0,
-   "obj_count": 12,
+   "obj_count": 16,
    "obj_by_outfit": [
     {
      "name": "休闲裙",
@@ -5578,6 +5578,10 @@
     },
     {
      "name": "常服",
+     "obj_count": 4
+    },
+    {
+     "name": "睡衣",
      "obj_count": 4
     },
     {
@@ -5603,6 +5607,16 @@
       "智能网格/永不枯萎的世界-雪菜-常服-v2.obj",
       "智能网格/永不枯萎的世界-雪菜-常服-v3.obj",
       "智能网格/永不枯萎的世界-雪菜-常服-v4.obj"
+     ],
+     "glbs": []
+    },
+    {
+     "dir": "永不枯萎的世界与终焉之花-雪菜/睡衣/生成源（tripo3d-p2）",
+     "objs": [
+      "智能网格/永不枯萎的世界-雪菜-睡衣-v1.obj",
+      "智能网格/永不枯萎的世界-雪菜-睡衣-v2.obj",
+      "智能网格/永不枯萎的世界-雪菜-睡衣-v3.obj",
+      "智能网格/永不枯萎的世界-雪菜-睡衣-v4.obj"
      ],
      "glbs": []
     },
@@ -5659,11 +5673,11 @@
      "stage": "S1-S2",
      "role": "part",
      "label": "分件读数 JSON",
-     "path": "_rigcheck/reports/part/永不枯萎的世界与终焉之花-雪菜/永不枯萎的世界-雪菜-常服-v1_parts.json",
-     "url": "/_rigcheck/reports/part/永不枯萎的世界与终焉之花-雪菜/永不枯萎的世界-雪菜-常服-v1_parts.json",
+     "path": "_rigcheck/reports/part/永不枯萎的世界与终焉之花-雪菜/永不枯萎的世界-雪菜-休闲裙-v1_parts.json",
+     "url": "/_rigcheck/reports/part/永不枯萎的世界与终焉之花-雪菜/永不枯萎的世界-雪菜-休闲裙-v1_parts.json",
      "available": true,
      "note": null,
-     "count": 8
+     "count": 12
     },
     {
      "stage": "S2-S3",
@@ -5678,11 +5692,11 @@
      "stage": "S5",
      "role": "uv",
      "label": "UV 读数 JSON",
-     "path": "_rigcheck/reports/uv/永不枯萎的世界与终焉之花-雪菜/永不枯萎的世界-雪菜-常服-v1_uv.json",
-     "url": "/_rigcheck/reports/uv/永不枯萎的世界与终焉之花-雪菜/永不枯萎的世界-雪菜-常服-v1_uv.json",
+     "path": "_rigcheck/reports/uv/永不枯萎的世界与终焉之花-雪菜/永不枯萎的世界-雪菜-休闲裙-v1_uv.json",
+     "url": "/_rigcheck/reports/uv/永不枯萎的世界与终焉之花-雪菜/永不枯萎的世界-雪菜-休闲裙-v1_uv.json",
      "available": true,
      "note": null,
-     "count": 8
+     "count": 12
     },
     {
      "stage": "S4",
@@ -5724,6 +5738,12 @@
      "name": "常服·tripo3d-p2",
      "dir": "永不枯萎的世界与终焉之花-雪菜/常服/生成源（tripo3d-p2）",
      "outfit": "常服",
+     "obj_count": 4
+    },
+    {
+     "name": "睡衣·tripo3d-p2",
+     "dir": "永不枯萎的世界与终焉之花-雪菜/睡衣/生成源（tripo3d-p2）",
+     "outfit": "睡衣",
      "obj_count": 4
     },
     {
