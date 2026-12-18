@@ -25,9 +25,8 @@
    "stem": "春琉-休闲裙-v2",
    "wording": "候选基准版 春琉-休闲裙-v2（不构成推荐）",
    "reasons": [
-    "P0 有非自交硬阻断：STRUCT_PARTS_PRESENT、STRUCT_HAND_COUNT、STRUCT_HAND_SPLIT",
-    "结构层三行未签收（P0 未完成，ADR-016）：STRUCT_HAND_COUNT=SKIPPED、STRUCT_HAND_SPLIT=UNVERIFIED、STRUCT_PARTS_PRESENT=UNVERIFIED",
-    "P0 结构硬裁未过（L1-08，s3_pick 口径）：H1_body_whole、H3_hand_on_body——按矩阵此版不能当基准版，须先焊/切件再比"
+    "缺 g1gate 读数（reports/gate/ 无此版），P0 只能按旧口径判",
+    "P0 结构硬裁未过（L1-08，g1_pick 口径）：H1_body_whole、H3_hand_on_body——按矩阵此版不能当基准版，须先焊/切件再比"
    ],
    "layers": [
     "P0 结构层/硬阻断：最优 春琉-休闲裙-v2、春琉-休闲裙-v4、春琉-休闲裙-v1、春琉-休闲裙-v3",
@@ -57,10 +56,53 @@
     "可迁移性 指向 春琉-休闲裙-v1（可疑 8 / 块 55 / 边界 2027）"
    ],
    "needs_human": true
+  },
+  "永不枯萎的世界与终焉之花-春琉/蛋糕店员/生成源（tripo3d-p2）": {
+   "stem": "春琉-蛋糕店员-v1",
+   "wording": "候选基准版 春琉-蛋糕店员-v1（不构成推荐）",
+   "reasons": [
+    "P0 有非自交硬阻断：WELD_STUCK、STRUCT_PARTS_PRESENT、STRUCT_HAND_COUNT、STRUCT_HAND_SPLIT",
+    "结构层三行未签收（P0 未完成，ADR-016）：STRUCT_HAND_COUNT=SKIPPED、STRUCT_HAND_SPLIT=UNVERIFIED、STRUCT_PARTS_PRESENT=UNVERIFIED",
+    "P0 结构硬裁未过（L1-08，g1_pick 口径）：H1_body_whole——按矩阵此版不能当基准版，须先焊/切件再比"
+   ],
+   "layers": [
+    "P0 结构层/硬阻断：最优 春琉-蛋糕店员-v1",
+    "P1 几何可用性（深穿/非流形/绕向）：最优 春琉-蛋糕店员-v2",
+    "P2 布线拓扑：最优 春琉-蛋糕店员-v4",
+    "P3 可迁移性（碎件/块/边界）：最优 春琉-蛋糕店员-v4"
+   ],
+   "dimensions": [
+    {
+     "dimension": "结构与硬阻断",
+     "winner": "春琉-蛋糕店员-v1",
+     "value": "结构 ×OKOK / 非自交阻断 4 项 / 签收 0 条"
+    },
+    {
+     "dimension": "几何可用性",
+     "winner": "春琉-蛋糕店员-v2",
+     "value": "超深度线 15 处 / 非流形 832 / 绕向 483"
+    },
+    {
+     "dimension": "布线拓扑",
+     "winner": "春琉-蛋糕店员-v4",
+     "value": "奇异 110 / 蝶形 19 / 翻转 25"
+    },
+    {
+     "dimension": "可迁移性",
+     "winner": "春琉-蛋糕店员-v4",
+     "value": "可疑 2 / 块 74 / 边界 2133"
+    }
+   ],
+   "conflicts": [
+    "几何可用性 指向 春琉-蛋糕店员-v2（超深度线 15 处 / 非流形 832 / 绕向 483）",
+    "布线拓扑 指向 春琉-蛋糕店员-v4（奇异 110 / 蝶形 19 / 翻转 25）",
+    "可迁移性 指向 春琉-蛋糕店员-v4（可疑 2 / 块 74 / 边界 2133）"
+   ],
+   "needs_human": true
   }
  },
  "freshness_tally": {
-  "fresh": 4,
+  "fresh": 8,
   "stale": 0,
   "missing": 0,
   "unpinned": 0,
@@ -73,7 +115,14 @@
   "永不枯萎的世界与终焉之花-春琉/休闲裙/生成源（tripo3d-p2）: 春琉-休闲裙-v1 结构硬裁未过 H1_body_whole、H3_hand_on_body——按 L1-08 不能当基准版（焊腰/切脚这类操作不可逆，须先做）",
   "永不枯萎的世界与终焉之花-春琉/休闲裙/生成源（tripo3d-p2）: 春琉-休闲裙-v3 结构硬裁未过 H1_body_whole、H3_hand_on_body——按 L1-08 不能当基准版（焊腰/切脚这类操作不可逆，须先做）",
   "永不枯萎的世界与终焉之花-春琉/休闲裙/生成源（tripo3d-p2）: 布线拓扑 指向 春琉-休闲裙-v1（奇异 66 / 蝶形 23 / 翻转 16）",
-  "永不枯萎的世界与终焉之花-春琉/休闲裙/生成源（tripo3d-p2）: 可迁移性 指向 春琉-休闲裙-v1（可疑 8 / 块 55 / 边界 2027）"
+  "永不枯萎的世界与终焉之花-春琉/休闲裙/生成源（tripo3d-p2）: 可迁移性 指向 春琉-休闲裙-v1（可疑 8 / 块 55 / 边界 2027）",
+  "永不枯萎的世界与终焉之花-春琉/蛋糕店员/生成源（tripo3d-p2）: 春琉-蛋糕店员-v1 结构硬裁未过 H1_body_whole——按 L1-08 不能当基准版（焊腰/切脚这类操作不可逆，须先做）",
+  "永不枯萎的世界与终焉之花-春琉/蛋糕店员/生成源（tripo3d-p2）: 春琉-蛋糕店员-v3 结构硬裁未过 H1_body_whole、H3_hand_on_body——按 L1-08 不能当基准版（焊腰/切脚这类操作不可逆，须先做）",
+  "永不枯萎的世界与终焉之花-春琉/蛋糕店员/生成源（tripo3d-p2）: 春琉-蛋糕店员-v4 结构硬裁未过 H1_body_whole、H3_hand_on_body——按 L1-08 不能当基准版（焊腰/切脚这类操作不可逆，须先做）",
+  "永不枯萎的世界与终焉之花-春琉/蛋糕店员/生成源（tripo3d-p2）: 春琉-蛋糕店员-v2 结构硬裁未过 H1_body_whole、H3_hand_on_body——按 L1-08 不能当基准版（焊腰/切脚这类操作不可逆，须先做）",
+  "永不枯萎的世界与终焉之花-春琉/蛋糕店员/生成源（tripo3d-p2）: 几何可用性 指向 春琉-蛋糕店员-v2（超深度线 15 处 / 非流形 832 / 绕向 483）",
+  "永不枯萎的世界与终焉之花-春琉/蛋糕店员/生成源（tripo3d-p2）: 布线拓扑 指向 春琉-蛋糕店员-v4（奇异 110 / 蝶形 19 / 翻转 25）",
+  "永不枯萎的世界与终焉之花-春琉/蛋糕店员/生成源（tripo3d-p2）: 可迁移性 指向 春琉-蛋糕店员-v4（可疑 2 / 块 74 / 边界 2133）"
  ],
  "metrics": [
   {
@@ -402,6 +451,304 @@
    "legacy_rank": 3,
    "is_baseline": false,
    "rank_trusted": 2,
+   "trusted": true,
+   "registered_baseline": "",
+   "pointer_matches": false,
+   "basis": "按 ADR-016 分层：P0 结构/硬阻断 → P1 自交深穿 → P2 布线拓扑 → P3 焊接/碎件（同批互比，无加权分）；缺读数的层取 INF 沉底并标注"
+  },
+  {
+   "name": "智能网格/春琉-蛋糕店员-v1.obj",
+   "group": "永不枯萎的世界与终焉之花-春琉/蛋糕店员/生成源（tripo3d-p2）",
+   "source": "/_rigcheck/reports/part/永不枯萎的世界与终焉之花-春琉/春琉-蛋糕店员-v1_parts.json",
+   "metrics": {
+    "parts": 138,
+    "n_suspect": 7,
+    "nonmanifold": 803,
+    "flip": 310,
+    "boundary": 6530,
+    "components": 138,
+    "verts": 29019,
+    "faces": 31955
+   },
+   "struct_h": {
+    "body": 0,
+    "dom": {
+     "foot": 2,
+     "knee": 2,
+     "skirt": 0,
+     "chest": 0
+    },
+    "covers": {
+     "foot": false,
+     "knee": false,
+     "skirt": true,
+     "chest": true
+    },
+    "fingertip_part": 0,
+    "H1_body_whole": false,
+    "H2_foot_loose": true,
+    "H3_hand_on_body": true,
+    "skirt_loose": false
+   },
+   "gate_freshness": "fresh",
+   "gate_verdict": "BLOCKED",
+   "gate_blocked": [
+    "WELD_STUCK",
+    "SELF_INTERSECT",
+    "STRUCT_PARTS_PRESENT",
+    "STRUCT_HAND_COUNT",
+    "STRUCT_HAND_SPLIT"
+   ],
+   "struct": {
+    "STRUCT_PARTS_PRESENT": "UNVERIFIED",
+    "STRUCT_HAND_COUNT": "SKIPPED",
+    "STRUCT_HAND_SPLIT": "UNVERIFIED"
+   },
+   "struct_signed": 0,
+   "topo_freshness": "unpinned",
+   "quad_pct": 64.18,
+   "bowtie": 29,
+   "flip_quad": 24,
+   "singular": 201,
+   "area_p95": 6.577699320914881,
+   "edge_cv": 0.9709254948641721,
+   "si_freshness": "fresh",
+   "si_same": 1348,
+   "si_cross": 5150,
+   "si_deep_same": 2,
+   "si_deep_cross": 24,
+   "sidecar_missing": [],
+   "freshness": "fresh",
+   "freshness_note": "",
+   "dup_n": 1,
+   "dup_of": "春琉-蛋糕店员-v1",
+   "rank": 1,
+   "legacy_rank": 3,
+   "is_baseline": true,
+   "rank_trusted": 1,
+   "trusted": true,
+   "registered_baseline": "",
+   "pointer_matches": false,
+   "basis": "按 ADR-016 分层：P0 结构/硬阻断 → P1 自交深穿 → P2 布线拓扑 → P3 焊接/碎件（同批互比，无加权分）；缺读数的层取 INF 沉底并标注"
+  },
+  {
+   "name": "智能网格/春琉-蛋糕店员-v2.obj",
+   "group": "永不枯萎的世界与终焉之花-春琉/蛋糕店员/生成源（tripo3d-p2）",
+   "source": "/_rigcheck/reports/part/永不枯萎的世界与终焉之花-春琉/春琉-蛋糕店员-v2_parts.json",
+   "metrics": {
+    "parts": 113,
+    "n_suspect": 11,
+    "nonmanifold": 832,
+    "flip": 483,
+    "boundary": 7880,
+    "components": 113,
+    "verts": 27211,
+    "faces": 29710
+   },
+   "struct_h": {
+    "body": 0,
+    "dom": {
+     "foot": 2,
+     "knee": 2,
+     "skirt": 3,
+     "chest": 0
+    },
+    "covers": {
+     "foot": false,
+     "knee": false,
+     "skirt": true,
+     "chest": true
+    },
+    "fingertip_part": 4,
+    "H1_body_whole": false,
+    "H2_foot_loose": true,
+    "H3_hand_on_body": false,
+    "skirt_loose": true
+   },
+   "gate_freshness": "fresh",
+   "gate_verdict": "BLOCKED",
+   "gate_blocked": [
+    "WELD_STUCK",
+    "SELF_INTERSECT",
+    "STRUCT_PARTS_PRESENT",
+    "STRUCT_HAND_COUNT",
+    "STRUCT_HAND_SPLIT"
+   ],
+   "struct": {
+    "STRUCT_PARTS_PRESENT": "UNVERIFIED",
+    "STRUCT_HAND_COUNT": "SKIPPED",
+    "STRUCT_HAND_SPLIT": "UNVERIFIED"
+   },
+   "struct_signed": 0,
+   "topo_freshness": "unpinned",
+   "quad_pct": 60.53,
+   "bowtie": 29,
+   "flip_quad": 25,
+   "singular": 259,
+   "area_p95": 5.279918408926624,
+   "edge_cv": 1.12479693794331,
+   "si_freshness": "fresh",
+   "si_same": 1754,
+   "si_cross": 2935,
+   "si_deep_same": 9,
+   "si_deep_cross": 6,
+   "sidecar_missing": [],
+   "freshness": "fresh",
+   "freshness_note": "",
+   "dup_n": 1,
+   "dup_of": "春琉-蛋糕店员-v2",
+   "rank": 4,
+   "legacy_rank": 4,
+   "is_baseline": false,
+   "rank_trusted": 4,
+   "trusted": true,
+   "registered_baseline": "",
+   "pointer_matches": false,
+   "basis": "按 ADR-016 分层：P0 结构/硬阻断 → P1 自交深穿 → P2 布线拓扑 → P3 焊接/碎件（同批互比，无加权分）；缺读数的层取 INF 沉底并标注"
+  },
+  {
+   "name": "智能网格/春琉-蛋糕店员-v3.obj",
+   "group": "永不枯萎的世界与终焉之花-春琉/蛋糕店员/生成源（tripo3d-p2）",
+   "source": "/_rigcheck/reports/part/永不枯萎的世界与终焉之花-春琉/春琉-蛋糕店员-v3_parts.json",
+   "metrics": {
+    "parts": 90,
+    "n_suspect": 9,
+    "nonmanifold": 734,
+    "flip": 373,
+    "boundary": 5883,
+    "components": 90,
+    "verts": 27824,
+    "faces": 30936
+   },
+   "struct_h": {
+    "body": 0,
+    "dom": {
+     "foot": 8,
+     "knee": 4,
+     "skirt": 1,
+     "chest": 0
+    },
+    "covers": {
+     "foot": false,
+     "knee": false,
+     "skirt": true,
+     "chest": true
+    },
+    "fingertip_part": 6,
+    "H1_body_whole": false,
+    "H2_foot_loose": true,
+    "H3_hand_on_body": false,
+    "skirt_loose": true
+   },
+   "gate_freshness": "fresh",
+   "gate_verdict": "BLOCKED",
+   "gate_blocked": [
+    "SELF_INTERSECT",
+    "STRUCT_PARTS_PRESENT",
+    "STRUCT_HAND_COUNT",
+    "STRUCT_HAND_SPLIT"
+   ],
+   "struct": {
+    "STRUCT_PARTS_PRESENT": "UNVERIFIED",
+    "STRUCT_HAND_COUNT": "SKIPPED",
+    "STRUCT_HAND_SPLIT": "UNVERIFIED"
+   },
+   "struct_signed": 0,
+   "topo_freshness": "unpinned",
+   "quad_pct": 63.5,
+   "bowtie": 19,
+   "flip_quad": 27,
+   "singular": 169,
+   "area_p95": 5.598838859642706,
+   "edge_cv": 0.9412915638604492,
+   "si_freshness": "fresh",
+   "si_same": 1487,
+   "si_cross": 4920,
+   "si_deep_same": 11,
+   "si_deep_cross": 26,
+   "sidecar_missing": [],
+   "freshness": "fresh",
+   "freshness_note": "",
+   "dup_n": 1,
+   "dup_of": "春琉-蛋糕店员-v3",
+   "rank": 2,
+   "legacy_rank": 2,
+   "is_baseline": false,
+   "rank_trusted": 2,
+   "trusted": true,
+   "registered_baseline": "",
+   "pointer_matches": false,
+   "basis": "按 ADR-016 分层：P0 结构/硬阻断 → P1 自交深穿 → P2 布线拓扑 → P3 焊接/碎件（同批互比，无加权分）；缺读数的层取 INF 沉底并标注"
+  },
+  {
+   "name": "智能网格/春琉-蛋糕店员-v4.obj",
+   "group": "永不枯萎的世界与终焉之花-春琉/蛋糕店员/生成源（tripo3d-p2）",
+   "source": "/_rigcheck/reports/part/永不枯萎的世界与终焉之花-春琉/春琉-蛋糕店员-v4_parts.json",
+   "metrics": {
+    "parts": 74,
+    "n_suspect": 2,
+    "nonmanifold": 510,
+    "flip": 131,
+    "boundary": 2133,
+    "components": 74,
+    "verts": 26688,
+    "faces": 30242
+   },
+   "struct_h": {
+    "body": 0,
+    "dom": {
+     "foot": 1,
+     "knee": 1,
+     "skirt": 1,
+     "chest": 0
+    },
+    "covers": {
+     "foot": false,
+     "knee": false,
+     "skirt": true,
+     "chest": true
+    },
+    "fingertip_part": 4,
+    "H1_body_whole": false,
+    "H2_foot_loose": true,
+    "H3_hand_on_body": false,
+    "skirt_loose": true
+   },
+   "gate_freshness": "fresh",
+   "gate_verdict": "BLOCKED",
+   "gate_blocked": [
+    "SELF_INTERSECT",
+    "STRUCT_PARTS_PRESENT",
+    "STRUCT_HAND_COUNT",
+    "STRUCT_HAND_SPLIT"
+   ],
+   "struct": {
+    "STRUCT_PARTS_PRESENT": "UNVERIFIED",
+    "STRUCT_HAND_COUNT": "SKIPPED",
+    "STRUCT_HAND_SPLIT": "UNVERIFIED"
+   },
+   "struct_signed": 0,
+   "topo_freshness": "unpinned",
+   "quad_pct": 71.83,
+   "bowtie": 19,
+   "flip_quad": 25,
+   "singular": 110,
+   "area_p95": 10.574629155171051,
+   "edge_cv": 0.9750272891287126,
+   "si_freshness": "fresh",
+   "si_same": 3822,
+   "si_cross": 4125,
+   "si_deep_same": 37,
+   "si_deep_cross": 33,
+   "sidecar_missing": [],
+   "freshness": "fresh",
+   "freshness_note": "",
+   "dup_n": 1,
+   "dup_of": "春琉-蛋糕店员-v4",
+   "rank": 3,
+   "legacy_rank": 1,
+   "is_baseline": false,
+   "rank_trusted": 3,
    "trusted": true,
    "registered_baseline": "",
    "pointer_matches": false,
