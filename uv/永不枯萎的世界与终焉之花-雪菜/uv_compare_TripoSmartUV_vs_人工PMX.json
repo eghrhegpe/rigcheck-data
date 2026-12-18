@@ -1,0 +1,117 @@
+{
+  "tool": "uv-compare",
+  "rev": 2,
+  "date": "2026-12-18",
+  "question": "Tripo Smart UV（AI）vs 本机人工 PMX 队：同尺量布局质量；并回答「能不能压到 400 岛以下」",
+  "subjects": {
+    "ai_tripo": {
+      "name": "雪菜-休闲裙 基准版 v2-腰身带重试（Tripo 网页 Smart UV，三次重试取利用率最高 UV4=77.4%）",
+      "geometry": "rigcheck-assets/永不枯萎的世界与终焉之花-雪菜/休闲裙/生成源（tripo3d-p2）/智能网格/局部重试实验/v2-腰身带-01/永不枯萎的世界-雪菜-休闲裙-v2-腰身带重试-v1.obj（同一件，Tripo 展开后导出 -uv.glb → OBJ）",
+      "uv_pipeline": "Tripo 网页 Unwrap UV + 3 次免费 Retry + Save + 导出 UV-only GLB",
+      "tri_equiv": 52267,
+      "verts": 32887,
+      "shells_3d": 77,
+      "uv_islands": 520,
+      "uv_islands_raw": 581,
+      "seam_len_mm": 15329.5,
+      "seam_per_sqrt_area": 14.37,
+      "uv_gap_len_mm": 23711.1,
+      "uv_gap_per_sqrt_area": 22.23,
+      "seam_visible_mm": 1511.0,
+      "seam_visible_frac": 0.099,
+      "distortion_p50": 1.11,
+      "distortion_p95": 2.16,
+      "distortion_p99": 4.0,
+      "distortion_max": 193218.32,
+      "atlas_coverage": 0.575,
+      "degenerate_vt": 0,
+      "uv_overlap": 0.999,
+      "density_note": "面积等比，无按重要度加权",
+      "readouts": [
+        "_rigcheck/reports/uv/永不枯萎的世界与终焉之花-雪菜/area_budget_休闲裙_TripoSmartUV.json",
+        "_rigcheck/reports/uv/永不枯萎的世界与终焉之花-雪菜/tripo_seam_metrics.json"
+      ]
+    },
+    "human": {
+      "name": "【原神】时雨绮罗(深蓝色护胸-休闲裙) PMX（人工 UV）",
+      "uv_islands": 621,
+      "seam_len_mm": 596.0,
+      "seam_per_sqrt_area": 26.83,
+      "seam_visible_mm": 49.0,
+      "seam_visible_frac": 0.0028,
+      "distortion_p50": 1.11,
+      "distortion_p95": 2.51,
+      "distortion_p99": 7.31,
+      "distortion_max": 7515980.06,
+      "atlas_coverage": 0.724,
+      "degenerate_vt": 223,
+      "uv_overlap": 0.999,
+      "density_rel_median_min": 0.21,
+      "density_rel_median_max": 33.56,
+      "density_note": "按重要度加权 + 4 张分材质图",
+      "readouts": [
+        "_rigcheck/reports/uv/永不枯萎的世界与终焉之花-雪菜/area_budget_人工PMX_绮罗.json"
+      ]
+    }
+  },
+  "verdict": {
+    "winner": "AI 队（换成 Tripo 引擎后，布局质量维度反超人工队）",
+    "ai_wins": [
+      "UV 岛数 520 vs 621（少 16%）",
+      "契约缝密度 14.37 vs 26.83（少 46%）",
+      "真实 UV 缝密度 22.23 vs 29.38（少 24%）",
+      "畸变尾部 p95/p99/max 2.16/4.00/1.9e5 vs 2.51/7.31/7.5e6",
+      "退化 vt 0 vs 223"
+    ],
+    "human_wins": [
+      "按重要度分配像素（density 相对中位 0.21–33.56 vs AI 侧面积等比）",
+      "分材质分图（衣服/脸/头发/眼各一张）"
+    ],
+    "project_lesson": "上一轮结论需要修订：本地 Smart UV（3,887 岛）确实输给手工；但换成 Tripo 的 Smart UV 后，大块成岛 + 缝更少 + 畸变更干净，布局质量反超人工队。人工队唯一优势是工程手段（分材质分图 + 按重要度给密度），不是布局本身。",
+    "next": [
+      "正式图集直接用 Tripo UV-only 件（已过本地闸：vt>0 / bbox 0.996 / degenerate 0）",
+      "像素按重要度分配仍需本地补一层（uv_area_budget 结论一）"
+    ]
+  },
+  "under_400_attempt": {
+    "target": "把 520 岛压到 400 岛以下（莲 v29 的量级）",
+    "structural_bound": {
+      "chart_adjacency_components": 287,
+      "isolated_charts_no_3d_adjacent_island": 206,
+      "note": "3D 邻接图最少 287 个连通分量 → 理论下界 287 岛，400 以下可达"
+    },
+    "attempts": [
+      {
+        "route": "本地保单射合并引擎 uv_merge_engine（相似变换缝合）",
+        "result": "580 chart → 490 岛；5,306 次尝试仅接受 30 次",
+        "why": "local_audit 拒绝 6,922 次。根因：Tripo 对称件镜像叠放（overlap 0.999），52 个 chart 的有向 UV 面积为负；缝合后 union 朝向非法"
+      },
+      {
+        "route": "定向碎片吸收（只试小岛↔邻接岛，砍掉无效大岛对）",
+        "result": "580 → 562 chart；canonicalize_whole_negative_charts 回正 56 个镜像 chart 后仍只接受 17 次",
+        "why": "同上，且剩余候选几乎全是孤立岛（无共享 3D 边可缝）"
+      },
+      {
+        "route": "Blender 按 3D 壳整块重展（101 壳）",
+        "result": "岛数 518（几乎不变）",
+        "why": "闭合曲面不开缝展不开；OBJ 里 UV 缝把几何拆成 18.1% 重复顶点，Blender 侧壳识别到的碎片与 UV 岛不对应"
+      },
+      {
+        "route": "Blender 切树开缝后整模 MINIMUM_STRETCH + pack",
+        "result": "岛数 305（达标 <400）",
+        "why": "不合格：畸变 p95 21.6 / p99 3019（Tripo 基线 p95 2.16 / p99 4.00）；退化 vt 53；真实缝 2189mm",
+        "note": "岛数达标但纹素可用性崩溃，不采用"
+      },
+      {
+        "route": "xatlas 本地建图集（整模 / 逐壳）",
+        "result": "整模 2,118 岛；逐壳 598 charts/1149 面",
+        "why": "xatlas 按角度阈值切碎闭合件，比 Tripo 差得多"
+      }
+    ],
+    "root_cause": "本件白模拓扑：非流形边 636 条（3–6 面共边）+ 边界边 2,269 条，0.1mm 焊接后 101 壳。Tripo 展开被迫在非流形处开大量碎缝，206 个 chart 没有共享 3D 边可吸。莲的 178 壳 → 286 岛是在拓扑更干净的白模上做的。",
+    "next": [
+      "压到 400 以下的先决条件是 G1 白模修拓扑（非流形/边界），属 G1 局部重绘出口，不在 UV 阶段",
+      "若不动拓扑：正式图集用 Tripo 520 岛版（大块成岛、畸变干净），并用 uv_area_budget 补重要度密度分层"
+    ]
+  }
+}
