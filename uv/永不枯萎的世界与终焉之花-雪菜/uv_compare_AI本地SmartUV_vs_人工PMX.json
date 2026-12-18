@@ -1,0 +1,91 @@
+{
+  "tool": "uv-compare",
+  "rev": 1,
+  "date": "2026-12-18",
+  "question": "本仓 UV 能力 vs 本机人工 PMX 队：同一把尺子量，自动展开能不能打赢手工 UV",
+  "subjects": {
+    "ai": {
+      "name": "雪菜-休闲裙 基准版 v2-腰身带重试（本地自动展开）",
+      "geometry": "rigcheck-assets/永不枯萎的世界与终焉之花-雪菜/休闲裙/生成源（tripo3d-p2）/智能网格/局部重试实验/v2-腰身带-01/永不枯萎的世界-雪菜-休闲裙-v2-腰身带重试-v1.obj",
+      "uv_pipeline": "uv_regen --engine smart（Blender Smart UV Project, angle 66°, margin 0.002）+ pack_islands(margin 0.002)",
+      "tri_equiv": 52267,
+      "verts": 26919,
+      "shells_3d": 77,
+      "uv_islands": 3887,
+      "seam_len_mm": 133782.0,
+      "seam_per_sqrt_area": 125.36,
+      "seam_visible_mm": 13663.0,
+      "seam_visible_frac": 0.102,
+      "distortion_p50": 1.07,
+      "distortion_p95": 1.25,
+      "distortion_p99": 1.36,
+      "distortion_max": 1.63,
+      "atlas_coverage": 0.472,
+      "degenerate_vt": 0,
+      "uv_overlap": 0.971,
+      "density_rel_median_min": 0.83,
+      "density_rel_median_max": 1.27,
+      "density_note": "面积等比：无按重要度加权（与 Tripo Smart UV 同性质，docs g2-uv-area-budget 结论一）",
+      "readouts": [
+        "_rigcheck/reports/uv/永不枯萎的世界与终焉之花-雪菜/area_budget_休闲裙_AI本地SmartUV.json"
+      ]
+    },
+    "human": {
+      "name": "【原神】时雨绮罗(深蓝色护胸-休闲裙) PMX（人工 UV）",
+      "geometry": "D:/GameDev/【模之屋】泳装-夏装pxm模型合集/133夏装([泳装护胸][夏装休闲裙])/…时雨绮罗….pmx",
+      "uv_pipeline": "手工（MMD 标准做法：分材质分图 + 极点退化 + 大块成岛）",
+      "tri_equiv": 24123,
+      "verts": 19809,
+      "shells_3d": 83,
+      "uv_islands": 621,
+      "seam_len_mm": 596.0,
+      "seam_per_sqrt_area": 26.83,
+      "seam_visible_mm": 49.0,
+      "seam_visible_frac": 0.0028,
+      "distortion_p50": 1.11,
+      "distortion_p95": 2.51,
+      "distortion_p99": 7.31,
+      "distortion_max": 7515980.06,
+      "atlas_coverage": 0.724,
+      "degenerate_vt": 223,
+      "uv_overlap": 0.999,
+      "density_rel_median_min": 0.21,
+      "density_rel_median_max": 33.56,
+      "density_note": "按重要度加权：脸/眼壳拿到 3–5 倍中位密度，隐藏面 0.2 倍；另有 4 张分材质图（衣服1024²/脸1024²/头发1024²/眼睛512²）",
+      "readouts": [
+        "_rigcheck/reports/uv/永不枯萎的世界与终焉之花-雪菜/area_budget_人工PMX_绮罗.json"
+      ]
+    },
+    "human_geometry_auto_unwrap": {
+      "name": "同一件人工 PMX 模型，用自动展开重跑（隔离「自动 vs 手工」变量）",
+      "uv_pipeline": "uv_regen --engine smart（同一引擎、同一参数）",
+      "uv_islands": 2669,
+      "seam_len_mm": 1784.0,
+      "seam_per_sqrt_area": 80.29,
+      "seam_visible_mm": 262.0,
+      "seam_visible_frac": 0.15,
+      "distortion_p95": 1.24,
+      "distortion_p99": 1.35,
+      "atlas_coverage": 0.536,
+      "note": "人工几何跑自动展开 → 岛数 621→2669、可见缝 0.28%→15%、覆盖 72.4%→53.6%。差距来自「自动 vs 手工」，不是模型质量"
+    }
+  },
+  "verdict": {
+    "winner": "人工队（UV 布局质量维度全面领先）",
+    "auto_wins": [
+      "畸变尾部：p99 1.36 vs 7.31、max 1.63 vs 7.5e6（人工件有 223 个退化 vt，是极点退化技巧的代价）",
+      "成本与一致性：零积分、可重跑、无人工接缝失误"
+    ],
+    "human_wins": [
+      "岛数 621 vs 3887（6.3×）",
+      "可见区接缝 0.28% vs 10.2%（36×）",
+      "图集覆盖 72.4% vs 47.2%",
+      "按重要度分配像素（density 相对中位 0.21–33.56，AI 侧 0.83–1.27 等比）"
+    ],
+    "project_lesson": "自动展开本质是面积等比 + 碎岛；人工队的核心优势不是手速，而是「分材质分图 + 按重要度给密度 + 大件成整块」。要在本仓打赢，靠的是本地语义 UV 线（uv_semantic_direction/core 方向场 + uv_chart_merge/uv_merge_engine 保单射合并 + uv_area_budget 重要度分配），不是换一个自动展开器",
+    "next": [
+      "雪菜休闲裙正式图集走网页 Smart UV（20 积分，岛数量级 ~400–600）+ 本地合法化线",
+      "若要复刻莲级 UV 精修（178 壳 → 286 岛 / 覆盖 62.85%），需新写资产侧驱动脚本（莲那份随 .work 清理丢失，通用原语在仓内）"
+    ]
+  }
+}
