@@ -25,17 +25,27 @@
    "stem": "春琉-休闲裙-v2",
    "wording": "候选基准版 春琉-休闲裙-v2（不构成推荐）",
    "reasons": [
-    "缺 s3gate 读数（reports/gate/ 无此版），P0 只能按旧口径判",
-    "P0 结构硬裁未过（L1-08，s3_pick 口径）：H1_body_whole、H3_hand_on_body——按矩阵此版不能当基准版，须先焊/切件再比",
-    "缺 si_deep_same、singular 读数，该层未参与比较"
+    "P0 有非自交硬阻断：STRUCT_PARTS_PRESENT、STRUCT_HAND_COUNT、STRUCT_HAND_SPLIT",
+    "结构层三行未签收（P0 未完成，ADR-016）：STRUCT_HAND_COUNT=SKIPPED、STRUCT_HAND_SPLIT=UNVERIFIED、STRUCT_PARTS_PRESENT=UNVERIFIED",
+    "P0 结构硬裁未过（L1-08，s3_pick 口径）：H1_body_whole、H3_hand_on_body——按矩阵此版不能当基准版，须先焊/切件再比"
    ],
    "layers": [
-    "P0 结构层/硬阻断：最优 春琉-休闲裙-v2、春琉-休闲裙-v3、春琉-休闲裙-v4、春琉-休闲裙-v1",
-    "P1 几何可用性（深穿/非流形/绕向）：全组无读数，本层未参与",
-    "P2 布线拓扑：全组无读数，本层未参与",
+    "P0 结构层/硬阻断：最优 春琉-休闲裙-v2、春琉-休闲裙-v4、春琉-休闲裙-v1、春琉-休闲裙-v3",
+    "P1 几何可用性（深穿/非流形/绕向）：最优 春琉-休闲裙-v2",
+    "P2 布线拓扑：最优 春琉-休闲裙-v1",
     "P3 可迁移性（碎件/块/边界）：最优 春琉-休闲裙-v1"
    ],
    "dimensions": [
+    {
+     "dimension": "几何可用性",
+     "winner": "春琉-休闲裙-v2",
+     "value": "超深度线 15 处 / 非流形 436 / 绕向 140"
+    },
+    {
+     "dimension": "布线拓扑",
+     "winner": "春琉-休闲裙-v1",
+     "value": "奇异 66 / 蝶形 23 / 翻转 16"
+    },
     {
      "dimension": "可迁移性",
      "winner": "春琉-休闲裙-v1",
@@ -43,6 +53,7 @@
     }
    ],
    "conflicts": [
+    "布线拓扑 指向 春琉-休闲裙-v1（奇异 66 / 蝶形 23 / 翻转 16）",
     "可迁移性 指向 春琉-休闲裙-v1（可疑 8 / 块 55 / 边界 2027）"
    ],
    "needs_human": true
@@ -58,9 +69,10 @@
  },
  "warn": [
   "永不枯萎的世界与终焉之花-春琉/休闲裙/生成源（tripo3d-p2）: 春琉-休闲裙-v2 结构硬裁未过 H1_body_whole、H3_hand_on_body——按 L1-08 不能当基准版（焊腰/切脚这类操作不可逆，须先做）",
-  "永不枯萎的世界与终焉之花-春琉/休闲裙/生成源（tripo3d-p2）: 春琉-休闲裙-v3 结构硬裁未过 H1_body_whole、H3_hand_on_body——按 L1-08 不能当基准版（焊腰/切脚这类操作不可逆，须先做）",
   "永不枯萎的世界与终焉之花-春琉/休闲裙/生成源（tripo3d-p2）: 春琉-休闲裙-v4 结构硬裁未过 H1_body_whole、H3_hand_on_body——按 L1-08 不能当基准版（焊腰/切脚这类操作不可逆，须先做）",
   "永不枯萎的世界与终焉之花-春琉/休闲裙/生成源（tripo3d-p2）: 春琉-休闲裙-v1 结构硬裁未过 H1_body_whole、H3_hand_on_body——按 L1-08 不能当基准版（焊腰/切脚这类操作不可逆，须先做）",
+  "永不枯萎的世界与终焉之花-春琉/休闲裙/生成源（tripo3d-p2）: 春琉-休闲裙-v3 结构硬裁未过 H1_body_whole、H3_hand_on_body——按 L1-08 不能当基准版（焊腰/切脚这类操作不可逆，须先做）",
+  "永不枯萎的世界与终焉之花-春琉/休闲裙/生成源（tripo3d-p2）: 布线拓扑 指向 春琉-休闲裙-v1（奇异 66 / 蝶形 23 / 翻转 16）",
   "永不枯萎的世界与终焉之花-春琉/休闲裙/生成源（tripo3d-p2）: 可迁移性 指向 春琉-休闲裙-v1（可疑 8 / 块 55 / 边界 2027）"
  ],
  "metrics": [
@@ -136,22 +148,41 @@
     "H3_hand_on_body": false,
     "skirt_loose": false
    },
-   "gate_freshness": "missing",
-   "topo_freshness": "missing",
-   "si_freshness": "missing",
-   "sidecar_missing": [
-    "gate",
-    "topo",
-    "si"
+   "gate_freshness": "fresh",
+   "gate_verdict": "BLOCKED",
+   "gate_blocked": [
+    "SELF_INTERSECT",
+    "STRUCT_PARTS_PRESENT",
+    "STRUCT_HAND_COUNT",
+    "STRUCT_HAND_SPLIT"
    ],
+   "struct": {
+    "STRUCT_PARTS_PRESENT": "UNVERIFIED",
+    "STRUCT_HAND_COUNT": "SKIPPED",
+    "STRUCT_HAND_SPLIT": "UNVERIFIED"
+   },
+   "struct_signed": 0,
+   "topo_freshness": "unpinned",
+   "quad_pct": 73.54,
+   "bowtie": 23,
+   "flip_quad": 16,
+   "singular": 66,
+   "area_p95": 6.14416221859643,
+   "edge_cv": 0.9718822455498776,
+   "si_freshness": "fresh",
+   "si_same": 5445,
+   "si_cross": 4272,
+   "si_deep_same": 22,
+   "si_deep_cross": 34,
+   "sidecar_missing": [],
    "freshness": "fresh",
    "freshness_note": "",
    "dup_n": 1,
    "dup_of": "春琉-休闲裙-v1",
-   "rank": 4,
+   "rank": 3,
    "legacy_rank": 4,
    "is_baseline": false,
-   "rank_trusted": 4,
+   "rank_trusted": 3,
    "trusted": true,
    "registered_baseline": "",
    "pointer_matches": false,
@@ -191,14 +222,32 @@
     "H3_hand_on_body": false,
     "skirt_loose": true
    },
-   "gate_freshness": "missing",
-   "topo_freshness": "missing",
-   "si_freshness": "missing",
-   "sidecar_missing": [
-    "gate",
-    "topo",
-    "si"
+   "gate_freshness": "fresh",
+   "gate_verdict": "BLOCKED",
+   "gate_blocked": [
+    "STRUCT_PARTS_PRESENT",
+    "STRUCT_HAND_COUNT",
+    "STRUCT_HAND_SPLIT"
    ],
+   "struct": {
+    "STRUCT_PARTS_PRESENT": "UNVERIFIED",
+    "STRUCT_HAND_COUNT": "SKIPPED",
+    "STRUCT_HAND_SPLIT": "UNVERIFIED"
+   },
+   "struct_signed": 0,
+   "topo_freshness": "unpinned",
+   "quad_pct": 74.11,
+   "bowtie": 87,
+   "flip_quad": 52,
+   "singular": 160,
+   "area_p95": 6.069408080814715,
+   "edge_cv": 1.6827718237161813,
+   "si_freshness": "fresh",
+   "si_same": 3476,
+   "si_cross": 5010,
+   "si_deep_same": 2,
+   "si_deep_cross": 13,
+   "sidecar_missing": [],
    "freshness": "fresh",
    "freshness_note": "",
    "dup_n": 1,
@@ -246,22 +295,40 @@
     "H3_hand_on_body": false,
     "skirt_loose": true
    },
-   "gate_freshness": "missing",
-   "topo_freshness": "missing",
-   "si_freshness": "missing",
-   "sidecar_missing": [
-    "gate",
-    "topo",
-    "si"
+   "gate_freshness": "fresh",
+   "gate_verdict": "BLOCKED",
+   "gate_blocked": [
+    "STRUCT_PARTS_PRESENT",
+    "STRUCT_HAND_COUNT",
+    "STRUCT_HAND_SPLIT"
    ],
+   "struct": {
+    "STRUCT_PARTS_PRESENT": "UNVERIFIED",
+    "STRUCT_HAND_COUNT": "SKIPPED",
+    "STRUCT_HAND_SPLIT": "UNVERIFIED"
+   },
+   "struct_signed": 0,
+   "topo_freshness": "unpinned",
+   "quad_pct": 60.02,
+   "bowtie": 45,
+   "flip_quad": 43,
+   "singular": 132,
+   "area_p95": 5.865934156109802,
+   "edge_cv": 1.0935330240860903,
+   "si_freshness": "fresh",
+   "si_same": 4698,
+   "si_cross": 5626,
+   "si_deep_same": 2,
+   "si_deep_cross": 62,
+   "sidecar_missing": [],
    "freshness": "fresh",
    "freshness_note": "",
    "dup_n": 1,
    "dup_of": "春琉-休闲裙-v3",
-   "rank": 2,
+   "rank": 4,
    "legacy_rank": 2,
    "is_baseline": false,
-   "rank_trusted": 2,
+   "rank_trusted": 4,
    "trusted": true,
    "registered_baseline": "",
    "pointer_matches": false,
@@ -301,22 +368,40 @@
     "H3_hand_on_body": false,
     "skirt_loose": true
    },
-   "gate_freshness": "missing",
-   "topo_freshness": "missing",
-   "si_freshness": "missing",
-   "sidecar_missing": [
-    "gate",
-    "topo",
-    "si"
+   "gate_freshness": "fresh",
+   "gate_verdict": "BLOCKED",
+   "gate_blocked": [
+    "STRUCT_PARTS_PRESENT",
+    "STRUCT_HAND_COUNT",
+    "STRUCT_HAND_SPLIT"
    ],
+   "struct": {
+    "STRUCT_PARTS_PRESENT": "UNVERIFIED",
+    "STRUCT_HAND_COUNT": "SKIPPED",
+    "STRUCT_HAND_SPLIT": "UNVERIFIED"
+   },
+   "struct_signed": 0,
+   "topo_freshness": "unpinned",
+   "quad_pct": 75.77,
+   "bowtie": 23,
+   "flip_quad": 25,
+   "singular": 93,
+   "area_p95": 4.3811933207898965,
+   "edge_cv": 1.0133324937399564,
+   "si_freshness": "fresh",
+   "si_same": 3011,
+   "si_cross": 3083,
+   "si_deep_same": 5,
+   "si_deep_cross": 23,
+   "sidecar_missing": [],
    "freshness": "fresh",
    "freshness_note": "",
    "dup_n": 1,
    "dup_of": "春琉-休闲裙-v4",
-   "rank": 3,
+   "rank": 2,
    "legacy_rank": 3,
    "is_baseline": false,
-   "rank_trusted": 3,
+   "rank_trusted": 2,
    "trusted": true,
    "registered_baseline": "",
    "pointer_matches": false,
