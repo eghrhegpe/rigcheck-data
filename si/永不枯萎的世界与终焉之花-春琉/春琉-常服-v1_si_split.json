@@ -1,0 +1,146 @@
+{
+ "file": "/home/user/dev/AI-3d-model-library/rigcheck-assets/永不枯萎的世界与终焉之花-春琉/常服/生成源（tripo3d-p2）/智能网格/春琉-常服-v1.obj",
+ "tool": "si_split",
+ "rev": 1,
+ "src_sha16": "be3ad55dc0185e6a",
+ "triangles": 49397,
+ "parts": 118,
+ "pairs": 6231,
+ "unique": 7339,
+ "same": 2420,
+ "cross": 4919,
+ "deep_same": 0,
+ "deep_cross": 31,
+ "min_depth_rel": 0.01,
+ "depth_rel_p50": 0.0006709525,
+ "depth_rel_p90": 0.0025514662,
+ "depth_rel_rel_max": 0.0160159136,
+ "diag_mm": 1299.6448720308176,
+ "median_edge_mm": 3.56,
+ "mean_edge_mm": 6.46,
+ "depth_lines": [
+  {
+   "mm": 1.78,
+   "rel_of_diag": 0.001368,
+   "same": 452,
+   "cross": 1468
+  },
+  {
+   "mm": 3.56,
+   "rel_of_diag": 0.002736,
+   "same": 121,
+   "cross": 511
+  },
+  {
+   "mm": 7.11,
+   "rel_of_diag": 0.005472,
+   "same": 20,
+   "cross": 112
+  }
+ ],
+ "same_gt1edge": 121,
+ "cross_gt1edge": 511,
+ "top_pairs": [
+  {
+   "a": 0,
+   "b": 0,
+   "a_faces": 9836,
+   "b_faces": 9836,
+   "a_y": 0.69,
+   "b_y": 0.69,
+   "hits": 1056,
+   "depth_rel_p50": 0.000352404
+  },
+  {
+   "a": 3,
+   "b": 3,
+   "a_faces": 1030,
+   "b_faces": 1030,
+   "a_y": 0.75,
+   "b_y": 0.75,
+   "hits": 346,
+   "depth_rel_p50": 0.0001531188
+  },
+  {
+   "a": 2,
+   "b": 16,
+   "a_faces": 1201,
+   "b_faces": 189,
+   "a_y": 0.32,
+   "b_y": 0.27,
+   "hits": 317,
+   "depth_rel_p50": 0.0016142871
+  },
+  {
+   "a": 2,
+   "b": 15,
+   "a_faces": 1201,
+   "b_faces": 195,
+   "a_y": 0.32,
+   "b_y": 0.27,
+   "hits": 315,
+   "depth_rel_p50": 0.0016212121
+  },
+  {
+   "a": 1,
+   "b": 1,
+   "a_faces": 5385,
+   "b_faces": 5385,
+   "a_y": 0.73,
+   "b_y": 0.73,
+   "hits": 261,
+   "depth_rel_p50": 0.0004301175
+  },
+  {
+   "a": 1,
+   "b": 3,
+   "a_faces": 5385,
+   "b_faces": 1030,
+   "a_y": 0.73,
+   "b_y": 0.75,
+   "hits": 170,
+   "depth_rel_p50": 0.0010710618
+  },
+  {
+   "a": 6,
+   "b": 6,
+   "a_faces": 425,
+   "b_faces": 425,
+   "a_y": 0.75,
+   "b_y": 0.75,
+   "hits": 134,
+   "depth_rel_p50": 0.0003870288
+  },
+  {
+   "a": 0,
+   "b": 1,
+   "a_faces": 9836,
+   "b_faces": 5385,
+   "a_y": 0.69,
+   "b_y": 0.73,
+   "hits": 122,
+   "depth_rel_p50": 0.0021328903
+  },
+  {
+   "a": 10,
+   "b": 10,
+   "a_faces": 240,
+   "b_faces": 240,
+   "a_y": 0.04,
+   "b_y": 0.04,
+   "hits": 104,
+   "depth_rel_p50": 0.0007425105
+  },
+  {
+   "a": 11,
+   "b": 11,
+   "a_faces": 335,
+   "b_faces": 335,
+   "a_y": 0.67,
+   "b_y": 0.67,
+   "hits": 96,
+   "depth_rel_p50": 0.0003285513
+  }
+ ],
+ "note": "same=同件自卷（回生成端/改模）；cross=跨件层叠（本地 clearance）；min_depth_rel 是参考线不是门"
+}

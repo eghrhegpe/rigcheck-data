@@ -1,0 +1,320 @@
+{
+ "verts": 26979,
+ "faces": 28886,
+ "h_mm": 6.062641014432227,
+ "edge_length_cv": 0.991226068745852,
+ "faces_quad": 20646,
+ "faces_tri": 8240,
+ "faces_ngon": 0,
+ "quad_ratio": 0.7147407048397147,
+ "quad": {
+  "count": 20646,
+  "sj_min": -0.8660254037844388,
+  "sj_p05": 0.7037156067473379,
+  "flipped": 36,
+  "bowtie": 51,
+  "bowtie_area_pct": 0.051,
+  "bowtie_big": 10,
+  "bowtie_needle": 11,
+  "bowtie_widest": 10.69,
+  "bowtie_hot": [
+   {
+    "face": 18553,
+    "area_mm2": 272.259,
+    "c_mm": [
+     -37.74,
+     778.58,
+     82.07
+    ]
+   },
+   {
+    "face": 15339,
+    "area_mm2": 44.272,
+    "c_mm": [
+     67.42,
+     894.97,
+     78.04
+    ]
+   },
+   {
+    "face": 13410,
+    "area_mm2": 33.253,
+    "c_mm": [
+     29.31,
+     878.73,
+     77.31
+    ]
+   },
+   {
+    "face": 11855,
+    "area_mm2": 29.125,
+    "c_mm": [
+     57.4,
+     583.05,
+     91.48
+    ]
+   },
+   {
+    "face": 22229,
+    "area_mm2": 24.016,
+    "c_mm": [
+     56.3,
+     583.05,
+     -92.21
+    ]
+   },
+   {
+    "face": 24670,
+    "area_mm2": 18.777,
+    "c_mm": [
+     60.58,
+     834.03,
+     -61.06
+    ]
+   },
+   {
+    "face": 17036,
+    "area_mm2": 17.896,
+    "c_mm": [
+     -70.35,
+     595.51,
+     163.65
+    ]
+   },
+   {
+    "face": 24177,
+    "area_mm2": 14.735,
+    "c_mm": [
+     80.85,
+     866.88,
+     -47.63
+    ]
+   },
+   {
+    "face": 24908,
+    "area_mm2": 11.902,
+    "c_mm": [
+     51.54,
+     841.48,
+     -70.96
+    ]
+   },
+   {
+    "face": 21569,
+    "area_mm2": 11.108,
+    "c_mm": [
+     111.5,
+     446.63,
+     -124.45
+    ]
+   }
+  ],
+  "aspect_p95": 8.655210577481299,
+  "ortho_cos_p95": 0.4388002203791461,
+  "angle_dev_p95": 41.70653304813615,
+  "warp_p95": 41.74823676926068,
+  "opp_edge_ratio_p95": 2.048870721955571,
+  "warp_max": 180.0,
+  "warp_gt30": 1977,
+  "warp_gt90": 102,
+  "warp_fold_area_pct": 0.076,
+  "warp_fold_big": 16,
+  "warp_bands": [
+   {
+    "band": 0,
+    "quads": 1896,
+    "gt30": 283,
+    "gt90": 32,
+    "warp_mean": 14.9,
+    "warp_max": 180.0
+   },
+   {
+    "band": 2,
+    "quads": 970,
+    "gt30": 106,
+    "gt90": 0,
+    "warp_mean": 11.8,
+    "warp_max": 90.0
+   },
+   {
+    "band": 4,
+    "quads": 1863,
+    "gt30": 272,
+    "gt90": 10,
+    "warp_mean": 13.4,
+    "warp_max": 126.5
+   },
+   {
+    "band": 5,
+    "quads": 1984,
+    "gt30": 144,
+    "gt90": 10,
+    "warp_mean": 9.5,
+    "warp_max": 170.7
+   },
+   {
+    "band": 6,
+    "quads": 2609,
+    "gt30": 198,
+    "gt90": 6,
+    "warp_mean": 10.6,
+    "warp_max": 164.4
+   },
+   {
+    "band": 7,
+    "quads": 5159,
+    "gt30": 401,
+    "gt90": 17,
+    "warp_mean": 11.2,
+    "warp_max": 180.0
+   },
+   {
+    "band": 8,
+    "quads": 4339,
+    "gt30": 441,
+    "gt90": 21,
+    "warp_mean": 12.1,
+    "warp_max": 175.4
+   },
+   {
+    "band": 9,
+    "quads": 1406,
+    "gt30": 132,
+    "gt90": 6,
+    "warp_mean": 10.5,
+    "warp_max": 179.8
+   }
+  ],
+  "warp_hot": [
+   {
+    "face": 19967,
+    "warp": 180.0,
+    "band": 0
+   },
+   {
+    "face": 8444,
+    "warp": 180.0,
+    "band": 0
+   },
+   {
+    "face": 18319,
+    "warp": 180.0,
+    "band": 7
+   },
+   {
+    "face": 23273,
+    "warp": 180.0,
+    "band": 7
+   },
+   {
+    "face": 15561,
+    "warp": 179.8,
+    "band": 9
+   },
+   {
+    "face": 23314,
+    "warp": 178.1,
+    "band": 7
+   },
+   {
+    "face": 24669,
+    "warp": 175.4,
+    "band": 8
+   },
+   {
+    "face": 17037,
+    "warp": 170.7,
+    "band": 5
+   }
+  ]
+ },
+ "density": {
+  "area_ratio_p95": 6.810695711692637,
+  "neighbor_pairs": 50420
+ },
+ "singular": {
+  "count": 131,
+  "max_cluster": 2,
+  "top_clusters": [
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   1,
+   1,
+   1,
+   1
+  ],
+  "boundary_verts": 26839
+ },
+ "file": "/home/user/dev/AI-3d-model-library/rigcheck-assets/永不枯萎的世界与终焉之花-春琉/常服/生成源（tripo3d-p2）/智能网格/春琉-常服-v2.obj",
+ "gates": [
+  {
+   "gate": "quad.flipped",
+   "op": "<=",
+   "limit": 0,
+   "value": 36,
+   "pass": false,
+   "hard": true,
+   "note": "凹角/翻转四边面（sj<0）：覆盖不全，见下一行"
+  },
+  {
+   "gate": "quad.bowtie",
+   "op": "<=",
+   "limit": 0,
+   "value": 51,
+   "pass": false,
+   "hard": true,
+   "note": "真蝶形（边相交）⊇自交；sj<0 只抓到其中 71%"
+  },
+  {
+   "gate": "quad.sj_min",
+   "op": ">=",
+   "limit": 0.0,
+   "value": -0.8660254037844388,
+   "pass": false,
+   "hard": true,
+   "note": "只判符号；人工线 0.30 不适用于生成件"
+  },
+  {
+   "gate": "quad.warp_fold",
+   "op": "<=",
+   "limit": 0,
+   "value": 102,
+   "pass": false,
+   "hard": false,
+   "note": "折叠面（>90°）⊇翻转面（36 是它的子集，件级同集）"
+  },
+  {
+   "gate": "singular.max_cluster",
+   "op": "<=",
+   "limit": 9,
+   "value": 2,
+   "pass": true,
+   "hard": false,
+   "note": "连片 valence≠4：该区弯曲方向不可预测"
+  },
+  {
+   "gate": "density.area_ratio_p95",
+   "op": "<=",
+   "limit": 6.5,
+   "value": 6.810695711692637,
+   "pass": false,
+   "hard": false,
+   "note": "相邻面大小突变"
+  },
+  {
+   "gate": "density.edge_length_cv",
+   "op": "<=",
+   "limit": 1.05,
+   "value": 0.991226068745852,
+   "pass": true,
+   "hard": false,
+   "note": "边长变异：顶点密度不均"
+  }
+ ],
+ "verdict": "fail",
+ "sec": 1.0
+}

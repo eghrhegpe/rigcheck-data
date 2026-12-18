@@ -1,0 +1,292 @@
+{
+ "file": "rigcheck-assets/永不枯萎的世界与终焉之花-春琉/常服/生成源（tripo3d-p2）/智能网格/春琉-常服-v2.obj",
+ "src_sha": "dd57cf70671d1e3d",
+ "g1gate_rev": 5,
+ "ext": ".obj",
+ "readouts": {
+  "verts": 26979,
+  "faces": 28886,
+  "tri_equiv": 49532,
+  "components": 107,
+  "weld_components": 107,
+  "dup_verts": 0,
+  "boundary_edges": 5028,
+  "nonmanifold_edges": 455,
+  "flip_edges": 101,
+  "uv_vt": 0,
+  "uv_islands": null,
+  "parts_total": 107,
+  "shells": 107,
+  "shell_merges": 0,
+  "suspect": 14,
+  "lineage_guess": "tripo_split",
+  "strata": {
+   "lineage": "tripo_split",
+   "n_files": 115,
+   "n_parts": 8156,
+   "small_n": false,
+   "metrics": {
+    "shells_per_1k": {
+     "value": 2.16,
+     "p50": 1.77,
+     "p95": 3.54,
+     "p99": 10.41,
+     "max": 11.21
+    },
+    "bnd_per_1k": {
+     "value": 101.51,
+     "p50": 83.42,
+     "p95": 199.07,
+     "p99": 365.62,
+     "max": 458.87
+    },
+    "nm_per_1k": {
+     "value": 9.19,
+     "p50": 25.61,
+     "p95": 73.47,
+     "p99": 110.72,
+     "max": 246.23
+    }
+   }
+  }
+ },
+ "topk": [
+  {
+   "part": 30,
+   "score": 0.96,
+   "nm_pct": 0.96,
+   "hole_pct": 0.82,
+   "faces": 78,
+   "verts": 89,
+   "nm_edges": 18,
+   "hole_ratio": 0.76,
+   "suspect": "碎76% 非流形20%",
+   "bbox": [
+    0.076,
+    0.088,
+    0.822,
+    0.83,
+    -0.012,
+    0.012
+   ],
+   "y_band": 0.83
+  },
+  {
+   "part": 36,
+   "score": 0.955,
+   "nm_pct": 0.95,
+   "hole_pct": 0.15,
+   "faces": 98,
+   "verts": 79,
+   "nm_edges": 12,
+   "hole_ratio": 0.05,
+   "suspect": "非流形15%",
+   "bbox": [
+    0.079,
+    0.105,
+    0.024,
+    0.049,
+    0.074,
+    0.102
+   ],
+   "y_band": 0.04
+  },
+  {
+   "part": 51,
+   "score": 0.951,
+   "nm_pct": 0.95,
+   "hole_pct": 0.75,
+   "faces": 47,
+   "verts": 52,
+   "nm_edges": 6,
+   "hole_ratio": 0.62,
+   "suspect": "碎62% 非流形12%",
+   "bbox": [
+    0.079,
+    0.085,
+    0.041,
+    0.049,
+    -0.085,
+    -0.064
+   ],
+   "y_band": 0.04
+  }
+ ],
+ "unverified": [
+  "FACE_BONE_RATIO",
+  "STRUCT_PARTS_PRESENT",
+  "STRUCT_HAND_SPLIT"
+ ],
+ "skipped": [
+  "UV_ABSENT",
+  "STRUCT_HAND_COUNT"
+ ],
+ "verdict": "BLOCKED",
+ "rc": 1,
+ "checks": [
+  {
+   "code": "WELD_STUCK",
+   "level": "BLOCKED",
+   "detail": "未焊且焊不动：连通块 107，0.1mm 模拟合并后仍 107 块",
+   "action": "缝是拓扑不是输出端——回生成端降件数/重出（docs/400/705）",
+   "exec": "OK"
+  },
+  {
+   "code": "PART_WARN",
+   "level": "PASS_WITH_LIMITS",
+   "detail": "需目检件 5/107（非流形4 翻转3 碎2）；另有接缝读数 17 件（INFO，开放薄面正常结构，不计缺陷）",
+   "action": "WARN 件按 g1-white-model-check 清单逐件看；碎件先定夺是否缺面",
+   "exec": "OK"
+  },
+  {
+   "code": "DUP_SHELL",
+   "level": "PASS",
+   "detail": "28886 片无重复面（坐标指纹量化 1e-5）",
+   "action": "",
+   "exec": "OK"
+  },
+  {
+   "code": "INNER_SHELL",
+   "level": "PASS",
+   "detail": "无「闭合件包住整件」的情况（开放薄片不参与）",
+   "action": "",
+   "exec": "OK"
+  },
+  {
+   "code": "BURIED_SHEET",
+   "level": "PASS",
+   "detail": "无开放片侵入闭合件体内 ≥5% 面积的情况",
+   "action": "",
+   "exec": "OK"
+  },
+  {
+   "code": "UV_ABSENT",
+   "level": "PASS_WITH_LIMITS",
+   "detail": "零 vt（当前件未带 UV）",
+   "action": "G2 贴图：单网格走网页 Smart UV（G2 网页 UV，Save 后导出 UV-only 件），拆分件走拆分补全→网页贴图（G2 拆分→补全→网页贴图；g2-smart-uv/docs/730）",
+   "exec": "SKIPPED"
+  },
+  {
+   "code": "TRI_BUDGET",
+   "level": "PASS",
+   "detail": "三角≈49,532（面 28,886 = 三角 8,240 + 四边 20,646）｜pc 80,000 过 / mobile 35,000 超",
+   "action": "",
+   "exec": "OK"
+  },
+  {
+   "code": "FACE_BONE_RATIO",
+   "level": "PASS_WITH_LIMITS",
+   "detail": "预测 @150骨=330（顺）｜@60骨=826（可做）｜读数行（不阻断）",
+   "action": "",
+   "exec": "UNVERIFIED"
+  },
+  {
+   "code": "FLIP_SHEET",
+   "level": "PASS_WITH_LIMITS",
+   "detail": "绕向冲突边 101、负体积块 31、零体积薄片块 0",
+   "action": "焊后仍非流形/翻面的话用 mesh_render --weld 目检",
+   "exec": "OK"
+  },
+  {
+   "code": "FACING",
+   "level": "PASS_WITH_LIMITS",
+   "detail": "面朝 +X（轴 MEDIUM·符号 MEDIUM，矢状面 θ=88.5° IoU 0.422 对比度 3.57，up=Y 身高 1.0m）",
+   "action": "候选 ['+X'] → run.py objface \"/home/user/dev/AI-3d-model-library/rigcheck-assets/永不枯萎的世界与终焉之花-春琉/常服/生成源（tripo3d-p2）/智能网格/春琉-常服-v2.obj\" --render 出两图，或绑骨后 facing.py 复核",
+   "exec": "OK"
+  },
+  {
+   "code": "JOINT_LOOPS",
+   "level": "PASS",
+   "detail": "全局四边面 71.5%，最差档 OK｜膝 L quad 69%/密度 52.9｜肘 L quad 64%/密度 123.1｜肩 L quad 65%/密度 525.3｜读数行（不阻断）",
+   "action": "『≥3 圈循环边』的圈数需边环游走才能数，本行只判连通性与密度",
+   "exec": "OK"
+  },
+  {
+   "code": "SELF_INTERSECT",
+   "level": "PASS_WITH_LIMITS",
+   "detail": "无 ≥20mm 深穿；中档 486 处需目检（5–20mm，最深 18.9mm）；分档：≥20mm 0 处 / 5–20mm 486 处 / 2–5mm 1692 处 / <2mm 4983 处；法向穿透 p50 0.090% 对角线、max 1.411%（交线长 max 0.846%，不是深度）（另有退化面 15 个，不计入穿模）",
+   "action": "中档逐处出图目检：被遮住的记 known_limits，露在外面的修",
+   "exec": "OK",
+   "evidence": [
+    {
+     "face_a": 41172,
+     "face_b": 41175,
+     "type": "TRANSVERSE",
+     "position": [
+      0.037662,
+      0.860335,
+      -0.046284
+     ],
+     "depth_mm": 18.9
+    },
+    {
+     "face_a": 46336,
+     "face_b": 46358,
+     "type": "TRANSVERSE",
+     "position": [
+      -0.012953,
+      0.459686,
+      -0.148761
+     ],
+     "depth_mm": 15.84
+    },
+    {
+     "face_a": 2528,
+     "face_b": 21752,
+     "type": "TRANSVERSE",
+     "position": [
+      0.036751,
+      0.85644,
+      0.044569
+     ],
+     "depth_mm": 15.12
+    },
+    {
+     "face_a": 2528,
+     "face_b": 21788,
+     "type": "TRANSVERSE",
+     "position": [
+      0.036751,
+      0.85644,
+      0.044569
+     ],
+     "depth_mm": 15.12
+    },
+    {
+     "face_a": 2528,
+     "face_b": 21789,
+     "type": "TRANSVERSE",
+     "position": [
+      0.035144,
+      0.84981,
+      0.040761
+     ],
+     "depth_mm": 15.12
+    }
+   ]
+  },
+  {
+   "code": "STRUCT_PARTS_PRESENT",
+   "level": "BLOCKED",
+   "detail": "部件齐全（五官/耳/发饰/服饰）：无机器判据——读数只能证明「测到了什么」，证明不了「该有的件没生成」（--require-structure：无证据即按未通过处理）",
+   "action": "灰模正/背与参考图逐件对照（g1-white-model-check 清单 #1–#3 + viewcompare），缺肢缺件才回生成端（docs/704 §八）",
+   "exec": "UNVERIFIED"
+  },
+  {
+   "code": "STRUCT_HAND_COUNT",
+   "level": "BLOCKED",
+   "detail": "手指数：白模无 DEF-hand.* 权重，finger_count/hand_views 两件都 SKIP → 本项不可测（SKIP ≠ PASS，别当已验过）（--require-structure：无证据即按未通过处理）",
+   "action": "U2 绑骨后 python _rigcheck/run.py raw finger_count -- <绑定.blend> --side both；G1 出口体检阶段只能出证据不能出结论",
+   "exec": "SKIPPED"
+  },
+  {
+   "code": "STRUCT_HAND_SPLIT",
+   "level": "BLOCKED",
+   "detail": "指间分离：无机器判据（截面连通块/目视都只是旁证，判不了长短与关节）（--require-structure：无证据即按未通过处理）",
+   "action": "blender -b --factory-startup -P _rigcheck/hand_closeup.py -- --src <件> --outdir <dir> --tag <版本> --json <dir>/hand.json；按清单 #2 记 完整/有嫌疑/不确定",
+   "exec": "UNVERIFIED"
+  }
+ ],
+ "struct_accepted": [],
+ "structure_required": true
+}
