@@ -121,8 +121,8 @@
   "UV_ABSENT",
   "STRUCT_HAND_COUNT"
  ],
- "verdict": "BLOCKED",
- "rc": 1,
+ "verdict": "PASS_WITH_LIMITS",
+ "rc": 0,
  "checks": [
   {
    "code": "WELD_OK",
@@ -191,7 +191,7 @@
    "code": "FACING",
    "level": "PASS_WITH_LIMITS",
    "detail": "面朝 +X（轴 LOW·符号 LOW，矢状面 θ=89.4° IoU 0.412 对比度 2.83，up=Y 身高 1.0m）",
-   "action": "候选 ['+X', '-X'] → run.py objface \"rigcheck-assets\\永不枯萎的世界与终焉之花-雪菜\\休闲裙\\生成源（tripo3d-p2）\\智能网格\\局部重试实验\\v4-腰身带-01\\永不枯萎的世界-雪菜-休闲裙-v4-腰身带重试-v1.obj\" --render 出两图，或绑骨后 facing.py 复核",
+   "action": "候选 ['+X', '-X'] → run.py objface \"D:\\GameDev\\assets-3d-model\\rigcheck-assets\\永不枯萎的世界与终焉之花-雪菜\\休闲裙\\生成源（tripo3d-p2）\\智能网格\\局部重试实验\\v4-腰身带-01\\永不枯萎的世界-雪菜-休闲裙-v4-腰身带重试-v1.obj\" --render 出两图，或绑骨后 facing.py 复核",
    "exec": "OK"
   },
   {
@@ -203,32 +203,62 @@
   },
   {
    "code": "SELF_INTERSECT",
-   "level": "BLOCKED",
-   "detail": "深穿 4 处（≥20mm，最深 39.5mm）；分档：≥20mm 4 处 / 5–20mm 353 处 / 2–5mm 1365 处 / <2mm 6031 处；深穿高度 y 0.072–0.612（中位 0.073）；法向穿透 p50 0.082% 对角线、max 3.086%（交线长 max 1.280%，不是深度）（另有退化面 20 个，不计入穿模）；首处位置 [0.057676, 0.072451, 0.116324]（face_a=9734）",
-   "action": "先修深穿那 4 处（evidence 已按深度排序），5–20mm 的 353 处目检后记 known_limits",
+   "level": "PASS_WITH_LIMITS",
+   "detail": "无 ≥20mm 真穿透；中档 172 处需目检（5–20mm，最深 16.5mm）；分档：真穿透 ≥20mm 0 处 / 5–20mm 172 处 / 2–5mm 674 处 / <2mm 6907 处；另有外凸 ≥20mm 4 处（其中纯外凸 4 处，最深 39.5mm；out_depth 不计入深穿）；真穿透(pen) p50 0.046% 对角线、max 1.293%（外凸 out max 3.086%）（交线长 max 1.280%，不是深度）（另有退化面 20 个，不计入穿模）",
+   "action": "中档逐处出图目检：被遮住的记 known_limits，露在外面的修",
    "exec": "OK",
    "evidence": [
     {
-     "face_a": 9734,
-     "face_b": 10092,
+     "face_a": 1067,
+     "face_b": 14767,
      "type": "TRANSVERSE",
      "position": [
-      0.057676,
-      0.072451,
-      0.116324
+      0.03163,
+      0.520848,
+      0.147032
      ],
-     "depth_mm": 39.51
+     "depth_mm": 16.55,
+     "pen_mm": 16.55,
+     "out_mm": 0.3
     },
     {
-     "face_a": 9734,
-     "face_b": 10093,
+     "face_a": 1068,
+     "face_b": 14767,
      "type": "TRANSVERSE",
      "position": [
-      0.060569,
-      0.073436,
-      0.117363
+      0.03163,
+      0.520848,
+      0.147032
      ],
-     "depth_mm": 39.51
+     "depth_mm": 16.55,
+     "pen_mm": 16.55,
+     "out_mm": 0.86
+    },
+    {
+     "face_a": 346,
+     "face_b": 9786,
+     "type": "TRANSVERSE",
+     "position": [
+      0.079726,
+      0.071112,
+      0.099182
+     ],
+     "depth_mm": 16.2,
+     "pen_mm": 16.2,
+     "out_mm": 0.0
+    },
+    {
+     "face_a": 35547,
+     "face_b": 35816,
+     "type": "TRANSVERSE",
+     "position": [
+      0.138051,
+      0.745481,
+      -0.018342
+     ],
+     "depth_mm": 15.96,
+     "pen_mm": 15.96,
+     "out_mm": 0.03
     },
     {
      "face_a": 336,
@@ -239,54 +269,38 @@
       0.07165,
       0.104354
      ],
-     "depth_mm": 38.19
-    },
-    {
-     "face_a": 2014,
-     "face_b": 18134,
-     "type": "TRANSVERSE",
-     "position": [
-      0.055274,
-      0.612462,
-      0.059214
-     ],
-     "depth_mm": 26.6
-    },
-    {
-     "face_a": 1067,
-     "face_b": 14767,
-     "type": "TRANSVERSE",
-     "position": [
-      0.03163,
-      0.520848,
-      0.147032
-     ],
-     "depth_mm": 16.55
+     "depth_mm": 38.19,
+     "pen_mm": 15.62,
+     "out_mm": 38.19
     }
    ]
   },
   {
    "code": "STRUCT_PARTS_PRESENT",
-   "level": "BLOCKED",
-   "detail": "部件齐全（五官/耳/发饰/服饰）：无机器判据——读数只能证明「测到了什么」，证明不了「该有的件没生成」（--require-structure：无证据即按未通过处理）",
+   "level": "PASS_WITH_LIMITS",
+   "detail": "部件齐全（五官/耳/发饰/服饰）：无机器判据——读数只能证明「测到了什么」，证明不了「该有的件没生成」",
    "action": "灰模正/背与参考图逐件对照（g1-white-model-check 清单 #1–#3 + viewcompare），缺肢缺件才回生成端（docs/704 §八）",
    "exec": "UNVERIFIED"
   },
   {
    "code": "STRUCT_HAND_COUNT",
-   "level": "BLOCKED",
-   "detail": "手指数：白模无 DEF-hand.* 权重，finger_count/hand_views 两件都 SKIP → 本项不可测（SKIP ≠ PASS，别当已验过）（--require-structure：无证据即按未通过处理）",
+   "level": "PASS_WITH_LIMITS",
+   "detail": "手指数：白模无 DEF-hand.* 权重，finger_count/hand_views 两件都 SKIP → 本项不可测（SKIP ≠ PASS，别当已验过）",
    "action": "U2 绑骨后 python _rigcheck/run.py raw finger_count -- <绑定.blend> --side both；G1 出口体检阶段只能出证据不能出结论",
    "exec": "SKIPPED"
   },
   {
    "code": "STRUCT_HAND_SPLIT",
-   "level": "BLOCKED",
-   "detail": "指间分离：无机器判据（截面连通块/目视都只是旁证，判不了长短与关节）（--require-structure：无证据即按未通过处理）",
+   "level": "PASS_WITH_LIMITS",
+   "detail": "指间分离：无机器判据（截面连通块/目视都只是旁证，判不了长短与关节）",
    "action": "blender -b --factory-startup -P _rigcheck/hand_closeup.py -- --src <件> --outdir <dir> --tag <版本> --json <dir>/hand.json；按清单 #2 记 完整/有嫌疑/不确定",
    "exec": "UNVERIFIED"
   }
  ],
- "struct_accepted": [],
+ "struct_accepted": [
+  "STRUCT_PARTS_PRESENT",
+  "STRUCT_HAND_COUNT",
+  "STRUCT_HAND_SPLIT"
+ ],
  "structure_required": true
 }

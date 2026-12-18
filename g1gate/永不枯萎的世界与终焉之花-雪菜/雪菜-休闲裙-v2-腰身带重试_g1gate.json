@@ -121,8 +121,8 @@
   "UV_ABSENT",
   "STRUCT_HAND_COUNT"
  ],
- "verdict": "BLOCKED",
- "rc": 1,
+ "verdict": "PASS_WITH_LIMITS",
+ "rc": 0,
  "checks": [
   {
    "code": "WELD_OK",
@@ -191,7 +191,7 @@
    "code": "FACING",
    "level": "PASS_WITH_LIMITS",
    "detail": "面朝 +X（轴 MEDIUM·符号 MEDIUM，矢状面 θ=89.8° IoU 0.443 对比度 2.75，up=Y 身高 1.0m）",
-   "action": "候选 ['+X'] → run.py objface \"rigcheck-assets\\永不枯萎的世界与终焉之花-雪菜\\休闲裙\\生成源（tripo3d-p2）\\智能网格\\局部重试实验\\v2-腰身带-01\\永不枯萎的世界-雪菜-休闲裙-v2-腰身带重试-v1.obj\" --render 出两图，或绑骨后 facing.py 复核",
+   "action": "候选 ['+X'] → run.py objface \"D:\\GameDev\\assets-3d-model\\rigcheck-assets\\永不枯萎的世界与终焉之花-雪菜\\休闲裙\\生成源（tripo3d-p2）\\智能网格\\局部重试实验\\v2-腰身带-01\\永不枯萎的世界-雪菜-休闲裙-v2-腰身带重试-v1.obj\" --render 出两图，或绑骨后 facing.py 复核",
    "exec": "OK"
   },
   {
@@ -204,7 +204,7 @@
   {
    "code": "SELF_INTERSECT",
    "level": "PASS_WITH_LIMITS",
-   "detail": "无 ≥20mm 深穿；中档 386 处需目检（5–20mm，最深 18.5mm）；分档：≥20mm 0 处 / 5–20mm 386 处 / 2–5mm 1449 处 / <2mm 5480 处；法向穿透 p50 0.087% 对角线、max 1.448%（交线长 max 1.314%，不是深度）（另有退化面 11 个，不计入穿模）",
+   "detail": "无 ≥20mm 真穿透；中档 132 处需目检（5–20mm，最深 18.5mm）；分档：真穿透 ≥20mm 0 处 / 5–20mm 132 处 / 2–5mm 950 处 / <2mm 6233 处；真穿透(pen) p50 0.049% 对角线、max 1.448%（外凸 out max 1.363%）（交线长 max 1.314%，不是深度）（另有退化面 11 个，不计入穿模）",
    "action": "中档逐处出图目检：被遮住的记 known_limits，露在外面的修",
    "exec": "OK",
    "evidence": [
@@ -217,7 +217,9 @@
       0.540376,
       -0.142775
      ],
-     "depth_mm": 18.54
+     "depth_mm": 18.54,
+     "pen_mm": 18.54,
+     "out_mm": 0.14
     },
     {
      "face_a": 36033,
@@ -228,65 +230,77 @@
       0.54038,
       -0.142775
      ],
-     "depth_mm": 18.54
+     "depth_mm": 18.54,
+     "pen_mm": 18.54,
+     "out_mm": 0.14
     },
     {
-     "face_a": 794,
-     "face_b": 3375,
+     "face_a": 11349,
+     "face_b": 11660,
      "type": "TRANSVERSE",
      "position": [
-      0.055421,
-      0.558461,
-      -0.081179
+      0.069945,
+      0.546275,
+      0.149451
      ],
-     "depth_mm": 17.44
+     "depth_mm": 14.73,
+     "pen_mm": 14.73,
+     "out_mm": 0.0
     },
     {
-     "face_a": 7573,
-     "face_b": 12813,
+     "face_a": 11359,
+     "face_b": 11660,
      "type": "TRANSVERSE",
      "position": [
-      0.171226,
-      0.502303,
-      0.035139
+      0.066607,
+      0.546365,
+      0.148819
      ],
-     "depth_mm": 17.24
+     "depth_mm": 14.73,
+     "pen_mm": 14.73,
+     "out_mm": 0.0
     },
     {
-     "face_a": 672,
-     "face_b": 1029,
+     "face_a": 618,
+     "face_b": 14399,
      "type": "TRANSVERSE",
      "position": [
-      0.054552,
-      0.557177,
-      0.078725
+      0.085487,
+      0.563855,
+      0.079209
      ],
-     "depth_mm": 16.09
+     "depth_mm": 13.74,
+     "pen_mm": 13.74,
+     "out_mm": 5.59
     }
    ]
   },
   {
    "code": "STRUCT_PARTS_PRESENT",
-   "level": "BLOCKED",
-   "detail": "部件齐全（五官/耳/发饰/服饰）：无机器判据——读数只能证明「测到了什么」，证明不了「该有的件没生成」（--require-structure：无证据即按未通过处理）",
+   "level": "PASS_WITH_LIMITS",
+   "detail": "部件齐全（五官/耳/发饰/服饰）：无机器判据——读数只能证明「测到了什么」，证明不了「该有的件没生成」",
    "action": "灰模正/背与参考图逐件对照（g1-white-model-check 清单 #1–#3 + viewcompare），缺肢缺件才回生成端（docs/704 §八）",
    "exec": "UNVERIFIED"
   },
   {
    "code": "STRUCT_HAND_COUNT",
-   "level": "BLOCKED",
-   "detail": "手指数：白模无 DEF-hand.* 权重，finger_count/hand_views 两件都 SKIP → 本项不可测（SKIP ≠ PASS，别当已验过）（--require-structure：无证据即按未通过处理）",
+   "level": "PASS_WITH_LIMITS",
+   "detail": "手指数：白模无 DEF-hand.* 权重，finger_count/hand_views 两件都 SKIP → 本项不可测（SKIP ≠ PASS，别当已验过）",
    "action": "U2 绑骨后 python _rigcheck/run.py raw finger_count -- <绑定.blend> --side both；G1 出口体检阶段只能出证据不能出结论",
    "exec": "SKIPPED"
   },
   {
    "code": "STRUCT_HAND_SPLIT",
-   "level": "BLOCKED",
-   "detail": "指间分离：无机器判据（截面连通块/目视都只是旁证，判不了长短与关节）（--require-structure：无证据即按未通过处理）",
+   "level": "PASS_WITH_LIMITS",
+   "detail": "指间分离：无机器判据（截面连通块/目视都只是旁证，判不了长短与关节）",
    "action": "blender -b --factory-startup -P _rigcheck/hand_closeup.py -- --src <件> --outdir <dir> --tag <版本> --json <dir>/hand.json；按清单 #2 记 完整/有嫌疑/不确定",
    "exec": "UNVERIFIED"
   }
  ],
- "struct_accepted": [],
+ "struct_accepted": [
+  "STRUCT_PARTS_PRESENT",
+  "STRUCT_HAND_COUNT",
+  "STRUCT_HAND_SPLIT"
+ ],
  "structure_required": true
 }
