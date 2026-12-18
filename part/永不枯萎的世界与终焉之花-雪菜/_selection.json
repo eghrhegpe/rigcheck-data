@@ -1,0 +1,829 @@
+{
+ "schema": 3,
+ "asset": "永不枯萎的世界与终焉之花-雪菜",
+ "level": "topology",
+ "layers": [
+  {
+   "id": "P0",
+   "label": "结构层/硬阻断"
+  },
+  {
+   "id": "P1",
+   "label": "几何可用性（深穿/非流形/绕向）"
+  },
+  {
+   "id": "P2",
+   "label": "布线拓扑"
+  },
+  {
+   "id": "P3",
+   "label": "可迁移性（碎件/块/边界）"
+  }
+ ],
+ "recommendations": {
+  "永不枯萎的世界与终焉之花-雪菜/休闲裙/生成源（tripo3d-p2）": {
+   "stem": "永不枯萎的世界-雪菜-休闲裙-v4",
+   "wording": "候选基准版 永不枯萎的世界-雪菜-休闲裙-v4（不构成推荐）",
+   "reasons": [
+    "缺 g1gate 读数（reports/gate/ 无此版），P0 只能按旧口径判",
+    "P0 结构硬裁未过（L1-08，g1_pick 口径）：H3_hand_on_body——按矩阵此版不能当基准版，须先焊/切件再比",
+    "缺 si_deep_same、singular 读数，该层未参与比较"
+   ],
+   "layers": [
+    "P0 结构层/硬阻断：最优 永不枯萎的世界-雪菜-休闲裙-v4",
+    "P1 几何可用性（深穿/非流形/绕向）：全组无读数，本层未参与",
+    "P2 布线拓扑：全组无读数，本层未参与",
+    "P3 可迁移性（碎件/块/边界）：最优 永不枯萎的世界-雪菜-休闲裙-v4"
+   ],
+   "dimensions": [
+    {
+     "dimension": "结构与硬阻断",
+     "winner": "永不枯萎的世界-雪菜-休闲裙-v4",
+     "value": "结构 OKOK× / 非自交阻断 — 项 / 签收 0 条"
+    },
+    {
+     "dimension": "可迁移性",
+     "winner": "永不枯萎的世界-雪菜-休闲裙-v4",
+     "value": "可疑 4 / 块 77 / 边界 1541"
+    }
+   ],
+   "conflicts": [],
+   "needs_human": true
+  },
+  "永不枯萎的世界与终焉之花-雪菜/常服/生成源（tripo3d-p2）": {
+   "stem": "永不枯萎的世界-雪菜-常服-v1",
+   "wording": "候选基准版 永不枯萎的世界-雪菜-常服-v1（不构成推荐）",
+   "reasons": [
+    "缺 g1gate 读数（reports/gate/ 无此版），P0 只能按旧口径判",
+    "P0 结构硬裁未过（L1-08，g1_pick 口径）：H1_body_whole、H3_hand_on_body——按矩阵此版不能当基准版，须先焊/切件再比",
+    "缺 si_deep_same、singular 读数，该层未参与比较"
+   ],
+   "layers": [
+    "P0 结构层/硬阻断：最优 永不枯萎的世界-雪菜-常服-v1、永不枯萎的世界-雪菜-常服-v3、永不枯萎的世界-雪菜-常服-v2、永不枯萎的世界-雪菜-常服-v4",
+    "P1 几何可用性（深穿/非流形/绕向）：全组无读数，本层未参与",
+    "P2 布线拓扑：全组无读数，本层未参与",
+    "P3 可迁移性（碎件/块/边界）：最优 永不枯萎的世界-雪菜-常服-v1"
+   ],
+   "dimensions": [
+    {
+     "dimension": "可迁移性",
+     "winner": "永不枯萎的世界-雪菜-常服-v1",
+     "value": "可疑 3 / 块 94 / 边界 3340"
+    }
+   ],
+   "conflicts": [],
+   "needs_human": true
+  },
+  "永不枯萎的世界与终焉之花-雪菜/蛋糕店员/生成源（tripo3d-p2）": {
+   "stem": "永不枯萎的世界-雪菜-蛋糕店员-v1",
+   "wording": "候选基准版 永不枯萎的世界-雪菜-蛋糕店员-v1（不构成推荐）",
+   "reasons": [
+    "缺 g1gate 读数（reports/gate/ 无此版），P0 只能按旧口径判",
+    "P0 结构硬裁未过（L1-08，g1_pick 口径）：H1_body_whole——按矩阵此版不能当基准版，须先焊/切件再比",
+    "缺 si_deep_same、singular 读数，该层未参与比较"
+   ],
+   "layers": [
+    "P0 结构层/硬阻断：最优 永不枯萎的世界-雪菜-蛋糕店员-v1、永不枯萎的世界-雪菜-蛋糕店员-v2",
+    "P1 几何可用性（深穿/非流形/绕向）：全组无读数，本层未参与",
+    "P2 布线拓扑：全组无读数，本层未参与",
+    "P3 可迁移性（碎件/块/边界）：最优 永不枯萎的世界-雪菜-蛋糕店员-v1"
+   ],
+   "dimensions": [
+    {
+     "dimension": "结构与硬阻断",
+     "winner": "永不枯萎的世界-雪菜-蛋糕店员-v1、永不枯萎的世界-雪菜-蛋糕店员-v2",
+     "value": "结构 ×OKOK / 非自交阻断 — 项 / 签收 0 条"
+    },
+    {
+     "dimension": "可迁移性",
+     "winner": "永不枯萎的世界-雪菜-蛋糕店员-v1",
+     "value": "可疑 2 / 块 74 / 边界 3869"
+    }
+   ],
+   "conflicts": [],
+   "needs_human": true
+  }
+ },
+ "freshness_tally": {
+  "fresh": 12,
+  "stale": 0,
+  "missing": 0,
+  "unpinned": 0,
+  "rev_skew": 0,
+  "rev_retyped": 0
+ },
+ "warn": [
+  "永不枯萎的世界与终焉之花-雪菜/休闲裙/生成源（tripo3d-p2）: 永不枯萎的世界-雪菜-休闲裙-v4 结构硬裁未过 H3_hand_on_body——按 L1-08 不能当基准版（焊腰/切脚这类操作不可逆，须先做）",
+  "永不枯萎的世界与终焉之花-雪菜/休闲裙/生成源（tripo3d-p2）: 永不枯萎的世界-雪菜-休闲裙-v1 结构硬裁未过 H1_body_whole、H3_hand_on_body——按 L1-08 不能当基准版（焊腰/切脚这类操作不可逆，须先做）",
+  "永不枯萎的世界与终焉之花-雪菜/休闲裙/生成源（tripo3d-p2）: 永不枯萎的世界-雪菜-休闲裙-v2 结构硬裁未过 H1_body_whole、H3_hand_on_body——按 L1-08 不能当基准版（焊腰/切脚这类操作不可逆，须先做）",
+  "永不枯萎的世界与终焉之花-雪菜/休闲裙/生成源（tripo3d-p2）: 永不枯萎的世界-雪菜-休闲裙-v3 结构硬裁未过 H1_body_whole、H3_hand_on_body——按 L1-08 不能当基准版（焊腰/切脚这类操作不可逆，须先做）",
+  "永不枯萎的世界与终焉之花-雪菜/常服/生成源（tripo3d-p2）: 永不枯萎的世界-雪菜-常服-v1 结构硬裁未过 H1_body_whole、H3_hand_on_body——按 L1-08 不能当基准版（焊腰/切脚这类操作不可逆，须先做）",
+  "永不枯萎的世界与终焉之花-雪菜/常服/生成源（tripo3d-p2）: 永不枯萎的世界-雪菜-常服-v3 结构硬裁未过 H1_body_whole、H3_hand_on_body——按 L1-08 不能当基准版（焊腰/切脚这类操作不可逆，须先做）",
+  "永不枯萎的世界与终焉之花-雪菜/常服/生成源（tripo3d-p2）: 永不枯萎的世界-雪菜-常服-v2 结构硬裁未过 H1_body_whole、H3_hand_on_body——按 L1-08 不能当基准版（焊腰/切脚这类操作不可逆，须先做）",
+  "永不枯萎的世界与终焉之花-雪菜/常服/生成源（tripo3d-p2）: 永不枯萎的世界-雪菜-常服-v4 结构硬裁未过 H1_body_whole、H3_hand_on_body——按 L1-08 不能当基准版（焊腰/切脚这类操作不可逆，须先做）",
+  "永不枯萎的世界与终焉之花-雪菜/蛋糕店员/生成源（tripo3d-p2）: 永不枯萎的世界-雪菜-蛋糕店员-v1 结构硬裁未过 H1_body_whole——按 L1-08 不能当基准版（焊腰/切脚这类操作不可逆，须先做）",
+  "永不枯萎的世界与终焉之花-雪菜/蛋糕店员/生成源（tripo3d-p2）: 永不枯萎的世界-雪菜-蛋糕店员-v2 结构硬裁未过 H1_body_whole——按 L1-08 不能当基准版（焊腰/切脚这类操作不可逆，须先做）",
+  "永不枯萎的世界与终焉之花-雪菜/蛋糕店员/生成源（tripo3d-p2）: 永不枯萎的世界-雪菜-蛋糕店员-v4 结构硬裁未过 H1_body_whole、H3_hand_on_body——按 L1-08 不能当基准版（焊腰/切脚这类操作不可逆，须先做）",
+  "永不枯萎的世界与终焉之花-雪菜/蛋糕店员/生成源（tripo3d-p2）: 永不枯萎的世界-雪菜-蛋糕店员-v3 结构硬裁未过 H1_body_whole、H3_hand_on_body——按 L1-08 不能当基准版（焊腰/切脚这类操作不可逆，须先做）"
+ ],
+ "metrics": [
+  {
+   "key": "n_suspect",
+   "label": "可疑件",
+   "lower_better": true
+  },
+  {
+   "key": "nonmanifold",
+   "label": "非流形边",
+   "lower_better": true
+  },
+  {
+   "key": "flip",
+   "label": "绕向冲突边",
+   "lower_better": true
+  },
+  {
+   "key": "components",
+   "label": "焊后块",
+   "lower_better": true
+  },
+  {
+   "key": "boundary",
+   "label": "边界边",
+   "lower_better": true
+  }
+ ],
+ "order": [
+  "nonmanifold",
+  "flip",
+  "n_suspect",
+  "components"
+ ],
+ "tie_break": [
+  "boundary",
+  "name"
+ ],
+ "caveat": "同批互比，不对其他资产外推；碎≠碎，可疑件多为发丝/裙褶薄壳（docs/712）。基准版 = 当前批次加工起点，非最终版、非最优版，可替换（docs/717）。名次带 freshness 标注：非 fresh 的读数不参与「可信冠军」口径（docs/720、1091）。",
+ "variants": [
+  {
+   "name": "智能网格/永不枯萎的世界-雪菜-休闲裙-v1.obj",
+   "group": "永不枯萎的世界与终焉之花-雪菜/休闲裙/生成源（tripo3d-p2）",
+   "source": "/_rigcheck/reports/part/永不枯萎的世界与终焉之花-雪菜/永不枯萎的世界-雪菜-休闲裙-v1_parts.json",
+   "metrics": {
+    "parts": 103,
+    "n_suspect": 12,
+    "nonmanifold": 301,
+    "flip": 7,
+    "boundary": 1633,
+    "components": 103,
+    "verts": 26217,
+    "faces": 28050
+   },
+   "struct_h": {
+    "body": 0,
+    "dom": {
+     "foot": 5,
+     "knee": 1,
+     "skirt": 1,
+     "chest": 0
+    },
+    "covers": {
+     "foot": false,
+     "knee": false,
+     "skirt": false,
+     "chest": true
+    },
+    "fingertip_part": 4,
+    "H1_body_whole": false,
+    "H2_foot_loose": true,
+    "H3_hand_on_body": false,
+    "skirt_loose": true
+   },
+   "gate_freshness": "missing",
+   "topo_freshness": "missing",
+   "si_freshness": "missing",
+   "sidecar_missing": [
+    "gate",
+    "topo",
+    "si"
+   ],
+   "freshness": "fresh",
+   "freshness_note": "",
+   "dup_n": 1,
+   "dup_of": "永不枯萎的世界-雪菜-休闲裙-v1",
+   "rank": 2,
+   "legacy_rank": 2,
+   "is_baseline": false,
+   "rank_trusted": 2,
+   "trusted": true,
+   "registered_baseline": "",
+   "pointer_matches": false,
+   "basis": "按 ADR-016 分层：P0 结构/硬阻断 → P1 自交深穿 → P2 布线拓扑 → P3 焊接/碎件（同批互比，无加权分）；缺读数的层取 INF 沉底并标注"
+  },
+  {
+   "name": "智能网格/永不枯萎的世界-雪菜-休闲裙-v2.obj",
+   "group": "永不枯萎的世界与终焉之花-雪菜/休闲裙/生成源（tripo3d-p2）",
+   "source": "/_rigcheck/reports/part/永不枯萎的世界与终焉之花-雪菜/永不枯萎的世界-雪菜-休闲裙-v2_parts.json",
+   "metrics": {
+    "parts": 65,
+    "n_suspect": 10,
+    "nonmanifold": 487,
+    "flip": 84,
+    "boundary": 1469,
+    "components": 65,
+    "verts": 25924,
+    "faces": 28588
+   },
+   "struct_h": {
+    "body": 0,
+    "dom": {
+     "foot": 1,
+     "knee": 1,
+     "skirt": 1,
+     "chest": 0
+    },
+    "covers": {
+     "foot": false,
+     "knee": false,
+     "skirt": false,
+     "chest": true
+    },
+    "fingertip_part": 3,
+    "H1_body_whole": false,
+    "H2_foot_loose": true,
+    "H3_hand_on_body": false,
+    "skirt_loose": true
+   },
+   "gate_freshness": "missing",
+   "topo_freshness": "missing",
+   "si_freshness": "missing",
+   "sidecar_missing": [
+    "gate",
+    "topo",
+    "si"
+   ],
+   "freshness": "fresh",
+   "freshness_note": "",
+   "dup_n": 1,
+   "dup_of": "永不枯萎的世界-雪菜-休闲裙-v2",
+   "rank": 3,
+   "legacy_rank": 3,
+   "is_baseline": false,
+   "rank_trusted": 3,
+   "trusted": true,
+   "registered_baseline": "",
+   "pointer_matches": false,
+   "basis": "按 ADR-016 分层：P0 结构/硬阻断 → P1 自交深穿 → P2 布线拓扑 → P3 焊接/碎件（同批互比，无加权分）；缺读数的层取 INF 沉底并标注"
+  },
+  {
+   "name": "智能网格/永不枯萎的世界-雪菜-休闲裙-v3.obj",
+   "group": "永不枯萎的世界与终焉之花-雪菜/休闲裙/生成源（tripo3d-p2）",
+   "source": "/_rigcheck/reports/part/永不枯萎的世界与终焉之花-雪菜/永不枯萎的世界-雪菜-休闲裙-v3_parts.json",
+   "metrics": {
+    "parts": 87,
+    "n_suspect": 5,
+    "nonmanifold": 784,
+    "flip": 109,
+    "boundary": 2186,
+    "components": 87,
+    "verts": 26996,
+    "faces": 29706
+   },
+   "struct_h": {
+    "body": 0,
+    "dom": {
+     "foot": 7,
+     "knee": 3,
+     "skirt": 1,
+     "chest": 0
+    },
+    "covers": {
+     "foot": false,
+     "knee": false,
+     "skirt": false,
+     "chest": true
+    },
+    "fingertip_part": 5,
+    "H1_body_whole": false,
+    "H2_foot_loose": true,
+    "H3_hand_on_body": false,
+    "skirt_loose": true
+   },
+   "gate_freshness": "missing",
+   "topo_freshness": "missing",
+   "si_freshness": "missing",
+   "sidecar_missing": [
+    "gate",
+    "topo",
+    "si"
+   ],
+   "freshness": "fresh",
+   "freshness_note": "",
+   "dup_n": 1,
+   "dup_of": "永不枯萎的世界-雪菜-休闲裙-v3",
+   "rank": 4,
+   "legacy_rank": 4,
+   "is_baseline": false,
+   "rank_trusted": 4,
+   "trusted": true,
+   "registered_baseline": "",
+   "pointer_matches": false,
+   "basis": "按 ADR-016 分层：P0 结构/硬阻断 → P1 自交深穿 → P2 布线拓扑 → P3 焊接/碎件（同批互比，无加权分）；缺读数的层取 INF 沉底并标注"
+  },
+  {
+   "name": "智能网格/永不枯萎的世界-雪菜-休闲裙-v4.obj",
+   "group": "永不枯萎的世界与终焉之花-雪菜/休闲裙/生成源（tripo3d-p2）",
+   "source": "/_rigcheck/reports/part/永不枯萎的世界与终焉之花-雪菜/永不枯萎的世界-雪菜-休闲裙-v4_parts.json",
+   "metrics": {
+    "parts": 77,
+    "n_suspect": 4,
+    "nonmanifold": 294,
+    "flip": 68,
+    "boundary": 1541,
+    "components": 77,
+    "verts": 27348,
+    "faces": 29725
+   },
+   "struct_h": {
+    "body": 0,
+    "dom": {
+     "foot": 4,
+     "knee": 0,
+     "skirt": 0,
+     "chest": 0
+    },
+    "covers": {
+     "foot": false,
+     "knee": true,
+     "skirt": true,
+     "chest": true
+    },
+    "fingertip_part": 2,
+    "H1_body_whole": true,
+    "H2_foot_loose": true,
+    "H3_hand_on_body": false,
+    "skirt_loose": false
+   },
+   "gate_freshness": "missing",
+   "topo_freshness": "missing",
+   "si_freshness": "missing",
+   "sidecar_missing": [
+    "gate",
+    "topo",
+    "si"
+   ],
+   "freshness": "fresh",
+   "freshness_note": "",
+   "dup_n": 1,
+   "dup_of": "永不枯萎的世界-雪菜-休闲裙-v4",
+   "rank": 1,
+   "legacy_rank": 1,
+   "is_baseline": true,
+   "rank_trusted": 1,
+   "trusted": true,
+   "registered_baseline": "",
+   "pointer_matches": false,
+   "basis": "按 ADR-016 分层：P0 结构/硬阻断 → P1 自交深穿 → P2 布线拓扑 → P3 焊接/碎件（同批互比，无加权分）；缺读数的层取 INF 沉底并标注"
+  },
+  {
+   "name": "智能网格/永不枯萎的世界-雪菜-常服-v1.obj",
+   "group": "永不枯萎的世界与终焉之花-雪菜/常服/生成源（tripo3d-p2）",
+   "source": "/_rigcheck/reports/part/永不枯萎的世界与终焉之花-雪菜/永不枯萎的世界-雪菜-常服-v1_parts.json",
+   "metrics": {
+    "parts": 94,
+    "n_suspect": 3,
+    "nonmanifold": 135,
+    "flip": 129,
+    "boundary": 3340,
+    "components": 94,
+    "verts": 27482,
+    "faces": 28681
+   },
+   "struct_h": {
+    "body": 0,
+    "dom": {
+     "foot": 4,
+     "knee": 5,
+     "skirt": 2,
+     "chest": 1
+    },
+    "covers": {
+     "foot": false,
+     "knee": false,
+     "skirt": true,
+     "chest": true
+    },
+    "fingertip_part": 8,
+    "H1_body_whole": false,
+    "H2_foot_loose": true,
+    "H3_hand_on_body": false,
+    "skirt_loose": true
+   },
+   "gate_freshness": "missing",
+   "topo_freshness": "missing",
+   "si_freshness": "missing",
+   "sidecar_missing": [
+    "gate",
+    "topo",
+    "si"
+   ],
+   "freshness": "fresh",
+   "freshness_note": "",
+   "dup_n": 1,
+   "dup_of": "永不枯萎的世界-雪菜-常服-v1",
+   "rank": 1,
+   "legacy_rank": 1,
+   "is_baseline": true,
+   "rank_trusted": 1,
+   "trusted": true,
+   "registered_baseline": "",
+   "pointer_matches": false,
+   "basis": "按 ADR-016 分层：P0 结构/硬阻断 → P1 自交深穿 → P2 布线拓扑 → P3 焊接/碎件（同批互比，无加权分）；缺读数的层取 INF 沉底并标注"
+  },
+  {
+   "name": "智能网格/永不枯萎的世界-雪菜-常服-v2.obj",
+   "group": "永不枯萎的世界与终焉之花-雪菜/常服/生成源（tripo3d-p2）",
+   "source": "/_rigcheck/reports/part/永不枯萎的世界与终焉之花-雪菜/永不枯萎的世界-雪菜-常服-v2_parts.json",
+   "metrics": {
+    "parts": 76,
+    "n_suspect": 8,
+    "nonmanifold": 563,
+    "flip": 48,
+    "boundary": 2656,
+    "components": 76,
+    "verts": 27789,
+    "faces": 30884
+   },
+   "struct_h": {
+    "body": 0,
+    "dom": {
+     "foot": 4,
+     "knee": 1,
+     "skirt": 0,
+     "chest": 0
+    },
+    "covers": {
+     "foot": false,
+     "knee": false,
+     "skirt": true,
+     "chest": true
+    },
+    "fingertip_part": 2,
+    "H1_body_whole": false,
+    "H2_foot_loose": true,
+    "H3_hand_on_body": false,
+    "skirt_loose": false
+   },
+   "gate_freshness": "missing",
+   "topo_freshness": "missing",
+   "si_freshness": "missing",
+   "sidecar_missing": [
+    "gate",
+    "topo",
+    "si"
+   ],
+   "freshness": "fresh",
+   "freshness_note": "",
+   "dup_n": 1,
+   "dup_of": "永不枯萎的世界-雪菜-常服-v2",
+   "rank": 3,
+   "legacy_rank": 3,
+   "is_baseline": false,
+   "rank_trusted": 3,
+   "trusted": true,
+   "registered_baseline": "",
+   "pointer_matches": false,
+   "basis": "按 ADR-016 分层：P0 结构/硬阻断 → P1 自交深穿 → P2 布线拓扑 → P3 焊接/碎件（同批互比，无加权分）；缺读数的层取 INF 沉底并标注"
+  },
+  {
+   "name": "智能网格/永不枯萎的世界-雪菜-常服-v3.obj",
+   "group": "永不枯萎的世界与终焉之花-雪菜/常服/生成源（tripo3d-p2）",
+   "source": "/_rigcheck/reports/part/永不枯萎的世界与终焉之花-雪菜/永不枯萎的世界-雪菜-常服-v3_parts.json",
+   "metrics": {
+    "parts": 66,
+    "n_suspect": 8,
+    "nonmanifold": 148,
+    "flip": 46,
+    "boundary": 5318,
+    "components": 66,
+    "verts": 27591,
+    "faces": 28782
+   },
+   "struct_h": {
+    "body": 0,
+    "dom": {
+     "foot": 9,
+     "knee": 4,
+     "skirt": 0,
+     "chest": 1
+    },
+    "covers": {
+     "foot": false,
+     "knee": false,
+     "skirt": true,
+     "chest": true
+    },
+    "fingertip_part": 5,
+    "H1_body_whole": false,
+    "H2_foot_loose": true,
+    "H3_hand_on_body": false,
+    "skirt_loose": false
+   },
+   "gate_freshness": "missing",
+   "topo_freshness": "missing",
+   "si_freshness": "missing",
+   "sidecar_missing": [
+    "gate",
+    "topo",
+    "si"
+   ],
+   "freshness": "fresh",
+   "freshness_note": "",
+   "dup_n": 1,
+   "dup_of": "永不枯萎的世界-雪菜-常服-v3",
+   "rank": 2,
+   "legacy_rank": 2,
+   "is_baseline": false,
+   "rank_trusted": 2,
+   "trusted": true,
+   "registered_baseline": "",
+   "pointer_matches": false,
+   "basis": "按 ADR-016 分层：P0 结构/硬阻断 → P1 自交深穿 → P2 布线拓扑 → P3 焊接/碎件（同批互比，无加权分）；缺读数的层取 INF 沉底并标注"
+  },
+  {
+   "name": "智能网格/永不枯萎的世界-雪菜-常服-v4.obj",
+   "group": "永不枯萎的世界与终焉之花-雪菜/常服/生成源（tripo3d-p2）",
+   "source": "/_rigcheck/reports/part/永不枯萎的世界与终焉之花-雪菜/永不枯萎的世界-雪菜-常服-v4_parts.json",
+   "metrics": {
+    "parts": 64,
+    "n_suspect": 6,
+    "nonmanifold": 871,
+    "flip": 92,
+    "boundary": 5532,
+    "components": 64,
+    "verts": 26234,
+    "faces": 27966
+   },
+   "struct_h": {
+    "body": 0,
+    "dom": {
+     "foot": 3,
+     "knee": 2,
+     "skirt": 0,
+     "chest": 0
+    },
+    "covers": {
+     "foot": false,
+     "knee": false,
+     "skirt": true,
+     "chest": true
+    },
+    "fingertip_part": 5,
+    "H1_body_whole": false,
+    "H2_foot_loose": true,
+    "H3_hand_on_body": false,
+    "skirt_loose": false
+   },
+   "gate_freshness": "missing",
+   "topo_freshness": "missing",
+   "si_freshness": "missing",
+   "sidecar_missing": [
+    "gate",
+    "topo",
+    "si"
+   ],
+   "freshness": "fresh",
+   "freshness_note": "",
+   "dup_n": 1,
+   "dup_of": "永不枯萎的世界-雪菜-常服-v4",
+   "rank": 4,
+   "legacy_rank": 4,
+   "is_baseline": false,
+   "rank_trusted": 4,
+   "trusted": true,
+   "registered_baseline": "",
+   "pointer_matches": false,
+   "basis": "按 ADR-016 分层：P0 结构/硬阻断 → P1 自交深穿 → P2 布线拓扑 → P3 焊接/碎件（同批互比，无加权分）；缺读数的层取 INF 沉底并标注"
+  },
+  {
+   "name": "智能网格/永不枯萎的世界-雪菜-蛋糕店员-v1.obj",
+   "group": "永不枯萎的世界与终焉之花-雪菜/蛋糕店员/生成源（tripo3d-p2）",
+   "source": "/_rigcheck/reports/part/永不枯萎的世界与终焉之花-雪菜/永不枯萎的世界-雪菜-蛋糕店员-v1_parts.json",
+   "metrics": {
+    "parts": 74,
+    "n_suspect": 2,
+    "nonmanifold": 105,
+    "flip": 217,
+    "boundary": 3869,
+    "components": 74,
+    "verts": 27233,
+    "faces": 28811
+   },
+   "struct_h": {
+    "body": 0,
+    "dom": {
+     "foot": 4,
+     "knee": 18,
+     "skirt": 2,
+     "chest": 0
+    },
+    "covers": {
+     "foot": false,
+     "knee": false,
+     "skirt": true,
+     "chest": true
+    },
+    "fingertip_part": 0,
+    "H1_body_whole": false,
+    "H2_foot_loose": true,
+    "H3_hand_on_body": true,
+    "skirt_loose": true
+   },
+   "gate_freshness": "missing",
+   "topo_freshness": "missing",
+   "si_freshness": "missing",
+   "sidecar_missing": [
+    "gate",
+    "topo",
+    "si"
+   ],
+   "freshness": "fresh",
+   "freshness_note": "",
+   "dup_n": 1,
+   "dup_of": "永不枯萎的世界-雪菜-蛋糕店员-v1",
+   "rank": 1,
+   "legacy_rank": 1,
+   "is_baseline": true,
+   "rank_trusted": 1,
+   "trusted": true,
+   "registered_baseline": "",
+   "pointer_matches": false,
+   "basis": "按 ADR-016 分层：P0 结构/硬阻断 → P1 自交深穿 → P2 布线拓扑 → P3 焊接/碎件（同批互比，无加权分）；缺读数的层取 INF 沉底并标注"
+  },
+  {
+   "name": "智能网格/永不枯萎的世界-雪菜-蛋糕店员-v2.obj",
+   "group": "永不枯萎的世界与终焉之花-雪菜/蛋糕店员/生成源（tripo3d-p2）",
+   "source": "/_rigcheck/reports/part/永不枯萎的世界与终焉之花-雪菜/永不枯萎的世界-雪菜-蛋糕店员-v2_parts.json",
+   "metrics": {
+    "parts": 86,
+    "n_suspect": 7,
+    "nonmanifold": 328,
+    "flip": 132,
+    "boundary": 4714,
+    "components": 86,
+    "verts": 26701,
+    "faces": 27960
+   },
+   "struct_h": {
+    "body": 0,
+    "dom": {
+     "foot": 1,
+     "knee": 1,
+     "skirt": 2,
+     "chest": 0
+    },
+    "covers": {
+     "foot": false,
+     "knee": false,
+     "skirt": true,
+     "chest": true
+    },
+    "fingertip_part": 0,
+    "H1_body_whole": false,
+    "H2_foot_loose": true,
+    "H3_hand_on_body": true,
+    "skirt_loose": true
+   },
+   "gate_freshness": "missing",
+   "topo_freshness": "missing",
+   "si_freshness": "missing",
+   "sidecar_missing": [
+    "gate",
+    "topo",
+    "si"
+   ],
+   "freshness": "fresh",
+   "freshness_note": "",
+   "dup_n": 1,
+   "dup_of": "永不枯萎的世界-雪菜-蛋糕店员-v2",
+   "rank": 2,
+   "legacy_rank": 3,
+   "is_baseline": false,
+   "rank_trusted": 2,
+   "trusted": true,
+   "registered_baseline": "",
+   "pointer_matches": false,
+   "basis": "按 ADR-016 分层：P0 结构/硬阻断 → P1 自交深穿 → P2 布线拓扑 → P3 焊接/碎件（同批互比，无加权分）；缺读数的层取 INF 沉底并标注"
+  },
+  {
+   "name": "智能网格/永不枯萎的世界-雪菜-蛋糕店员-v3.obj",
+   "group": "永不枯萎的世界与终焉之花-雪菜/蛋糕店员/生成源（tripo3d-p2）",
+   "source": "/_rigcheck/reports/part/永不枯萎的世界与终焉之花-雪菜/永不枯萎的世界-雪菜-蛋糕店员-v3_parts.json",
+   "metrics": {
+    "parts": 66,
+    "n_suspect": 6,
+    "nonmanifold": 561,
+    "flip": 164,
+    "boundary": 3734,
+    "components": 66,
+    "verts": 28087,
+    "faces": 30431
+   },
+   "struct_h": {
+    "body": 0,
+    "dom": {
+     "foot": 2,
+     "knee": 2,
+     "skirt": 1,
+     "chest": 0
+    },
+    "covers": {
+     "foot": false,
+     "knee": false,
+     "skirt": true,
+     "chest": true
+    },
+    "fingertip_part": 4,
+    "H1_body_whole": false,
+    "H2_foot_loose": true,
+    "H3_hand_on_body": false,
+    "skirt_loose": true
+   },
+   "gate_freshness": "missing",
+   "topo_freshness": "missing",
+   "si_freshness": "missing",
+   "sidecar_missing": [
+    "gate",
+    "topo",
+    "si"
+   ],
+   "freshness": "fresh",
+   "freshness_note": "",
+   "dup_n": 1,
+   "dup_of": "永不枯萎的世界-雪菜-蛋糕店员-v3",
+   "rank": 4,
+   "legacy_rank": 4,
+   "is_baseline": false,
+   "rank_trusted": 4,
+   "trusted": true,
+   "registered_baseline": "",
+   "pointer_matches": false,
+   "basis": "按 ADR-016 分层：P0 结构/硬阻断 → P1 自交深穿 → P2 布线拓扑 → P3 焊接/碎件（同批互比，无加权分）；缺读数的层取 INF 沉底并标注"
+  },
+  {
+   "name": "智能网格/永不枯萎的世界-雪菜-蛋糕店员-v4.obj",
+   "group": "永不枯萎的世界与终焉之花-雪菜/蛋糕店员/生成源（tripo3d-p2）",
+   "source": "/_rigcheck/reports/part/永不枯萎的世界与终焉之花-雪菜/永不枯萎的世界-雪菜-蛋糕店员-v4_parts.json",
+   "metrics": {
+    "parts": 61,
+    "n_suspect": 3,
+    "nonmanifold": 108,
+    "flip": 63,
+    "boundary": 4353,
+    "components": 61,
+    "verts": 27165,
+    "faces": 28608
+   },
+   "struct_h": {
+    "body": 0,
+    "dom": {
+     "foot": 3,
+     "knee": 10,
+     "skirt": 1,
+     "chest": 0
+    },
+    "covers": {
+     "foot": false,
+     "knee": false,
+     "skirt": true,
+     "chest": true
+    },
+    "fingertip_part": 7,
+    "H1_body_whole": false,
+    "H2_foot_loose": true,
+    "H3_hand_on_body": false,
+    "skirt_loose": true
+   },
+   "gate_freshness": "missing",
+   "topo_freshness": "missing",
+   "si_freshness": "missing",
+   "sidecar_missing": [
+    "gate",
+    "topo",
+    "si"
+   ],
+   "freshness": "fresh",
+   "freshness_note": "",
+   "dup_n": 1,
+   "dup_of": "永不枯萎的世界-雪菜-蛋糕店员-v4",
+   "rank": 3,
+   "legacy_rank": 2,
+   "is_baseline": false,
+   "rank_trusted": 3,
+   "trusted": true,
+   "registered_baseline": "",
+   "pointer_matches": false,
+   "basis": "按 ADR-016 分层：P0 结构/硬阻断 → P1 自交深穿 → P2 布线拓扑 → P3 焊接/碎件（同批互比，无加权分）；缺读数的层取 INF 沉底并标注"
+  }
+ ]
+}

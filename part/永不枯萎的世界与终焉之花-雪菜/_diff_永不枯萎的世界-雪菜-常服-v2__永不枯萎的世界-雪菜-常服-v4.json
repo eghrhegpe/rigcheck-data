@@ -1,0 +1,147 @@
+{
+ "a": "永不枯萎的世界-雪菜-常服-v2.obj",
+ "b": "永不枯萎的世界-雪菜-常服-v4.obj",
+ "src_sha_a": "522219d0955fee1f",
+ "src_sha_b": "ab58f7144529ecfb",
+ "tool_rev": 2,
+ "metric_rev": 2,
+ "mode": "rev",
+ "metrics": [
+  {
+   "key": "verts",
+   "label": "顶点",
+   "a": 27789,
+   "b": 26234,
+   "delta": -1555,
+   "dir": "↓",
+   "direction": 0,
+   "worse": null
+  },
+  {
+   "key": "faces",
+   "label": "面数",
+   "a": 30884,
+   "b": 27966,
+   "delta": -2918,
+   "dir": "↓",
+   "direction": 0,
+   "worse": null
+  },
+  {
+   "key": "tri_equiv",
+   "label": "三角≈",
+   "a": 53733,
+   "b": 48075,
+   "delta": -5658,
+   "dir": "↓",
+   "direction": -1,
+   "worse": null
+  },
+  {
+   "key": "components",
+   "label": "连通块",
+   "a": 76,
+   "b": 64,
+   "delta": -12,
+   "dir": "↓",
+   "direction": -1,
+   "worse": null
+  },
+  {
+   "key": "weld_components",
+   "label": "焊后块数",
+   "a": 76,
+   "b": 64,
+   "delta": -12,
+   "dir": "↓",
+   "direction": -1,
+   "worse": null
+  },
+  {
+   "key": "dup_verts",
+   "label": "重合顶点",
+   "a": 0,
+   "b": 0,
+   "delta": 0,
+   "dir": "",
+   "direction": -1,
+   "worse": null
+  },
+  {
+   "key": "boundary_edges",
+   "label": "边界边",
+   "a": 2656,
+   "b": 5532,
+   "delta": 2876,
+   "dir": "↑",
+   "direction": -1,
+   "worse": null
+  },
+  {
+   "key": "weld_boundary_edges",
+   "label": "焊后边界边",
+   "a": 2656,
+   "b": 5532,
+   "delta": 2876,
+   "dir": "↑",
+   "direction": -1,
+   "worse": null
+  },
+  {
+   "key": "nonmanifold_edges",
+   "label": "非流形边",
+   "a": 563,
+   "b": 871,
+   "delta": 308,
+   "dir": "↑",
+   "direction": -1,
+   "worse": null
+  },
+  {
+   "key": "flip_edges",
+   "label": "绕向冲突边",
+   "a": 48,
+   "b": 92,
+   "delta": 44,
+   "dir": "↑",
+   "direction": -1,
+   "worse": null
+  },
+  {
+   "key": "sheet_comps",
+   "label": "薄片块",
+   "a": 0,
+   "b": 0,
+   "delta": 0,
+   "dir": "",
+   "direction": -1,
+   "worse": null
+  },
+  {
+   "key": "uv",
+   "label": "vt 条数",
+   "a": 0,
+   "b": 0,
+   "delta": 0,
+   "dir": "",
+   "direction": 1,
+   "worse": null
+  }
+ ],
+ "size_m_a": [
+  0.341,
+  1.0,
+  0.754
+ ],
+ "size_m_b": [
+  0.419,
+  1.0,
+  0.756
+ ],
+ "axes_swapped": false,
+ "mb_a": 1.46,
+ "mb_b": 1.34,
+ "mtllib_a": false,
+ "mtllib_b": false,
+ "same_topology": false
+}
