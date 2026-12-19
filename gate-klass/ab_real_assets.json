@@ -1,0 +1,207 @@
+{
+  "note": "bind_audit A/B：按名 vs 按几何 role（--roles）。阈值 skin 2.0 / cloth 3.0（rig/rig_profile.py）。",
+  "runs": [
+    {
+      "asset_path": ".work/animlib/test/congyu_angry.blend",
+      "mode": "name",
+      "stretch_worst": {
+        "skin": {
+          "ratio": 13.56,
+          "part": "Body",
+          "bone": "upper_arm_fk.R"
+        },
+        "hair": {
+          "ratio": 0.0,
+          "part": "",
+          "bone": ""
+        },
+        "cloth": {
+          "ratio": 0.0,
+          "part": "",
+          "bone": ""
+        }
+      },
+      "verdict": [
+        "WEIGHT_SUM",
+        "STRETCH_SKIN"
+      ],
+      "warnings": [
+        "WEIGHT_LEAK"
+      ],
+      "role_class": {
+        "enabled": false,
+        "diff": []
+      }
+    },
+    {
+      "asset_path": ".work/animlib/test/fangnai_afraid.blend",
+      "mode": "name",
+      "stretch_worst": {
+        "skin": {
+          "ratio": 0.0,
+          "part": "",
+          "bone": ""
+        },
+        "hair": {
+          "ratio": 0.0,
+          "part": "",
+          "bone": ""
+        },
+        "cloth": {
+          "ratio": 59.29,
+          "part": "Fangnai_Sym_Body",
+          "bone": "thigh_fk.L"
+        }
+      },
+      "verdict": [
+        "WEIGHT_SUM",
+        "STRETCH_CLOTH"
+      ],
+      "warnings": [
+        "POSE_NOOP(1/6)",
+        "WEIGHT_LEAK"
+      ],
+      "role_class": {
+        "enabled": false,
+        "diff": []
+      }
+    },
+    {
+      "asset_path": ".work/arp73/src_sym.blend",
+      "mode": "name",
+      "stretch_worst": {
+        "skin": {
+          "ratio": 13.56,
+          "part": "Body",
+          "bone": "upper_arm_fk.R"
+        },
+        "hair": {
+          "ratio": 0.0,
+          "part": "",
+          "bone": ""
+        },
+        "cloth": {
+          "ratio": 0.0,
+          "part": "",
+          "bone": ""
+        }
+      },
+      "verdict": [
+        "WEIGHT_SUM",
+        "STRETCH_SKIN"
+      ],
+      "warnings": [
+        "WEIGHT_LEAK"
+      ],
+      "role_class": {
+        "enabled": false,
+        "diff": []
+      }
+    },
+    {
+      "asset_path": ".work/animlib/test/congyu_angry.blend",
+      "mode": "roles",
+      "stretch_worst": {
+        "skin": {
+          "ratio": 13.56,
+          "part": "Body",
+          "bone": "upper_arm_fk.R"
+        },
+        "hair": {
+          "ratio": 0.0,
+          "part": "",
+          "bone": ""
+        },
+        "cloth": {
+          "ratio": 0.0,
+          "part": "",
+          "bone": ""
+        }
+      },
+      "verdict": [
+        "WEIGHT_SUM",
+        "STRETCH_SKIN"
+      ],
+      "warnings": [
+        "WEIGHT_LEAK"
+      ],
+      "role_class": {
+        "enabled": true,
+        "diff": []
+      }
+    },
+    {
+      "asset_path": ".work/animlib/test/fangnai_afraid.blend",
+      "mode": "roles",
+      "stretch_worst": {
+        "skin": {
+          "ratio": 59.29,
+          "part": "Fangnai_Sym_Body",
+          "bone": "thigh_fk.L"
+        },
+        "hair": {
+          "ratio": 0.0,
+          "part": "",
+          "bone": ""
+        },
+        "cloth": {
+          "ratio": 0.0,
+          "part": "",
+          "bone": ""
+        }
+      },
+      "verdict": [
+        "WEIGHT_SUM",
+        "STRETCH_SKIN"
+      ],
+      "warnings": [
+        "POSE_NOOP(1/6)",
+        "WEIGHT_LEAK"
+      ],
+      "role_class": {
+        "enabled": true,
+        "diff": [
+          {
+            "name": "Fangnai_Sym_Body",
+            "role": "skin_shell",
+            "conf": "mid",
+            "by_name": "cloth",
+            "by_role": "skin"
+          }
+        ]
+      }
+    },
+    {
+      "asset_path": ".work/arp73/src_sym.blend",
+      "mode": "roles",
+      "stretch_worst": {
+        "skin": {
+          "ratio": 13.56,
+          "part": "Body",
+          "bone": "upper_arm_fk.R"
+        },
+        "hair": {
+          "ratio": 0.0,
+          "part": "",
+          "bone": ""
+        },
+        "cloth": {
+          "ratio": 0.0,
+          "part": "",
+          "bone": ""
+        }
+      },
+      "verdict": [
+        "WEIGHT_SUM",
+        "STRETCH_SKIN"
+      ],
+      "warnings": [
+        "WEIGHT_LEAK"
+      ],
+      "role_class": {
+        "enabled": true,
+        "diff": []
+      }
+    }
+  ]
+}
