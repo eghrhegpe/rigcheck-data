@@ -138,7 +138,7 @@
   }
  },
  "freshness_tally": {
-  "fresh": 27,
+  "fresh": 28,
   "stale": 0,
   "missing": 0,
   "unpinned": 0,
@@ -161,6 +161,7 @@
   "永不枯萎的世界与终焉之花-雪菜/常服/生成源（tripo3d-p2）: 永不枯萎的世界-雪菜-常服-v3 结构硬裁未过 H1_body_whole、H3_hand_on_body——按 L1-08 不能当基准版（焊腰/切脚这类操作不可逆，须先做）",
   "永不枯萎的世界与终焉之花-雪菜/常服/生成源（tripo3d-p2）: 永不枯萎的世界-雪菜-常服-v2 结构硬裁未过 H1_body_whole、H3_hand_on_body——按 L1-08 不能当基准版（焊腰/切脚这类操作不可逆，须先做）",
   "永不枯萎的世界与终焉之花-雪菜/常服/生成源（tripo3d-p2）: 永不枯萎的世界-雪菜-常服-v4 结构硬裁未过 H1_body_whole、H3_hand_on_body——按 L1-08 不能当基准版（焊腰/切脚这类操作不可逆，须先做）",
+  "永不枯萎的世界与终焉之花-雪菜/常服/生成源（tripo3d-p2）: 永不枯萎的世界-雪菜-常服-v4-重试-v1 结构硬裁未过 H1_body_whole、H3_hand_on_body——按 L1-08 不能当基准版（焊腰/切脚这类操作不可逆，须先做）",
   "永不枯萎的世界与终焉之花-雪菜/常服/生成源（tripo3d-p2）: 可迁移性 指向 永不枯萎的世界-雪菜-常服-v1（可疑 3 / 块 94 / 边界 3340）",
   "永不枯萎的世界与终焉之花-雪菜/睡衣/生成源（tripo3d-p2）: 永不枯萎的世界-雪菜-睡衣-v2 结构硬裁未过 H1_body_whole、H3_hand_on_body——按 L1-08 不能当基准版（焊腰/切脚这类操作不可逆，须先做）",
   "永不枯萎的世界与终焉之花-雪菜/睡衣/生成源（tripo3d-p2）: 永不枯萎的世界-雪菜-睡衣-v3 结构硬裁未过 H1_body_whole、H3_hand_on_body——按 L1-08 不能当基准版（焊腰/切脚这类操作不可逆，须先做）",
@@ -1596,6 +1597,132 @@
    "legacy_rank": 3,
    "is_baseline": true,
    "rank_trusted": 1,
+   "trusted": true,
+   "registered_baseline": "",
+   "pointer_matches": false,
+   "basis": "按 ADR-016 分层：P0 结构/硬阻断 → P1 自交深穿 → P2 布线拓扑 → P3 焊接/碎件（同批互比，无加权分）；缺读数的层取 INF 沉底并标注"
+  },
+  {
+   "name": "智能网格/常服-局部重试/永不枯萎的世界-雪菜-常服-v4-重试-v1.obj",
+   "group": "永不枯萎的世界与终焉之花-雪菜/常服/生成源（tripo3d-p2）",
+   "source": "/_rigcheck/reports/part/永不枯萎的世界与终焉之花-雪菜/永不枯萎的世界-雪菜-常服-v4-重试-v1_parts.json",
+   "metrics": {
+    "parts": 67,
+    "n_suspect": 8,
+    "nonmanifold": 881,
+    "flip": 173,
+    "boundary": 4711,
+    "components": 67,
+    "verts": 28509,
+    "faces": 31616
+   },
+   "struct_h": {
+    "body": 0,
+    "body_def": "chest_skirt",
+    "body_by_faces": 0,
+    "dom": {
+     "foot": 2,
+     "knee": 3,
+     "skirt": 0,
+     "chest": 0
+    },
+    "covers": {
+     "foot": false,
+     "knee": false,
+     "skirt": true,
+     "chest": true
+    },
+    "fingertip_part": 5,
+    "H1_body_whole": false,
+    "H2_foot_loose": true,
+    "H3_hand_on_body": false,
+    "skirt_loose": false,
+    "alts": {
+     "chest_skirt": {
+      "body": 0,
+      "covers": {
+       "foot": false,
+       "knee": false,
+       "skirt": true,
+       "chest": true
+      },
+      "H1_body_whole": false,
+      "H2_foot_loose": true,
+      "H3_hand_on_body": false,
+      "skirt_loose": false
+     },
+     "by_faces": {
+      "body": 0,
+      "covers": {
+       "foot": false,
+       "knee": false,
+       "skirt": true,
+       "chest": true
+      },
+      "H1_body_whole": false,
+      "H2_foot_loose": true,
+      "H3_hand_on_body": false,
+      "skirt_loose": false
+     },
+     "by_verts": {
+      "body": 0,
+      "covers": {
+       "foot": false,
+       "knee": false,
+       "skirt": true,
+       "chest": true
+      },
+      "H1_body_whole": false,
+      "H2_foot_loose": true,
+      "H3_hand_on_body": false,
+      "skirt_loose": false
+     },
+     "max_chest": {
+      "body": 0,
+      "covers": {
+       "foot": false,
+       "knee": false,
+       "skirt": true,
+       "chest": true
+      },
+      "H1_body_whole": false,
+      "H2_foot_loose": true,
+      "H3_hand_on_body": false,
+      "skirt_loose": false
+     },
+     "by_height": {
+      "body": 0,
+      "covers": {
+       "foot": false,
+       "knee": false,
+       "skirt": true,
+       "chest": true
+      },
+      "H1_body_whole": false,
+      "H2_foot_loose": true,
+      "H3_hand_on_body": false,
+      "skirt_loose": false
+     }
+    },
+    "H3_fragile": false,
+    "H1_any_def_pass": false
+   },
+   "gate_freshness": "missing",
+   "topo_freshness": "missing",
+   "si_freshness": "missing",
+   "sidecar_missing": [
+    "gate",
+    "topo",
+    "si"
+   ],
+   "freshness": "fresh",
+   "freshness_note": "",
+   "dup_n": 1,
+   "dup_of": "永不枯萎的世界-雪菜-常服-v4-重试-v1",
+   "rank": 6,
+   "legacy_rank": 6,
+   "is_baseline": false,
+   "rank_trusted": 6,
    "trusted": true,
    "registered_baseline": "",
    "pointer_matches": false,
