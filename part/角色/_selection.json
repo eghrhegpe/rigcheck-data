@@ -1,7 +1,45 @@
 {
- "schema": 2,
+ "schema": 3,
  "asset": "角色",
  "level": "topology",
+ "layers": [
+  {
+   "id": "P0",
+   "label": "结构层/硬阻断"
+  },
+  {
+   "id": "P1",
+   "label": "几何可用性（深穿/非流形/绕向）"
+  },
+  {
+   "id": "P2",
+   "label": "布线拓扑"
+  },
+  {
+   "id": "P3",
+   "label": "可迁移性（碎件/块/边界）"
+  }
+ ],
+ "recommendations": {
+  "角色/甜品店服/生成源（tripo3d-p2）": {
+   "stem": "x-v1",
+   "wording": "候选基准版 x-v1（不构成推荐）",
+   "reasons": [
+    "缺 g1gate 读数（reports/gate/ 无此版），P0 只能按旧口径判",
+    "P0 结构硬裁未过（L1-08，g1_pick 口径）：H1_body_whole、H2_foot_loose——按矩阵此版不能当基准版，须先焊/切件再比",
+    "缺 si_deep_same、singular 读数，该层未参与比较"
+   ],
+   "layers": [
+    "P0 结构层/硬阻断：最优 x-v1",
+    "P1 几何可用性（深穿/非流形/绕向）：全组无读数，本层未参与",
+    "P2 布线拓扑：全组无读数，本层未参与",
+    "P3 可迁移性（碎件/块/边界）：最优 x-v1"
+   ],
+   "dimensions": [],
+   "conflicts": [],
+   "needs_human": true
+  }
+ },
  "freshness_tally": {
   "fresh": 1,
   "stale": 0,
@@ -10,7 +48,9 @@
   "rev_skew": 0,
   "rev_retyped": 0
  },
- "warn": [],
+ "warn": [
+  "角色/甜品店服/生成源（tripo3d-p2）: x-v1 结构硬裁未过 H1_body_whole、H2_foot_loose——按 L1-08 不能当基准版（焊腰/切脚这类操作不可逆，须先做）"
+ ],
  "metrics": [
   {
    "key": "n_suspect",
@@ -64,17 +104,117 @@
     "verts": 3,
     "faces": 1
    },
+   "struct_h": {
+    "body": 0,
+    "body_def": "chest_skirt",
+    "body_by_faces": 0,
+    "dom": {
+     "foot": null,
+     "knee": null,
+     "skirt": null,
+     "chest": null
+    },
+    "covers": {
+     "foot": false,
+     "knee": false,
+     "skirt": false,
+     "chest": false
+    },
+    "fingertip_part": 0,
+    "H1_body_whole": false,
+    "H2_foot_loose": false,
+    "H3_hand_on_body": true,
+    "skirt_loose": false,
+    "alts": {
+     "chest_skirt": {
+      "body": 0,
+      "covers": {
+       "foot": false,
+       "knee": false,
+       "skirt": false,
+       "chest": false
+      },
+      "H1_body_whole": false,
+      "H2_foot_loose": false,
+      "H3_hand_on_body": true,
+      "skirt_loose": false
+     },
+     "by_faces": {
+      "body": 0,
+      "covers": {
+       "foot": false,
+       "knee": false,
+       "skirt": false,
+       "chest": false
+      },
+      "H1_body_whole": false,
+      "H2_foot_loose": false,
+      "H3_hand_on_body": true,
+      "skirt_loose": false
+     },
+     "by_verts": {
+      "body": 0,
+      "covers": {
+       "foot": false,
+       "knee": false,
+       "skirt": false,
+       "chest": false
+      },
+      "H1_body_whole": false,
+      "H2_foot_loose": false,
+      "H3_hand_on_body": true,
+      "skirt_loose": false
+     },
+     "max_chest": {
+      "body": 0,
+      "covers": {
+       "foot": false,
+       "knee": false,
+       "skirt": false,
+       "chest": false
+      },
+      "H1_body_whole": false,
+      "H2_foot_loose": false,
+      "H3_hand_on_body": true,
+      "skirt_loose": false
+     },
+     "by_height": {
+      "body": 0,
+      "covers": {
+       "foot": false,
+       "knee": false,
+       "skirt": false,
+       "chest": false
+      },
+      "H1_body_whole": false,
+      "H2_foot_loose": false,
+      "H3_hand_on_body": true,
+      "skirt_loose": false
+     }
+    },
+    "H3_fragile": false,
+    "H1_any_def_pass": false
+   },
+   "gate_freshness": "missing",
+   "topo_freshness": "missing",
+   "si_freshness": "missing",
+   "sidecar_missing": [
+    "gate",
+    "topo",
+    "si"
+   ],
    "freshness": "fresh",
    "freshness_note": "",
    "dup_n": 1,
    "dup_of": "x-v1",
    "rank": 1,
+   "legacy_rank": 1,
    "is_baseline": true,
    "rank_trusted": 1,
    "trusted": true,
    "registered_baseline": "",
    "pointer_matches": false,
-   "basis": "按 docs/119 §五.2 焊接健康次序：非流形→绕向→碎裂率→焊后块（同批互比，无质量分）"
+   "basis": "按 ADR-016 分层：P0 结构/硬阻断 → P1 自交深穿 → P2 布线拓扑 → P3 焊接/碎件（同批互比，无加权分）；缺读数的层取 INF 沉底并标注"
   }
  ]
 }
