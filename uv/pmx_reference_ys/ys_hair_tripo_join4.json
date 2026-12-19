@@ -1,0 +1,94 @@
+{
+  "strand_faces": 3417,
+  "root_fraction": 0.12,
+  "before": {
+    "samples": 3415,
+    "error_deg": 76.40606469641104,
+    "rev90": 0.408276771431418,
+    "rev120": 0.16843887573256747,
+    "islands": 520,
+    "strand_islands": 31,
+    "rotated": 28
+  },
+  "after": {
+    "samples": 3415,
+    "error_deg": 20.07086414805005,
+    "rev90": 0.0060488065776225135,
+    "rev120": 0.002583687975378443,
+    "islands": 513,
+    "strand_islands": 24,
+    "rotated": 0
+  },
+  "merges": [
+    [
+      {
+        "faces": 688,
+        "chain_length": 0.013943923960213066
+      },
+      {
+        "faces": 90,
+        "chain_length": 0.011857860334386267
+      },
+      {
+        "faces": 21,
+        "chain_length": 0.010743789410468234
+      },
+      {
+        "faces": 80,
+        "chain_length": 0.004284347908375346
+      },
+      {
+        "faces": 203,
+        "chain_length": 0.0028452724368761314
+      }
+    ],
+    [
+      {
+        "faces": 124,
+        "chain_length": 0.004142938691315618
+      },
+      {
+        "faces": 119,
+        "chain_length": 0.0034869774877392097
+      }
+    ]
+  ],
+  "metrics": {
+    "label": "",
+    "faces": 52267,
+    "charts": 513,
+    "area_mm2": 1137664.9,
+    "seam_len_mm": 15213.1,
+    "seam_per_sqrt_area": 14.263,
+    "seam_edges": 2752,
+    "uv_gap_len_mm": 23653.3,
+    "uv_gap_per_sqrt_area": 22.1761,
+    "uv_gap_edges": 3981,
+    "uv_gap_on_crease_mm": 14284.0,
+    "uv_gap_on_crease_frac": 0.604,
+    "uv_gap_vis_mm": 2023.5,
+    "dist_p50": 1.111,
+    "dist_p95": 2.163,
+    "dist_p99": 3.996,
+    "dist_max": 162116.235,
+    "seam_on_crease_frac": 0.578,
+    "seam_on_crease_mm": 8796.4,
+    "crease_edges": 14575,
+    "front_area_frac": 0.307,
+    "seam_front_mm": 3611.0,
+    "seam_front_frac": 0.237,
+    "seam_front_enrich": 0.77,
+    "vis_area_frac": 0.272,
+    "seam_vis_mm": 1023.1,
+    "seam_vis_frac": 0.067,
+    "seam_vis_enrich": 0.25,
+    "regions": {
+      "other": 512,
+      "skirt": 3
+    },
+    "overlap_pairs": 806,
+    "degenerate_triangles": 12,
+    "canonical_flipped_faces": 151,
+    "flipped_faces": 151
+  }
+}

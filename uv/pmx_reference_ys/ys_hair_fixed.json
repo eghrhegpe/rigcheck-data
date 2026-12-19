@@ -1,0 +1,103 @@
+{
+  "strand_faces": 3417,
+  "root_fraction": 0.12,
+  "before": {
+    "samples": 3415,
+    "error_deg": 14.927851053891354,
+    "rev90": 0.0070487562827952965,
+    "rev120": 0.003654608187940321,
+    "islands": 978,
+    "strand_islands": 38,
+    "rotated": 0
+  },
+  "after": {
+    "samples": 3415,
+    "error_deg": 14.934115679273374,
+    "rev90": 0.007096441015037586,
+    "rev120": 0.003654608187940321,
+    "islands": 975,
+    "strand_islands": 35,
+    "rotated": 0
+  },
+  "merges": [
+    [
+      {
+        "faces": 294,
+        "chain_length": 0.05959149242995291
+      },
+      {
+        "faces": 113,
+        "chain_length": 0.026851703999968154
+      },
+      {
+        "faces": 333,
+        "chain_length": 0.021165256455402497
+      },
+      {
+        "faces": 129,
+        "chain_length": 0.011376092749019167
+      },
+      {
+        "faces": 93,
+        "chain_length": 0.002931000000000009
+      }
+    ],
+    [
+      {
+        "faces": 295,
+        "chain_length": 0.042726912963180756
+      }
+    ],
+    [
+      {
+        "faces": 337,
+        "chain_length": 0.026957213876808564
+      }
+    ]
+  ],
+  "placed_group_sizes": [
+    129,
+    113,
+    93
+  ],
+  "metrics": {
+    "label": "",
+    "faces": 52267,
+    "charts": 975,
+    "area_mm2": 1138838.6,
+    "seam_len_mm": 61705.8,
+    "seam_per_sqrt_area": 57.8223,
+    "seam_edges": 9064,
+    "uv_gap_len_mm": 62126.6,
+    "uv_gap_per_sqrt_area": 58.2166,
+    "uv_gap_edges": 9121,
+    "uv_gap_on_crease_mm": 31728.1,
+    "uv_gap_on_crease_frac": 0.511,
+    "uv_gap_vis_mm": 9077.5,
+    "dist_p50": 1.068,
+    "dist_p95": 1.382,
+    "dist_p99": 1.695,
+    "dist_max": 3.464,
+    "seam_on_crease_frac": 0.513,
+    "seam_on_crease_mm": 31684.4,
+    "crease_edges": 14602,
+    "front_area_frac": 0.307,
+    "seam_front_mm": 15478.8,
+    "seam_front_frac": 0.251,
+    "seam_front_enrich": 0.82,
+    "vis_area_frac": 0.272,
+    "seam_vis_mm": 9077.5,
+    "seam_vis_frac": 0.147,
+    "seam_vis_enrich": 0.54,
+    "regions": {
+      "other": 822,
+      "skirt": 76,
+      "sleeve": 6,
+      "torso": 71
+    },
+    "overlap_pairs": 618,
+    "degenerate_triangles": 11,
+    "canonical_flipped_faces": 199,
+    "flipped_faces": 0
+  }
+}
