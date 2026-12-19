@@ -22,29 +22,29 @@
  ],
  "recommendations": {
   "永不枯萎的世界与终焉之花-雪菜/休闲裙/生成源（tripo3d-p2）": {
-   "stem": "永不枯萎的世界-雪菜-休闲裙-v4",
-   "wording": "候选基准版 永不枯萎的世界-雪菜-休闲裙-v4（不构成推荐）",
+   "stem": "永不枯萎的世界-雪菜-休闲裙-v4-下身带重试-v1",
+   "wording": "候选基准版 永不枯萎的世界-雪菜-休闲裙-v4-下身带重试-v1（不构成推荐）",
    "reasons": [
     "缺 g1gate 读数（reports/gate/ 无此版），P0 只能按旧口径判",
     "P0 结构硬裁未过（L1-08，g1_pick 口径）：H3_hand_on_body——按矩阵此版不能当基准版，须先焊/切件再比",
     "缺 si_deep_same、singular 读数，该层未参与比较"
    ],
    "layers": [
-    "P0 结构层/硬阻断：最优 永不枯萎的世界-雪菜-休闲裙-v4",
+    "P0 结构层/硬阻断：最优 永不枯萎的世界-雪菜-休闲裙-v4-下身带重试-v1、永不枯萎的世界-雪菜-休闲裙-v4、永不枯萎的世界-雪菜-休闲裙-v1-裙摆带重试-v1",
     "P1 几何可用性（深穿/非流形/绕向）：全组无读数，本层未参与",
     "P2 布线拓扑：全组无读数，本层未参与",
-    "P3 可迁移性（碎件/块/边界）：最优 永不枯萎的世界-雪菜-休闲裙-v4"
+    "P3 可迁移性（碎件/块/边界）：最优 永不枯萎的世界-雪菜-休闲裙-v4-下身带重试-v1"
    ],
    "dimensions": [
     {
      "dimension": "结构与硬阻断",
-     "winner": "永不枯萎的世界-雪菜-休闲裙-v4",
+     "winner": "永不枯萎的世界-雪菜-休闲裙-v1-裙摆带重试-v1、永不枯萎的世界-雪菜-休闲裙-v4-下身带重试-v1、永不枯萎的世界-雪菜-休闲裙-v4",
      "value": "结构 OKOK× / 非自交阻断 — 项 / 签收 0 条"
     },
     {
      "dimension": "可迁移性",
-     "winner": "永不枯萎的世界-雪菜-休闲裙-v4",
-     "value": "可疑 4 / 块 77 / 边界 1541"
+     "winner": "永不枯萎的世界-雪菜-休闲裙-v4-下身带重试-v1",
+     "value": "可疑 0 / 块 63 / 边界 2061"
     }
    ],
    "conflicts": [],
@@ -83,7 +83,7 @@
     "缺 si_deep_same、singular 读数，该层未参与比较"
    ],
    "layers": [
-    "P0 结构层/硬阻断：最优 永不枯萎的世界-雪菜-睡衣-v2、永不枯萎的世界-雪菜-睡衣-v3、永不枯萎的世界-雪菜-睡衣-v4、永不枯萎的世界-雪菜-睡衣-v1",
+    "P0 结构层/硬阻断：最优 永不枯萎的世界-雪菜-睡衣-v2、永不枯萎的世界-雪菜-睡衣-v3、永不枯萎的世界-雪菜-睡衣-v4、永不枯萎的世界-雪菜-睡衣-v1、永不枯萎的世界-雪菜-睡衣-v1",
     "P1 几何可用性（深穿/非流形/绕向）：全组无读数，本层未参与",
     "P2 布线拓扑：全组无读数，本层未参与",
     "P3 可迁移性（碎件/块/边界）：最优 永不枯萎的世界-雪菜-睡衣-v4"
@@ -131,7 +131,7 @@
   }
  },
  "freshness_tally": {
-  "fresh": 16,
+  "fresh": 24,
   "stale": 0,
   "missing": 0,
   "unpinned": 0,
@@ -139,9 +139,15 @@
   "rev_retyped": 0
  },
  "warn": [
+  "永不枯萎的世界与终焉之花-雪菜/休闲裙/生成源（tripo3d-p2）: 永不枯萎的世界-雪菜-休闲裙-v4-下身带重试-v1 结构硬裁未过 H3_hand_on_body——按 L1-08 不能当基准版（焊腰/切脚这类操作不可逆，须先做）",
   "永不枯萎的世界与终焉之花-雪菜/休闲裙/生成源（tripo3d-p2）: 永不枯萎的世界-雪菜-休闲裙-v4 结构硬裁未过 H3_hand_on_body——按 L1-08 不能当基准版（焊腰/切脚这类操作不可逆，须先做）",
+  "永不枯萎的世界与终焉之花-雪菜/休闲裙/生成源（tripo3d-p2）: 永不枯萎的世界-雪菜-休闲裙-v1-裙摆带重试-v1 结构硬裁未过 H3_hand_on_body——按 L1-08 不能当基准版（焊腰/切脚这类操作不可逆，须先做）",
+  "永不枯萎的世界与终焉之花-雪菜/休闲裙/生成源（tripo3d-p2）: 永不枯萎的世界-雪菜-休闲裙-v4-腰身带重试-v1 结构硬裁未过 H1_body_whole——按 L1-08 不能当基准版（焊腰/切脚这类操作不可逆，须先做）",
+  "永不枯萎的世界与终焉之花-雪菜/休闲裙/生成源（tripo3d-p2）: 永不枯萎的世界-雪菜-休闲裙-v1-腰裙带重试-v1 结构硬裁未过 H1_body_whole、H3_hand_on_body——按 L1-08 不能当基准版（焊腰/切脚这类操作不可逆，须先做）",
+  "永不枯萎的世界与终焉之花-雪菜/休闲裙/生成源（tripo3d-p2）: 永不枯萎的世界-雪菜-休闲裙-v4-脚踝重试-v1 结构硬裁未过 H1_body_whole、H3_hand_on_body——按 L1-08 不能当基准版（焊腰/切脚这类操作不可逆，须先做）",
   "永不枯萎的世界与终焉之花-雪菜/休闲裙/生成源（tripo3d-p2）: 永不枯萎的世界-雪菜-休闲裙-v1 结构硬裁未过 H1_body_whole、H3_hand_on_body——按 L1-08 不能当基准版（焊腰/切脚这类操作不可逆，须先做）",
   "永不枯萎的世界与终焉之花-雪菜/休闲裙/生成源（tripo3d-p2）: 永不枯萎的世界-雪菜-休闲裙-v2 结构硬裁未过 H1_body_whole、H3_hand_on_body——按 L1-08 不能当基准版（焊腰/切脚这类操作不可逆，须先做）",
+  "永不枯萎的世界与终焉之花-雪菜/休闲裙/生成源（tripo3d-p2）: 永不枯萎的世界-雪菜-休闲裙-v2-腰身带重试-v1 结构硬裁未过 H1_body_whole、H3_hand_on_body——按 L1-08 不能当基准版（焊腰/切脚这类操作不可逆，须先做）",
   "永不枯萎的世界与终焉之花-雪菜/休闲裙/生成源（tripo3d-p2）: 永不枯萎的世界-雪菜-休闲裙-v3 结构硬裁未过 H1_body_whole、H3_hand_on_body——按 L1-08 不能当基准版（焊腰/切脚这类操作不可逆，须先做）",
   "永不枯萎的世界与终焉之花-雪菜/常服/生成源（tripo3d-p2）: 永不枯萎的世界-雪菜-常服-v1 结构硬裁未过 H1_body_whole、H3_hand_on_body——按 L1-08 不能当基准版（焊腰/切脚这类操作不可逆，须先做）",
   "永不枯萎的世界与终焉之花-雪菜/常服/生成源（tripo3d-p2）: 永不枯萎的世界-雪菜-常服-v3 结构硬裁未过 H1_body_whole、H3_hand_on_body——按 L1-08 不能当基准版（焊腰/切脚这类操作不可逆，须先做）",
@@ -151,9 +157,11 @@
   "永不枯萎的世界与终焉之花-雪菜/睡衣/生成源（tripo3d-p2）: 永不枯萎的世界-雪菜-睡衣-v3 结构硬裁未过 H1_body_whole、H3_hand_on_body——按 L1-08 不能当基准版（焊腰/切脚这类操作不可逆，须先做）",
   "永不枯萎的世界与终焉之花-雪菜/睡衣/生成源（tripo3d-p2）: 永不枯萎的世界-雪菜-睡衣-v4 结构硬裁未过 H1_body_whole、H3_hand_on_body——按 L1-08 不能当基准版（焊腰/切脚这类操作不可逆，须先做）",
   "永不枯萎的世界与终焉之花-雪菜/睡衣/生成源（tripo3d-p2）: 永不枯萎的世界-雪菜-睡衣-v1 结构硬裁未过 H1_body_whole、H3_hand_on_body——按 L1-08 不能当基准版（焊腰/切脚这类操作不可逆，须先做）",
+  "永不枯萎的世界与终焉之花-雪菜/睡衣/生成源（tripo3d-p2）: 永不枯萎的世界-雪菜-睡衣-v1 结构硬裁未过 H1_body_whole、H3_hand_on_body——按 L1-08 不能当基准版（焊腰/切脚这类操作不可逆，须先做）",
   "永不枯萎的世界与终焉之花-雪菜/睡衣/生成源（tripo3d-p2）: 可迁移性 指向 永不枯萎的世界-雪菜-睡衣-v4（可疑 2 / 块 57 / 边界 1591）",
   "永不枯萎的世界与终焉之花-雪菜/蛋糕店员/生成源（tripo3d-p2）: 永不枯萎的世界-雪菜-蛋糕店员-v1 结构硬裁未过 H1_body_whole——按 L1-08 不能当基准版（焊腰/切脚这类操作不可逆，须先做）",
   "永不枯萎的世界与终焉之花-雪菜/蛋糕店员/生成源（tripo3d-p2）: 永不枯萎的世界-雪菜-蛋糕店员-v2 结构硬裁未过 H1_body_whole——按 L1-08 不能当基准版（焊腰/切脚这类操作不可逆，须先做）",
+  "永不枯萎的世界与终焉之花-雪菜/蛋糕店员/生成源（tripo3d-p2）: 永不枯萎的世界-雪菜-蛋糕店员-v2 结构硬裁未过 H1_body_whole、H3_hand_on_body——按 L1-08 不能当基准版（焊腰/切脚这类操作不可逆，须先做）",
   "永不枯萎的世界与终焉之花-雪菜/蛋糕店员/生成源（tripo3d-p2）: 永不枯萎的世界-雪菜-蛋糕店员-v4 结构硬裁未过 H1_body_whole、H3_hand_on_body——按 L1-08 不能当基准版（焊腰/切脚这类操作不可逆，须先做）",
   "永不枯萎的世界与终焉之花-雪菜/蛋糕店员/生成源（tripo3d-p2）: 永不枯萎的世界-雪菜-蛋糕店员-v3 结构硬裁未过 H1_body_whole、H3_hand_on_body——按 L1-08 不能当基准版（焊腰/切脚这类操作不可逆，须先做）"
  ],
@@ -197,6 +205,762 @@
  "caveat": "同批互比，不对其他资产外推；碎≠碎，可疑件多为发丝/裙褶薄壳（docs/712）。基准版 = 当前批次加工起点，非最终版、非最优版，可替换（docs/717）。名次带 freshness 标注：非 fresh 的读数不参与「可信冠军」口径（docs/720、1091）。",
  "variants": [
   {
+   "name": "智能网格/局部重试实验/v1-腰裙带-01/永不枯萎的世界-雪菜-休闲裙-v1-腰裙带重试-v1.obj",
+   "group": "永不枯萎的世界与终焉之花-雪菜/休闲裙/生成源（tripo3d-p2）",
+   "source": "/_rigcheck/reports/part/永不枯萎的世界与终焉之花-雪菜/永不枯萎的世界-雪菜-休闲裙-v1-腰裙带重试-v1_parts.json",
+   "metrics": {
+    "parts": 102,
+    "n_suspect": 14,
+    "nonmanifold": 121,
+    "flip": 18,
+    "boundary": 1526,
+    "components": 102,
+    "verts": 27752,
+    "faces": 30017
+   },
+   "struct_h": {
+    "body": 3,
+    "body_def": "chest_skirt",
+    "body_by_faces": 0,
+    "dom": {
+     "foot": 7,
+     "knee": 4,
+     "skirt": 1,
+     "chest": 0
+    },
+    "covers": {
+     "foot": false,
+     "knee": false,
+     "skirt": true,
+     "chest": true
+    },
+    "fingertip_part": 6,
+    "H1_body_whole": false,
+    "H2_foot_loose": true,
+    "H3_hand_on_body": false,
+    "skirt_loose": true,
+    "alts": {
+     "chest_skirt": {
+      "body": 3,
+      "covers": {
+       "foot": false,
+       "knee": false,
+       "skirt": true,
+       "chest": true
+      },
+      "H1_body_whole": false,
+      "H2_foot_loose": true,
+      "H3_hand_on_body": false,
+      "skirt_loose": true
+     },
+     "by_faces": {
+      "body": 0,
+      "covers": {
+       "foot": false,
+       "knee": false,
+       "skirt": false,
+       "chest": true
+      },
+      "H1_body_whole": false,
+      "H2_foot_loose": true,
+      "H3_hand_on_body": false,
+      "skirt_loose": true
+     },
+     "by_verts": {
+      "body": 0,
+      "covers": {
+       "foot": false,
+       "knee": false,
+       "skirt": false,
+       "chest": true
+      },
+      "H1_body_whole": false,
+      "H2_foot_loose": true,
+      "H3_hand_on_body": false,
+      "skirt_loose": true
+     },
+     "max_chest": {
+      "body": 0,
+      "covers": {
+       "foot": false,
+       "knee": false,
+       "skirt": false,
+       "chest": true
+      },
+      "H1_body_whole": false,
+      "H2_foot_loose": true,
+      "H3_hand_on_body": false,
+      "skirt_loose": true
+     },
+     "by_height": {
+      "body": 3,
+      "covers": {
+       "foot": false,
+       "knee": false,
+       "skirt": true,
+       "chest": true
+      },
+      "H1_body_whole": false,
+      "H2_foot_loose": true,
+      "H3_hand_on_body": false,
+      "skirt_loose": true
+     }
+    },
+    "H3_fragile": false,
+    "H1_any_def_pass": false
+   },
+   "gate_freshness": "missing",
+   "topo_freshness": "missing",
+   "si_freshness": "missing",
+   "sidecar_missing": [
+    "gate",
+    "topo",
+    "si"
+   ],
+   "freshness": "fresh",
+   "freshness_note": "",
+   "dup_n": 1,
+   "dup_of": "永不枯萎的世界-雪菜-休闲裙-v1-腰裙带重试-v1",
+   "rank": 5,
+   "legacy_rank": 1,
+   "is_baseline": false,
+   "rank_trusted": 5,
+   "trusted": true,
+   "registered_baseline": "永不枯萎的世界-雪菜-休闲裙-v2-腰身带重试-v1",
+   "pointer_matches": false,
+   "basis": "按 ADR-016 分层：P0 结构/硬阻断 → P1 自交深穿 → P2 布线拓扑 → P3 焊接/碎件（同批互比，无加权分）；缺读数的层取 INF 沉底并标注"
+  },
+  {
+   "name": "智能网格/局部重试实验/v1-裙摆带-01/永不枯萎的世界-雪菜-休闲裙-v1-裙摆带重试-v1.obj",
+   "group": "永不枯萎的世界与终焉之花-雪菜/休闲裙/生成源（tripo3d-p2）",
+   "source": "/_rigcheck/reports/part/永不枯萎的世界与终焉之花-雪菜/永不枯萎的世界-雪菜-休闲裙-v1-裙摆带重试-v1_parts.json",
+   "metrics": {
+    "parts": 87,
+    "n_suspect": 7,
+    "nonmanifold": 1227,
+    "flip": 285,
+    "boundary": 3349,
+    "components": 87,
+    "verts": 26983,
+    "faces": 29944
+   },
+   "struct_h": {
+    "body": 0,
+    "body_def": "chest_skirt",
+    "body_by_faces": 0,
+    "dom": {
+     "foot": 8,
+     "knee": 0,
+     "skirt": 2,
+     "chest": 0
+    },
+    "covers": {
+     "foot": false,
+     "knee": true,
+     "skirt": true,
+     "chest": true
+    },
+    "fingertip_part": 6,
+    "H1_body_whole": true,
+    "H2_foot_loose": true,
+    "H3_hand_on_body": false,
+    "skirt_loose": true,
+    "alts": {
+     "chest_skirt": {
+      "body": 0,
+      "covers": {
+       "foot": false,
+       "knee": true,
+       "skirt": true,
+       "chest": true
+      },
+      "H1_body_whole": true,
+      "H2_foot_loose": true,
+      "H3_hand_on_body": false,
+      "skirt_loose": true
+     },
+     "by_faces": {
+      "body": 0,
+      "covers": {
+       "foot": false,
+       "knee": true,
+       "skirt": true,
+       "chest": true
+      },
+      "H1_body_whole": true,
+      "H2_foot_loose": true,
+      "H3_hand_on_body": false,
+      "skirt_loose": true
+     },
+     "by_verts": {
+      "body": 0,
+      "covers": {
+       "foot": false,
+       "knee": true,
+       "skirt": true,
+       "chest": true
+      },
+      "H1_body_whole": true,
+      "H2_foot_loose": true,
+      "H3_hand_on_body": false,
+      "skirt_loose": true
+     },
+     "max_chest": {
+      "body": 0,
+      "covers": {
+       "foot": false,
+       "knee": true,
+       "skirt": true,
+       "chest": true
+      },
+      "H1_body_whole": true,
+      "H2_foot_loose": true,
+      "H3_hand_on_body": false,
+      "skirt_loose": true
+     },
+     "by_height": {
+      "body": 0,
+      "covers": {
+       "foot": false,
+       "knee": true,
+       "skirt": true,
+       "chest": true
+      },
+      "H1_body_whole": true,
+      "H2_foot_loose": true,
+      "H3_hand_on_body": false,
+      "skirt_loose": true
+     }
+    },
+    "H3_fragile": false,
+    "H1_any_def_pass": true
+   },
+   "gate_freshness": "missing",
+   "topo_freshness": "missing",
+   "si_freshness": "missing",
+   "sidecar_missing": [
+    "gate",
+    "topo",
+    "si"
+   ],
+   "freshness": "fresh",
+   "freshness_note": "",
+   "dup_n": 1,
+   "dup_of": "永不枯萎的世界-雪菜-休闲裙-v1-裙摆带重试-v1",
+   "rank": 3,
+   "legacy_rank": 10,
+   "is_baseline": false,
+   "rank_trusted": 3,
+   "trusted": true,
+   "registered_baseline": "永不枯萎的世界-雪菜-休闲裙-v2-腰身带重试-v1",
+   "pointer_matches": false,
+   "basis": "按 ADR-016 分层：P0 结构/硬阻断 → P1 自交深穿 → P2 布线拓扑 → P3 焊接/碎件（同批互比，无加权分）；缺读数的层取 INF 沉底并标注"
+  },
+  {
+   "name": "智能网格/局部重试实验/v2-腰身带-01/永不枯萎的世界-雪菜-休闲裙-v2-腰身带重试-v1.obj",
+   "group": "永不枯萎的世界与终焉之花-雪菜/休闲裙/生成源（tripo3d-p2）",
+   "source": "/_rigcheck/reports/part/永不枯萎的世界与终焉之花-雪菜/永不枯萎的世界-雪菜-休闲裙-v2-腰身带重试-v1_parts.json",
+   "metrics": {
+    "parts": 77,
+    "n_suspect": 16,
+    "nonmanifold": 636,
+    "flip": 93,
+    "boundary": 2269,
+    "components": 77,
+    "verts": 26919,
+    "faces": 28638
+   },
+   "struct_h": {
+    "body": 2,
+    "body_def": "chest_skirt",
+    "body_by_faces": 0,
+    "dom": {
+     "foot": 8,
+     "knee": 4,
+     "skirt": 1,
+     "chest": 0
+    },
+    "covers": {
+     "foot": false,
+     "knee": false,
+     "skirt": true,
+     "chest": true
+    },
+    "fingertip_part": 5,
+    "H1_body_whole": false,
+    "H2_foot_loose": true,
+    "H3_hand_on_body": false,
+    "skirt_loose": true,
+    "alts": {
+     "chest_skirt": {
+      "body": 2,
+      "covers": {
+       "foot": false,
+       "knee": false,
+       "skirt": true,
+       "chest": true
+      },
+      "H1_body_whole": false,
+      "H2_foot_loose": true,
+      "H3_hand_on_body": false,
+      "skirt_loose": true
+     },
+     "by_faces": {
+      "body": 0,
+      "covers": {
+       "foot": false,
+       "knee": false,
+       "skirt": false,
+       "chest": true
+      },
+      "H1_body_whole": false,
+      "H2_foot_loose": true,
+      "H3_hand_on_body": false,
+      "skirt_loose": true
+     },
+     "by_verts": {
+      "body": 0,
+      "covers": {
+       "foot": false,
+       "knee": false,
+       "skirt": false,
+       "chest": true
+      },
+      "H1_body_whole": false,
+      "H2_foot_loose": true,
+      "H3_hand_on_body": false,
+      "skirt_loose": true
+     },
+     "max_chest": {
+      "body": 0,
+      "covers": {
+       "foot": false,
+       "knee": false,
+       "skirt": false,
+       "chest": true
+      },
+      "H1_body_whole": false,
+      "H2_foot_loose": true,
+      "H3_hand_on_body": false,
+      "skirt_loose": true
+     },
+     "by_height": {
+      "body": 4,
+      "covers": {
+       "foot": false,
+       "knee": true,
+       "skirt": true,
+       "chest": false
+      },
+      "H1_body_whole": false,
+      "H2_foot_loose": true,
+      "H3_hand_on_body": false,
+      "skirt_loose": true
+     }
+    },
+    "H3_fragile": false,
+    "H1_any_def_pass": false
+   },
+   "gate_freshness": "missing",
+   "topo_freshness": "missing",
+   "si_freshness": "missing",
+   "sidecar_missing": [
+    "gate",
+    "topo",
+    "si"
+   ],
+   "freshness": "fresh",
+   "freshness_note": "",
+   "dup_n": 1,
+   "dup_of": "永不枯萎的世界-雪菜-休闲裙-v2-腰身带重试-v1",
+   "rank": 9,
+   "legacy_rank": 7,
+   "is_baseline": false,
+   "rank_trusted": 9,
+   "trusted": true,
+   "registered_baseline": "永不枯萎的世界-雪菜-休闲裙-v2-腰身带重试-v1",
+   "pointer_matches": false,
+   "basis": "按 ADR-016 分层：P0 结构/硬阻断 → P1 自交深穿 → P2 布线拓扑 → P3 焊接/碎件（同批互比，无加权分）；缺读数的层取 INF 沉底并标注"
+  },
+  {
+   "name": "智能网格/局部重试实验/v4-下身带-01/永不枯萎的世界-雪菜-休闲裙-v4-下身带重试-v1.obj",
+   "group": "永不枯萎的世界与终焉之花-雪菜/休闲裙/生成源（tripo3d-p2）",
+   "source": "/_rigcheck/reports/part/永不枯萎的世界与终焉之花-雪菜/永不枯萎的世界-雪菜-休闲裙-v4-下身带重试-v1_parts.json",
+   "metrics": {
+    "parts": 63,
+    "n_suspect": 0,
+    "nonmanifold": 184,
+    "flip": 26,
+    "boundary": 2061,
+    "components": 63,
+    "verts": 27708,
+    "faces": 30252
+   },
+   "struct_h": {
+    "body": 0,
+    "body_def": "chest_skirt",
+    "body_by_faces": 0,
+    "dom": {
+     "foot": 4,
+     "knee": 0,
+     "skirt": 0,
+     "chest": 0
+    },
+    "covers": {
+     "foot": false,
+     "knee": true,
+     "skirt": true,
+     "chest": true
+    },
+    "fingertip_part": 2,
+    "H1_body_whole": true,
+    "H2_foot_loose": true,
+    "H3_hand_on_body": false,
+    "skirt_loose": false,
+    "alts": {
+     "chest_skirt": {
+      "body": 0,
+      "covers": {
+       "foot": false,
+       "knee": true,
+       "skirt": true,
+       "chest": true
+      },
+      "H1_body_whole": true,
+      "H2_foot_loose": true,
+      "H3_hand_on_body": false,
+      "skirt_loose": false
+     },
+     "by_faces": {
+      "body": 0,
+      "covers": {
+       "foot": false,
+       "knee": true,
+       "skirt": true,
+       "chest": true
+      },
+      "H1_body_whole": true,
+      "H2_foot_loose": true,
+      "H3_hand_on_body": false,
+      "skirt_loose": false
+     },
+     "by_verts": {
+      "body": 0,
+      "covers": {
+       "foot": false,
+       "knee": true,
+       "skirt": true,
+       "chest": true
+      },
+      "H1_body_whole": true,
+      "H2_foot_loose": true,
+      "H3_hand_on_body": false,
+      "skirt_loose": false
+     },
+     "max_chest": {
+      "body": 0,
+      "covers": {
+       "foot": false,
+       "knee": true,
+       "skirt": true,
+       "chest": true
+      },
+      "H1_body_whole": true,
+      "H2_foot_loose": true,
+      "H3_hand_on_body": false,
+      "skirt_loose": false
+     },
+     "by_height": {
+      "body": 0,
+      "covers": {
+       "foot": false,
+       "knee": true,
+       "skirt": true,
+       "chest": true
+      },
+      "H1_body_whole": true,
+      "H2_foot_loose": true,
+      "H3_hand_on_body": false,
+      "skirt_loose": false
+     }
+    },
+    "H3_fragile": false,
+    "H1_any_def_pass": true
+   },
+   "gate_freshness": "missing",
+   "topo_freshness": "missing",
+   "si_freshness": "missing",
+   "sidecar_missing": [
+    "gate",
+    "topo",
+    "si"
+   ],
+   "freshness": "fresh",
+   "freshness_note": "",
+   "dup_n": 1,
+   "dup_of": "永不枯萎的世界-雪菜-休闲裙-v4-下身带重试-v1",
+   "rank": 1,
+   "legacy_rank": 3,
+   "is_baseline": true,
+   "rank_trusted": 1,
+   "trusted": true,
+   "registered_baseline": "永不枯萎的世界-雪菜-休闲裙-v2-腰身带重试-v1",
+   "pointer_matches": false,
+   "basis": "按 ADR-016 分层：P0 结构/硬阻断 → P1 自交深穿 → P2 布线拓扑 → P3 焊接/碎件（同批互比，无加权分）；缺读数的层取 INF 沉底并标注"
+  },
+  {
+   "name": "智能网格/局部重试实验/v4-脚踝-01/永不枯萎的世界-雪菜-休闲裙-v4-脚踝重试-v1.obj",
+   "group": "永不枯萎的世界与终焉之花-雪菜/休闲裙/生成源（tripo3d-p2）",
+   "source": "/_rigcheck/reports/part/永不枯萎的世界与终焉之花-雪菜/永不枯萎的世界-雪菜-休闲裙-v4-脚踝重试-v1_parts.json",
+   "metrics": {
+    "parts": 76,
+    "n_suspect": 3,
+    "nonmanifold": 136,
+    "flip": 23,
+    "boundary": 2290,
+    "components": 76,
+    "verts": 26884,
+    "faces": 29077
+   },
+   "struct_h": {
+    "body": 1,
+    "body_def": "chest_skirt",
+    "body_by_faces": 0,
+    "dom": {
+     "foot": 11,
+     "knee": 6,
+     "skirt": 2,
+     "chest": 0
+    },
+    "covers": {
+     "foot": false,
+     "knee": false,
+     "skirt": true,
+     "chest": true
+    },
+    "fingertip_part": 8,
+    "H1_body_whole": false,
+    "H2_foot_loose": true,
+    "H3_hand_on_body": false,
+    "skirt_loose": true,
+    "alts": {
+     "chest_skirt": {
+      "body": 1,
+      "covers": {
+       "foot": false,
+       "knee": false,
+       "skirt": true,
+       "chest": true
+      },
+      "H1_body_whole": false,
+      "H2_foot_loose": true,
+      "H3_hand_on_body": false,
+      "skirt_loose": true
+     },
+     "by_faces": {
+      "body": 0,
+      "covers": {
+       "foot": false,
+       "knee": false,
+       "skirt": false,
+       "chest": true
+      },
+      "H1_body_whole": false,
+      "H2_foot_loose": true,
+      "H3_hand_on_body": false,
+      "skirt_loose": true
+     },
+     "by_verts": {
+      "body": 0,
+      "covers": {
+       "foot": false,
+       "knee": false,
+       "skirt": false,
+       "chest": true
+      },
+      "H1_body_whole": false,
+      "H2_foot_loose": true,
+      "H3_hand_on_body": false,
+      "skirt_loose": true
+     },
+     "max_chest": {
+      "body": 0,
+      "covers": {
+       "foot": false,
+       "knee": false,
+       "skirt": false,
+       "chest": true
+      },
+      "H1_body_whole": false,
+      "H2_foot_loose": true,
+      "H3_hand_on_body": false,
+      "skirt_loose": true
+     },
+     "by_height": {
+      "body": 1,
+      "covers": {
+       "foot": false,
+       "knee": false,
+       "skirt": true,
+       "chest": true
+      },
+      "H1_body_whole": false,
+      "H2_foot_loose": true,
+      "H3_hand_on_body": false,
+      "skirt_loose": true
+     }
+    },
+    "H3_fragile": false,
+    "H1_any_def_pass": false
+   },
+   "gate_freshness": "missing",
+   "topo_freshness": "missing",
+   "si_freshness": "missing",
+   "sidecar_missing": [
+    "gate",
+    "topo",
+    "si"
+   ],
+   "freshness": "fresh",
+   "freshness_note": "",
+   "dup_n": 1,
+   "dup_of": "永不枯萎的世界-雪菜-休闲裙-v4-脚踝重试-v1",
+   "rank": 6,
+   "legacy_rank": 2,
+   "is_baseline": false,
+   "rank_trusted": 6,
+   "trusted": true,
+   "registered_baseline": "永不枯萎的世界-雪菜-休闲裙-v2-腰身带重试-v1",
+   "pointer_matches": false,
+   "basis": "按 ADR-016 分层：P0 结构/硬阻断 → P1 自交深穿 → P2 布线拓扑 → P3 焊接/碎件（同批互比，无加权分）；缺读数的层取 INF 沉底并标注"
+  },
+  {
+   "name": "智能网格/局部重试实验/v4-腰身带-01/永不枯萎的世界-雪菜-休闲裙-v4-腰身带重试-v1.obj",
+   "group": "永不枯萎的世界与终焉之花-雪菜/休闲裙/生成源（tripo3d-p2）",
+   "source": "/_rigcheck/reports/part/永不枯萎的世界与终焉之花-雪菜/永不枯萎的世界-雪菜-休闲裙-v4-腰身带重试-v1_parts.json",
+   "metrics": {
+    "parts": 91,
+    "n_suspect": 12,
+    "nonmanifold": 953,
+    "flip": 141,
+    "boundary": 1683,
+    "components": 91,
+    "verts": 27720,
+    "faces": 31314
+   },
+   "struct_h": {
+    "body": 3,
+    "body_def": "chest_skirt",
+    "body_by_faces": 1,
+    "dom": {
+     "foot": 7,
+     "knee": 6,
+     "skirt": 1,
+     "chest": 0
+    },
+    "covers": {
+     "foot": false,
+     "knee": false,
+     "skirt": true,
+     "chest": true
+    },
+    "fingertip_part": 3,
+    "H1_body_whole": false,
+    "H2_foot_loose": true,
+    "H3_hand_on_body": true,
+    "skirt_loose": true,
+    "alts": {
+     "chest_skirt": {
+      "body": 3,
+      "covers": {
+       "foot": false,
+       "knee": false,
+       "skirt": true,
+       "chest": true
+      },
+      "H1_body_whole": false,
+      "H2_foot_loose": true,
+      "H3_hand_on_body": true,
+      "skirt_loose": true
+     },
+     "by_faces": {
+      "body": 1,
+      "covers": {
+       "foot": false,
+       "knee": false,
+       "skirt": true,
+       "chest": false
+      },
+      "H1_body_whole": false,
+      "H2_foot_loose": true,
+      "H3_hand_on_body": false,
+      "skirt_loose": false
+     },
+     "by_verts": {
+      "body": 0,
+      "covers": {
+       "foot": false,
+       "knee": false,
+       "skirt": false,
+       "chest": true
+      },
+      "H1_body_whole": false,
+      "H2_foot_loose": true,
+      "H3_hand_on_body": false,
+      "skirt_loose": true
+     },
+     "max_chest": {
+      "body": 0,
+      "covers": {
+       "foot": false,
+       "knee": false,
+       "skirt": false,
+       "chest": true
+      },
+      "H1_body_whole": false,
+      "H2_foot_loose": true,
+      "H3_hand_on_body": false,
+      "skirt_loose": true
+     },
+     "by_height": {
+      "body": 3,
+      "covers": {
+       "foot": false,
+       "knee": false,
+       "skirt": true,
+       "chest": true
+      },
+      "H1_body_whole": false,
+      "H2_foot_loose": true,
+      "H3_hand_on_body": true,
+      "skirt_loose": true
+     }
+    },
+    "H3_fragile": true,
+    "H1_any_def_pass": false
+   },
+   "gate_freshness": "missing",
+   "topo_freshness": "missing",
+   "si_freshness": "missing",
+   "sidecar_missing": [
+    "gate",
+    "topo",
+    "si"
+   ],
+   "freshness": "fresh",
+   "freshness_note": "",
+   "dup_n": 1,
+   "dup_of": "永不枯萎的世界-雪菜-休闲裙-v4-腰身带重试-v1",
+   "rank": 4,
+   "legacy_rank": 9,
+   "is_baseline": false,
+   "rank_trusted": 4,
+   "trusted": true,
+   "registered_baseline": "永不枯萎的世界-雪菜-休闲裙-v2-腰身带重试-v1",
+   "pointer_matches": false,
+   "basis": "按 ADR-016 分层：P0 结构/硬阻断 → P1 自交深穿 → P2 布线拓扑 → P3 焊接/碎件（同批互比，无加权分）；缺读数的层取 INF 沉底并标注"
+  },
+  {
    "name": "智能网格/永不枯萎的世界-雪菜-休闲裙-v1.obj",
    "group": "永不枯萎的世界与终焉之花-雪菜/休闲裙/生成源（tripo3d-p2）",
    "source": "/_rigcheck/reports/part/永不枯萎的世界与终焉之花-雪菜/永不枯萎的世界-雪菜-休闲裙-v1_parts.json",
@@ -211,7 +975,9 @@
     "faces": 28050
    },
    "struct_h": {
-    "body": 0,
+    "body": 2,
+    "body_def": "chest_skirt",
+    "body_by_faces": 0,
     "dom": {
      "foot": 5,
      "knee": 1,
@@ -221,14 +987,83 @@
     "covers": {
      "foot": false,
      "knee": false,
-     "skirt": false,
+     "skirt": true,
      "chest": true
     },
     "fingertip_part": 4,
     "H1_body_whole": false,
     "H2_foot_loose": true,
     "H3_hand_on_body": false,
-    "skirt_loose": true
+    "skirt_loose": true,
+    "alts": {
+     "chest_skirt": {
+      "body": 2,
+      "covers": {
+       "foot": false,
+       "knee": false,
+       "skirt": true,
+       "chest": true
+      },
+      "H1_body_whole": false,
+      "H2_foot_loose": true,
+      "H3_hand_on_body": false,
+      "skirt_loose": true
+     },
+     "by_faces": {
+      "body": 0,
+      "covers": {
+       "foot": false,
+       "knee": false,
+       "skirt": false,
+       "chest": true
+      },
+      "H1_body_whole": false,
+      "H2_foot_loose": true,
+      "H3_hand_on_body": false,
+      "skirt_loose": true
+     },
+     "by_verts": {
+      "body": 0,
+      "covers": {
+       "foot": false,
+       "knee": false,
+       "skirt": false,
+       "chest": true
+      },
+      "H1_body_whole": false,
+      "H2_foot_loose": true,
+      "H3_hand_on_body": false,
+      "skirt_loose": true
+     },
+     "max_chest": {
+      "body": 0,
+      "covers": {
+       "foot": false,
+       "knee": false,
+       "skirt": false,
+       "chest": true
+      },
+      "H1_body_whole": false,
+      "H2_foot_loose": true,
+      "H3_hand_on_body": false,
+      "skirt_loose": true
+     },
+     "by_height": {
+      "body": 2,
+      "covers": {
+       "foot": false,
+       "knee": false,
+       "skirt": true,
+       "chest": true
+      },
+      "H1_body_whole": false,
+      "H2_foot_loose": true,
+      "H3_hand_on_body": false,
+      "skirt_loose": true
+     }
+    },
+    "H3_fragile": false,
+    "H1_any_def_pass": false
    },
    "gate_freshness": "missing",
    "topo_freshness": "missing",
@@ -242,12 +1077,12 @@
    "freshness_note": "",
    "dup_n": 1,
    "dup_of": "永不枯萎的世界-雪菜-休闲裙-v1",
-   "rank": 2,
-   "legacy_rank": 2,
+   "rank": 7,
+   "legacy_rank": 5,
    "is_baseline": false,
-   "rank_trusted": 2,
+   "rank_trusted": 7,
    "trusted": true,
-   "registered_baseline": "",
+   "registered_baseline": "永不枯萎的世界-雪菜-休闲裙-v2-腰身带重试-v1",
    "pointer_matches": false,
    "basis": "按 ADR-016 分层：P0 结构/硬阻断 → P1 自交深穿 → P2 布线拓扑 → P3 焊接/碎件（同批互比，无加权分）；缺读数的层取 INF 沉底并标注"
   },
@@ -266,7 +1101,9 @@
     "faces": 28588
    },
    "struct_h": {
-    "body": 0,
+    "body": 2,
+    "body_def": "chest_skirt",
+    "body_by_faces": 0,
     "dom": {
      "foot": 1,
      "knee": 1,
@@ -276,14 +1113,83 @@
     "covers": {
      "foot": false,
      "knee": false,
-     "skirt": false,
+     "skirt": true,
      "chest": true
     },
     "fingertip_part": 3,
     "H1_body_whole": false,
     "H2_foot_loose": true,
     "H3_hand_on_body": false,
-    "skirt_loose": true
+    "skirt_loose": true,
+    "alts": {
+     "chest_skirt": {
+      "body": 2,
+      "covers": {
+       "foot": false,
+       "knee": false,
+       "skirt": true,
+       "chest": true
+      },
+      "H1_body_whole": false,
+      "H2_foot_loose": true,
+      "H3_hand_on_body": false,
+      "skirt_loose": true
+     },
+     "by_faces": {
+      "body": 0,
+      "covers": {
+       "foot": false,
+       "knee": false,
+       "skirt": false,
+       "chest": true
+      },
+      "H1_body_whole": false,
+      "H2_foot_loose": true,
+      "H3_hand_on_body": false,
+      "skirt_loose": true
+     },
+     "by_verts": {
+      "body": 0,
+      "covers": {
+       "foot": false,
+       "knee": false,
+       "skirt": false,
+       "chest": true
+      },
+      "H1_body_whole": false,
+      "H2_foot_loose": true,
+      "H3_hand_on_body": false,
+      "skirt_loose": true
+     },
+     "max_chest": {
+      "body": 0,
+      "covers": {
+       "foot": false,
+       "knee": false,
+       "skirt": false,
+       "chest": true
+      },
+      "H1_body_whole": false,
+      "H2_foot_loose": true,
+      "H3_hand_on_body": false,
+      "skirt_loose": true
+     },
+     "by_height": {
+      "body": 1,
+      "covers": {
+       "foot": true,
+       "knee": true,
+       "skirt": true,
+       "chest": false
+      },
+      "H1_body_whole": false,
+      "H2_foot_loose": false,
+      "H3_hand_on_body": false,
+      "skirt_loose": false
+     }
+    },
+    "H3_fragile": false,
+    "H1_any_def_pass": false
    },
    "gate_freshness": "missing",
    "topo_freshness": "missing",
@@ -297,12 +1203,12 @@
    "freshness_note": "",
    "dup_n": 1,
    "dup_of": "永不枯萎的世界-雪菜-休闲裙-v2",
-   "rank": 3,
-   "legacy_rank": 3,
+   "rank": 8,
+   "legacy_rank": 6,
    "is_baseline": false,
-   "rank_trusted": 3,
+   "rank_trusted": 8,
    "trusted": true,
-   "registered_baseline": "",
+   "registered_baseline": "永不枯萎的世界-雪菜-休闲裙-v2-腰身带重试-v1",
    "pointer_matches": false,
    "basis": "按 ADR-016 分层：P0 结构/硬阻断 → P1 自交深穿 → P2 布线拓扑 → P3 焊接/碎件（同批互比，无加权分）；缺读数的层取 INF 沉底并标注"
   },
@@ -321,7 +1227,9 @@
     "faces": 29706
    },
    "struct_h": {
-    "body": 0,
+    "body": 4,
+    "body_def": "chest_skirt",
+    "body_by_faces": 0,
     "dom": {
      "foot": 7,
      "knee": 3,
@@ -331,14 +1239,83 @@
     "covers": {
      "foot": false,
      "knee": false,
-     "skirt": false,
+     "skirt": true,
      "chest": true
     },
     "fingertip_part": 5,
     "H1_body_whole": false,
     "H2_foot_loose": true,
     "H3_hand_on_body": false,
-    "skirt_loose": true
+    "skirt_loose": true,
+    "alts": {
+     "chest_skirt": {
+      "body": 4,
+      "covers": {
+       "foot": false,
+       "knee": false,
+       "skirt": true,
+       "chest": true
+      },
+      "H1_body_whole": false,
+      "H2_foot_loose": true,
+      "H3_hand_on_body": false,
+      "skirt_loose": true
+     },
+     "by_faces": {
+      "body": 0,
+      "covers": {
+       "foot": false,
+       "knee": false,
+       "skirt": false,
+       "chest": true
+      },
+      "H1_body_whole": false,
+      "H2_foot_loose": true,
+      "H3_hand_on_body": false,
+      "skirt_loose": true
+     },
+     "by_verts": {
+      "body": 0,
+      "covers": {
+       "foot": false,
+       "knee": false,
+       "skirt": false,
+       "chest": true
+      },
+      "H1_body_whole": false,
+      "H2_foot_loose": true,
+      "H3_hand_on_body": false,
+      "skirt_loose": true
+     },
+     "max_chest": {
+      "body": 0,
+      "covers": {
+       "foot": false,
+       "knee": false,
+       "skirt": false,
+       "chest": true
+      },
+      "H1_body_whole": false,
+      "H2_foot_loose": true,
+      "H3_hand_on_body": false,
+      "skirt_loose": true
+     },
+     "by_height": {
+      "body": 3,
+      "covers": {
+       "foot": false,
+       "knee": true,
+       "skirt": true,
+       "chest": true
+      },
+      "H1_body_whole": true,
+      "H2_foot_loose": true,
+      "H3_hand_on_body": false,
+      "skirt_loose": true
+     }
+    },
+    "H3_fragile": false,
+    "H1_any_def_pass": true
    },
    "gate_freshness": "missing",
    "topo_freshness": "missing",
@@ -352,12 +1329,12 @@
    "freshness_note": "",
    "dup_n": 1,
    "dup_of": "永不枯萎的世界-雪菜-休闲裙-v3",
-   "rank": 4,
-   "legacy_rank": 4,
+   "rank": 10,
+   "legacy_rank": 8,
    "is_baseline": false,
-   "rank_trusted": 4,
+   "rank_trusted": 10,
    "trusted": true,
-   "registered_baseline": "",
+   "registered_baseline": "永不枯萎的世界-雪菜-休闲裙-v2-腰身带重试-v1",
    "pointer_matches": false,
    "basis": "按 ADR-016 分层：P0 结构/硬阻断 → P1 自交深穿 → P2 布线拓扑 → P3 焊接/碎件（同批互比，无加权分）；缺读数的层取 INF 沉底并标注"
   },
@@ -377,6 +1354,8 @@
    },
    "struct_h": {
     "body": 0,
+    "body_def": "chest_skirt",
+    "body_by_faces": 0,
     "dom": {
      "foot": 4,
      "knee": 0,
@@ -393,7 +1372,76 @@
     "H1_body_whole": true,
     "H2_foot_loose": true,
     "H3_hand_on_body": false,
-    "skirt_loose": false
+    "skirt_loose": false,
+    "alts": {
+     "chest_skirt": {
+      "body": 0,
+      "covers": {
+       "foot": false,
+       "knee": true,
+       "skirt": true,
+       "chest": true
+      },
+      "H1_body_whole": true,
+      "H2_foot_loose": true,
+      "H3_hand_on_body": false,
+      "skirt_loose": false
+     },
+     "by_faces": {
+      "body": 0,
+      "covers": {
+       "foot": false,
+       "knee": true,
+       "skirt": true,
+       "chest": true
+      },
+      "H1_body_whole": true,
+      "H2_foot_loose": true,
+      "H3_hand_on_body": false,
+      "skirt_loose": false
+     },
+     "by_verts": {
+      "body": 0,
+      "covers": {
+       "foot": false,
+       "knee": true,
+       "skirt": true,
+       "chest": true
+      },
+      "H1_body_whole": true,
+      "H2_foot_loose": true,
+      "H3_hand_on_body": false,
+      "skirt_loose": false
+     },
+     "max_chest": {
+      "body": 0,
+      "covers": {
+       "foot": false,
+       "knee": true,
+       "skirt": true,
+       "chest": true
+      },
+      "H1_body_whole": true,
+      "H2_foot_loose": true,
+      "H3_hand_on_body": false,
+      "skirt_loose": false
+     },
+     "by_height": {
+      "body": 0,
+      "covers": {
+       "foot": false,
+       "knee": true,
+       "skirt": true,
+       "chest": true
+      },
+      "H1_body_whole": true,
+      "H2_foot_loose": true,
+      "H3_hand_on_body": false,
+      "skirt_loose": false
+     }
+    },
+    "H3_fragile": false,
+    "H1_any_def_pass": true
    },
    "gate_freshness": "missing",
    "topo_freshness": "missing",
@@ -407,12 +1455,12 @@
    "freshness_note": "",
    "dup_n": 1,
    "dup_of": "永不枯萎的世界-雪菜-休闲裙-v4",
-   "rank": 1,
-   "legacy_rank": 1,
-   "is_baseline": true,
-   "rank_trusted": 1,
+   "rank": 2,
+   "legacy_rank": 4,
+   "is_baseline": false,
+   "rank_trusted": 2,
    "trusted": true,
-   "registered_baseline": "",
+   "registered_baseline": "永不枯萎的世界-雪菜-休闲裙-v2-腰身带重试-v1",
    "pointer_matches": false,
    "basis": "按 ADR-016 分层：P0 结构/硬阻断 → P1 自交深穿 → P2 布线拓扑 → P3 焊接/碎件（同批互比，无加权分）；缺读数的层取 INF 沉底并标注"
   },
@@ -431,7 +1479,9 @@
     "faces": 28681
    },
    "struct_h": {
-    "body": 0,
+    "body": 2,
+    "body_def": "chest_skirt",
+    "body_by_faces": 0,
     "dom": {
      "foot": 4,
      "knee": 5,
@@ -448,7 +1498,76 @@
     "H1_body_whole": false,
     "H2_foot_loose": true,
     "H3_hand_on_body": false,
-    "skirt_loose": true
+    "skirt_loose": false,
+    "alts": {
+     "chest_skirt": {
+      "body": 2,
+      "covers": {
+       "foot": false,
+       "knee": false,
+       "skirt": true,
+       "chest": true
+      },
+      "H1_body_whole": false,
+      "H2_foot_loose": true,
+      "H3_hand_on_body": false,
+      "skirt_loose": false
+     },
+     "by_faces": {
+      "body": 0,
+      "covers": {
+       "foot": false,
+       "knee": false,
+       "skirt": true,
+       "chest": true
+      },
+      "H1_body_whole": false,
+      "H2_foot_loose": true,
+      "H3_hand_on_body": false,
+      "skirt_loose": true
+     },
+     "by_verts": {
+      "body": 0,
+      "covers": {
+       "foot": false,
+       "knee": false,
+       "skirt": true,
+       "chest": true
+      },
+      "H1_body_whole": false,
+      "H2_foot_loose": true,
+      "H3_hand_on_body": false,
+      "skirt_loose": true
+     },
+     "max_chest": {
+      "body": 1,
+      "covers": {
+       "foot": false,
+       "knee": false,
+       "skirt": false,
+       "chest": true
+      },
+      "H1_body_whole": false,
+      "H2_foot_loose": true,
+      "H3_hand_on_body": false,
+      "skirt_loose": true
+     },
+     "by_height": {
+      "body": 5,
+      "covers": {
+       "foot": true,
+       "knee": true,
+       "skirt": true,
+       "chest": true
+      },
+      "H1_body_whole": true,
+      "H2_foot_loose": true,
+      "H3_hand_on_body": false,
+      "skirt_loose": true
+     }
+    },
+    "H3_fragile": false,
+    "H1_any_def_pass": true
    },
    "gate_freshness": "missing",
    "topo_freshness": "missing",
@@ -487,6 +1606,8 @@
    },
    "struct_h": {
     "body": 0,
+    "body_def": "chest_skirt",
+    "body_by_faces": 0,
     "dom": {
      "foot": 4,
      "knee": 1,
@@ -503,7 +1624,76 @@
     "H1_body_whole": false,
     "H2_foot_loose": true,
     "H3_hand_on_body": false,
-    "skirt_loose": false
+    "skirt_loose": false,
+    "alts": {
+     "chest_skirt": {
+      "body": 0,
+      "covers": {
+       "foot": false,
+       "knee": false,
+       "skirt": true,
+       "chest": true
+      },
+      "H1_body_whole": false,
+      "H2_foot_loose": true,
+      "H3_hand_on_body": false,
+      "skirt_loose": false
+     },
+     "by_faces": {
+      "body": 0,
+      "covers": {
+       "foot": false,
+       "knee": false,
+       "skirt": true,
+       "chest": true
+      },
+      "H1_body_whole": false,
+      "H2_foot_loose": true,
+      "H3_hand_on_body": false,
+      "skirt_loose": false
+     },
+     "by_verts": {
+      "body": 0,
+      "covers": {
+       "foot": false,
+       "knee": false,
+       "skirt": true,
+       "chest": true
+      },
+      "H1_body_whole": false,
+      "H2_foot_loose": true,
+      "H3_hand_on_body": false,
+      "skirt_loose": false
+     },
+     "max_chest": {
+      "body": 0,
+      "covers": {
+       "foot": false,
+       "knee": false,
+       "skirt": true,
+       "chest": true
+      },
+      "H1_body_whole": false,
+      "H2_foot_loose": true,
+      "H3_hand_on_body": false,
+      "skirt_loose": false
+     },
+     "by_height": {
+      "body": 0,
+      "covers": {
+       "foot": false,
+       "knee": false,
+       "skirt": true,
+       "chest": true
+      },
+      "H1_body_whole": false,
+      "H2_foot_loose": true,
+      "H3_hand_on_body": false,
+      "skirt_loose": false
+     }
+    },
+    "H3_fragile": false,
+    "H1_any_def_pass": false
    },
    "gate_freshness": "missing",
    "topo_freshness": "missing",
@@ -542,6 +1732,8 @@
    },
    "struct_h": {
     "body": 0,
+    "body_def": "chest_skirt",
+    "body_by_faces": 0,
     "dom": {
      "foot": 9,
      "knee": 4,
@@ -558,7 +1750,76 @@
     "H1_body_whole": false,
     "H2_foot_loose": true,
     "H3_hand_on_body": false,
-    "skirt_loose": false
+    "skirt_loose": false,
+    "alts": {
+     "chest_skirt": {
+      "body": 0,
+      "covers": {
+       "foot": false,
+       "knee": false,
+       "skirt": true,
+       "chest": true
+      },
+      "H1_body_whole": false,
+      "H2_foot_loose": true,
+      "H3_hand_on_body": false,
+      "skirt_loose": false
+     },
+     "by_faces": {
+      "body": 0,
+      "covers": {
+       "foot": false,
+       "knee": false,
+       "skirt": true,
+       "chest": true
+      },
+      "H1_body_whole": false,
+      "H2_foot_loose": true,
+      "H3_hand_on_body": false,
+      "skirt_loose": false
+     },
+     "by_verts": {
+      "body": 0,
+      "covers": {
+       "foot": false,
+       "knee": false,
+       "skirt": true,
+       "chest": true
+      },
+      "H1_body_whole": false,
+      "H2_foot_loose": true,
+      "H3_hand_on_body": false,
+      "skirt_loose": false
+     },
+     "max_chest": {
+      "body": 1,
+      "covers": {
+       "foot": false,
+       "knee": false,
+       "skirt": true,
+       "chest": true
+      },
+      "H1_body_whole": false,
+      "H2_foot_loose": true,
+      "H3_hand_on_body": false,
+      "skirt_loose": true
+     },
+     "by_height": {
+      "body": 4,
+      "covers": {
+       "foot": false,
+       "knee": true,
+       "skirt": true,
+       "chest": true
+      },
+      "H1_body_whole": true,
+      "H2_foot_loose": true,
+      "H3_hand_on_body": false,
+      "skirt_loose": true
+     }
+    },
+    "H3_fragile": false,
+    "H1_any_def_pass": true
    },
    "gate_freshness": "missing",
    "topo_freshness": "missing",
@@ -597,6 +1858,8 @@
    },
    "struct_h": {
     "body": 0,
+    "body_def": "chest_skirt",
+    "body_by_faces": 0,
     "dom": {
      "foot": 3,
      "knee": 2,
@@ -613,7 +1876,76 @@
     "H1_body_whole": false,
     "H2_foot_loose": true,
     "H3_hand_on_body": false,
-    "skirt_loose": false
+    "skirt_loose": false,
+    "alts": {
+     "chest_skirt": {
+      "body": 0,
+      "covers": {
+       "foot": false,
+       "knee": false,
+       "skirt": true,
+       "chest": true
+      },
+      "H1_body_whole": false,
+      "H2_foot_loose": true,
+      "H3_hand_on_body": false,
+      "skirt_loose": false
+     },
+     "by_faces": {
+      "body": 0,
+      "covers": {
+       "foot": false,
+       "knee": false,
+       "skirt": true,
+       "chest": true
+      },
+      "H1_body_whole": false,
+      "H2_foot_loose": true,
+      "H3_hand_on_body": false,
+      "skirt_loose": false
+     },
+     "by_verts": {
+      "body": 0,
+      "covers": {
+       "foot": false,
+       "knee": false,
+       "skirt": true,
+       "chest": true
+      },
+      "H1_body_whole": false,
+      "H2_foot_loose": true,
+      "H3_hand_on_body": false,
+      "skirt_loose": false
+     },
+     "max_chest": {
+      "body": 0,
+      "covers": {
+       "foot": false,
+       "knee": false,
+       "skirt": true,
+       "chest": true
+      },
+      "H1_body_whole": false,
+      "H2_foot_loose": true,
+      "H3_hand_on_body": false,
+      "skirt_loose": false
+     },
+     "by_height": {
+      "body": 0,
+      "covers": {
+       "foot": false,
+       "knee": false,
+       "skirt": true,
+       "chest": true
+      },
+      "H1_body_whole": false,
+      "H2_foot_loose": true,
+      "H3_hand_on_body": false,
+      "skirt_loose": false
+     }
+    },
+    "H3_fragile": false,
+    "H1_any_def_pass": false
    },
    "gate_freshness": "missing",
    "topo_freshness": "missing",
@@ -637,9 +1969,9 @@
    "basis": "按 ADR-016 分层：P0 结构/硬阻断 → P1 自交深穿 → P2 布线拓扑 → P3 焊接/碎件（同批互比，无加权分）；缺读数的层取 INF 沉底并标注"
   },
   {
-   "name": "智能网格/永不枯萎的世界-雪菜-睡衣-v1.obj",
+   "name": "睡衣/生成源（tripo3d-p2）/智能网格/永不枯萎的世界-雪菜-睡衣-v1.obj",
    "group": "永不枯萎的世界与终焉之花-雪菜/睡衣/生成源（tripo3d-p2）",
-   "source": "/_rigcheck/reports/part/永不枯萎的世界与终焉之花-雪菜/永不枯萎的世界-雪菜-睡衣-v1_parts.json",
+   "source": "/_rigcheck/reports/part/永不枯萎的世界与终焉之花-雪菜/永不枯萎的世界与终焉之花-雪菜__睡衣__生成源（tripo3d-p2）__智能网格__永不枯萎的世界-雪菜-睡衣-v1_parts.json",
    "metrics": {
     "parts": 80,
     "n_suspect": 10,
@@ -652,6 +1984,8 @@
    },
    "struct_h": {
     "body": 0,
+    "body_def": "chest_skirt",
+    "body_by_faces": 0,
     "dom": {
      "foot": 8,
      "knee": 27,
@@ -668,7 +2002,76 @@
     "H1_body_whole": false,
     "H2_foot_loose": true,
     "H3_hand_on_body": false,
-    "skirt_loose": true
+    "skirt_loose": true,
+    "alts": {
+     "chest_skirt": {
+      "body": 0,
+      "covers": {
+       "foot": false,
+       "knee": false,
+       "skirt": true,
+       "chest": true
+      },
+      "H1_body_whole": false,
+      "H2_foot_loose": true,
+      "H3_hand_on_body": false,
+      "skirt_loose": true
+     },
+     "by_faces": {
+      "body": 0,
+      "covers": {
+       "foot": false,
+       "knee": false,
+       "skirt": true,
+       "chest": true
+      },
+      "H1_body_whole": false,
+      "H2_foot_loose": true,
+      "H3_hand_on_body": false,
+      "skirt_loose": true
+     },
+     "by_verts": {
+      "body": 0,
+      "covers": {
+       "foot": false,
+       "knee": false,
+       "skirt": true,
+       "chest": true
+      },
+      "H1_body_whole": false,
+      "H2_foot_loose": true,
+      "H3_hand_on_body": false,
+      "skirt_loose": true
+     },
+     "max_chest": {
+      "body": 0,
+      "covers": {
+       "foot": false,
+       "knee": false,
+       "skirt": true,
+       "chest": true
+      },
+      "H1_body_whole": false,
+      "H2_foot_loose": true,
+      "H3_hand_on_body": false,
+      "skirt_loose": true
+     },
+     "by_height": {
+      "body": 10,
+      "covers": {
+       "foot": false,
+       "knee": false,
+       "skirt": true,
+       "chest": true
+      },
+      "H1_body_whole": false,
+      "H2_foot_loose": true,
+      "H3_hand_on_body": false,
+      "skirt_loose": true
+     }
+    },
+    "H3_fragile": false,
+    "H1_any_def_pass": false
    },
    "gate_freshness": "missing",
    "topo_freshness": "missing",
@@ -682,10 +2085,10 @@
    "freshness_note": "",
    "dup_n": 1,
    "dup_of": "永不枯萎的世界-雪菜-睡衣-v1",
-   "rank": 4,
-   "legacy_rank": 4,
+   "rank": 5,
+   "legacy_rank": 5,
    "is_baseline": false,
-   "rank_trusted": 4,
+   "rank_trusted": 5,
    "trusted": true,
    "registered_baseline": "",
    "pointer_matches": false,
@@ -707,6 +2110,8 @@
    },
    "struct_h": {
     "body": 0,
+    "body_def": "chest_skirt",
+    "body_by_faces": 0,
     "dom": {
      "foot": 7,
      "knee": 1,
@@ -723,7 +2128,76 @@
     "H1_body_whole": false,
     "H2_foot_loose": true,
     "H3_hand_on_body": false,
-    "skirt_loose": true
+    "skirt_loose": true,
+    "alts": {
+     "chest_skirt": {
+      "body": 0,
+      "covers": {
+       "foot": false,
+       "knee": false,
+       "skirt": true,
+       "chest": true
+      },
+      "H1_body_whole": false,
+      "H2_foot_loose": true,
+      "H3_hand_on_body": false,
+      "skirt_loose": true
+     },
+     "by_faces": {
+      "body": 0,
+      "covers": {
+       "foot": false,
+       "knee": false,
+       "skirt": true,
+       "chest": true
+      },
+      "H1_body_whole": false,
+      "H2_foot_loose": true,
+      "H3_hand_on_body": false,
+      "skirt_loose": true
+     },
+     "by_verts": {
+      "body": 0,
+      "covers": {
+       "foot": false,
+       "knee": false,
+       "skirt": true,
+       "chest": true
+      },
+      "H1_body_whole": false,
+      "H2_foot_loose": true,
+      "H3_hand_on_body": false,
+      "skirt_loose": true
+     },
+     "max_chest": {
+      "body": 0,
+      "covers": {
+       "foot": false,
+       "knee": false,
+       "skirt": true,
+       "chest": true
+      },
+      "H1_body_whole": false,
+      "H2_foot_loose": true,
+      "H3_hand_on_body": false,
+      "skirt_loose": true
+     },
+     "by_height": {
+      "body": 0,
+      "covers": {
+       "foot": false,
+       "knee": false,
+       "skirt": true,
+       "chest": true
+      },
+      "H1_body_whole": false,
+      "H2_foot_loose": true,
+      "H3_hand_on_body": false,
+      "skirt_loose": true
+     }
+    },
+    "H3_fragile": false,
+    "H1_any_def_pass": false
    },
    "gate_freshness": "missing",
    "topo_freshness": "missing",
@@ -761,7 +2235,9 @@
     "faces": 27475
    },
    "struct_h": {
-    "body": 0,
+    "body": 1,
+    "body_def": "chest_skirt",
+    "body_by_faces": 0,
     "dom": {
      "foot": 8,
      "knee": 16,
@@ -778,7 +2254,76 @@
     "H1_body_whole": false,
     "H2_foot_loose": true,
     "H3_hand_on_body": false,
-    "skirt_loose": true
+    "skirt_loose": true,
+    "alts": {
+     "chest_skirt": {
+      "body": 1,
+      "covers": {
+       "foot": false,
+       "knee": false,
+       "skirt": true,
+       "chest": true
+      },
+      "H1_body_whole": false,
+      "H2_foot_loose": true,
+      "H3_hand_on_body": false,
+      "skirt_loose": true
+     },
+     "by_faces": {
+      "body": 0,
+      "covers": {
+       "foot": false,
+       "knee": false,
+       "skirt": true,
+       "chest": true
+      },
+      "H1_body_whole": false,
+      "H2_foot_loose": true,
+      "H3_hand_on_body": false,
+      "skirt_loose": true
+     },
+     "by_verts": {
+      "body": 0,
+      "covers": {
+       "foot": false,
+       "knee": false,
+       "skirt": true,
+       "chest": true
+      },
+      "H1_body_whole": false,
+      "H2_foot_loose": true,
+      "H3_hand_on_body": false,
+      "skirt_loose": true
+     },
+     "max_chest": {
+      "body": 1,
+      "covers": {
+       "foot": false,
+       "knee": false,
+       "skirt": true,
+       "chest": true
+      },
+      "H1_body_whole": false,
+      "H2_foot_loose": true,
+      "H3_hand_on_body": false,
+      "skirt_loose": true
+     },
+     "by_height": {
+      "body": 1,
+      "covers": {
+       "foot": false,
+       "knee": false,
+       "skirt": true,
+       "chest": true
+      },
+      "H1_body_whole": false,
+      "H2_foot_loose": true,
+      "H3_hand_on_body": false,
+      "skirt_loose": true
+     }
+    },
+    "H3_fragile": false,
+    "H1_any_def_pass": false
    },
    "gate_freshness": "missing",
    "topo_freshness": "missing",
@@ -817,6 +2362,8 @@
    },
    "struct_h": {
     "body": 0,
+    "body_def": "chest_skirt",
+    "body_by_faces": 0,
     "dom": {
      "foot": 7,
      "knee": 16,
@@ -833,7 +2380,76 @@
     "H1_body_whole": false,
     "H2_foot_loose": true,
     "H3_hand_on_body": false,
-    "skirt_loose": true
+    "skirt_loose": true,
+    "alts": {
+     "chest_skirt": {
+      "body": 0,
+      "covers": {
+       "foot": false,
+       "knee": false,
+       "skirt": true,
+       "chest": true
+      },
+      "H1_body_whole": false,
+      "H2_foot_loose": true,
+      "H3_hand_on_body": false,
+      "skirt_loose": true
+     },
+     "by_faces": {
+      "body": 0,
+      "covers": {
+       "foot": false,
+       "knee": false,
+       "skirt": true,
+       "chest": true
+      },
+      "H1_body_whole": false,
+      "H2_foot_loose": true,
+      "H3_hand_on_body": false,
+      "skirt_loose": true
+     },
+     "by_verts": {
+      "body": 0,
+      "covers": {
+       "foot": false,
+       "knee": false,
+       "skirt": true,
+       "chest": true
+      },
+      "H1_body_whole": false,
+      "H2_foot_loose": true,
+      "H3_hand_on_body": false,
+      "skirt_loose": true
+     },
+     "max_chest": {
+      "body": 0,
+      "covers": {
+       "foot": false,
+       "knee": false,
+       "skirt": true,
+       "chest": true
+      },
+      "H1_body_whole": false,
+      "H2_foot_loose": true,
+      "H3_hand_on_body": false,
+      "skirt_loose": true
+     },
+     "by_height": {
+      "body": 0,
+      "covers": {
+       "foot": false,
+       "knee": false,
+       "skirt": true,
+       "chest": true
+      },
+      "H1_body_whole": false,
+      "H2_foot_loose": true,
+      "H3_hand_on_body": false,
+      "skirt_loose": true
+     }
+    },
+    "H3_fragile": false,
+    "H1_any_def_pass": false
    },
    "gate_freshness": "missing",
    "topo_freshness": "missing",
@@ -857,6 +2473,132 @@
    "basis": "按 ADR-016 分层：P0 结构/硬阻断 → P1 自交深穿 → P2 布线拓扑 → P3 焊接/碎件（同批互比，无加权分）；缺读数的层取 INF 沉底并标注"
   },
   {
+   "name": "睡衣/生成源（tripo3d-p2）/智能网格/睡衣-局部重试/永不枯萎的世界-雪菜-睡衣-v1.obj",
+   "group": "永不枯萎的世界与终焉之花-雪菜/睡衣/生成源（tripo3d-p2）",
+   "source": "/_rigcheck/reports/part/永不枯萎的世界与终焉之花-雪菜/永不枯萎的世界与终焉之花-雪菜__睡衣__生成源（tripo3d-p2）__智能网格__睡衣-局部重试__永不枯萎的世界-雪菜-睡衣-v1_parts.json",
+   "metrics": {
+    "parts": 81,
+    "n_suspect": 12,
+    "nonmanifold": 262,
+    "flip": 10,
+    "boundary": 1193,
+    "components": 81,
+    "verts": 26714,
+    "faces": 29142
+   },
+   "struct_h": {
+    "body": 0,
+    "body_def": "chest_skirt",
+    "body_by_faces": 0,
+    "dom": {
+     "foot": 5,
+     "knee": 24,
+     "skirt": 2,
+     "chest": 0
+    },
+    "covers": {
+     "foot": false,
+     "knee": false,
+     "skirt": true,
+     "chest": true
+    },
+    "fingertip_part": 8,
+    "H1_body_whole": false,
+    "H2_foot_loose": true,
+    "H3_hand_on_body": false,
+    "skirt_loose": true,
+    "alts": {
+     "chest_skirt": {
+      "body": 0,
+      "covers": {
+       "foot": false,
+       "knee": false,
+       "skirt": true,
+       "chest": true
+      },
+      "H1_body_whole": false,
+      "H2_foot_loose": true,
+      "H3_hand_on_body": false,
+      "skirt_loose": true
+     },
+     "by_faces": {
+      "body": 0,
+      "covers": {
+       "foot": false,
+       "knee": false,
+       "skirt": true,
+       "chest": true
+      },
+      "H1_body_whole": false,
+      "H2_foot_loose": true,
+      "H3_hand_on_body": false,
+      "skirt_loose": true
+     },
+     "by_verts": {
+      "body": 0,
+      "covers": {
+       "foot": false,
+       "knee": false,
+       "skirt": true,
+       "chest": true
+      },
+      "H1_body_whole": false,
+      "H2_foot_loose": true,
+      "H3_hand_on_body": false,
+      "skirt_loose": true
+     },
+     "max_chest": {
+      "body": 0,
+      "covers": {
+       "foot": false,
+       "knee": false,
+       "skirt": true,
+       "chest": true
+      },
+      "H1_body_whole": false,
+      "H2_foot_loose": true,
+      "H3_hand_on_body": false,
+      "skirt_loose": true
+     },
+     "by_height": {
+      "body": 10,
+      "covers": {
+       "foot": false,
+       "knee": false,
+       "skirt": true,
+       "chest": true
+      },
+      "H1_body_whole": false,
+      "H2_foot_loose": true,
+      "H3_hand_on_body": false,
+      "skirt_loose": true
+     }
+    },
+    "H3_fragile": false,
+    "H1_any_def_pass": false
+   },
+   "gate_freshness": "missing",
+   "topo_freshness": "missing",
+   "si_freshness": "missing",
+   "sidecar_missing": [
+    "gate",
+    "topo",
+    "si"
+   ],
+   "freshness": "fresh",
+   "freshness_note": "",
+   "dup_n": 1,
+   "dup_of": "永不枯萎的世界-雪菜-睡衣-v1",
+   "rank": 4,
+   "legacy_rank": 4,
+   "is_baseline": false,
+   "rank_trusted": 4,
+   "trusted": true,
+   "registered_baseline": "",
+   "pointer_matches": false,
+   "basis": "按 ADR-016 分层：P0 结构/硬阻断 → P1 自交深穿 → P2 布线拓扑 → P3 焊接/碎件（同批互比，无加权分）；缺读数的层取 INF 沉底并标注"
+  },
+  {
    "name": "智能网格/永不枯萎的世界-雪菜-蛋糕店员-v1.obj",
    "group": "永不枯萎的世界与终焉之花-雪菜/蛋糕店员/生成源（tripo3d-p2）",
    "source": "/_rigcheck/reports/part/永不枯萎的世界与终焉之花-雪菜/永不枯萎的世界-雪菜-蛋糕店员-v1_parts.json",
@@ -872,6 +2614,8 @@
    },
    "struct_h": {
     "body": 0,
+    "body_def": "chest_skirt",
+    "body_by_faces": 0,
     "dom": {
      "foot": 4,
      "knee": 18,
@@ -888,7 +2632,76 @@
     "H1_body_whole": false,
     "H2_foot_loose": true,
     "H3_hand_on_body": true,
-    "skirt_loose": true
+    "skirt_loose": true,
+    "alts": {
+     "chest_skirt": {
+      "body": 0,
+      "covers": {
+       "foot": false,
+       "knee": false,
+       "skirt": true,
+       "chest": true
+      },
+      "H1_body_whole": false,
+      "H2_foot_loose": true,
+      "H3_hand_on_body": true,
+      "skirt_loose": true
+     },
+     "by_faces": {
+      "body": 0,
+      "covers": {
+       "foot": false,
+       "knee": false,
+       "skirt": true,
+       "chest": true
+      },
+      "H1_body_whole": false,
+      "H2_foot_loose": true,
+      "H3_hand_on_body": true,
+      "skirt_loose": true
+     },
+     "by_verts": {
+      "body": 0,
+      "covers": {
+       "foot": false,
+       "knee": false,
+       "skirt": true,
+       "chest": true
+      },
+      "H1_body_whole": false,
+      "H2_foot_loose": true,
+      "H3_hand_on_body": true,
+      "skirt_loose": true
+     },
+     "max_chest": {
+      "body": 0,
+      "covers": {
+       "foot": false,
+       "knee": false,
+       "skirt": true,
+       "chest": true
+      },
+      "H1_body_whole": false,
+      "H2_foot_loose": true,
+      "H3_hand_on_body": true,
+      "skirt_loose": true
+     },
+     "by_height": {
+      "body": 4,
+      "covers": {
+       "foot": true,
+       "knee": true,
+       "skirt": true,
+       "chest": false
+      },
+      "H1_body_whole": false,
+      "H2_foot_loose": false,
+      "H3_hand_on_body": false,
+      "skirt_loose": true
+     }
+    },
+    "H3_fragile": true,
+    "H1_any_def_pass": false
    },
    "gate_freshness": "missing",
    "topo_freshness": "missing",
@@ -903,7 +2716,7 @@
    "dup_n": 1,
    "dup_of": "永不枯萎的世界-雪菜-蛋糕店员-v1",
    "rank": 1,
-   "legacy_rank": 1,
+   "legacy_rank": 2,
    "is_baseline": true,
    "rank_trusted": 1,
    "trusted": true,
@@ -912,9 +2725,9 @@
    "basis": "按 ADR-016 分层：P0 结构/硬阻断 → P1 自交深穿 → P2 布线拓扑 → P3 焊接/碎件（同批互比，无加权分）；缺读数的层取 INF 沉底并标注"
   },
   {
-   "name": "智能网格/永不枯萎的世界-雪菜-蛋糕店员-v2.obj",
+   "name": "蛋糕店员/生成源（tripo3d-p2）/智能网格/永不枯萎的世界-雪菜-蛋糕店员-v2.obj",
    "group": "永不枯萎的世界与终焉之花-雪菜/蛋糕店员/生成源（tripo3d-p2）",
-   "source": "/_rigcheck/reports/part/永不枯萎的世界与终焉之花-雪菜/永不枯萎的世界-雪菜-蛋糕店员-v2_parts.json",
+   "source": "/_rigcheck/reports/part/永不枯萎的世界与终焉之花-雪菜/永不枯萎的世界与终焉之花-雪菜__蛋糕店员__生成源（tripo3d-p2）__智能网格__永不枯萎的世界-雪菜-蛋糕店员-v2_parts.json",
    "metrics": {
     "parts": 86,
     "n_suspect": 7,
@@ -927,6 +2740,8 @@
    },
    "struct_h": {
     "body": 0,
+    "body_def": "chest_skirt",
+    "body_by_faces": 0,
     "dom": {
      "foot": 1,
      "knee": 1,
@@ -943,7 +2758,76 @@
     "H1_body_whole": false,
     "H2_foot_loose": true,
     "H3_hand_on_body": true,
-    "skirt_loose": true
+    "skirt_loose": true,
+    "alts": {
+     "chest_skirt": {
+      "body": 0,
+      "covers": {
+       "foot": false,
+       "knee": false,
+       "skirt": true,
+       "chest": true
+      },
+      "H1_body_whole": false,
+      "H2_foot_loose": true,
+      "H3_hand_on_body": true,
+      "skirt_loose": true
+     },
+     "by_faces": {
+      "body": 0,
+      "covers": {
+       "foot": false,
+       "knee": false,
+       "skirt": true,
+       "chest": true
+      },
+      "H1_body_whole": false,
+      "H2_foot_loose": true,
+      "H3_hand_on_body": true,
+      "skirt_loose": true
+     },
+     "by_verts": {
+      "body": 0,
+      "covers": {
+       "foot": false,
+       "knee": false,
+       "skirt": true,
+       "chest": true
+      },
+      "H1_body_whole": false,
+      "H2_foot_loose": true,
+      "H3_hand_on_body": true,
+      "skirt_loose": true
+     },
+     "max_chest": {
+      "body": 0,
+      "covers": {
+       "foot": false,
+       "knee": false,
+       "skirt": true,
+       "chest": true
+      },
+      "H1_body_whole": false,
+      "H2_foot_loose": true,
+      "H3_hand_on_body": true,
+      "skirt_loose": true
+     },
+     "by_height": {
+      "body": 0,
+      "covers": {
+       "foot": false,
+       "knee": false,
+       "skirt": true,
+       "chest": true
+      },
+      "H1_body_whole": false,
+      "H2_foot_loose": true,
+      "H3_hand_on_body": true,
+      "skirt_loose": true
+     }
+    },
+    "H3_fragile": false,
+    "H1_any_def_pass": false
    },
    "gate_freshness": "missing",
    "topo_freshness": "missing",
@@ -958,7 +2842,7 @@
    "dup_n": 1,
    "dup_of": "永不枯萎的世界-雪菜-蛋糕店员-v2",
    "rank": 2,
-   "legacy_rank": 3,
+   "legacy_rank": 4,
    "is_baseline": false,
    "rank_trusted": 2,
    "trusted": true,
@@ -982,6 +2866,8 @@
    },
    "struct_h": {
     "body": 0,
+    "body_def": "chest_skirt",
+    "body_by_faces": 0,
     "dom": {
      "foot": 2,
      "knee": 2,
@@ -998,7 +2884,76 @@
     "H1_body_whole": false,
     "H2_foot_loose": true,
     "H3_hand_on_body": false,
-    "skirt_loose": true
+    "skirt_loose": true,
+    "alts": {
+     "chest_skirt": {
+      "body": 0,
+      "covers": {
+       "foot": false,
+       "knee": false,
+       "skirt": true,
+       "chest": true
+      },
+      "H1_body_whole": false,
+      "H2_foot_loose": true,
+      "H3_hand_on_body": false,
+      "skirt_loose": true
+     },
+     "by_faces": {
+      "body": 0,
+      "covers": {
+       "foot": false,
+       "knee": false,
+       "skirt": true,
+       "chest": true
+      },
+      "H1_body_whole": false,
+      "H2_foot_loose": true,
+      "H3_hand_on_body": false,
+      "skirt_loose": true
+     },
+     "by_verts": {
+      "body": 0,
+      "covers": {
+       "foot": false,
+       "knee": false,
+       "skirt": true,
+       "chest": true
+      },
+      "H1_body_whole": false,
+      "H2_foot_loose": true,
+      "H3_hand_on_body": false,
+      "skirt_loose": true
+     },
+     "max_chest": {
+      "body": 0,
+      "covers": {
+       "foot": false,
+       "knee": false,
+       "skirt": true,
+       "chest": true
+      },
+      "H1_body_whole": false,
+      "H2_foot_loose": true,
+      "H3_hand_on_body": false,
+      "skirt_loose": true
+     },
+     "by_height": {
+      "body": 2,
+      "covers": {
+       "foot": true,
+       "knee": true,
+       "skirt": true,
+       "chest": true
+      },
+      "H1_body_whole": true,
+      "H2_foot_loose": false,
+      "H3_hand_on_body": false,
+      "skirt_loose": true
+     }
+    },
+    "H3_fragile": false,
+    "H1_any_def_pass": true
    },
    "gate_freshness": "missing",
    "topo_freshness": "missing",
@@ -1012,10 +2967,10 @@
    "freshness_note": "",
    "dup_n": 1,
    "dup_of": "永不枯萎的世界-雪菜-蛋糕店员-v3",
-   "rank": 4,
-   "legacy_rank": 4,
+   "rank": 5,
+   "legacy_rank": 5,
    "is_baseline": false,
-   "rank_trusted": 4,
+   "rank_trusted": 5,
    "trusted": true,
    "registered_baseline": "",
    "pointer_matches": false,
@@ -1036,7 +2991,9 @@
     "faces": 28608
    },
    "struct_h": {
-    "body": 0,
+    "body": 2,
+    "body_def": "chest_skirt",
+    "body_by_faces": 0,
     "dom": {
      "foot": 3,
      "knee": 10,
@@ -1053,7 +3010,76 @@
     "H1_body_whole": false,
     "H2_foot_loose": true,
     "H3_hand_on_body": false,
-    "skirt_loose": true
+    "skirt_loose": true,
+    "alts": {
+     "chest_skirt": {
+      "body": 2,
+      "covers": {
+       "foot": false,
+       "knee": false,
+       "skirt": true,
+       "chest": true
+      },
+      "H1_body_whole": false,
+      "H2_foot_loose": true,
+      "H3_hand_on_body": false,
+      "skirt_loose": true
+     },
+     "by_faces": {
+      "body": 0,
+      "covers": {
+       "foot": false,
+       "knee": false,
+       "skirt": true,
+       "chest": true
+      },
+      "H1_body_whole": false,
+      "H2_foot_loose": true,
+      "H3_hand_on_body": false,
+      "skirt_loose": true
+     },
+     "by_verts": {
+      "body": 0,
+      "covers": {
+       "foot": false,
+       "knee": false,
+       "skirt": true,
+       "chest": true
+      },
+      "H1_body_whole": false,
+      "H2_foot_loose": true,
+      "H3_hand_on_body": false,
+      "skirt_loose": true
+     },
+     "max_chest": {
+      "body": 0,
+      "covers": {
+       "foot": false,
+       "knee": false,
+       "skirt": true,
+       "chest": true
+      },
+      "H1_body_whole": false,
+      "H2_foot_loose": true,
+      "H3_hand_on_body": false,
+      "skirt_loose": true
+     },
+     "by_height": {
+      "body": 3,
+      "covers": {
+       "foot": true,
+       "knee": true,
+       "skirt": true,
+       "chest": false
+      },
+      "H1_body_whole": false,
+      "H2_foot_loose": false,
+      "H3_hand_on_body": false,
+      "skirt_loose": true
+     }
+    },
+    "H3_fragile": false,
+    "H1_any_def_pass": false
    },
    "gate_freshness": "missing",
    "topo_freshness": "missing",
@@ -1067,8 +3093,134 @@
    "freshness_note": "",
    "dup_n": 1,
    "dup_of": "永不枯萎的世界-雪菜-蛋糕店员-v4",
+   "rank": 4,
+   "legacy_rank": 3,
+   "is_baseline": false,
+   "rank_trusted": 4,
+   "trusted": true,
+   "registered_baseline": "",
+   "pointer_matches": false,
+   "basis": "按 ADR-016 分层：P0 结构/硬阻断 → P1 自交深穿 → P2 布线拓扑 → P3 焊接/碎件（同批互比，无加权分）；缺读数的层取 INF 沉底并标注"
+  },
+  {
+   "name": "蛋糕店员/生成源（tripo3d-p2）/智能网格/蛋糕店员-局部重试/永不枯萎的世界-雪菜-蛋糕店员-v2.obj",
+   "group": "永不枯萎的世界与终焉之花-雪菜/蛋糕店员/生成源（tripo3d-p2）",
+   "source": "/_rigcheck/reports/part/永不枯萎的世界与终焉之花-雪菜/永不枯萎的世界与终焉之花-雪菜__蛋糕店员__生成源（tripo3d-p2）__智能网格__蛋糕店员-局部重试__永不枯萎的世界-雪菜-蛋糕店员-v2_parts.json",
+   "metrics": {
+    "parts": 95,
+    "n_suspect": 4,
+    "nonmanifold": 53,
+    "flip": 231,
+    "boundary": 6354,
+    "components": 95,
+    "verts": 28348,
+    "faces": 29326
+   },
+   "struct_h": {
+    "body": 0,
+    "body_def": "chest_skirt",
+    "body_by_faces": 0,
+    "dom": {
+     "foot": 1,
+     "knee": 1,
+     "skirt": 2,
+     "chest": 0
+    },
+    "covers": {
+     "foot": false,
+     "knee": false,
+     "skirt": true,
+     "chest": true
+    },
+    "fingertip_part": 6,
+    "H1_body_whole": false,
+    "H2_foot_loose": true,
+    "H3_hand_on_body": false,
+    "skirt_loose": true,
+    "alts": {
+     "chest_skirt": {
+      "body": 0,
+      "covers": {
+       "foot": false,
+       "knee": false,
+       "skirt": true,
+       "chest": true
+      },
+      "H1_body_whole": false,
+      "H2_foot_loose": true,
+      "H3_hand_on_body": false,
+      "skirt_loose": true
+     },
+     "by_faces": {
+      "body": 0,
+      "covers": {
+       "foot": false,
+       "knee": false,
+       "skirt": true,
+       "chest": true
+      },
+      "H1_body_whole": false,
+      "H2_foot_loose": true,
+      "H3_hand_on_body": false,
+      "skirt_loose": true
+     },
+     "by_verts": {
+      "body": 0,
+      "covers": {
+       "foot": false,
+       "knee": false,
+       "skirt": true,
+       "chest": true
+      },
+      "H1_body_whole": false,
+      "H2_foot_loose": true,
+      "H3_hand_on_body": false,
+      "skirt_loose": true
+     },
+     "max_chest": {
+      "body": 0,
+      "covers": {
+       "foot": false,
+       "knee": false,
+       "skirt": true,
+       "chest": true
+      },
+      "H1_body_whole": false,
+      "H2_foot_loose": true,
+      "H3_hand_on_body": false,
+      "skirt_loose": true
+     },
+     "by_height": {
+      "body": 1,
+      "covers": {
+       "foot": true,
+       "knee": true,
+       "skirt": true,
+       "chest": false
+      },
+      "H1_body_whole": false,
+      "H2_foot_loose": false,
+      "H3_hand_on_body": false,
+      "skirt_loose": true
+     }
+    },
+    "H3_fragile": false,
+    "H1_any_def_pass": false
+   },
+   "gate_freshness": "missing",
+   "topo_freshness": "missing",
+   "si_freshness": "missing",
+   "sidecar_missing": [
+    "gate",
+    "topo",
+    "si"
+   ],
+   "freshness": "fresh",
+   "freshness_note": "",
+   "dup_n": 1,
+   "dup_of": "永不枯萎的世界-雪菜-蛋糕店员-v2",
    "rank": 3,
-   "legacy_rank": 2,
+   "legacy_rank": 1,
    "is_baseline": false,
    "rank_trusted": 3,
    "trusted": true,
