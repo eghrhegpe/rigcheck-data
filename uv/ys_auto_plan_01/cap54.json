@@ -1,0 +1,391 @@
+{
+  "source": "rigcheck-assets\\永不枯萎的世界与终焉之花-雪菜\\.work\\foot_group_17\\side50.obj",
+  "before": {
+    "label": "",
+    "faces": 52267,
+    "charts": 392,
+    "area_mm2": 1138838.6,
+    "seam_len_mm": 14693.9,
+    "seam_per_sqrt_area": 13.7691,
+    "seam_edges": 2384,
+    "uv_gap_len_mm": 26614.5,
+    "uv_gap_per_sqrt_area": 24.9395,
+    "uv_gap_edges": 4348,
+    "uv_gap_on_crease_mm": 14020.4,
+    "uv_gap_on_crease_frac": 0.527,
+    "uv_gap_vis_mm": 2704.4,
+    "dist_p50": 1.078,
+    "dist_p95": 1.511,
+    "dist_p99": 1.989,
+    "dist_max": 5.574,
+    "seam_on_crease_frac": 0.472,
+    "seam_on_crease_mm": 6935.1,
+    "crease_edges": 14602,
+    "front_area_frac": 0.307,
+    "seam_front_mm": 3748.8,
+    "seam_front_frac": 0.255,
+    "seam_front_enrich": 0.83,
+    "vis_area_frac": 0.272,
+    "seam_vis_mm": 1737.4,
+    "seam_vis_frac": 0.118,
+    "seam_vis_enrich": 0.43,
+    "regions": {
+      "other": 357,
+      "skirt": 26,
+      "sleeve": 6,
+      "torso": 3
+    },
+    "overlap_pairs": 0,
+    "degenerate_triangles": 0,
+    "canonical_flipped_faces": 199,
+    "flipped_faces": 0
+  },
+  "after": {
+    "label": "",
+    "faces": 52267,
+    "charts": 402,
+    "area_mm2": 1138838.6,
+    "seam_len_mm": 15215.9,
+    "seam_per_sqrt_area": 14.2583,
+    "seam_edges": 2468,
+    "uv_gap_len_mm": 27006.5,
+    "uv_gap_per_sqrt_area": 25.3068,
+    "uv_gap_edges": 4408,
+    "uv_gap_on_crease_mm": 14235.9,
+    "uv_gap_on_crease_frac": 0.527,
+    "uv_gap_vis_mm": 2684.9,
+    "dist_p50": 1.078,
+    "dist_p95": 1.51,
+    "dist_p99": 1.989,
+    "dist_max": 5.448,
+    "seam_on_crease_frac": 0.475,
+    "seam_on_crease_mm": 7223.5,
+    "crease_edges": 14602,
+    "front_area_frac": 0.307,
+    "seam_front_mm": 3893.0,
+    "seam_front_frac": 0.256,
+    "seam_front_enrich": 0.83,
+    "vis_area_frac": 0.272,
+    "seam_vis_mm": 1727.3,
+    "seam_vis_frac": 0.114,
+    "seam_vis_enrich": 0.42,
+    "regions": {
+      "other": 367,
+      "skirt": 26,
+      "sleeve": 6,
+      "torso": 3
+    },
+    "overlap_pairs": 0,
+    "degenerate_triangles": 0,
+    "canonical_flipped_faces": 199,
+    "flipped_faces": 0
+  },
+  "history": [
+    {
+      "accepted": 1,
+      "candidates": [
+        {
+          "fraction": 0.1,
+          "bias": 0.5,
+          "crease": 10.0,
+          "strength": 16,
+          "guides": 337,
+          "isolated": [
+            381
+          ],
+          "reject": "no strand candidate preserves forward samples"
+        },
+        {
+          "fraction": 0.1,
+          "bias": 0.5,
+          "crease": 10.0,
+          "strength": 19,
+          "guides": 337,
+          "isolated": [
+            381
+          ],
+          "reject": "no strand candidate preserves forward samples"
+        },
+        {
+          "fraction": 0.1,
+          "bias": 0.5,
+          "crease": 10.0,
+          "strength": 22,
+          "guides": 337,
+          "isolated": [
+            381
+          ],
+          "protection": {
+            "initial_reversals": 102,
+            "new_reversals": 0,
+            "split_faces": [
+              1611,
+              1613,
+              1794,
+              3840,
+              3844,
+              3913,
+              3914,
+              3923,
+              3925,
+              18664,
+              18665,
+              18666,
+              19265,
+              19268,
+              19439,
+              19440,
+              37424,
+              37429,
+              37430,
+              37440,
+              38067,
+              38068,
+              38070,
+              38072
+            ],
+            "stats": {
+              "samples": 5027,
+              "error_deg": 19.568082501157566,
+              "rev90": 0.01369703372494155,
+              "rev120": 0.007704059630163597
+            }
+          },
+          "samples": 5027,
+          "error_deg": 19.568082501157576,
+          "rev90": 0.01369703372494155,
+          "rev120": 0.007704059630163597,
+          "length_mm": 4112.499460659896,
+          "visible_mm": 519.609187029038,
+          "islands": 67
+        },
+        {
+          "fraction": 0.12,
+          "bias": 1.0,
+          "crease": 16.0,
+          "strength": 16,
+          "guides": 345,
+          "isolated": [
+            381
+          ],
+          "reject": "no strand candidate preserves forward samples"
+        },
+        {
+          "fraction": 0.12,
+          "bias": 1.0,
+          "crease": 16.0,
+          "strength": 19,
+          "guides": 345,
+          "isolated": [
+            381
+          ],
+          "reject": "no strand candidate preserves forward samples"
+        },
+        {
+          "fraction": 0.12,
+          "bias": 1.0,
+          "crease": 16.0,
+          "strength": 22,
+          "guides": 345,
+          "isolated": [
+            381
+          ],
+          "protection": {
+            "initial_reversals": 95,
+            "new_reversals": 0,
+            "split_faces": [
+              19748
+            ],
+            "stats": {
+              "samples": 5027,
+              "error_deg": 19.415177122138843,
+              "rev90": 0.01171252401547367,
+              "rev120": 0.006319633492705775
+            }
+          },
+          "samples": 5027,
+          "error_deg": 19.415177122138857,
+          "rev90": 0.01171252401547367,
+          "rev120": 0.006319633492705775,
+          "length_mm": 4136.024646282605,
+          "visible_mm": 487.43166388371117,
+          "islands": 57
+        },
+        {
+          "fraction": 0.14,
+          "bias": 0.75,
+          "crease": 8.0,
+          "strength": 16,
+          "guides": 335,
+          "isolated": [
+            381
+          ],
+          "reject": "no strand candidate preserves forward samples"
+        },
+        {
+          "fraction": 0.14,
+          "bias": 0.75,
+          "crease": 8.0,
+          "strength": 19,
+          "guides": 335,
+          "isolated": [
+            381
+          ],
+          "reject": "no strand candidate preserves forward samples"
+        },
+        {
+          "fraction": 0.14,
+          "bias": 0.75,
+          "crease": 8.0,
+          "strength": 22,
+          "guides": 335,
+          "isolated": [
+            381
+          ],
+          "protection": {
+            "initial_reversals": 225,
+            "new_reversals": 0,
+            "split_faces": [
+              1611,
+              1613,
+              1726,
+              1791,
+              3874,
+              3875,
+              3876,
+              3895,
+              3898,
+              3901,
+              3904,
+              3906,
+              3910,
+              4319,
+              4334,
+              19265,
+              19268,
+              19439,
+              19440,
+              19654,
+              19655,
+              19678,
+              19685,
+              19686,
+              19694,
+              19929,
+              19930,
+              19931,
+              20611,
+              20615,
+              20616,
+              20619,
+              25087,
+              25091,
+              25092,
+              38201,
+              38388,
+              38389,
+              38390,
+              38445,
+              38446,
+              38447,
+              38449,
+              38459,
+              38460,
+              38489,
+              38490,
+              38499,
+              38500,
+              38507,
+              38508,
+              38513,
+              41579,
+              41580,
+              41581,
+              41582,
+              41591,
+              41597,
+              41598
+            ],
+            "stats": {
+              "samples": 5027,
+              "error_deg": 19.665495383416896,
+              "rev90": 0.007153097037472697,
+              "rev120": 0.0027933317892241297
+            }
+          },
+          "samples": 5027,
+          "error_deg": 19.66549538341689,
+          "rev90": 0.007153097037472697,
+          "rev120": 0.0027933317892241297,
+          "length_mm": 4360.306823643518,
+          "visible_mm": 526.3431871581148,
+          "islands": 79
+        }
+      ],
+      "winner": 5
+    }
+  ],
+  "scope": "crown",
+  "edge_only": false,
+  "pair_nonmanifold": false,
+  "long_first": false,
+  "limit": 2.0,
+  "recut": false,
+  "group_size": 2,
+  "small_first": false,
+  "boundary_weld": false,
+  "stretch_delta": null,
+  "tail_slits": false,
+  "slit_rounds": 0,
+  "local_slit": false,
+  "arap": false,
+  "geometry": "FAIL_GEOM",
+  "semantic": "PASS",
+  "reasons": [
+    "片数 402>200"
+  ],
+  "directions": {
+    "cap": [
+      {
+        "samples": 5027,
+        "error_deg": 20.080939803949274,
+        "rev90": 0.022478201971839185,
+        "rev120": 0.009900869455504469
+      },
+      {
+        "samples": 5027,
+        "error_deg": 19.415171659573552,
+        "rev90": 0.01171252401547367,
+        "rev120": 0.006319633492705775
+      }
+    ],
+    "tail": [
+      {
+        "samples": 3415,
+        "error_deg": 21.477933643487198,
+        "rev90": 0.012750281495571603,
+        "rev120": 0.003262169931672864
+      },
+      {
+        "samples": 3415,
+        "error_deg": 21.477934891157627,
+        "rev90": 0.012750281495571603,
+        "rev120": 0.003262169931672864
+      }
+    ],
+    "fringe": [
+      {
+        "samples": 60,
+        "error_deg": 7.5701844503586715,
+        "rev90": 0.0,
+        "rev120": 0.0
+      },
+      {
+        "samples": 60,
+        "error_deg": 7.5701798876210855,
+        "rev90": 0.0,
+        "rev120": 0.0
+      }
+    ]
+  }
+}

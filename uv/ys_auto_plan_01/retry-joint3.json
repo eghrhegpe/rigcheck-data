@@ -1,0 +1,123 @@
+{
+  "source": "rigcheck-assets\\永不枯萎的世界与终焉之花-雪菜\\休闲裙\\.work\\uv_trial\\auto_plan_01\\retry\\recut2.obj",
+  "before": {
+    "label": "",
+    "faces": 52267,
+    "charts": 648,
+    "area_mm2": 1138838.6,
+    "seam_len_mm": 34692.0,
+    "seam_per_sqrt_area": 32.5086,
+    "seam_edges": 5371,
+    "uv_gap_len_mm": 46986.6,
+    "uv_gap_per_sqrt_area": 44.0294,
+    "uv_gap_edges": 7562,
+    "uv_gap_on_crease_mm": 22586.9,
+    "uv_gap_on_crease_frac": 0.481,
+    "uv_gap_vis_mm": 6848.7,
+    "dist_p50": 1.076,
+    "dist_p95": 1.473,
+    "dist_p99": 1.872,
+    "dist_max": 4.923,
+    "seam_on_crease_frac": 0.426,
+    "seam_on_crease_mm": 14793.7,
+    "crease_edges": 14602,
+    "front_area_frac": 0.307,
+    "seam_front_mm": 9919.5,
+    "seam_front_frac": 0.286,
+    "seam_front_enrich": 0.93,
+    "vis_area_frac": 0.272,
+    "seam_vis_mm": 5833.5,
+    "seam_vis_frac": 0.168,
+    "seam_vis_enrich": 0.62,
+    "regions": {
+      "other": 576,
+      "skirt": 37,
+      "sleeve": 6,
+      "torso": 29
+    },
+    "overlap_pairs": 0,
+    "degenerate_triangles": 0,
+    "canonical_flipped_faces": 199,
+    "flipped_faces": 0
+  },
+  "after": {
+    "label": "",
+    "faces": 52267,
+    "charts": 648,
+    "area_mm2": 1138838.6,
+    "seam_len_mm": 34692.0,
+    "seam_per_sqrt_area": 32.5086,
+    "seam_edges": 5371,
+    "uv_gap_len_mm": 46986.6,
+    "uv_gap_per_sqrt_area": 44.0294,
+    "uv_gap_edges": 7562,
+    "uv_gap_on_crease_mm": 22586.9,
+    "uv_gap_on_crease_frac": 0.481,
+    "uv_gap_vis_mm": 6848.7,
+    "dist_p50": 1.076,
+    "dist_p95": 1.473,
+    "dist_p99": 1.872,
+    "dist_max": 4.923,
+    "seam_on_crease_frac": 0.426,
+    "seam_on_crease_mm": 14793.7,
+    "crease_edges": 14602,
+    "front_area_frac": 0.307,
+    "seam_front_mm": 9919.5,
+    "seam_front_frac": 0.286,
+    "seam_front_enrich": 0.93,
+    "vis_area_frac": 0.272,
+    "seam_vis_mm": 5833.5,
+    "seam_vis_frac": 0.168,
+    "seam_vis_enrich": 0.62,
+    "regions": {
+      "other": 576,
+      "skirt": 37,
+      "sleeve": 6,
+      "torso": 29
+    },
+    "overlap_pairs": 0,
+    "degenerate_triangles": 0,
+    "canonical_flipped_faces": 199,
+    "flipped_faces": 0
+  },
+  "history": [
+    {
+      "pairs": 40,
+      "accepted": 0,
+      "single": 0,
+      "rejected_exact": 0
+    },
+    {
+      "pairs": 33,
+      "accepted": 0,
+      "single": 0,
+      "rejected_exact": 0
+    },
+    {
+      "pairs": 32,
+      "accepted": 0,
+      "single": 0,
+      "rejected_exact": 0
+    },
+    {
+      "pairs": 29,
+      "accepted": 0,
+      "single": 0,
+      "rejected_exact": 0
+    },
+    {
+      "pairs": 26,
+      "accepted": 0,
+      "single": 0,
+      "rejected_exact": 0
+    }
+  ],
+  "limit": 2.0,
+  "recut": true,
+  "group_size": 3,
+  "geometry": "FAIL_GEOM",
+  "semantic": "PASS",
+  "reasons": [
+    "片数 648>200"
+  ]
+}

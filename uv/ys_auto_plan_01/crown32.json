@@ -1,0 +1,293 @@
+{
+  "source": "rigcheck-assets\\永不枯萎的世界与终焉之花-雪菜\\.work\\foot_group_17\\cap31.obj",
+  "before": {
+    "label": "",
+    "faces": 52267,
+    "charts": 448,
+    "area_mm2": 1138838.6,
+    "seam_len_mm": 20025.8,
+    "seam_per_sqrt_area": 18.7654,
+    "seam_edges": 3571,
+    "uv_gap_len_mm": 32647.6,
+    "uv_gap_per_sqrt_area": 30.5929,
+    "uv_gap_edges": 5644,
+    "uv_gap_on_crease_mm": 17545.4,
+    "uv_gap_on_crease_frac": 0.537,
+    "uv_gap_vis_mm": 3560.2,
+    "dist_p50": 1.081,
+    "dist_p95": 1.584,
+    "dist_p99": 2.103,
+    "dist_max": 5.448,
+    "seam_on_crease_frac": 0.524,
+    "seam_on_crease_mm": 10494.1,
+    "crease_edges": 14602,
+    "front_area_frac": 0.307,
+    "seam_front_mm": 5461.2,
+    "seam_front_frac": 0.273,
+    "seam_front_enrich": 0.89,
+    "vis_area_frac": 0.272,
+    "seam_vis_mm": 2440.7,
+    "seam_vis_frac": 0.122,
+    "seam_vis_enrich": 0.45,
+    "regions": {
+      "other": 408,
+      "skirt": 31,
+      "sleeve": 6,
+      "torso": 3
+    },
+    "overlap_pairs": 0,
+    "degenerate_triangles": 0,
+    "canonical_flipped_faces": 199,
+    "flipped_faces": 0
+  },
+  "after": {
+    "label": "",
+    "faces": 52267,
+    "charts": 427,
+    "area_mm2": 1138838.6,
+    "seam_len_mm": 17681.4,
+    "seam_per_sqrt_area": 16.5686,
+    "seam_edges": 3109,
+    "uv_gap_len_mm": 30622.0,
+    "uv_gap_per_sqrt_area": 28.6948,
+    "uv_gap_edges": 5270,
+    "uv_gap_on_crease_mm": 15946.7,
+    "uv_gap_on_crease_frac": 0.521,
+    "uv_gap_vis_mm": 3145.3,
+    "dist_p50": 1.078,
+    "dist_p95": 1.565,
+    "dist_p99": 2.103,
+    "dist_max": 5.574,
+    "seam_on_crease_frac": 0.482,
+    "seam_on_crease_mm": 8514.2,
+    "crease_edges": 14602,
+    "front_area_frac": 0.307,
+    "seam_front_mm": 4472.7,
+    "seam_front_frac": 0.253,
+    "seam_front_enrich": 0.82,
+    "vis_area_frac": 0.272,
+    "seam_vis_mm": 2100.2,
+    "seam_vis_frac": 0.119,
+    "seam_vis_enrich": 0.44,
+    "regions": {
+      "other": 387,
+      "skirt": 31,
+      "sleeve": 6,
+      "torso": 3
+    },
+    "overlap_pairs": 0,
+    "degenerate_triangles": 0,
+    "canonical_flipped_faces": 199,
+    "flipped_faces": 0
+  },
+  "history": [
+    {
+      "accepted": 1,
+      "candidates": [
+        {
+          "fraction": 0.08,
+          "bias": 1.0,
+          "crease": 2.0,
+          "strength": 16,
+          "guides": 320,
+          "isolated": [
+            381
+          ],
+          "samples": 5027,
+          "error_deg": 30.331348759848588,
+          "rev90": 0.0590208107074841,
+          "rev120": 0.020354813764776512,
+          "reject": "direction"
+        },
+        {
+          "fraction": 0.08,
+          "bias": 1.0,
+          "crease": 2.0,
+          "strength": 19,
+          "guides": 320,
+          "isolated": [
+            381
+          ],
+          "samples": 5027,
+          "error_deg": 23.068138703534302,
+          "rev90": 0.04110175704566032,
+          "rev120": 0.014839116163955918,
+          "reject": "stretch or overlap"
+        },
+        {
+          "fraction": 0.08,
+          "bias": 1.0,
+          "crease": 2.0,
+          "strength": 22,
+          "guides": 320,
+          "isolated": [
+            381
+          ],
+          "samples": 5027,
+          "error_deg": 22.9563279851898,
+          "rev90": 0.03546197421202232,
+          "rev120": 0.013820244404958989,
+          "reject": "stretch or overlap"
+        },
+        {
+          "fraction": 0.04,
+          "bias": 1.0,
+          "crease": 7.0,
+          "strength": 16,
+          "guides": 328,
+          "isolated": [
+            381
+          ],
+          "samples": 5027,
+          "error_deg": 26.3425692393971,
+          "rev90": 0.04914872907741107,
+          "rev120": 0.01903124694752108,
+          "reject": "direction"
+        },
+        {
+          "fraction": 0.04,
+          "bias": 1.0,
+          "crease": 7.0,
+          "strength": 19,
+          "guides": 328,
+          "isolated": [
+            381
+          ],
+          "samples": 5027,
+          "error_deg": 21.14328944559445,
+          "rev90": 0.02463333339849318,
+          "rev120": 0.010472057328110133,
+          "length_mm": 3824.4418452261816,
+          "visible_mm": 547.7564721453848,
+          "islands": 49
+        },
+        {
+          "fraction": 0.04,
+          "bias": 1.0,
+          "crease": 7.0,
+          "strength": 22,
+          "guides": 328,
+          "isolated": [
+            381
+          ],
+          "samples": 5027,
+          "error_deg": 20.384931557288155,
+          "rev90": 0.021360773361409954,
+          "rev120": 0.009926556484419055,
+          "length_mm": 3939.4912199104792,
+          "visible_mm": 547.7564721453848,
+          "islands": 51
+        },
+        {
+          "fraction": 0.12,
+          "bias": 0.5,
+          "crease": 12.0,
+          "strength": 16,
+          "guides": 343,
+          "isolated": [
+            381
+          ],
+          "samples": 5027,
+          "error_deg": 26.84497936177618,
+          "rev90": 0.0451917780852932,
+          "rev120": 0.01670608495641902,
+          "reject": "direction"
+        },
+        {
+          "fraction": 0.12,
+          "bias": 0.5,
+          "crease": 12.0,
+          "strength": 19,
+          "guides": 343,
+          "isolated": [
+            381
+          ],
+          "samples": 5027,
+          "error_deg": 24.817908916717023,
+          "rev90": 0.03311815000427778,
+          "rev120": 0.010909904207600383,
+          "reject": "stretch or overlap"
+        },
+        {
+          "fraction": 0.12,
+          "bias": 0.5,
+          "crease": 12.0,
+          "strength": 22,
+          "guides": 343,
+          "isolated": [
+            381
+          ],
+          "samples": 5027,
+          "error_deg": 20.448246537629846,
+          "rev90": 0.02150152961080009,
+          "rev120": 0.00939532427798143,
+          "length_mm": 4213.027703666042,
+          "visible_mm": 602.4536937148619,
+          "islands": 53
+        }
+      ],
+      "winner": 4
+    }
+  ],
+  "scope": "crown",
+  "edge_only": false,
+  "pair_nonmanifold": false,
+  "long_first": false,
+  "limit": 2.0,
+  "recut": false,
+  "group_size": 2,
+  "small_first": false,
+  "boundary_weld": false,
+  "stretch_delta": null,
+  "tail_slits": false,
+  "slit_rounds": 0,
+  "geometry": "FAIL_GEOM",
+  "semantic": "PASS",
+  "reasons": [
+    "片数 427>200"
+  ],
+  "directions": {
+    "cap": [
+      {
+        "samples": 5027,
+        "error_deg": 25.630300429437984,
+        "rev90": 0.05349599173436422,
+        "rev120": 0.0289310567843518
+      },
+      {
+        "samples": 5027,
+        "error_deg": 21.143278124725043,
+        "rev90": 0.02463333339849318,
+        "rev120": 0.010472057328110133
+      }
+    ],
+    "tail": [
+      {
+        "samples": 3415,
+        "error_deg": 21.47792770630294,
+        "rev90": 0.012750281495571603,
+        "rev120": 0.003262169931672864
+      },
+      {
+        "samples": 3415,
+        "error_deg": 21.47793176457419,
+        "rev90": 0.012750281495571603,
+        "rev120": 0.003262169931672864
+      }
+    ],
+    "fringe": [
+      {
+        "samples": 60,
+        "error_deg": 10.835875252879548,
+        "rev90": 0.0,
+        "rev120": 0.0
+      },
+      {
+        "samples": 60,
+        "error_deg": 10.835886346868712,
+        "rev90": 0.0,
+        "rev120": 0.0
+      }
+    ]
+  }
+}

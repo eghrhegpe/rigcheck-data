@@ -1,0 +1,192 @@
+{
+  "parts": {
+    "other": 28322,
+    "skirt": 11689,
+    "sleeve": 2095,
+    "torso": 8903
+  },
+  "history": [
+    {
+      "attempts": 1520,
+      "accepted": {
+        "other": 876,
+        "skirt": 298,
+        "torso": 135,
+        "sleeve": 21
+      }
+    },
+    {
+      "attempts": 862,
+      "accepted": {
+        "other": 411,
+        "skirt": 160,
+        "torso": 75,
+        "sleeve": 8
+      }
+    },
+    {
+      "attempts": 567,
+      "accepted": {
+        "other": 222,
+        "torso": 33,
+        "skirt": 84,
+        "sleeve": 10
+      }
+    },
+    {
+      "attempts": 405,
+      "accepted": {
+        "other": 130,
+        "skirt": 56,
+        "torso": 22,
+        "sleeve": 1
+      }
+    },
+    {
+      "attempts": 328,
+      "accepted": {
+        "torso": 19,
+        "skirt": 29,
+        "other": 88,
+        "sleeve": 2
+      }
+    },
+    {
+      "attempts": 267,
+      "accepted": {
+        "other": 58,
+        "torso": 11,
+        "skirt": 24
+      }
+    },
+    {
+      "attempts": 227,
+      "accepted": {
+        "other": 50,
+        "skirt": 13,
+        "torso": 7,
+        "sleeve": 2
+      }
+    },
+    {
+      "attempts": 191,
+      "accepted": {
+        "other": 35,
+        "torso": 8,
+        "skirt": 12
+      }
+    },
+    {
+      "attempts": 157,
+      "accepted": {
+        "other": 23,
+        "sleeve": 1,
+        "torso": 5,
+        "skirt": 9
+      }
+    },
+    {
+      "attempts": 136,
+      "accepted": {
+        "other": 22,
+        "skirt": 10,
+        "torso": 4,
+        "sleeve": 1
+      }
+    },
+    {
+      "attempts": 121,
+      "accepted": {
+        "torso": 3,
+        "skirt": 5,
+        "other": 16
+      }
+    },
+    {
+      "attempts": 105,
+      "accepted": {
+        "skirt": 5,
+        "other": 9,
+        "torso": 4
+      }
+    },
+    {
+      "attempts": 108,
+      "accepted": {
+        "sleeve": 1,
+        "other": 13,
+        "skirt": 7
+      }
+    },
+    {
+      "attempts": 86,
+      "accepted": {
+        "torso": 3,
+        "other": 4,
+        "skirt": 4
+      }
+    },
+    {
+      "attempts": 78,
+      "accepted": {
+        "skirt": 5,
+        "other": 7,
+        "torso": 1
+      }
+    },
+    {
+      "attempts": 69,
+      "accepted": {
+        "other": 7,
+        "torso": 1,
+        "skirt": 3
+      }
+    },
+    {
+      "sleeves": []
+    }
+  ],
+  "faces": 51009,
+  "semantic": true,
+  "limit": 2.0,
+  "metrics": {
+    "label": "",
+    "faces": 51009,
+    "charts": 1202,
+    "area_mm2": 1248959.6,
+    "seam_len_mm": 81623.9,
+    "seam_per_sqrt_area": 73.037,
+    "seam_edges": 10289,
+    "uv_gap_len_mm": 81623.9,
+    "uv_gap_per_sqrt_area": 73.037,
+    "uv_gap_edges": 10289,
+    "uv_gap_on_crease_mm": 40196.3,
+    "uv_gap_on_crease_frac": 0.492,
+    "uv_gap_vis_mm": 10479.8,
+    "dist_p50": 1.064,
+    "dist_p95": 1.364,
+    "dist_p99": 1.75,
+    "dist_max": 3.897,
+    "seam_on_crease_frac": 0.492,
+    "seam_on_crease_mm": 40196.3,
+    "crease_edges": 15372,
+    "front_area_frac": 0.3,
+    "seam_front_mm": 25066.6,
+    "seam_front_frac": 0.307,
+    "seam_front_enrich": 1.02,
+    "vis_area_frac": 0.25,
+    "seam_vis_mm": 10479.8,
+    "seam_vis_frac": 0.128,
+    "seam_vis_enrich": 0.51,
+    "regions": {
+      "other": 768,
+      "skirt": 282,
+      "sleeve": 37,
+      "torso": 124
+    },
+    "overlap_pairs": 808,
+    "degenerate_triangles": 12,
+    "canonical_flipped_faces": 315,
+    "flipped_faces": 0
+  }
+}

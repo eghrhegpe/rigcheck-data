@@ -1,0 +1,251 @@
+{
+ "source": "rigcheck-assets\\永不枯萎的世界与终焉之花-雪菜\\.work\\foot_group_17\\multi46.obj",
+ "direction_weight": 300.0,
+ "budget_per_mode_per_chart": 12,
+ "charts": [
+  {
+   "first_face": 905,
+   "faces": 143,
+   "baseline": {
+    "gap_mm": 20.62182965479151,
+    "common_mm": 20.62182965479151,
+    "visible_mm": 0.0,
+    "p95": 1.3282204268081839,
+    "p99": 1.6957881052639923,
+    "turn_deg": 4.148342129343375e-15
+   },
+   "accepted": [],
+   "diagnostics": [
+    {
+     "kind": "move",
+     "closed_edges": 1,
+     "release": 26,
+     "gap_mm": 20.366084877208195,
+     "common_mm": 20.366084877208195,
+     "visible_mm": 10.15328183396881,
+     "p95": 1.3239540242824055,
+     "p99": 1.7313969603741204,
+     "turn_deg": 11.990915778179906
+    }
+   ],
+   "rejects": {
+    "move": {
+     "stretch": 5,
+     "direction": 1,
+     "geometry": 1
+    }
+   },
+   "greedy": {
+    "trials": 2,
+    "rejected": {
+     "geometry": 2
+    },
+    "accepted": 0,
+    "seconds": 0.6483915001153946,
+    "gap_mm": 20.62182965479151,
+    "common_mm": 20.62182965479151,
+    "visible_mm": 0.0,
+    "p95": 1.3282204268081839,
+    "p99": 1.6957881052639923,
+    "turn_deg": 4.148342129343375e-15
+   },
+   "seconds": 0.5382549001369625,
+   "pareto": []
+  },
+  {
+   "first_face": 1491,
+   "faces": 2170,
+   "baseline": {
+    "gap_mm": 892.0150955053426,
+    "common_mm": 892.0150955053426,
+    "visible_mm": 79.77292094731463,
+    "p95": 1.9087764154744473,
+    "p99": 3.0792469388658055,
+    "turn_deg": 4.455500123395605e-15
+   },
+   "accepted": [],
+   "diagnostics": [
+    {
+     "kind": "joint",
+     "closed_edges": 2,
+     "release": null,
+     "gap_mm": 879.2626370126402,
+     "common_mm": 879.2626370126402,
+     "visible_mm": 79.77292094731463,
+     "p95": 1.9080638186342074,
+     "p99": 3.0837024402446978,
+     "turn_deg": 7.20589834797387
+    },
+    {
+     "kind": "joint",
+     "closed_edges": 2,
+     "release": null,
+     "gap_mm": 878.93671341708,
+     "common_mm": 878.93671341708,
+     "visible_mm": 79.77292094731463,
+     "p95": 1.9075078709360413,
+     "p99": 3.082827578023707,
+     "turn_deg": 7.097982839102543
+    },
+    {
+     "kind": "joint",
+     "closed_edges": 2,
+     "release": null,
+     "gap_mm": 878.868724377671,
+     "common_mm": 878.868724377671,
+     "visible_mm": 79.77292094731463,
+     "p95": 1.907075182225797,
+     "p99": 3.0821861191254523,
+     "turn_deg": 14.787398371769534
+    },
+    {
+     "kind": "joint",
+     "closed_edges": 3,
+     "release": null,
+     "gap_mm": 877.7963034898698,
+     "common_mm": 877.7963034898698,
+     "visible_mm": 79.77292094731463,
+     "p95": 1.9145665691349305,
+     "p99": 3.1259331297703845,
+     "turn_deg": 12.648599255628461
+    },
+    {
+     "kind": "joint",
+     "closed_edges": 3,
+     "release": null,
+     "gap_mm": 877.4703798943096,
+     "common_mm": 877.4703798943096,
+     "visible_mm": 79.77292094731463,
+     "p95": 1.9140482217647492,
+     "p99": 3.1251419481810583,
+     "turn_deg": 12.604091528267315
+    },
+    {
+     "kind": "joint",
+     "closed_edges": 3,
+     "release": null,
+     "gap_mm": 877.4023908549007,
+     "common_mm": 877.4023908549007,
+     "visible_mm": 79.77292094731463,
+     "p95": 1.9136505102322805,
+     "p99": 3.1244319144024697,
+     "turn_deg": 14.795767380437466
+    },
+    {
+     "kind": "move",
+     "closed_edges": 2,
+     "release": 3029,
+     "gap_mm": 889.7029434441139,
+     "common_mm": 889.7029434441139,
+     "visible_mm": 79.77292094731463,
+     "p95": 1.9130389247866204,
+     "p99": 3.12378538780094,
+     "turn_deg": 12.604429303790027
+    }
+   ],
+   "rejects": {
+    "joint": {
+     "geometry": 6,
+     "direction": 6
+    },
+    "move": {
+     "geometry": 11,
+     "direction": 1
+    }
+   },
+   "greedy": {
+    "trials": 23,
+    "rejected": {
+     "geometry": 10,
+     "direction": 13
+    },
+    "accepted": 0,
+    "seconds": 5.388537299819291,
+    "gap_mm": 892.0150955053426,
+    "common_mm": 892.0150955053426,
+    "visible_mm": 79.77292094731463,
+    "p95": 1.9087764154744473,
+    "p99": 3.0792469388658055,
+    "turn_deg": 4.455500123395605e-15
+   },
+   "seconds": 10.781889900099486,
+   "pareto": []
+  },
+  {
+   "first_face": 2185,
+   "faces": 337,
+   "baseline": {
+    "gap_mm": 91.08363317283892,
+    "common_mm": 91.08363317283892,
+    "visible_mm": 2.3931517572718914,
+    "p95": 1.8979138317810909,
+    "p99": 2.377511353382771,
+    "turn_deg": 4.232814891656065e-15
+   },
+   "accepted": [],
+   "diagnostics": [],
+   "rejects": {
+    "move": {
+     "geometry": 12
+    }
+   },
+   "greedy": {
+    "trials": 6,
+    "rejected": {
+     "geometry": 3,
+     "stretch": 2,
+     "direction": 1
+    },
+    "accepted": 0,
+    "seconds": 0.43265790003351867,
+    "gap_mm": 91.08363317283892,
+    "common_mm": 91.08363317283892,
+    "visible_mm": 2.3931517572718914,
+    "p95": 1.8979138317810909,
+    "p99": 2.377511353382771,
+    "turn_deg": 4.232814891656065e-15
+   },
+   "seconds": 1.1009027000982314,
+   "pareto": []
+  },
+  {
+   "first_face": 1500,
+   "faces": 288,
+   "baseline": {
+    "gap_mm": 62.86101634511038,
+    "common_mm": 62.86101634511038,
+    "visible_mm": 0.9770000000000056,
+    "p95": 1.9819351319391905,
+    "p99": 2.5080096099355527,
+    "turn_deg": 4.22824390429572e-15
+   },
+   "accepted": [],
+   "diagnostics": [],
+   "rejects": {
+    "joint": {
+     "geometry": 12
+    },
+    "move": {
+     "geometry": 12
+    }
+   },
+   "greedy": {
+    "trials": 10,
+    "rejected": {
+     "geometry": 5,
+     "direction": 5
+    },
+    "accepted": 0,
+    "seconds": 0.43880590004846454,
+    "gap_mm": 62.86101634511038,
+    "common_mm": 62.86101634511038,
+    "visible_mm": 0.9770000000000056,
+    "p95": 1.9819351319391905,
+    "p99": 2.5080096099355527,
+    "turn_deg": 4.22824390429572e-15
+   },
+   "seconds": 1.3711624999996275,
+   "pareto": []
+  }
+ ]
+}
