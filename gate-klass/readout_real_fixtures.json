@@ -1,0 +1,57 @@
+{
+  "fixtures": 17,
+  "by_name": {
+    "arm_L": "skin",
+    "cloth_long": "cloth",
+    "cloth_top": "cloth",
+    "head": "skin",
+    "obi_bow_01": "cloth",
+    "body": "skin",
+    "kimono_01": "cloth",
+    "kimono_02": "cloth",
+    "kimono_03": "cloth",
+    "obi_band": "cloth",
+    "hair_tail_L": "hair",
+    "shoe_L_01": "cloth",
+    "sleeve_trim_L_01": "cloth",
+    "sleeve_trim_L_04": "cloth",
+    "Body": "skin",
+    "Matsuri_Body": "cloth",
+    "lid_L": "cloth"
+  },
+  "by_role": {
+    "arm_L": "skin",
+    "cloth_long": "cloth",
+    "cloth_top": "cloth",
+    "head": "skin",
+    "obi_bow_01": "cloth",
+    "body": "skin",
+    "kimono_01": "cloth",
+    "kimono_02": "cloth",
+    "kimono_03": "cloth",
+    "obi_band": "cloth",
+    "hair_tail_L": "hair",
+    "shoe_L_01": "cloth",
+    "sleeve_trim_L_01": "cloth",
+    "sleeve_trim_L_04": "cloth",
+    "Body": "skin",
+    "Matsuri_Body": "skin",
+    "lid_L": "skin"
+  },
+  "diff": [
+    {
+      "name": "Matsuri_Body",
+      "role": "skin_shell",
+      "conf": "mid",
+      "by_name": "cloth",
+      "by_role": "skin"
+    },
+    {
+      "name": "lid_L",
+      "role": "skin_head",
+      "conf": "mid",
+      "by_name": "cloth",
+      "by_role": "skin"
+    }
+  ]
+}
