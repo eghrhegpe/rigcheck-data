@@ -1,0 +1,199 @@
+{
+  "note": "词表前缀规范化后：按名（默认）与按几何 role（--roles）两套口径在真资产上一致。阈值 skin 2.0 / cloth 3.0。",
+  "runs": [
+    {
+      "asset_path": ".work/animlib/test/congyu_angry.blend",
+      "mode": "name(词表已规范化)",
+      "stretch_worst": {
+        "skin": {
+          "ratio": 13.56,
+          "part": "Body",
+          "bone": "upper_arm_fk.R"
+        },
+        "hair": {
+          "ratio": 0.0,
+          "part": "",
+          "bone": ""
+        },
+        "cloth": {
+          "ratio": 0.0,
+          "part": "",
+          "bone": ""
+        }
+      },
+      "verdict": [
+        "WEIGHT_SUM",
+        "STRETCH_SKIN"
+      ],
+      "warnings": [
+        "WEIGHT_LEAK"
+      ],
+      "role_class": {
+        "enabled": false,
+        "diff": []
+      }
+    },
+    {
+      "asset_path": ".work/animlib/test/fangnai_afraid.blend",
+      "mode": "name(词表已规范化)",
+      "stretch_worst": {
+        "skin": {
+          "ratio": 59.29,
+          "part": "Fangnai_Sym_Body",
+          "bone": "thigh_fk.L"
+        },
+        "hair": {
+          "ratio": 0.0,
+          "part": "",
+          "bone": ""
+        },
+        "cloth": {
+          "ratio": 0.0,
+          "part": "",
+          "bone": ""
+        }
+      },
+      "verdict": [
+        "WEIGHT_SUM",
+        "STRETCH_SKIN"
+      ],
+      "warnings": [
+        "POSE_NOOP(1/6)",
+        "WEIGHT_LEAK"
+      ],
+      "role_class": {
+        "enabled": false,
+        "diff": []
+      }
+    },
+    {
+      "asset_path": ".work/arp73/src_sym.blend",
+      "mode": "name(词表已规范化)",
+      "stretch_worst": {
+        "skin": {
+          "ratio": 13.56,
+          "part": "Body",
+          "bone": "upper_arm_fk.R"
+        },
+        "hair": {
+          "ratio": 0.0,
+          "part": "",
+          "bone": ""
+        },
+        "cloth": {
+          "ratio": 0.0,
+          "part": "",
+          "bone": ""
+        }
+      },
+      "verdict": [
+        "WEIGHT_SUM",
+        "STRETCH_SKIN"
+      ],
+      "warnings": [
+        "WEIGHT_LEAK"
+      ],
+      "role_class": {
+        "enabled": false,
+        "diff": []
+      }
+    },
+    {
+      "asset_path": ".work/animlib/test/congyu_angry.blend",
+      "mode": "roles",
+      "stretch_worst": {
+        "skin": {
+          "ratio": 13.56,
+          "part": "Body",
+          "bone": "upper_arm_fk.R"
+        },
+        "hair": {
+          "ratio": 0.0,
+          "part": "",
+          "bone": ""
+        },
+        "cloth": {
+          "ratio": 0.0,
+          "part": "",
+          "bone": ""
+        }
+      },
+      "verdict": [
+        "WEIGHT_SUM",
+        "STRETCH_SKIN"
+      ],
+      "warnings": [
+        "WEIGHT_LEAK"
+      ],
+      "role_class": {
+        "enabled": true,
+        "diff": []
+      }
+    },
+    {
+      "asset_path": ".work/animlib/test/fangnai_afraid.blend",
+      "mode": "roles",
+      "stretch_worst": {
+        "skin": {
+          "ratio": 59.29,
+          "part": "Fangnai_Sym_Body",
+          "bone": "thigh_fk.L"
+        },
+        "hair": {
+          "ratio": 0.0,
+          "part": "",
+          "bone": ""
+        },
+        "cloth": {
+          "ratio": 0.0,
+          "part": "",
+          "bone": ""
+        }
+      },
+      "verdict": [
+        "WEIGHT_SUM",
+        "STRETCH_SKIN"
+      ],
+      "warnings": [
+        "POSE_NOOP(1/6)",
+        "WEIGHT_LEAK"
+      ],
+      "role_class": {
+        "enabled": true,
+        "diff": []
+      }
+    },
+    {
+      "asset_path": ".work/arp73/src_sym.blend",
+      "mode": "roles",
+      "stretch_worst": {
+        "skin": {
+          "ratio": 13.56,
+          "part": "Body",
+          "bone": "upper_arm_fk.R"
+        },
+        "hair": {
+          "ratio": 0.0,
+          "part": "",
+          "bone": ""
+        },
+        "cloth": {
+          "ratio": 0.0,
+          "part": "",
+          "bone": ""
+        }
+      },
+      "verdict": [
+        "WEIGHT_SUM",
+        "STRETCH_SKIN"
+      ],
+      "warnings": [
+        "WEIGHT_LEAK"
+      ],
+      "role_class": {
+        "enabled": true,
+        "diff": []
+      }
+    }
+  ]
+}
