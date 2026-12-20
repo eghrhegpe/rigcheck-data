@@ -1,0 +1,2389 @@
+{
+ "date": "2026-12-20",
+ "ledger": "ledger.json",
+ "rules": {
+  "family": "脚本进族目录：_rigcheck/<名> → _rigcheck/<族>/<名>",
+  "sunk": "实现下沉 core / tools：_rigcheck/[<族>/]<名> → 当前唯一跟踪的实现路径",
+  "archive": "文档归档：docs/<编号>-* → docs/_archive/[gen-N/]<同名>"
+ },
+ "n_changes": 344,
+ "changes": [
+  {
+   "finding": "R5-F3",
+   "from": "docs/125-facing_axis_2026-11-29.md",
+   "to": "docs/_archive/125-facing_axis_2026-11-29.md",
+   "rule": "archive"
+  },
+  {
+   "finding": "R5-F4",
+   "from": "docs/127-ref_overlay_2026-11-29.md",
+   "to": "docs/_archive/127-ref_overlay_2026-11-29.md",
+   "rule": "archive"
+  },
+  {
+   "finding": "R6-F1",
+   "from": "docs/125-facing_axis_2026-11-29.md",
+   "to": "docs/_archive/125-facing_axis_2026-11-29.md",
+   "rule": "archive"
+  },
+  {
+   "finding": "R6-F3",
+   "from": "docs/127-ref_overlay_2026-11-29.md",
+   "to": "docs/_archive/127-ref_overlay_2026-11-29.md",
+   "rule": "archive"
+  },
+  {
+   "finding": "R7-F13",
+   "from": "_rigcheck/docgen.py",
+   "to": "_rigcheck/infrastructure/docs/docgen.py",
+   "rule": "sunk"
+  },
+  {
+   "finding": "R7-F14",
+   "from": "_rigcheck/docs_lint.py",
+   "to": "_rigcheck/infrastructure/docs/docs_lint.py",
+   "rule": "sunk"
+  },
+  {
+   "finding": "R7-F15",
+   "from": "docs/133-dead_anim_gate_2026-11-29.md",
+   "to": "docs/_archive/133-dead_anim_gate_2026-11-29.md",
+   "rule": "archive"
+  },
+  {
+   "finding": "R7-F16",
+   "from": "docs/116-tripo_mesh_redo_line_2026-11-29.md",
+   "to": "docs/_archive/116-tripo_mesh_redo_line_2026-11-29.md",
+   "rule": "archive"
+  },
+  {
+   "finding": "R7-F21",
+   "from": "docs/1008-oversize_bind_purge_2026-12-03.md",
+   "to": "docs/_archive/1008-oversize_bind_purge_2026-12-03.md",
+   "rule": "archive"
+  },
+  {
+   "finding": "R7-F23",
+   "from": "docs/116-tripo_mesh_redo_line_2026-11-29.md",
+   "to": "docs/_archive/116-tripo_mesh_redo_line_2026-11-29.md",
+   "rule": "archive"
+  },
+  {
+   "finding": "R7-F31",
+   "from": "_rigcheck/docs_lint.py",
+   "to": "_rigcheck/infrastructure/docs/docs_lint.py",
+   "rule": "sunk"
+  },
+  {
+   "finding": "R7-F33",
+   "from": "docs/100-AUTORIG_TRIALS.md",
+   "to": "docs/_archive/100-AUTORIG_TRIALS.md",
+   "rule": "archive"
+  },
+  {
+   "finding": "R7-F38",
+   "from": "_rigcheck/docgen.py",
+   "to": "_rigcheck/infrastructure/docs/docgen.py",
+   "rule": "sunk"
+  },
+  {
+   "finding": "R7-F39",
+   "from": "_rigcheck/docgen.py",
+   "to": "_rigcheck/infrastructure/docs/docgen.py",
+   "rule": "sunk"
+  },
+  {
+   "finding": "R7-F40",
+   "from": "_rigcheck/docs_lint.py",
+   "to": "_rigcheck/infrastructure/docs/docs_lint.py",
+   "rule": "sunk"
+  },
+  {
+   "finding": "R9-F1",
+   "from": "_rigcheck/glbchunk.py",
+   "to": "_rigcheck/core/glbchunk.py",
+   "rule": "family"
+  },
+  {
+   "finding": "R9-F3",
+   "from": "_rigcheck/defect_export.py",
+   "to": "_rigcheck/defect/defect_export.py",
+   "rule": "family"
+  },
+  {
+   "finding": "R9-F4",
+   "from": "_rigcheck/blender_path.py",
+   "to": "_rigcheck/core/blender_path.py",
+   "rule": "family"
+  },
+  {
+   "finding": "R9-F4",
+   "from": "_rigcheck/e1_gate.py",
+   "to": "_rigcheck/tools/gate/e1_gate.py",
+   "rule": "sunk"
+  },
+  {
+   "finding": "R9-F4",
+   "from": "_rigcheck/facing.py",
+   "to": "_rigcheck/core/facing.py",
+   "rule": "family"
+  },
+  {
+   "finding": "R9-F4",
+   "from": "_rigcheck/ref_overlay.py",
+   "to": "_rigcheck/core/ref_overlay.py",
+   "rule": "sunk"
+  },
+  {
+   "finding": "R9-F4",
+   "from": "_rigcheck/viewer_serve.py",
+   "to": "_rigcheck/tools/viewer/viewer_serve.py",
+   "rule": "sunk"
+  },
+  {
+   "finding": "R9-F5",
+   "from": "_rigcheck/glbchunk.py",
+   "to": "_rigcheck/core/glbchunk.py",
+   "rule": "family"
+  },
+  {
+   "finding": "R9-F5",
+   "from": "_rigcheck/glb/glb_gate.py",
+   "to": "_rigcheck/tools/glb/glb_gate.py",
+   "rule": "sunk"
+  },
+  {
+   "finding": "R9-F5",
+   "from": "_rigcheck/glb/glb_uv_peek.py",
+   "to": "_rigcheck/core/glb_uv_peek.py",
+   "rule": "sunk"
+  },
+  {
+   "finding": "R9-F5",
+   "from": "_rigcheck/glb/glb_anim_peek.py",
+   "to": "_rigcheck/tools/glb/glb_anim_peek.py",
+   "rule": "sunk"
+  },
+  {
+   "finding": "R9-F5",
+   "from": "_rigcheck/graft_summary.py",
+   "to": "_rigcheck/workflows/binding/graft_summary.py",
+   "rule": "sunk"
+  },
+  {
+   "finding": "R9-F6",
+   "from": "_rigcheck/defect_export.py",
+   "to": "_rigcheck/defect/defect_export.py",
+   "rule": "family"
+  },
+  {
+   "finding": "R9-F7",
+   "from": "_rigcheck/tripo_move_to_sym.py",
+   "to": "_rigcheck/tripo/tripo_move_to_sym.py",
+   "rule": "family"
+  },
+  {
+   "finding": "R10-F3",
+   "from": "_rigcheck/manifest.py",
+   "to": "_rigcheck/core/manifest.py",
+   "rule": "family"
+  },
+  {
+   "finding": "R10-F4",
+   "from": "_rigcheck/manifest.py",
+   "to": "_rigcheck/core/manifest.py",
+   "rule": "family"
+  },
+  {
+   "finding": "R10-F5",
+   "from": "_rigcheck/docgen.py",
+   "to": "_rigcheck/infrastructure/docs/docgen.py",
+   "rule": "sunk"
+  },
+  {
+   "finding": "R10-F6",
+   "from": "_rigcheck/uv/uv_peek.py",
+   "to": "_rigcheck/core/uv_peek.py",
+   "rule": "sunk"
+  },
+  {
+   "finding": "R10-F6",
+   "from": "_rigcheck/flowcheck.py",
+   "to": "_rigcheck/tools/gate/flowcheck.py",
+   "rule": "sunk"
+  },
+  {
+   "finding": "R10-F7",
+   "from": "_rigcheck/glb/glb_gate.py",
+   "to": "_rigcheck/tools/glb/glb_gate.py",
+   "rule": "sunk"
+  },
+  {
+   "finding": "R10-F7",
+   "from": "_rigcheck/glbchunk.py",
+   "to": "_rigcheck/core/glbchunk.py",
+   "rule": "family"
+  },
+  {
+   "finding": "R10-F8",
+   "from": "_rigcheck/blender_path.py",
+   "to": "_rigcheck/core/blender_path.py",
+   "rule": "family"
+  },
+  {
+   "finding": "R10-F8",
+   "from": "_rigcheck/facing.py",
+   "to": "_rigcheck/core/facing.py",
+   "rule": "family"
+  },
+  {
+   "finding": "R10-F8",
+   "from": "_rigcheck/ref_overlay.py",
+   "to": "_rigcheck/core/ref_overlay.py",
+   "rule": "sunk"
+  },
+  {
+   "finding": "R10-F8",
+   "from": "_rigcheck/e1_gate.py",
+   "to": "_rigcheck/tools/gate/e1_gate.py",
+   "rule": "sunk"
+  },
+  {
+   "finding": "R10-F8",
+   "from": "_rigcheck/viewer_serve.py",
+   "to": "_rigcheck/tools/viewer/viewer_serve.py",
+   "rule": "sunk"
+  },
+  {
+   "finding": "R10-F9",
+   "from": "_rigcheck/obj_peek.py",
+   "to": "_rigcheck/core/obj_peek.py",
+   "rule": "family"
+  },
+  {
+   "finding": "R10-F9",
+   "from": "_rigcheck/uv/uv_peek.py",
+   "to": "_rigcheck/core/uv_peek.py",
+   "rule": "sunk"
+  },
+  {
+   "finding": "R10-F9",
+   "from": "_rigcheck/flowcheck.py",
+   "to": "_rigcheck/tools/gate/flowcheck.py",
+   "rule": "sunk"
+  },
+  {
+   "finding": "R11-F1",
+   "from": "_rigcheck/uv/uv_peek.py",
+   "to": "_rigcheck/core/uv_peek.py",
+   "rule": "sunk"
+  },
+  {
+   "finding": "R11-F1",
+   "from": "_rigcheck/flowcheck.py",
+   "to": "_rigcheck/tools/gate/flowcheck.py",
+   "rule": "sunk"
+  },
+  {
+   "finding": "R11-F1",
+   "from": "_rigcheck/glb/glb_uv_peek.py",
+   "to": "_rigcheck/core/glb_uv_peek.py",
+   "rule": "sunk"
+  },
+  {
+   "finding": "R11-F4",
+   "from": "_rigcheck/manifest.py",
+   "to": "_rigcheck/core/manifest.py",
+   "rule": "family"
+  },
+  {
+   "finding": "R11-F6",
+   "from": "_rigcheck/blender_path.py",
+   "to": "_rigcheck/core/blender_path.py",
+   "rule": "family"
+  },
+  {
+   "finding": "R12-F4",
+   "from": "_rigcheck/viewer_serve.py",
+   "to": "_rigcheck/tools/viewer/viewer_serve.py",
+   "rule": "sunk"
+  },
+  {
+   "finding": "R12-F5",
+   "from": "_rigcheck/viewer_serve.py",
+   "to": "_rigcheck/tools/viewer/viewer_serve.py",
+   "rule": "sunk"
+  },
+  {
+   "finding": "R12-F7",
+   "from": "_rigcheck/viewer_serve.py",
+   "to": "_rigcheck/tools/viewer/viewer_serve.py",
+   "rule": "sunk"
+  },
+  {
+   "finding": "R12-F8",
+   "from": "_rigcheck/viewer_serve.py",
+   "to": "_rigcheck/tools/viewer/viewer_serve.py",
+   "rule": "sunk"
+  },
+  {
+   "finding": "R13-F1",
+   "from": "_rigcheck/viewer_serve.py",
+   "to": "_rigcheck/tools/viewer/viewer_serve.py",
+   "rule": "sunk"
+  },
+  {
+   "finding": "R13-F2",
+   "from": "_rigcheck/viewer_serve.py",
+   "to": "_rigcheck/tools/viewer/viewer_serve.py",
+   "rule": "sunk"
+  },
+  {
+   "finding": "R13-F3",
+   "from": "_rigcheck/viewer_serve.py",
+   "to": "_rigcheck/tools/viewer/viewer_serve.py",
+   "rule": "sunk"
+  },
+  {
+   "finding": "R13-F5",
+   "from": "_rigcheck/viewer_serve.py",
+   "to": "_rigcheck/tools/viewer/viewer_serve.py",
+   "rule": "sunk"
+  },
+  {
+   "finding": "R13-F5",
+   "from": "_rigcheck/defect_export.py",
+   "to": "_rigcheck/defect/defect_export.py",
+   "rule": "family"
+  },
+  {
+   "finding": "R13-F6",
+   "from": "_rigcheck/viewer_serve.py",
+   "to": "_rigcheck/tools/viewer/viewer_serve.py",
+   "rule": "sunk"
+  },
+  {
+   "finding": "R13-F8",
+   "from": "_rigcheck/viewer_serve.py",
+   "to": "_rigcheck/tools/viewer/viewer_serve.py",
+   "rule": "sunk"
+  },
+  {
+   "finding": "R13-F10",
+   "from": "_rigcheck/viewer_serve.py",
+   "to": "_rigcheck/tools/viewer/viewer_serve.py",
+   "rule": "sunk"
+  },
+  {
+   "finding": "R13-F11",
+   "from": "_rigcheck/viewer_serve.py",
+   "to": "_rigcheck/tools/viewer/viewer_serve.py",
+   "rule": "sunk"
+  },
+  {
+   "finding": "R13-F12",
+   "from": "_rigcheck/viewer_serve.py",
+   "to": "_rigcheck/tools/viewer/viewer_serve.py",
+   "rule": "sunk"
+  },
+  {
+   "finding": "R13-F14",
+   "from": "_rigcheck/viewer_serve.py",
+   "to": "_rigcheck/tools/viewer/viewer_serve.py",
+   "rule": "sunk"
+  },
+  {
+   "finding": "R14-F2",
+   "from": "_rigcheck/flowcheck.py",
+   "to": "_rigcheck/tools/gate/flowcheck.py",
+   "rule": "sunk"
+  },
+  {
+   "finding": "R14-F2",
+   "from": "_rigcheck/obj_peek.py",
+   "to": "_rigcheck/core/obj_peek.py",
+   "rule": "family"
+  },
+  {
+   "finding": "R14-F3",
+   "from": "_rigcheck/arp_headless_patch.py",
+   "to": "_rigcheck/workflows/binding/arp_headless_patch.py",
+   "rule": "sunk"
+  },
+  {
+   "finding": "R14-F3",
+   "from": "_rigcheck/tripo_stageb.py",
+   "to": "_rigcheck/tripo/tripo_stageb.py",
+   "rule": "family"
+  },
+  {
+   "finding": "R14-F3",
+   "from": "_rigcheck/glb/glb_probe.py",
+   "to": "_rigcheck/tools/glb/glb_probe.py",
+   "rule": "sunk"
+  },
+  {
+   "finding": "R14-F4",
+   "from": "_rigcheck/tripo_finale.py",
+   "to": "_rigcheck/tripo/tripo_finale.py",
+   "rule": "family"
+  },
+  {
+   "finding": "R14-F4",
+   "from": "_rigcheck/tripo_anim_apply.py",
+   "to": "_rigcheck/tripo/tripo_anim_apply.py",
+   "rule": "family"
+  },
+  {
+   "finding": "R14-F5",
+   "from": "_rigcheck/hilite_render.py",
+   "to": "_rigcheck/tools/viewer/hilite_render.py",
+   "rule": "sunk"
+  },
+  {
+   "finding": "R14-F6",
+   "from": "_rigcheck/joints_symcheck.py",
+   "to": "_rigcheck/joints/joints_symcheck.py",
+   "rule": "family"
+  },
+  {
+   "finding": "R15-F2",
+   "from": "_rigcheck/manifest.py",
+   "to": "_rigcheck/core/manifest.py",
+   "rule": "family"
+  },
+  {
+   "finding": "R15-F2",
+   "from": "_rigcheck/glb/glb_gate.py",
+   "to": "_rigcheck/tools/glb/glb_gate.py",
+   "rule": "sunk"
+  },
+  {
+   "finding": "R15-F2",
+   "from": "_rigcheck/glb/glb_probe.py",
+   "to": "_rigcheck/tools/glb/glb_probe.py",
+   "rule": "sunk"
+  },
+  {
+   "finding": "R15-F3",
+   "from": "_rigcheck/action_probe.py",
+   "to": "_rigcheck/diagnostics/probes/action_probe.py",
+   "rule": "sunk"
+  },
+  {
+   "finding": "R15-F3",
+   "from": "_rigcheck/glb/glb_anim_peek.py",
+   "to": "_rigcheck/tools/glb/glb_anim_peek.py",
+   "rule": "sunk"
+  },
+  {
+   "finding": "R15-F3",
+   "from": "_rigcheck/glb/glb_probe.py",
+   "to": "_rigcheck/tools/glb/glb_probe.py",
+   "rule": "sunk"
+  },
+  {
+   "finding": "R15-F4",
+   "from": "_rigcheck/glb/glb_probe.py",
+   "to": "_rigcheck/tools/glb/glb_probe.py",
+   "rule": "sunk"
+  },
+  {
+   "finding": "R15-F4",
+   "from": "_rigcheck/rigfit.py",
+   "to": "_rigcheck/tools/rig/rigfit.py",
+   "rule": "sunk"
+  },
+  {
+   "finding": "R15-F5",
+   "from": "_rigcheck/status_scan.py",
+   "to": "_rigcheck/infrastructure/registry/status_scan.py",
+   "rule": "sunk"
+  },
+  {
+   "finding": "R15-F5",
+   "from": "_rigcheck/docgen.py",
+   "to": "_rigcheck/infrastructure/docs/docgen.py",
+   "rule": "sunk"
+  },
+  {
+   "finding": "R15-F6",
+   "from": "_rigcheck/inspect_koharu.py",
+   "to": "_rigcheck/tools/viewer/inspect_koharu.py",
+   "rule": "sunk"
+  },
+  {
+   "finding": "R15-F6",
+   "from": "_rigcheck/e1_synthetic_test.py",
+   "to": "_rigcheck/tools/rig/e1_synthetic_test.py",
+   "rule": "sunk"
+  },
+  {
+   "finding": "R15-F6",
+   "from": "_rigcheck/arp_trial.py",
+   "to": "_rigcheck/workflows/binding/arp_trial.py",
+   "rule": "sunk"
+  },
+  {
+   "finding": "R15-F7",
+   "from": "_rigcheck/docs_lint.py",
+   "to": "_rigcheck/infrastructure/docs/docs_lint.py",
+   "rule": "sunk"
+  },
+  {
+   "finding": "R15-F9",
+   "from": "_rigcheck/manifest.py",
+   "to": "_rigcheck/core/manifest.py",
+   "rule": "family"
+  },
+  {
+   "finding": "R15-F10",
+   "from": "_rigcheck/status_scan.py",
+   "to": "_rigcheck/infrastructure/registry/status_scan.py",
+   "rule": "sunk"
+  },
+  {
+   "finding": "R15-F10",
+   "from": "_rigcheck/docgen.py",
+   "to": "_rigcheck/infrastructure/docs/docgen.py",
+   "rule": "sunk"
+  },
+  {
+   "finding": "F1",
+   "from": "_rigcheck/obj_diff.py",
+   "to": "_rigcheck/core/obj_diff.py",
+   "rule": "family"
+  },
+  {
+   "finding": "F1",
+   "from": "_rigcheck/part/part_peek.py",
+   "to": "_rigcheck/core/part_peek.py",
+   "rule": "sunk"
+  },
+  {
+   "finding": "F3",
+   "from": "_rigcheck/tripo_move_to_sym.py",
+   "to": "_rigcheck/tripo/tripo_move_to_sym.py",
+   "rule": "family"
+  },
+  {
+   "finding": "F3",
+   "from": "_rigcheck/tripo_anim_apply.py",
+   "to": "_rigcheck/tripo/tripo_anim_apply.py",
+   "rule": "family"
+  },
+  {
+   "finding": "F4",
+   "from": "_rigcheck/viewer_serve.py",
+   "to": "_rigcheck/tools/viewer/viewer_serve.py",
+   "rule": "sunk"
+  },
+  {
+   "finding": "F5",
+   "from": "_rigcheck/tripo_anim_apply.py",
+   "to": "_rigcheck/tripo/tripo_anim_apply.py",
+   "rule": "family"
+  },
+  {
+   "finding": "F6",
+   "from": "_rigcheck/obj_peek.py",
+   "to": "_rigcheck/core/obj_peek.py",
+   "rule": "family"
+  },
+  {
+   "finding": "F6",
+   "from": "_rigcheck/obj_peek.py",
+   "to": "_rigcheck/core/obj_peek.py",
+   "rule": "family"
+  },
+  {
+   "finding": "F6",
+   "from": "_rigcheck/part/part_peek.py",
+   "to": "_rigcheck/core/part_peek.py",
+   "rule": "sunk"
+  },
+  {
+   "finding": "F6",
+   "from": "_rigcheck/uv/uv_peek.py",
+   "to": "_rigcheck/core/uv_peek.py",
+   "rule": "sunk"
+  },
+  {
+   "finding": "F7",
+   "from": "_rigcheck/glb/glb_uv_peek.py",
+   "to": "_rigcheck/core/glb_uv_peek.py",
+   "rule": "sunk"
+  },
+  {
+   "finding": "F7",
+   "from": "_rigcheck/glb/glb_gate.py",
+   "to": "_rigcheck/tools/glb/glb_gate.py",
+   "rule": "sunk"
+  },
+  {
+   "finding": "F9",
+   "from": "_rigcheck/smart_render.py",
+   "to": "_rigcheck/tools/viewer/smart_render.py",
+   "rule": "sunk"
+  },
+  {
+   "finding": "F8",
+   "from": "_rigcheck/docgen.py",
+   "to": "_rigcheck/infrastructure/docs/docgen.py",
+   "rule": "sunk"
+  },
+  {
+   "finding": "F8",
+   "from": "_rigcheck/status_scan.py",
+   "to": "_rigcheck/infrastructure/registry/status_scan.py",
+   "rule": "sunk"
+  },
+  {
+   "finding": "F10",
+   "from": "_rigcheck/tripo_anim_apply.py",
+   "to": "_rigcheck/tripo/tripo_anim_apply.py",
+   "rule": "family"
+  },
+  {
+   "finding": "F11",
+   "from": "_rigcheck/glbchunk.py",
+   "to": "_rigcheck/core/glbchunk.py",
+   "rule": "family"
+  },
+  {
+   "finding": "F11",
+   "from": "_rigcheck/glb/glb_gate.py",
+   "to": "_rigcheck/tools/glb/glb_gate.py",
+   "rule": "sunk"
+  },
+  {
+   "finding": "F11",
+   "from": "_rigcheck/glb/glb_anim_peek.py",
+   "to": "_rigcheck/tools/glb/glb_anim_peek.py",
+   "rule": "sunk"
+  },
+  {
+   "finding": "F11",
+   "from": "_rigcheck/glb/glb_uv_peek.py",
+   "to": "_rigcheck/core/glb_uv_peek.py",
+   "rule": "sunk"
+  },
+  {
+   "finding": "R17-F1",
+   "from": "_rigcheck/manifest.py",
+   "to": "_rigcheck/core/manifest.py",
+   "rule": "family"
+  },
+  {
+   "finding": "R17-F4",
+   "from": "_rigcheck/docgen.py",
+   "to": "_rigcheck/infrastructure/docs/docgen.py",
+   "rule": "sunk"
+  },
+  {
+   "finding": "R17-F4",
+   "from": "_rigcheck/status_scan.py",
+   "to": "_rigcheck/infrastructure/registry/status_scan.py",
+   "rule": "sunk"
+  },
+  {
+   "finding": "R17-F5",
+   "from": "_rigcheck/obj_peek.py",
+   "to": "_rigcheck/core/obj_peek.py",
+   "rule": "family"
+  },
+  {
+   "finding": "R17-F5",
+   "from": "_rigcheck/part/part_peek.py",
+   "to": "_rigcheck/core/part_peek.py",
+   "rule": "sunk"
+  },
+  {
+   "finding": "R17-F6",
+   "from": "_rigcheck/glbchunk.py",
+   "to": "_rigcheck/core/glbchunk.py",
+   "rule": "family"
+  },
+  {
+   "finding": "R17-F6",
+   "from": "_rigcheck/glb/glb_gate.py",
+   "to": "_rigcheck/tools/glb/glb_gate.py",
+   "rule": "sunk"
+  },
+  {
+   "finding": "R17-F6",
+   "from": "_rigcheck/glb/glb_anim_peek.py",
+   "to": "_rigcheck/tools/glb/glb_anim_peek.py",
+   "rule": "sunk"
+  },
+  {
+   "finding": "R17-F6",
+   "from": "_rigcheck/glb/glb_uv_peek.py",
+   "to": "_rigcheck/core/glb_uv_peek.py",
+   "rule": "sunk"
+  },
+  {
+   "finding": "R17-F7",
+   "from": "_rigcheck/obj_peek.py",
+   "to": "_rigcheck/core/obj_peek.py",
+   "rule": "family"
+  },
+  {
+   "finding": "R17-F7",
+   "from": "_rigcheck/part/part_peek.py",
+   "to": "_rigcheck/core/part_peek.py",
+   "rule": "sunk"
+  },
+  {
+   "finding": "R18-F1",
+   "from": "_rigcheck/status_scan.py",
+   "to": "_rigcheck/infrastructure/registry/status_scan.py",
+   "rule": "sunk"
+  },
+  {
+   "finding": "R18-F1",
+   "from": "_rigcheck/docgen.py",
+   "to": "_rigcheck/infrastructure/docs/docgen.py",
+   "rule": "sunk"
+  },
+  {
+   "finding": "R18-F2",
+   "from": "_rigcheck/viewer_serve.py",
+   "to": "_rigcheck/tools/viewer/viewer_serve.py",
+   "rule": "sunk"
+  },
+  {
+   "finding": "R18-F3",
+   "from": "_rigcheck/viewer_serve.py",
+   "to": "_rigcheck/tools/viewer/viewer_serve.py",
+   "rule": "sunk"
+  },
+  {
+   "finding": "R18-F5",
+   "from": "docs/148-generation_source_naming_2026-11-30.md",
+   "to": "docs/_archive/148-generation_source_naming_2026-11-30.md",
+   "rule": "archive"
+  },
+  {
+   "finding": "R18-F6",
+   "from": "_rigcheck/status_scan.py",
+   "to": "_rigcheck/infrastructure/registry/status_scan.py",
+   "rule": "sunk"
+  },
+  {
+   "finding": "R18-F7",
+   "from": "_rigcheck/viewer_serve.py",
+   "to": "_rigcheck/tools/viewer/viewer_serve.py",
+   "rule": "sunk"
+  },
+  {
+   "finding": "R18-F8",
+   "from": "_rigcheck/viewer_serve.py",
+   "to": "_rigcheck/tools/viewer/viewer_serve.py",
+   "rule": "sunk"
+  },
+  {
+   "finding": "R18-F8",
+   "from": "_rigcheck/manifest.py",
+   "to": "_rigcheck/core/manifest.py",
+   "rule": "family"
+  },
+  {
+   "finding": "R19-F1",
+   "from": "_rigcheck/status_scan.py",
+   "to": "_rigcheck/infrastructure/registry/status_scan.py",
+   "rule": "sunk"
+  },
+  {
+   "finding": "R20-F1",
+   "from": "_rigcheck/status_scan.py",
+   "to": "_rigcheck/infrastructure/registry/status_scan.py",
+   "rule": "sunk"
+  },
+  {
+   "finding": "R20-F2",
+   "from": "_rigcheck/status_scan.py",
+   "to": "_rigcheck/infrastructure/registry/status_scan.py",
+   "rule": "sunk"
+  },
+  {
+   "finding": "R20-F3",
+   "from": "_rigcheck/status_scan.py",
+   "to": "_rigcheck/infrastructure/registry/status_scan.py",
+   "rule": "sunk"
+  },
+  {
+   "finding": "R20-F4",
+   "from": "_rigcheck/status_scan.py",
+   "to": "_rigcheck/infrastructure/registry/status_scan.py",
+   "rule": "sunk"
+  },
+  {
+   "finding": "R21-F1",
+   "from": "_rigcheck/status_scan.py",
+   "to": "_rigcheck/infrastructure/registry/status_scan.py",
+   "rule": "sunk"
+  },
+  {
+   "finding": "R21-F3",
+   "from": "docs/116-tripo_mesh_redo_line_2026-11-29.md",
+   "to": "docs/_archive/116-tripo_mesh_redo_line_2026-11-29.md",
+   "rule": "archive"
+  },
+  {
+   "finding": "R21-F5",
+   "from": "_rigcheck/flowcheck.py",
+   "to": "_rigcheck/tools/gate/flowcheck.py",
+   "rule": "sunk"
+  },
+  {
+   "finding": "R21-F6",
+   "from": "_rigcheck/part/part_peek.py",
+   "to": "_rigcheck/core/part_peek.py",
+   "rule": "sunk"
+  },
+  {
+   "finding": "R21-F6",
+   "from": "_rigcheck/obj_three.py",
+   "to": "_rigcheck/tools/part/obj_three.py",
+   "rule": "sunk"
+  },
+  {
+   "finding": "R21-F6",
+   "from": "_rigcheck/uv/uv_peek.py",
+   "to": "_rigcheck/core/uv_peek.py",
+   "rule": "sunk"
+  },
+  {
+   "finding": "R21-F10",
+   "from": "_rigcheck/status_scan.py",
+   "to": "_rigcheck/infrastructure/registry/status_scan.py",
+   "rule": "sunk"
+  },
+  {
+   "finding": "R14-F7",
+   "from": "_rigcheck/viewer_contract_check.py",
+   "to": "_rigcheck/tools/viewer/viewer_contract_check.py",
+   "rule": "sunk"
+  },
+  {
+   "finding": "R14-F7",
+   "from": "_rigcheck/viewer_a11y_check.py",
+   "to": "_rigcheck/tools/viewer/viewer_a11y_check.py",
+   "rule": "sunk"
+  },
+  {
+   "finding": "R14-F13",
+   "from": "_rigcheck/viewer_contract_check.py",
+   "to": "_rigcheck/tools/viewer/viewer_contract_check.py",
+   "rule": "sunk"
+  },
+  {
+   "finding": "R14-F14",
+   "from": "_rigcheck/obj_three.py",
+   "to": "_rigcheck/tools/part/obj_three.py",
+   "rule": "sunk"
+  },
+  {
+   "finding": "R14-F16",
+   "from": "_rigcheck/defect_export.py",
+   "to": "_rigcheck/defect/defect_export.py",
+   "rule": "family"
+  },
+  {
+   "finding": "R14-F18",
+   "from": "docs/193-viewer_deform_ui_review_2026-12-01.md",
+   "to": "docs/_archive/193-viewer_deform_ui_review_2026-12-01.md",
+   "rule": "archive"
+  },
+  {
+   "finding": "R14-F18",
+   "from": "_rigcheck/viewer_serve.py",
+   "to": "_rigcheck/tools/viewer/viewer_serve.py",
+   "rule": "sunk"
+  },
+  {
+   "finding": "R22-F1",
+   "from": "docs/194-ledger_peak_freeze_sha_2026-12-01.md",
+   "to": "docs/_archive/194-ledger_peak_freeze_sha_2026-12-01.md",
+   "rule": "archive"
+  },
+  {
+   "finding": "R22-F2",
+   "from": "docs/194-ledger_peak_freeze_sha_2026-12-01.md",
+   "to": "docs/_archive/194-ledger_peak_freeze_sha_2026-12-01.md",
+   "rule": "archive"
+  },
+  {
+   "finding": "R22-F2",
+   "from": "_rigcheck/status_scan.py:498",
+   "to": "_rigcheck/infrastructure/registry/status_scan.py:498",
+   "rule": "sunk"
+  },
+  {
+   "finding": "R22-F3",
+   "from": "docs/194-ledger_peak_freeze_sha_2026-12-01.md",
+   "to": "docs/_archive/194-ledger_peak_freeze_sha_2026-12-01.md",
+   "rule": "archive"
+  },
+  {
+   "finding": "R22-F3",
+   "from": "_rigcheck/status_scan.py:651",
+   "to": "_rigcheck/infrastructure/registry/status_scan.py:651",
+   "rule": "sunk"
+  },
+  {
+   "finding": "R22-F3",
+   "from": "_rigcheck/viewer_serve.py:754",
+   "to": "_rigcheck/tools/viewer/viewer_serve.py:754",
+   "rule": "sunk"
+  },
+  {
+   "finding": "R22-F4",
+   "from": "docs/194-ledger_peak_freeze_sha_2026-12-01.md",
+   "to": "docs/_archive/194-ledger_peak_freeze_sha_2026-12-01.md",
+   "rule": "archive"
+  },
+  {
+   "finding": "R22-F5",
+   "from": "docs/194-ledger_peak_freeze_sha_2026-12-01.md",
+   "to": "docs/_archive/194-ledger_peak_freeze_sha_2026-12-01.md",
+   "rule": "archive"
+  },
+  {
+   "finding": "R22-F6",
+   "from": "docs/194-ledger_peak_freeze_sha_2026-12-01.md",
+   "to": "docs/_archive/194-ledger_peak_freeze_sha_2026-12-01.md",
+   "rule": "archive"
+  },
+  {
+   "finding": "R22-F6",
+   "from": "_rigcheck/docgen.py:220",
+   "to": "_rigcheck/infrastructure/docs/docgen.py:220",
+   "rule": "sunk"
+  },
+  {
+   "finding": "R22-F7",
+   "from": "docs/194-ledger_peak_freeze_sha_2026-12-01.md",
+   "to": "docs/_archive/194-ledger_peak_freeze_sha_2026-12-01.md",
+   "rule": "archive"
+  },
+  {
+   "finding": "R23-F1",
+   "from": "docs/194-ledger_peak_freeze_sha_2026-12-01.md",
+   "to": "docs/_archive/194-ledger_peak_freeze_sha_2026-12-01.md",
+   "rule": "archive"
+  },
+  {
+   "finding": "R23-F5",
+   "from": "_rigcheck/viewer_serve.py:778",
+   "to": "_rigcheck/tools/viewer/viewer_serve.py:778",
+   "rule": "sunk"
+  },
+  {
+   "finding": "R23-F9",
+   "from": "_rigcheck/viewer_a11y_check.py",
+   "to": "_rigcheck/tools/viewer/viewer_a11y_check.py",
+   "rule": "sunk"
+  },
+  {
+   "finding": "R23-F9",
+   "from": "_rigcheck/viewer_contract_check.py:284",
+   "to": "_rigcheck/tools/viewer/viewer_contract_check.py:284",
+   "rule": "sunk"
+  },
+  {
+   "finding": "R24-F1",
+   "from": "_rigcheck/asset_rig_frame.py",
+   "to": "_rigcheck/tools/asset/asset_rig_frame.py",
+   "rule": "sunk"
+  },
+  {
+   "finding": "R24-F1",
+   "from": "_rigcheck/manifest.py",
+   "to": "_rigcheck/core/manifest.py",
+   "rule": "family"
+  },
+  {
+   "finding": "R24-F2",
+   "from": "_rigcheck/defect_export.py",
+   "to": "_rigcheck/defect/defect_export.py",
+   "rule": "family"
+  },
+  {
+   "finding": "R24-F3",
+   "from": "_rigcheck/status_scan.py",
+   "to": "_rigcheck/infrastructure/registry/status_scan.py",
+   "rule": "sunk"
+  },
+  {
+   "finding": "R24-F3",
+   "from": "_rigcheck/glb/glb_gate.py",
+   "to": "_rigcheck/tools/glb/glb_gate.py",
+   "rule": "sunk"
+  },
+  {
+   "finding": "R25-F1",
+   "from": "_rigcheck/defect_export.py",
+   "to": "_rigcheck/defect/defect_export.py",
+   "rule": "family"
+  },
+  {
+   "finding": "R26-F1",
+   "from": "_rigcheck/defect_export.py",
+   "to": "_rigcheck/defect/defect_export.py",
+   "rule": "family"
+  },
+  {
+   "finding": "R28-F9",
+   "from": "_rigcheck/viewer_serve.py:876",
+   "to": "_rigcheck/tools/viewer/viewer_serve.py:876",
+   "rule": "sunk"
+  },
+  {
+   "finding": "R28-F9",
+   "from": "_rigcheck/obj_three.py:71",
+   "to": "_rigcheck/tools/part/obj_three.py:71",
+   "rule": "sunk"
+  },
+  {
+   "finding": "R28-F9",
+   "from": "docs/709-mesh_defect_criteria_vs_literature_2026-12-01.md",
+   "to": "docs/_archive/709-mesh_defect_criteria_vs_literature_2026-12-01.md",
+   "rule": "archive"
+  },
+  {
+   "finding": "R28-F10",
+   "from": "_rigcheck/viewer_serve.py:925",
+   "to": "_rigcheck/tools/viewer/viewer_serve.py:925",
+   "rule": "sunk"
+  },
+  {
+   "finding": "R28-F12",
+   "from": "_rigcheck/viewer_serve.py:1341",
+   "to": "_rigcheck/tools/viewer/viewer_serve.py:1341",
+   "rule": "sunk"
+  },
+  {
+   "finding": "R28-F12",
+   "from": "_rigcheck/variant_redesign_check.py:53",
+   "to": "_rigcheck/variant/variant_redesign_check.py:53",
+   "rule": "family"
+  },
+  {
+   "finding": "R29-F1",
+   "from": "docs/602-luhua_texture_trials_2026-11-28.md",
+   "to": "docs/_archive/602-luhua_texture_trials_2026-11-28.md",
+   "rule": "archive"
+  },
+  {
+   "finding": "R29-F1",
+   "from": "docs/192-uv_page_three_questions_2026-12-01.md",
+   "to": "docs/_archive/192-uv_page_three_questions_2026-12-01.md",
+   "rule": "archive"
+  },
+  {
+   "finding": "R31-F1",
+   "from": "docs/220-code_design_audit_2026-12-02.md",
+   "to": "docs/_archive/220-code_design_audit_2026-12-02.md",
+   "rule": "archive"
+  },
+  {
+   "finding": "R31-F2",
+   "from": "docs/220-code_design_audit_2026-12-02.md",
+   "to": "docs/_archive/220-code_design_audit_2026-12-02.md",
+   "rule": "archive"
+  },
+  {
+   "finding": "R31-F3",
+   "from": "docs/220-code_design_audit_2026-12-02.md",
+   "to": "docs/_archive/220-code_design_audit_2026-12-02.md",
+   "rule": "archive"
+  },
+  {
+   "finding": "R31-F4",
+   "from": "docs/220-code_design_audit_2026-12-02.md",
+   "to": "docs/_archive/220-code_design_audit_2026-12-02.md",
+   "rule": "archive"
+  },
+  {
+   "finding": "R31-F5",
+   "from": "docs/220-code_design_audit_2026-12-02.md",
+   "to": "docs/_archive/220-code_design_audit_2026-12-02.md",
+   "rule": "archive"
+  },
+  {
+   "finding": "R31-F6",
+   "from": "docs/220-code_design_audit_2026-12-02.md",
+   "to": "docs/_archive/220-code_design_audit_2026-12-02.md",
+   "rule": "archive"
+  },
+  {
+   "finding": "R31-F7",
+   "from": "docs/220-code_design_audit_2026-12-02.md",
+   "to": "docs/_archive/220-code_design_audit_2026-12-02.md",
+   "rule": "archive"
+  },
+  {
+   "finding": "R31-F8",
+   "from": "docs/220-code_design_audit_2026-12-02.md",
+   "to": "docs/_archive/220-code_design_audit_2026-12-02.md",
+   "rule": "archive"
+  },
+  {
+   "finding": "R31-F8",
+   "from": "_rigcheck/blender_path.py",
+   "to": "_rigcheck/core/blender_path.py",
+   "rule": "family"
+  },
+  {
+   "finding": "R31-F9",
+   "from": "docs/220-code_design_audit_2026-12-02.md",
+   "to": "docs/_archive/220-code_design_audit_2026-12-02.md",
+   "rule": "archive"
+  },
+  {
+   "finding": "R31-F9",
+   "from": "_rigcheck/docs_lint.py",
+   "to": "_rigcheck/infrastructure/docs/docs_lint.py",
+   "rule": "sunk"
+  },
+  {
+   "finding": "R31-F10",
+   "from": "docs/220-code_design_audit_2026-12-02.md",
+   "to": "docs/_archive/220-code_design_audit_2026-12-02.md",
+   "rule": "archive"
+  },
+  {
+   "finding": "R32-F1",
+   "from": "docs/219-reports_ledger_vs_dump_2026-12-02.md",
+   "to": "docs/_archive/219-reports_ledger_vs_dump_2026-12-02.md",
+   "rule": "archive"
+  },
+  {
+   "finding": "R33-F1",
+   "from": "_rigcheck/status_scan.py",
+   "to": "_rigcheck/infrastructure/registry/status_scan.py",
+   "rule": "sunk"
+  },
+  {
+   "finding": "R33-F1",
+   "from": "docs/725-external_review_R33_2026-12-02.md",
+   "to": "docs/_archive/725-external_review_R33_2026-12-02.md",
+   "rule": "archive"
+  },
+  {
+   "finding": "R33-F2",
+   "from": "docs/725-external_review_R33_2026-12-02.md",
+   "to": "docs/_archive/725-external_review_R33_2026-12-02.md",
+   "rule": "archive"
+  },
+  {
+   "finding": "R33-F3",
+   "from": "docs/1005-project_limitations_census_2026-12-02.md",
+   "to": "docs/_archive/1005-project_limitations_census_2026-12-02.md",
+   "rule": "archive"
+  },
+  {
+   "finding": "R33-F3",
+   "from": "docs/725-external_review_R33_2026-12-02.md",
+   "to": "docs/_archive/725-external_review_R33_2026-12-02.md",
+   "rule": "archive"
+  },
+  {
+   "finding": "R33-F4",
+   "from": "docs/1005-project_limitations_census_2026-12-02.md",
+   "to": "docs/_archive/1005-project_limitations_census_2026-12-02.md",
+   "rule": "archive"
+  },
+  {
+   "finding": "R33-F4",
+   "from": "docs/725-external_review_R33_2026-12-02.md",
+   "to": "docs/_archive/725-external_review_R33_2026-12-02.md",
+   "rule": "archive"
+  },
+  {
+   "finding": "R33-F5",
+   "from": "docs/1005-project_limitations_census_2026-12-02.md",
+   "to": "docs/_archive/1005-project_limitations_census_2026-12-02.md",
+   "rule": "archive"
+  },
+  {
+   "finding": "R33-F5",
+   "from": "docs/725-external_review_R33_2026-12-02.md",
+   "to": "docs/_archive/725-external_review_R33_2026-12-02.md",
+   "rule": "archive"
+  },
+  {
+   "finding": "R33-F6",
+   "from": "docs/220-code_design_audit_2026-12-02.md",
+   "to": "docs/_archive/220-code_design_audit_2026-12-02.md",
+   "rule": "archive"
+  },
+  {
+   "finding": "R33-F6",
+   "from": "docs/725-external_review_R33_2026-12-02.md",
+   "to": "docs/_archive/725-external_review_R33_2026-12-02.md",
+   "rule": "archive"
+  },
+  {
+   "finding": "R33-F7",
+   "from": "docs/725-external_review_R33_2026-12-02.md",
+   "to": "docs/_archive/725-external_review_R33_2026-12-02.md",
+   "rule": "archive"
+  },
+  {
+   "finding": "R34-F2",
+   "from": "docs/178-arp73_deliver_gate_2026-11-30.md",
+   "to": "docs/_archive/178-arp73_deliver_gate_2026-11-30.md",
+   "rule": "archive"
+  },
+  {
+   "finding": "R34-F4",
+   "from": "docs/125-facing_axis_2026-11-29.md",
+   "to": "docs/_archive/125-facing_axis_2026-11-29.md",
+   "rule": "archive"
+  },
+  {
+   "finding": "R34-F4",
+   "from": "docs/172-facing_axis_audit_2026-11-30.md",
+   "to": "docs/_archive/172-facing_axis_audit_2026-11-30.md",
+   "rule": "archive"
+  },
+  {
+   "finding": "R34-F4",
+   "from": "docs/721-face_crosstalk_shell_fragmentation_2026-12-02.md",
+   "to": "docs/_archive/721-face_crosstalk_shell_fragmentation_2026-12-02.md",
+   "rule": "archive"
+  },
+  {
+   "finding": "R34-F5",
+   "from": "_rigcheck/docs_meta.py",
+   "to": "_rigcheck/infrastructure/docs/docs_meta.py",
+   "rule": "sunk"
+  },
+  {
+   "finding": "R35-F1",
+   "from": "docs/125-facing_axis_2026-11-29.md",
+   "to": "docs/_archive/125-facing_axis_2026-11-29.md",
+   "rule": "archive"
+  },
+  {
+   "finding": "R35-F1",
+   "from": "docs/172-facing_axis_audit_2026-11-30.md",
+   "to": "docs/_archive/172-facing_axis_audit_2026-11-30.md",
+   "rule": "archive"
+  },
+  {
+   "finding": "R35-F1",
+   "from": "_rigcheck/facing.py",
+   "to": "_rigcheck/core/facing.py",
+   "rule": "family"
+  },
+  {
+   "finding": "R35-F2",
+   "from": "docs/172-facing_axis_audit_2026-11-30.md",
+   "to": "docs/_archive/172-facing_axis_audit_2026-11-30.md",
+   "rule": "archive"
+  },
+  {
+   "finding": "R35-F3",
+   "from": "docs/125-facing_axis_2026-11-29.md",
+   "to": "docs/_archive/125-facing_axis_2026-11-29.md",
+   "rule": "archive"
+  },
+  {
+   "finding": "R35-F3",
+   "from": "docs/219-reports_ledger_vs_dump_2026-12-02.md",
+   "to": "docs/_archive/219-reports_ledger_vs_dump_2026-12-02.md",
+   "rule": "archive"
+  },
+  {
+   "finding": "R35-F4",
+   "from": "docs/125-facing_axis_2026-11-29.md",
+   "to": "docs/_archive/125-facing_axis_2026-11-29.md",
+   "rule": "archive"
+  },
+  {
+   "finding": "R35-F4",
+   "from": "docs/219-reports_ledger_vs_dump_2026-12-02.md",
+   "to": "docs/_archive/219-reports_ledger_vs_dump_2026-12-02.md",
+   "rule": "archive"
+  },
+  {
+   "finding": "R35-F5",
+   "from": "_rigcheck/ref_overlay_render.py",
+   "to": "_rigcheck/ref/ref_overlay_render.py",
+   "rule": "family"
+  },
+  {
+   "finding": "R35-F5",
+   "from": "docs/127-ref_overlay_2026-11-29.md",
+   "to": "docs/_archive/127-ref_overlay_2026-11-29.md",
+   "rule": "archive"
+  },
+  {
+   "finding": "R35-F6",
+   "from": "docs/125-facing_axis_2026-11-29.md",
+   "to": "docs/_archive/125-facing_axis_2026-11-29.md",
+   "rule": "archive"
+  },
+  {
+   "finding": "R35-F6",
+   "from": "docs/127-ref_overlay_2026-11-29.md",
+   "to": "docs/_archive/127-ref_overlay_2026-11-29.md",
+   "rule": "archive"
+  },
+  {
+   "finding": "R35-F7",
+   "from": "docs/125-facing_axis_2026-11-29.md",
+   "to": "docs/_archive/125-facing_axis_2026-11-29.md",
+   "rule": "archive"
+  },
+  {
+   "finding": "R35-F7",
+   "from": "docs/184-white_model_intake_checks_2026-12-01.md",
+   "to": "docs/_archive/184-white_model_intake_checks_2026-12-01.md",
+   "rule": "archive"
+  },
+  {
+   "finding": "R35-F8",
+   "from": "docs/125-facing_axis_2026-11-29.md",
+   "to": "docs/_archive/125-facing_axis_2026-11-29.md",
+   "rule": "archive"
+  },
+  {
+   "finding": "R35-F8",
+   "from": "docs/172-facing_axis_audit_2026-11-30.md",
+   "to": "docs/_archive/172-facing_axis_audit_2026-11-30.md",
+   "rule": "archive"
+  },
+  {
+   "finding": "R35-F9",
+   "from": "docs/127-ref_overlay_2026-11-29.md",
+   "to": "docs/_archive/127-ref_overlay_2026-11-29.md",
+   "rule": "archive"
+  },
+  {
+   "finding": "R35-F9",
+   "from": "docs/125-facing_axis_2026-11-29.md",
+   "to": "docs/_archive/125-facing_axis_2026-11-29.md",
+   "rule": "archive"
+  },
+  {
+   "finding": "R36-F1",
+   "from": "_rigcheck/docs_lint.py",
+   "to": "_rigcheck/infrastructure/docs/docs_lint.py",
+   "rule": "sunk"
+  },
+  {
+   "finding": "R36-F2",
+   "from": "docs/219-reports_ledger_vs_dump_2026-12-02.md",
+   "to": "docs/_archive/219-reports_ledger_vs_dump_2026-12-02.md",
+   "rule": "archive"
+  },
+  {
+   "finding": "R36-F3",
+   "from": "_rigcheck/docs_lint.py",
+   "to": "_rigcheck/infrastructure/docs/docs_lint.py",
+   "rule": "sunk"
+  },
+  {
+   "finding": "R37-F1",
+   "from": "_rigcheck/docs_lint.py",
+   "to": "_rigcheck/infrastructure/docs/docs_lint.py",
+   "rule": "sunk"
+  },
+  {
+   "finding": "R37-F2",
+   "from": "_rigcheck/docs_lint.py",
+   "to": "_rigcheck/infrastructure/docs/docs_lint.py",
+   "rule": "sunk"
+  },
+  {
+   "finding": "R37-F3",
+   "from": "_rigcheck/docs_lint.py",
+   "to": "_rigcheck/infrastructure/docs/docs_lint.py",
+   "rule": "sunk"
+  },
+  {
+   "finding": "R38-F1",
+   "from": "_rigcheck/viewer_serve.py:1018",
+   "to": "_rigcheck/tools/viewer/viewer_serve.py:1018",
+   "rule": "sunk"
+  },
+  {
+   "finding": "R38-F2",
+   "from": "_rigcheck/uv/uv_hot_check.py:85",
+   "to": "_rigcheck/tools/uv/uv_hot_check.py:85",
+   "rule": "sunk"
+  },
+  {
+   "finding": "R38-F4",
+   "from": "_rigcheck/viewer_serve.py:1101",
+   "to": "_rigcheck/tools/viewer/viewer_serve.py:1101",
+   "rule": "sunk"
+  },
+  {
+   "finding": "R38-F5",
+   "from": "_rigcheck/uv/uv_peek.py:312",
+   "to": "_rigcheck/core/uv_peek.py:312",
+   "rule": "sunk"
+  },
+  {
+   "finding": "R38-F7",
+   "from": "_rigcheck/rig/rig_families.py:74",
+   "to": "_rigcheck/core/rig_families.py:74",
+   "rule": "sunk"
+  },
+  {
+   "finding": "R38-F11",
+   "from": "_rigcheck/docs_lint.py:388",
+   "to": "_rigcheck/infrastructure/docs/docs_lint.py:388",
+   "rule": "sunk"
+  },
+  {
+   "finding": "R38-F12",
+   "from": "_rigcheck/glb/glb_gate.py:262",
+   "to": "_rigcheck/tools/glb/glb_gate.py:262",
+   "rule": "sunk"
+  },
+  {
+   "finding": "R38-F13",
+   "from": "_rigcheck/glb/glb_anim_peek.py:66",
+   "to": "_rigcheck/tools/glb/glb_anim_peek.py:66",
+   "rule": "sunk"
+  },
+  {
+   "finding": "R38-F16",
+   "from": "_rigcheck/component_audit.py:103",
+   "to": "_rigcheck/tools/part/component_audit.py:103",
+   "rule": "sunk"
+  },
+  {
+   "finding": "R38-F17",
+   "from": "_rigcheck/uv/uv_conncomp_probe.py:190",
+   "to": "_rigcheck/tools/uv/uv_conncomp_probe.py:190",
+   "rule": "sunk"
+  },
+  {
+   "finding": "R38-F19",
+   "from": "_rigcheck/viewer_serve.py:336",
+   "to": "_rigcheck/tools/viewer/viewer_serve.py:336",
+   "rule": "sunk"
+  },
+  {
+   "finding": "R38-F20",
+   "from": "_rigcheck/variant_select.py:118",
+   "to": "_rigcheck/variant/variant_select.py:118",
+   "rule": "family"
+  },
+  {
+   "finding": "R38-F21",
+   "from": "_rigcheck/genintake.py:365",
+   "to": "_rigcheck/tools/asset/genintake.py:365",
+   "rule": "sunk"
+  },
+  {
+   "finding": "R38-F23",
+   "from": "_rigcheck/docgen.py:876",
+   "to": "_rigcheck/infrastructure/docs/docgen.py:876",
+   "rule": "sunk"
+  },
+  {
+   "finding": "R38-F24",
+   "from": "_rigcheck/docs_lint.py:456",
+   "to": "_rigcheck/infrastructure/docs/docs_lint.py:456",
+   "rule": "sunk"
+  },
+  {
+   "finding": "R38-F25",
+   "from": "_rigcheck/relocate_paths.py:83",
+   "to": "_rigcheck/tools/rig/relocate_paths.py:83",
+   "rule": "sunk"
+  },
+  {
+   "finding": "R38-F26",
+   "from": "_rigcheck/docs_lint.py:24",
+   "to": "_rigcheck/infrastructure/docs/docs_lint.py:24",
+   "rule": "sunk"
+  },
+  {
+   "finding": "R38-F27",
+   "from": "_rigcheck/file_dedup.py:104",
+   "to": "_rigcheck/infrastructure/inventory/file_dedup.py:104",
+   "rule": "sunk"
+  },
+  {
+   "finding": "R38-F29",
+   "from": "_rigcheck/docs_meta.py:305",
+   "to": "_rigcheck/infrastructure/docs/docs_meta.py:305",
+   "rule": "sunk"
+  },
+  {
+   "finding": "R38-F31",
+   "from": "_rigcheck/viewer_serve.py:1333",
+   "to": "_rigcheck/tools/viewer/viewer_serve.py:1333",
+   "rule": "sunk"
+  },
+  {
+   "finding": "R38-F33",
+   "from": "_rigcheck/manifest.py:248",
+   "to": "_rigcheck/core/manifest.py:248",
+   "rule": "family"
+  },
+  {
+   "finding": "R38-F34",
+   "from": "_rigcheck/flowcheck.py:112",
+   "to": "_rigcheck/tools/gate/flowcheck.py:112",
+   "rule": "sunk"
+  },
+  {
+   "finding": "R38-F35",
+   "from": "_rigcheck/flowcheck.py:194",
+   "to": "_rigcheck/tools/gate/flowcheck.py:194",
+   "rule": "sunk"
+  },
+  {
+   "finding": "R38-F36",
+   "from": "_rigcheck/flowcheck.py:28",
+   "to": "_rigcheck/tools/gate/flowcheck.py:28",
+   "rule": "sunk"
+  },
+  {
+   "finding": "R38-F37",
+   "from": "_rigcheck/docdup.py:38",
+   "to": "_rigcheck/infrastructure/docs/docdup.py:38",
+   "rule": "sunk"
+  },
+  {
+   "finding": "R38-F40",
+   "from": "_rigcheck/status_scan.py:1474",
+   "to": "_rigcheck/infrastructure/registry/status_scan.py:1474",
+   "rule": "sunk"
+  },
+  {
+   "finding": "R38-F41",
+   "from": "_rigcheck/uv/uv_area_budget.py:163",
+   "to": "_rigcheck/tools/uv/uv_area_budget.py:163",
+   "rule": "sunk"
+  },
+  {
+   "finding": "R38-F42",
+   "from": "_rigcheck/uv/uv_area_budget.py:341",
+   "to": "_rigcheck/tools/uv/uv_area_budget.py:341",
+   "rule": "sunk"
+  },
+  {
+   "finding": "R38-F43",
+   "from": "_rigcheck/uv/uv_island_stats.py:64",
+   "to": "_rigcheck/tools/uv/uv_island_stats.py:64",
+   "rule": "sunk"
+  },
+  {
+   "finding": "R38-F45",
+   "from": "_rigcheck/uv/uv_peek.py:124",
+   "to": "_rigcheck/core/uv_peek.py:124",
+   "rule": "sunk"
+  },
+  {
+   "finding": "R38-F46",
+   "from": "_rigcheck/uv/uv_island_stats.py:17",
+   "to": "_rigcheck/tools/uv/uv_island_stats.py:17",
+   "rule": "sunk"
+  },
+  {
+   "finding": "R38-F47",
+   "from": "_rigcheck/uv/uv_area_budget.py:190",
+   "to": "_rigcheck/tools/uv/uv_area_budget.py:190",
+   "rule": "sunk"
+  },
+  {
+   "finding": "R38-F48",
+   "from": "_rigcheck/glb/glb_uv_overlap_peek.py:137",
+   "to": "_rigcheck/tools/glb/glb_uv_overlap_peek.py:137",
+   "rule": "sunk"
+  },
+  {
+   "finding": "R38-F49",
+   "from": "_rigcheck/glb/glb_uv_overlap_peek.py:298",
+   "to": "_rigcheck/tools/glb/glb_uv_overlap_peek.py:298",
+   "rule": "sunk"
+  },
+  {
+   "finding": "R38-F50",
+   "from": "_rigcheck/obj_peek.py:89",
+   "to": "_rigcheck/core/obj_peek.py:89",
+   "rule": "family"
+  },
+  {
+   "finding": "R38-F51",
+   "from": "_rigcheck/ref_overlay_render.py:86",
+   "to": "_rigcheck/ref/ref_overlay_render.py:86",
+   "rule": "family"
+  },
+  {
+   "finding": "R38-F53",
+   "from": "_rigcheck/crop_turnaround.py:42",
+   "to": "_rigcheck/tools/part/crop_turnaround.py:42",
+   "rule": "sunk"
+  },
+  {
+   "finding": "R38-F54",
+   "from": "_rigcheck/bl_bridge.py:77",
+   "to": "_rigcheck/core/bl_bridge.py:77",
+   "rule": "family"
+  },
+  {
+   "finding": "R38-F55",
+   "from": "_rigcheck/smart_render.py:26",
+   "to": "_rigcheck/tools/viewer/smart_render.py:26",
+   "rule": "sunk"
+  },
+  {
+   "finding": "R38-F57",
+   "from": "_rigcheck/uv/uv_peek.py:267",
+   "to": "_rigcheck/core/uv_peek.py:267",
+   "rule": "sunk"
+  },
+  {
+   "finding": "R38-F59",
+   "from": "_rigcheck/glb/glb_gate.py:329",
+   "to": "_rigcheck/tools/glb/glb_gate.py:329",
+   "rule": "sunk"
+  },
+  {
+   "finding": "R38-F60",
+   "from": "_rigcheck/blender_path.py:42",
+   "to": "_rigcheck/core/blender_path.py:42",
+   "rule": "family"
+  },
+  {
+   "finding": "R38-F61",
+   "from": "_rigcheck/variant_scan.py:63",
+   "to": "_rigcheck/variant/variant_scan.py:63",
+   "rule": "family"
+  },
+  {
+   "finding": "R38-F66",
+   "from": "_rigcheck/rig/rig_anatomy.py:15",
+   "to": "_rigcheck/tools/rig/rig_anatomy.py:15",
+   "rule": "sunk"
+  },
+  {
+   "finding": "R38-F67",
+   "from": "_rigcheck/rig/rig_families.py:64",
+   "to": "_rigcheck/core/rig_families.py:64",
+   "rule": "sunk"
+  },
+  {
+   "finding": "R38-F68",
+   "from": "_rigcheck/status_scan.py:69",
+   "to": "_rigcheck/infrastructure/registry/status_scan.py:69",
+   "rule": "sunk"
+  },
+  {
+   "finding": "R38-F69",
+   "from": "_rigcheck/cdp_harness.py:89",
+   "to": "_rigcheck/core/cdp_harness.py:89",
+   "rule": "family"
+  },
+  {
+   "finding": "R38-F70",
+   "from": "_rigcheck/viewer_contract_check.py:205",
+   "to": "_rigcheck/tools/viewer/viewer_contract_check.py:205",
+   "rule": "sunk"
+  },
+  {
+   "finding": "R38-F71",
+   "from": "_rigcheck/viewer_a11y_check.py:93",
+   "to": "_rigcheck/tools/viewer/viewer_a11y_check.py:93",
+   "rule": "sunk"
+  },
+  {
+   "finding": "R38-F72",
+   "from": "_rigcheck/parts_tab_check.py:104",
+   "to": "_rigcheck/tools/part/parts_tab_check.py:104",
+   "rule": "sunk"
+  },
+  {
+   "finding": "R38-F73",
+   "from": "_rigcheck/reports_root_baseline.py:21",
+   "to": "_rigcheck/infrastructure/ci/reports_root_baseline.py:21",
+   "rule": "sunk"
+  },
+  {
+   "finding": "R38-F74",
+   "from": "_rigcheck/uv/uv_hot_check.py:89",
+   "to": "_rigcheck/tools/uv/uv_hot_check.py:89",
+   "rule": "sunk"
+  },
+  {
+   "finding": "R38-F75",
+   "from": "_rigcheck/cdp_harness.py:97",
+   "to": "_rigcheck/core/cdp_harness.py:97",
+   "rule": "family"
+  },
+  {
+   "finding": "R38-F77",
+   "from": "_rigcheck/gen3d_fetch.py:33",
+   "to": "_rigcheck/tools/rig/gen3d_fetch.py:33",
+   "rule": "sunk"
+  },
+  {
+   "finding": "R38-F79",
+   "from": "docs/714-fbx_vs_obj_whitemesh_equivalence_2026-12-01.md:128",
+   "to": "docs/_archive/714-fbx_vs_obj_whitemesh_equivalence_2026-12-01.md:128",
+   "rule": "archive"
+  },
+  {
+   "finding": "R39-F1",
+   "from": "_rigcheck/manifest.py:715",
+   "to": "_rigcheck/core/manifest.py:715",
+   "rule": "family"
+  },
+  {
+   "finding": "R39-F1",
+   "from": "_rigcheck/status_scan.py",
+   "to": "_rigcheck/infrastructure/registry/status_scan.py",
+   "rule": "sunk"
+  },
+  {
+   "finding": "R39-F1",
+   "from": "_rigcheck/rig/rig_families.py:130",
+   "to": "_rigcheck/core/rig_families.py:130",
+   "rule": "sunk"
+  },
+  {
+   "finding": "R39-F1",
+   "from": "_rigcheck/glb/glb_gate.py:432",
+   "to": "_rigcheck/tools/glb/glb_gate.py:432",
+   "rule": "sunk"
+  },
+  {
+   "finding": "R39-F2",
+   "from": "_rigcheck/manifest.py:798",
+   "to": "_rigcheck/core/manifest.py:798",
+   "rule": "family"
+  },
+  {
+   "finding": "R40-F1",
+   "from": "_rigcheck/manifest.py:715",
+   "to": "_rigcheck/core/manifest.py:715",
+   "rule": "family"
+  },
+  {
+   "finding": "R40-F1",
+   "from": "_rigcheck/glb/glb_gate.py:432",
+   "to": "_rigcheck/tools/glb/glb_gate.py:432",
+   "rule": "sunk"
+  },
+  {
+   "finding": "R40-F1",
+   "from": "_rigcheck/rig/rig_families.py",
+   "to": "_rigcheck/core/rig_families.py",
+   "rule": "sunk"
+  },
+  {
+   "finding": "R40-F2",
+   "from": "docs/223-white_model_backview_contrast_calibration_2026-12-02.md:70",
+   "to": "docs/_archive/223-white_model_backview_contrast_calibration_2026-12-02.md:70",
+   "rule": "archive"
+  },
+  {
+   "finding": "R40-F2",
+   "from": "docs/717-version_selection_statement_spec_2026-12-01.md:52",
+   "to": "docs/_archive/717-version_selection_statement_spec_2026-12-01.md:52",
+   "rule": "archive"
+  },
+  {
+   "finding": "R40-F2",
+   "from": "_rigcheck/e1_gate.py",
+   "to": "_rigcheck/tools/gate/e1_gate.py",
+   "rule": "sunk"
+  },
+  {
+   "finding": "R40-F3",
+   "from": "docs/223-white_model_backview_contrast_calibration_2026-12-02.md:70",
+   "to": "docs/_archive/223-white_model_backview_contrast_calibration_2026-12-02.md:70",
+   "rule": "archive"
+  },
+  {
+   "finding": "R40-F3",
+   "from": "docs/717-version_selection_statement_spec_2026-12-01.md:52",
+   "to": "docs/_archive/717-version_selection_statement_spec_2026-12-01.md:52",
+   "rule": "archive"
+  },
+  {
+   "finding": "R40-F4",
+   "from": "_rigcheck/status_scan.py:738",
+   "to": "_rigcheck/infrastructure/registry/status_scan.py:738",
+   "rule": "sunk"
+  },
+  {
+   "finding": "R40-F6",
+   "from": "docs/215-stale_pointer_switch_2026-12-02.md",
+   "to": "docs/_archive/215-stale_pointer_switch_2026-12-02.md",
+   "rule": "archive"
+  },
+  {
+   "finding": "R40-F6",
+   "from": "_rigcheck/docs_lint.py:36",
+   "to": "_rigcheck/infrastructure/docs/docs_lint.py:36",
+   "rule": "sunk"
+  },
+  {
+   "finding": "R40-F7",
+   "from": "docs/218-reports_root_freeze_and_dedup_speedup_2026-12-02.md:33",
+   "to": "docs/_archive/218-reports_root_freeze_and_dedup_speedup_2026-12-02.md:33",
+   "rule": "archive"
+  },
+  {
+   "finding": "R40-F8",
+   "from": "_rigcheck/part/part_peek.py:89",
+   "to": "_rigcheck/core/part_peek.py:89",
+   "rule": "sunk"
+  },
+  {
+   "finding": "R40-F8",
+   "from": "_rigcheck/obj_facing.py:108",
+   "to": "_rigcheck/core/obj_facing.py:108",
+   "rule": "family"
+  },
+  {
+   "finding": "R40-F8",
+   "from": "_rigcheck/obj_three.py:65",
+   "to": "_rigcheck/tools/part/obj_three.py:65",
+   "rule": "sunk"
+  },
+  {
+   "finding": "R41-F1",
+   "from": "docs/210-texture_review_gap_and_plan_2026-12-01.md",
+   "to": "docs/_archive/210-texture_review_gap_and_plan_2026-12-01.md",
+   "rule": "archive"
+  },
+  {
+   "finding": "R41-F1",
+   "from": "_rigcheck/status_scan.py",
+   "to": "_rigcheck/infrastructure/registry/status_scan.py",
+   "rule": "sunk"
+  },
+  {
+   "finding": "R41-F1",
+   "from": "_rigcheck/manifest.py",
+   "to": "_rigcheck/core/manifest.py",
+   "rule": "family"
+  },
+  {
+   "finding": "R41-F2",
+   "from": "_rigcheck/status_scan.py",
+   "to": "_rigcheck/infrastructure/registry/status_scan.py",
+   "rule": "sunk"
+  },
+  {
+   "finding": "R41-F3",
+   "from": "_rigcheck/viewer_serve.py",
+   "to": "_rigcheck/tools/viewer/viewer_serve.py",
+   "rule": "sunk"
+  },
+  {
+   "finding": "R41-F3",
+   "from": "_rigcheck/view_compare.py",
+   "to": "_rigcheck/view/view_compare.py",
+   "rule": "family"
+  },
+  {
+   "finding": "R41-F3",
+   "from": "docs/193-viewer_deform_ui_review_2026-12-01.md",
+   "to": "docs/_archive/193-viewer_deform_ui_review_2026-12-01.md",
+   "rule": "archive"
+  },
+  {
+   "finding": "R41-F4",
+   "from": "docs/738-bloat_and_judgment_audit_2026-12-03.md",
+   "to": "docs/_archive/738-bloat_and_judgment_audit_2026-12-03.md",
+   "rule": "archive"
+  },
+  {
+   "finding": "R41-F4",
+   "from": "_rigcheck/manifest.py",
+   "to": "_rigcheck/core/manifest.py",
+   "rule": "family"
+  },
+  {
+   "finding": "R41-F4",
+   "from": "_rigcheck/rigfit.py",
+   "to": "_rigcheck/tools/rig/rigfit.py",
+   "rule": "sunk"
+  },
+  {
+   "finding": "R41-F4",
+   "from": "docs/1003-part_split_bind_guide_2026-12-02.md",
+   "to": "docs/_archive/1003-part_split_bind_guide_2026-12-02.md",
+   "rule": "archive"
+  },
+  {
+   "finding": "R41-F5",
+   "from": "_rigcheck/manifest.py",
+   "to": "_rigcheck/core/manifest.py",
+   "rule": "family"
+  },
+  {
+   "finding": "R41-F5",
+   "from": "_rigcheck/status_scan.py",
+   "to": "_rigcheck/infrastructure/registry/status_scan.py",
+   "rule": "sunk"
+  },
+  {
+   "finding": "R41-F6",
+   "from": "_rigcheck/flowcheck.py",
+   "to": "_rigcheck/tools/gate/flowcheck.py",
+   "rule": "sunk"
+  },
+  {
+   "finding": "R42-F1",
+   "from": "_rigcheck/viewer_serve.py",
+   "to": "_rigcheck/tools/viewer/viewer_serve.py",
+   "rule": "sunk"
+  },
+  {
+   "finding": "R42-F4",
+   "from": "_rigcheck/glb/glb_texture_peek.py:36",
+   "to": "_rigcheck/core/glb_texture_peek.py:36",
+   "rule": "sunk"
+  },
+  {
+   "finding": "R42-F5",
+   "from": "_rigcheck/status_scan.py:1237",
+   "to": "_rigcheck/infrastructure/registry/status_scan.py:1237",
+   "rule": "sunk"
+  },
+  {
+   "finding": "R43-F4",
+   "from": "_rigcheck/docgen.py",
+   "to": "_rigcheck/infrastructure/docs/docgen.py",
+   "rule": "sunk"
+  },
+  {
+   "finding": "R43-F4",
+   "from": "_rigcheck/docs_lint.py",
+   "to": "_rigcheck/infrastructure/docs/docs_lint.py",
+   "rule": "sunk"
+  },
+  {
+   "finding": "R43-F4",
+   "from": "_rigcheck/toollint_rules.py",
+   "to": "_rigcheck/infrastructure/lint/toollint_rules.py",
+   "rule": "sunk"
+  },
+  {
+   "finding": "R43-F5",
+   "from": "_rigcheck/toollint_rules.py",
+   "to": "_rigcheck/infrastructure/lint/toollint_rules.py",
+   "rule": "sunk"
+  },
+  {
+   "finding": "R43-F5",
+   "from": "_rigcheck/toollint_rules_baseline.py",
+   "to": "_rigcheck/infrastructure/lint/toollint_rules_baseline.py",
+   "rule": "sunk"
+  },
+  {
+   "finding": "R43-F5",
+   "from": "_rigcheck/viewer_serve.py",
+   "to": "_rigcheck/tools/viewer/viewer_serve.py",
+   "rule": "sunk"
+  },
+  {
+   "finding": "R43-F5",
+   "from": "_rigcheck/status_scan.py",
+   "to": "_rigcheck/infrastructure/registry/status_scan.py",
+   "rule": "sunk"
+  },
+  {
+   "finding": "R43-F6",
+   "from": "_rigcheck/uv/uv_area_budget.py",
+   "to": "_rigcheck/tools/uv/uv_area_budget.py",
+   "rule": "sunk"
+  },
+  {
+   "finding": "R43-F6",
+   "from": "_rigcheck/face_crop.py",
+   "to": "_rigcheck/tools/uv/face_crop.py",
+   "rule": "sunk"
+  },
+  {
+   "finding": "R43-F6",
+   "from": "_rigcheck/obj_peek.py",
+   "to": "_rigcheck/core/obj_peek.py",
+   "rule": "family"
+  },
+  {
+   "finding": "R43-F8",
+   "from": "_rigcheck/status_scan.py",
+   "to": "_rigcheck/infrastructure/registry/status_scan.py",
+   "rule": "sunk"
+  },
+  {
+   "finding": "R44-F5",
+   "from": "_rigcheck/docs_lint.py",
+   "to": "_rigcheck/infrastructure/docs/docs_lint.py",
+   "rule": "sunk"
+  },
+  {
+   "finding": "R44-F7",
+   "from": "_rigcheck/code_index.py",
+   "to": "_rigcheck/infrastructure/registry/code_index.py",
+   "rule": "sunk"
+  },
+  {
+   "finding": "R45-F1",
+   "from": "_rigcheck/manifest.py",
+   "to": "_rigcheck/core/manifest.py",
+   "rule": "family"
+  },
+  {
+   "finding": "R45-F2",
+   "from": "_rigcheck/manifest.py",
+   "to": "_rigcheck/core/manifest.py",
+   "rule": "family"
+  },
+  {
+   "finding": "R45-F2",
+   "from": "_rigcheck/reports_root_baseline.py",
+   "to": "_rigcheck/infrastructure/ci/reports_root_baseline.py",
+   "rule": "sunk"
+  },
+  {
+   "finding": "R45-F5",
+   "from": "docs/719-selfintersection_rest_census_2026-12-02.md",
+   "to": "docs/_archive/719-selfintersection_rest_census_2026-12-02.md",
+   "rule": "archive"
+  },
+  {
+   "finding": "R45-F7",
+   "from": "docs/755-koharu_tripo_split_bind_capability_2026-12-05.md",
+   "to": "docs/_archive/755-koharu_tripo_split_bind_capability_2026-12-05.md",
+   "rule": "archive"
+  },
+  {
+   "finding": "R45-F8",
+   "from": "_rigcheck/code_index.py",
+   "to": "_rigcheck/infrastructure/registry/code_index.py",
+   "rule": "sunk"
+  }
+ ],
+ "unresolved_evidence": [
+  {
+   "finding": "R8-F4",
+   "path": "_rigcheck/critique_log.py",
+   "why": "族目录里也没有同名文件"
+  },
+  {
+   "finding": "R9-F2",
+   "path": "_rigcheck/geodesic_bind.py",
+   "why": "族目录里也没有同名文件"
+  },
+  {
+   "finding": "R10-F1",
+   "path": "_rigcheck/critique_log.py",
+   "why": "族目录里也没有同名文件"
+  },
+  {
+   "finding": "R10-F2",
+   "path": "_rigcheck/backup_manifest.py",
+   "why": "族目录里也没有同名文件"
+  },
+  {
+   "finding": "R11-F2",
+   "path": "_rigcheck/critique_log.py",
+   "why": "族目录里也没有同名文件"
+  },
+  {
+   "finding": "R11-F3",
+   "path": "_rigcheck/critique_log.py",
+   "why": "族目录里也没有同名文件"
+  },
+  {
+   "finding": "R11-F5",
+   "path": "_rigcheck/backup_manifest.py",
+   "why": "族目录里也没有同名文件"
+  },
+  {
+   "finding": "R14-F1",
+   "path": "_rigcheck/rtt_tripo.py",
+   "why": "族目录里也没有同名文件"
+  },
+  {
+   "finding": "R14-F4",
+   "path": "_rigcheck/rtt_tripo.py",
+   "why": "族目录里也没有同名文件"
+  },
+  {
+   "finding": "R14-F4",
+   "path": "_rigcheck/redo_idlewalk.py",
+   "why": "族目录里也没有同名文件"
+  },
+  {
+   "finding": "R14-F6",
+   "path": "_rigcheck/fix_joints_sym.py",
+   "why": "族目录里也没有同名文件"
+  },
+  {
+   "finding": "R14-F6",
+   "path": "_rigcheck/animlib_apply.py",
+   "why": "族目录里也没有同名文件"
+  },
+  {
+   "finding": "R14-F6",
+   "path": "_rigcheck/animlib_export.py",
+   "why": "族目录里也没有同名文件"
+  },
+  {
+   "finding": "R15-F2",
+   "path": "_rigcheck/check_bind.py",
+   "why": "族目录里也没有同名文件"
+  },
+  {
+   "finding": "R15-F2",
+   "path": "_rigcheck/probe_deform.py",
+   "why": "族目录里也没有同名文件"
+  },
+  {
+   "finding": "R15-F6",
+   "path": "_rigcheck/redo_idlewalk.py",
+   "why": "族目录里也没有同名文件"
+  },
+  {
+   "finding": "R15-F6",
+   "path": "_rigcheck/redo_weld.py",
+   "why": "族目录里也没有同名文件"
+  },
+  {
+   "finding": "R15-F6",
+   "path": "_rigcheck/worst_edges.py",
+   "why": "族目录里也没有同名文件"
+  },
+  {
+   "finding": "R15-F6",
+   "path": "_rigcheck/frame_worst.py",
+   "why": "族目录里也没有同名文件"
+  },
+  {
+   "finding": "F2",
+   "path": "_rigcheck/backup_manifest.py",
+   "why": "族目录里也没有同名文件"
+  },
+  {
+   "finding": "F3",
+   "path": "_rigcheck/redo_idlewalk.py",
+   "why": "族目录里也没有同名文件"
+  },
+  {
+   "finding": "F5",
+   "path": "_rigcheck/redo_idlewalk.py",
+   "why": "族目录里也没有同名文件"
+  },
+  {
+   "finding": "F9",
+   "path": "_rigcheck/smart_metarig.py",
+   "why": "族目录里也没有同名文件"
+  },
+  {
+   "finding": "F9",
+   "path": "_rigcheck/smart_fingers.py",
+   "why": "族目录里也没有同名文件"
+  },
+  {
+   "finding": "F10",
+   "path": "_rigcheck/redo_idlewalk.py",
+   "why": "族目录里也没有同名文件"
+  },
+  {
+   "finding": "R17-F1",
+   "path": "_rigcheck/probe_deform.py",
+   "why": "族目录里也没有同名文件"
+  },
+  {
+   "finding": "R22-F1",
+   "path": "_rigcheck/probe_deform.py",
+   "why": "族目录里也没有同名文件"
+  },
+  {
+   "finding": "R22-F2",
+   "path": "_rigcheck/backup_manifest.py",
+   "why": "族目录里也没有同名文件"
+  },
+  {
+   "finding": "R22-F4",
+   "path": "_rigcheck/probe_deform.py",
+   "why": "族目录里也没有同名文件"
+  },
+  {
+   "finding": "R22-F7",
+   "path": "_rigcheck/critique_log.py",
+   "why": "族目录里也没有同名文件"
+  },
+  {
+   "finding": "R23-F1",
+   "path": "_rigcheck/critique_log.py",
+   "why": "族目录里也没有同名文件"
+  },
+  {
+   "finding": "R23-F2",
+   "path": "_rigcheck/critique_log.py",
+   "why": "族目录里也没有同名文件"
+  },
+  {
+   "finding": "R23-F2",
+   "path": "_rigcheck/critique_log.py",
+   "why": "族目录里也没有同名文件"
+  },
+  {
+   "finding": "R23-F3",
+   "path": "_rigcheck/critique_log.py",
+   "why": "族目录里也没有同名文件"
+  },
+  {
+   "finding": "R23-F3",
+   "path": "_rigcheck/critique_log.py",
+   "why": "族目录里也没有同名文件"
+  },
+  {
+   "finding": "R23-F4",
+   "path": "_rigcheck/critique_log.py",
+   "why": "族目录里也没有同名文件"
+  },
+  {
+   "finding": "R23-F4",
+   "path": "_rigcheck/critique_log.py",
+   "why": "族目录里也没有同名文件"
+  },
+  {
+   "finding": "R23-F7",
+   "path": "_rigcheck/critique_log.py",
+   "why": "族目录里也没有同名文件"
+  },
+  {
+   "finding": "R23-F8",
+   "path": "_rigcheck/critique_log.py",
+   "why": "族目录里也没有同名文件"
+  },
+  {
+   "finding": "R23-F10",
+   "path": "_rigcheck/critique_log.py",
+   "why": "族目录里也没有同名文件"
+  },
+  {
+   "finding": "R29-F1",
+   "path": "docs/_archive/gen-1/204-s35_bridge_check_2026-12-01.md",
+   "why": "不在 R2 形态（须为 docs/<单层文件>）"
+  },
+  {
+   "finding": "R31-F1",
+   "path": "_rigcheck/check_bind.py",
+   "why": "族目录里也没有同名文件"
+  },
+  {
+   "finding": "R31-F10",
+   "path": "_rigcheck/critique_log.py",
+   "why": "族目录里也没有同名文件"
+  },
+  {
+   "finding": "R32-F1",
+   "path": "_rigcheck/critique_log.py",
+   "why": "族目录里也没有同名文件"
+  },
+  {
+   "finding": "R37-F1",
+   "path": "_rigcheck/dead_evidence_report.py",
+   "why": "族目录里也没有同名文件"
+  },
+  {
+   "finding": "R38-F3",
+   "path": "_rigcheck/frame_worst.py",
+   "why": "族目录里也没有同名文件"
+  },
+  {
+   "finding": "R38-F6",
+   "path": "_rigcheck/probe_deform.py",
+   "why": "族目录里也没有同名文件"
+  },
+  {
+   "finding": "R38-F15",
+   "path": "_rigcheck/frame_worst.py",
+   "why": "族目录里也没有同名文件"
+  },
+  {
+   "finding": "R38-F28",
+   "path": "_rigcheck/critique_log.py",
+   "why": "族目录里也没有同名文件"
+  },
+  {
+   "finding": "R38-F30",
+   "path": "_rigcheck/backup_manifest.py",
+   "why": "族目录里也没有同名文件"
+  },
+  {
+   "finding": "R38-F44",
+   "path": "_rigcheck/selfint_peek.py",
+   "why": "族目录里也没有同名文件"
+  },
+  {
+   "finding": "R38-F58",
+   "path": "_rigcheck/animlib_apply.py",
+   "why": "族目录里也没有同名文件"
+  },
+  {
+   "finding": "R41-F1",
+   "path": ".agents/skills/3d-asset-pipeline/references/s4a-smart-uv.md",
+   "why": "不属两类（跨仓 / 已删 / 其他）"
+  },
+  {
+   "finding": "R41-F1",
+   "path": ".agents/skills/3d-asset-pipeline/references/s5a-texture-first.md",
+   "why": "不属两类（跨仓 / 已删 / 其他）"
+  },
+  {
+   "finding": "R41-F1",
+   "path": "docs/_archive/gen-1/204-s35_bridge_check_2026-12-01.md",
+   "why": "不在 R2 形态（须为 docs/<单层文件>）"
+  },
+  {
+   "finding": "R41-F2",
+   "path": "_rigcheck/s3gate.py",
+   "why": "族目录里也没有同名文件"
+  },
+  {
+   "finding": "R41-F6",
+   "path": ".agents/skills/3d-asset-pipeline/references/s0-intake.md",
+   "why": "不属两类（跨仓 / 已删 / 其他）"
+  },
+  {
+   "finding": "R43-F4",
+   "path": "_rigcheck/critique_log.py",
+   "why": "族目录里也没有同名文件"
+  },
+  {
+   "finding": "R45-F2",
+   "path": "_rigcheck/batch_shots_backfill.py",
+   "why": "族目录里也没有同名文件"
+  }
+ ],
+ "unresolved_landed": [],
+ "provenance": {
+  "head": "720b741d2ae0643a5be460cbb0e6877806941d19",
+  "mode": "worktree",
+  "inputs": [
+   {
+    "path": "critique/ledger.json",
+    "read_mode": "worktree",
+    "sha256": "e2d8daea7042927600ca2b60140af9f1888e952fe9a68b6a9217458254d2c041",
+    "head_sha256": "d90cfbd7195812ca9213da062cca9127cc2e03f07d5d2ad5f2b494c4426a9d0c",
+    "note": null
+   }
+  ],
+  "tool": "input_provenance.py",
+  "schema": "v1"
+ }
+}
