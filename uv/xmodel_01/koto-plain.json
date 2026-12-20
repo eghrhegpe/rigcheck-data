@@ -1,0 +1,155 @@
+{
+  "source": "rigcheck-assets\\永不枯萎的世界与终焉之花-琴濑\\.work\\xmodel_01\\plan\\base.obj",
+  "before": {
+    "label": "",
+    "faces": 50161,
+    "charts": 749,
+    "area_mm2": 1574862.8,
+    "seam_len_mm": 70065.3,
+    "seam_per_sqrt_area": 55.8318,
+    "seam_edges": 8563,
+    "uv_gap_len_mm": 70065.3,
+    "uv_gap_per_sqrt_area": 55.8318,
+    "uv_gap_edges": 8563,
+    "uv_gap_on_crease_mm": 46484.5,
+    "uv_gap_on_crease_frac": 0.663,
+    "uv_gap_vis_mm": 7531.2,
+    "dist_p50": 1.062,
+    "dist_p95": 1.393,
+    "dist_p99": 1.755,
+    "dist_max": 4.918,
+    "seam_on_crease_frac": 0.663,
+    "seam_on_crease_mm": 46484.5,
+    "crease_edges": 16963,
+    "front_area_frac": 0.334,
+    "seam_front_mm": 21531.5,
+    "seam_front_frac": 0.307,
+    "seam_front_enrich": 0.92,
+    "vis_area_frac": 0.28,
+    "seam_vis_mm": 7531.2,
+    "seam_vis_frac": 0.107,
+    "seam_vis_enrich": 0.38,
+    "regions": {
+      "other": 657,
+      "skirt": 92
+    },
+    "overlap_pairs": 682,
+    "degenerate_triangles": 6,
+    "canonical_flipped_faces": 783,
+    "flipped_faces": 0
+  },
+  "after": {
+    "label": "",
+    "faces": 50161,
+    "charts": 749,
+    "area_mm2": 1574862.8,
+    "seam_len_mm": 70065.3,
+    "seam_per_sqrt_area": 55.8318,
+    "seam_edges": 8563,
+    "uv_gap_len_mm": 70065.3,
+    "uv_gap_per_sqrt_area": 55.8318,
+    "uv_gap_edges": 8563,
+    "uv_gap_on_crease_mm": 46484.5,
+    "uv_gap_on_crease_frac": 0.663,
+    "uv_gap_vis_mm": 7531.2,
+    "dist_p50": 1.062,
+    "dist_p95": 1.393,
+    "dist_p99": 1.755,
+    "dist_max": 4.918,
+    "seam_on_crease_frac": 0.663,
+    "seam_on_crease_mm": 46484.5,
+    "crease_edges": 16963,
+    "front_area_frac": 0.334,
+    "seam_front_mm": 21531.5,
+    "seam_front_frac": 0.307,
+    "seam_front_enrich": 0.92,
+    "vis_area_frac": 0.28,
+    "seam_vis_mm": 7531.2,
+    "seam_vis_frac": 0.107,
+    "seam_vis_enrich": 0.38,
+    "regions": {
+      "other": 657,
+      "skirt": 92
+    },
+    "overlap_pairs": 682,
+    "degenerate_triangles": 6,
+    "canonical_flipped_faces": 783,
+    "flipped_faces": 0
+  },
+  "history": [
+    {
+      "accepted": 0,
+      "trials": 0,
+      "picks": [],
+      "rejected": {}
+    }
+  ],
+  "scope": "body",
+  "edge_only": false,
+  "pair_nonmanifold": false,
+  "long_first": false,
+  "limit": 2.0,
+  "recut": false,
+  "group_size": 2,
+  "small_first": false,
+  "boundary_weld": false,
+  "stretch_delta": 0.05,
+  "tail_slits": false,
+  "slit_rounds": 0,
+  "local_slit": false,
+  "arap": true,
+  "geometry": "FAIL_GEOM",
+  "semantic": "FAIL",
+  "reasons": [
+    "片数 749>200",
+    "硬非法：bad_charts=47 whole_pairs=682 cross_chart_pairs=0（精确审计 audit_legal=False）",
+    "灰区/休眠重叠：16 对（高危 6 对 >0.25×tol，跨 chart 0；最大 0.956×tol）；不可再变换：均匀放大 1.023× 就越过 area_tol"
+  ],
+  "crown_relocate": 48,
+  "crease_path": 8,
+  "arap_multi": 1,
+  "directions": {
+    "cap": [
+      {
+        "samples": 6272,
+        "error_deg": 73.22624419017453,
+        "rev90": 0.37382641885164025,
+        "rev120": 0.3048701222559171
+      },
+      {
+        "samples": 6272,
+        "error_deg": 73.22624744606543,
+        "rev90": 0.37382641885164025,
+        "rev120": 0.3048701222559171
+      }
+    ],
+    "tail": [
+      {
+        "samples": 814,
+        "error_deg": 44.733167769626355,
+        "rev90": 0.14609245192100476,
+        "rev120": 0.00518752008666412
+      },
+      {
+        "samples": 814,
+        "error_deg": 44.733168351085865,
+        "rev90": 0.14609245192100476,
+        "rev120": 0.00518752008666412
+      }
+    ],
+    "fringe": [
+      {
+        "samples": 156,
+        "error_deg": 93.19300748778036,
+        "rev90": 0.537998148455806,
+        "rev120": 0.5104675599985626
+      },
+      {
+        "samples": 156,
+        "error_deg": 93.19295604394173,
+        "rev90": 0.537998148455806,
+        "rev120": 0.5104675599985626
+      }
+    ]
+  }
+}

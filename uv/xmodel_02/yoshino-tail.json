@@ -1,0 +1,98 @@
+{
+  "source": "朝武芳乃-居家服-v1.obj",
+  "faces": 50246,
+  "objectives": [
+    "uv_gap_len_mm",
+    "uv_gap_vis_mm",
+    "dist_p95",
+    "error_deg",
+    "charts"
+  ],
+  "explore": false,
+  "parts": {
+    "tail": {
+      "faces": 7766,
+      "seed_face": 2150,
+      "candidates": [
+        {
+          "name": "tail_00",
+          "parameters": {
+            "root_fraction": 0.12,
+            "strength": 16,
+            "bias": 2.0,
+            "crease": 1.5
+          },
+          "error": "invalid, inverted or collapsed UV triangle"
+        },
+        {
+          "name": "tail_01",
+          "parameters": {
+            "root_fraction": 0.04,
+            "strength": 16,
+            "bias": 2.0,
+            "crease": 1.5
+          },
+          "error": "invalid, inverted or collapsed UV triangle"
+        },
+        {
+          "name": "tail_02",
+          "parameters": {
+            "root_fraction": 0.04,
+            "root_vertices": [
+              79,
+              80,
+              81
+            ],
+            "strength": 20,
+            "bias": 2.0,
+            "crease": 1.5
+          },
+          "error": "invalid, inverted or collapsed UV triangle"
+        },
+        {
+          "name": "tail_03",
+          "parameters": {
+            "root_fraction": 0.04,
+            "root_vertices": [
+              79,
+              80,
+              81,
+              74,
+              76,
+              879,
+              75,
+              82,
+              70
+            ],
+            "strength": 20,
+            "bias": 2.0,
+            "crease": 1.5
+          },
+          "error": "invalid, inverted or collapsed UV triangle"
+        },
+        {
+          "name": "tail_04",
+          "parameters": {
+            "root_fraction": 0.12,
+            "strength": 16,
+            "bias": 1.0,
+            "crease": 0.0
+          },
+          "error": "invalid, inverted or collapsed UV triangle"
+        }
+      ],
+      "frontier": [],
+      "winner": null
+    }
+  },
+  "trim": {
+    "tail": {
+      "dropped": 461,
+      "faces": 7766
+    },
+    "cap": {
+      "dropped": 89,
+      "faces": 6124
+    }
+  }
+}

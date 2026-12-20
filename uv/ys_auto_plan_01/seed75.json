@@ -1,0 +1,576 @@
+{
+  "source": "rigcheck-assets\\永不枯萎的世界与终焉之花-雪菜\\.work\\foot_group_17\\flex65.obj",
+  "before": {
+    "label": "",
+    "faces": 52267,
+    "charts": 377,
+    "area_mm2": 1138838.6,
+    "seam_len_mm": 14023.7,
+    "seam_per_sqrt_area": 13.1411,
+    "seam_edges": 2210,
+    "uv_gap_len_mm": 24890.1,
+    "uv_gap_per_sqrt_area": 23.3236,
+    "uv_gap_edges": 3986,
+    "uv_gap_on_crease_mm": 13557.4,
+    "uv_gap_on_crease_frac": 0.545,
+    "uv_gap_vis_mm": 2469.3,
+    "dist_p50": 1.079,
+    "dist_p95": 1.531,
+    "dist_p99": 1.992,
+    "dist_max": 5.574,
+    "seam_on_crease_frac": 0.475,
+    "seam_on_crease_mm": 6657.5,
+    "crease_edges": 14602,
+    "front_area_frac": 0.307,
+    "seam_front_mm": 3340.4,
+    "seam_front_frac": 0.238,
+    "seam_front_enrich": 0.78,
+    "vis_area_frac": 0.272,
+    "seam_vis_mm": 1585.5,
+    "seam_vis_frac": 0.113,
+    "seam_vis_enrich": 0.42,
+    "regions": {
+      "other": 342,
+      "skirt": 26,
+      "sleeve": 6,
+      "torso": 3
+    },
+    "overlap_pairs": 0,
+    "degenerate_triangles": 0,
+    "canonical_flipped_faces": 199,
+    "flipped_faces": 0
+  },
+  "after": {
+    "label": "",
+    "faces": 52267,
+    "charts": 377,
+    "area_mm2": 1138838.6,
+    "seam_len_mm": 14023.7,
+    "seam_per_sqrt_area": 13.1411,
+    "seam_edges": 2210,
+    "uv_gap_len_mm": 24890.1,
+    "uv_gap_per_sqrt_area": 23.3236,
+    "uv_gap_edges": 3986,
+    "uv_gap_on_crease_mm": 13557.4,
+    "uv_gap_on_crease_frac": 0.545,
+    "uv_gap_vis_mm": 2469.3,
+    "dist_p50": 1.079,
+    "dist_p95": 1.531,
+    "dist_p99": 1.992,
+    "dist_max": 5.574,
+    "seam_on_crease_frac": 0.475,
+    "seam_on_crease_mm": 6657.5,
+    "crease_edges": 14602,
+    "front_area_frac": 0.307,
+    "seam_front_mm": 3340.4,
+    "seam_front_frac": 0.238,
+    "seam_front_enrich": 0.78,
+    "vis_area_frac": 0.272,
+    "seam_vis_mm": 1585.5,
+    "seam_vis_frac": 0.113,
+    "seam_vis_enrich": 0.42,
+    "regions": {
+      "other": 342,
+      "skirt": 26,
+      "sleeve": 6,
+      "torso": 3
+    },
+    "overlap_pairs": 0,
+    "degenerate_triangles": 0,
+    "canonical_flipped_faces": 199,
+    "flipped_faces": 0
+  },
+  "history": [
+    {
+      "accepted": 0,
+      "trials": 122,
+      "picks": [],
+      "rejected": {
+        "geometry": 103,
+        "direction": 3,
+        "stretch": 16
+      },
+      "path_2": 58,
+      "safe_steps": {
+        "attempts": 80,
+        "tutte": 12,
+        "nonpositive": 0,
+        "area_ratio": 42,
+        "overlap": 14,
+        "geometry_pass": 13,
+        "no_seed": 11
+      },
+      "geometry_detail": {
+        "area_ratio": 75,
+        "overlap": 17,
+        "orientation_or_zero_area": 11
+      },
+      "path_3": 28,
+      "path_4": 14,
+      "path_5": 10,
+      "path_6": 4,
+      "path_7": 3,
+      "path_8": 5,
+      "direction_retries": 20,
+      "tail_trials": [
+        {
+          "candidate": 48,
+          "strength": 0.0,
+          "limits": [
+            1.2200535678132176,
+            1.2627575643530504
+          ],
+          "before": [
+            1.5458558294475981,
+            2.5391550101848335
+          ],
+          "attempts": [
+            {
+              "pressure": 500.0,
+              "reason": "stretch",
+              "after": [
+                1.2563052658754457,
+                1.656745121385139
+              ]
+            },
+            {
+              "pressure": 5000.0,
+              "reason": "stretch",
+              "after": [
+                1.2086611662411024,
+                1.2982156760556878
+              ]
+            }
+          ]
+        },
+        {
+          "candidate": 49,
+          "strength": 0.0,
+          "limits": [
+            1.2200535678132176,
+            1.2627575643530504
+          ],
+          "before": [
+            1.258644777615263,
+            2.3266227019180046
+          ],
+          "attempts": [
+            {
+              "pressure": 500.0,
+              "reason": "stretch",
+              "after": [
+                1.2327318816794877,
+                1.5374086737872381
+              ]
+            },
+            {
+              "pressure": 5000.0,
+              "reason": "stretch",
+              "after": [
+                1.2055349573704295,
+                1.27598204815522
+              ]
+            }
+          ]
+        },
+        {
+          "candidate": 52,
+          "strength": 0.0,
+          "limits": [
+            1.5824353228507615,
+            1.6836438305947374
+          ],
+          "before": [
+            1.8022631860635099,
+            2.544720283746913
+          ],
+          "attempts": [
+            {
+              "pressure": 500.0,
+              "reason": "stretch",
+              "after": [
+                1.6253611752725425,
+                2.000153721895844
+              ]
+            },
+            {
+              "pressure": 5000.0,
+              "reason": "stretch",
+              "after": [
+                1.5560340302447597,
+                1.6970493692929738
+              ]
+            }
+          ]
+        },
+        {
+          "candidate": 53,
+          "strength": 0.0,
+          "limits": [
+            1.5824353228507615,
+            1.6836438305947374
+          ],
+          "before": [
+            1.7846857570115888,
+            2.5394211451522666
+          ],
+          "attempts": [
+            {
+              "pressure": 500.0,
+              "reason": "stretch",
+              "after": [
+                1.619419198789456,
+                1.9912144850824158
+              ]
+            },
+            {
+              "pressure": 5000.0,
+              "reason": "stretch",
+              "after": [
+                1.555731993325784,
+                1.6958335429050229
+              ]
+            }
+          ]
+        },
+        {
+          "candidate": 54,
+          "strength": 0.0,
+          "limits": [
+            1.5824353228507615,
+            1.6836438305947374
+          ],
+          "before": [
+            1.7501521248376295,
+            2.724675440195309
+          ],
+          "attempts": [
+            {
+              "pressure": 500.0,
+              "reason": "stretch",
+              "after": [
+                1.5786020703012358,
+                2.0205720458935152
+              ]
+            },
+            {
+              "pressure": 5000.0,
+              "reason": "stretch",
+              "after": [
+                1.554825205134766,
+                1.7098613746349125
+              ]
+            }
+          ]
+        },
+        {
+          "candidate": 56,
+          "strength": 0.0,
+          "limits": [
+            1.5824353228507615,
+            1.6836438305947374
+          ],
+          "before": [
+            1.747119946025627,
+            2.7329277407867325
+          ],
+          "attempts": [
+            {
+              "pressure": 500.0,
+              "reason": "stretch",
+              "after": [
+                1.5735652827132895,
+                2.0189012775435344
+              ]
+            },
+            {
+              "pressure": 5000.0,
+              "reason": "stretch",
+              "after": [
+                1.5551019420600083,
+                1.7096689650151538
+              ]
+            }
+          ]
+        },
+        {
+          "candidate": 57,
+          "strength": 0.0,
+          "limits": [
+            1.5824353228507615,
+            1.6836438305947374
+          ],
+          "before": [
+            1.5040948171425168,
+            2.8189651695701006
+          ],
+          "attempts": [
+            {
+              "pressure": 500.0,
+              "reason": "stretch",
+              "after": [
+                1.5559325226729719,
+                1.9870448393723266
+              ]
+            },
+            {
+              "pressure": 5000.0,
+              "reason": "stretch",
+              "after": [
+                1.553722360793967,
+                1.6976786443546492
+              ]
+            }
+          ]
+        },
+        {
+          "candidate": 59,
+          "strength": 0.0,
+          "limits": [
+            1.5824353228507615,
+            1.6836438305947374
+          ],
+          "before": [
+            1.7729509057167696,
+            2.5157131786985203
+          ],
+          "attempts": [
+            {
+              "pressure": 500.0,
+              "reason": "stretch",
+              "after": [
+                1.6192494147034422,
+                1.9849687665480633
+              ]
+            },
+            {
+              "pressure": 5000.0,
+              "reason": "stretch",
+              "after": [
+                1.5565245606737148,
+                1.6961378963249687
+              ]
+            }
+          ]
+        },
+        {
+          "candidate": 76,
+          "strength": 0.0,
+          "limits": [
+            1.0849650911598696,
+            1.0882518211106011
+          ],
+          "before": [
+            1.8185654471746509,
+            2.3457350819502727
+          ],
+          "attempts": [
+            {
+              "pressure": 500.0,
+              "reason": "stretch",
+              "after": [
+                1.3291762061987635,
+                1.493515839051169
+              ]
+            },
+            {
+              "pressure": 5000.0,
+              "reason": "stretch",
+              "after": [
+                1.133498245338253,
+                1.156029712698622
+              ]
+            }
+          ]
+        },
+        {
+          "candidate": 87,
+          "strength": 0.0,
+          "limits": [
+            1.238372040976022,
+            1.4892107118360243
+          ],
+          "before": [
+            1.073975986446289,
+            1.762857852435522
+          ],
+          "attempts": [
+            {
+              "pressure": 500.0,
+              "reason": "overlap",
+              "after": [
+                1.0763979513446822,
+                1.5565748787587383
+              ]
+            },
+            {
+              "pressure": 5000.0,
+              "reason": null,
+              "after": [
+                1.07581477034792,
+                1.4738658391864192
+              ]
+            }
+          ]
+        },
+        {
+          "candidate": 87,
+          "strength": 0.01,
+          "limits": [
+            1.238372040976022,
+            1.4892107118360243
+          ],
+          "before": [
+            1.0771734343129837,
+            1.763411415685249
+          ],
+          "attempts": [
+            {
+              "pressure": 500.0,
+              "reason": "overlap",
+              "after": [
+                1.0764548682750275,
+                1.556818743838364
+              ]
+            },
+            {
+              "pressure": 5000.0,
+              "reason": null,
+              "after": [
+                1.075813888360972,
+                1.4742468483548203
+              ]
+            }
+          ]
+        },
+        {
+          "candidate": 87,
+          "strength": 0.04,
+          "limits": [
+            1.238372040976022,
+            1.4892107118360243
+          ],
+          "before": [
+            1.073940735595704,
+            1.7656374893272926
+          ],
+          "attempts": [
+            {
+              "pressure": 500.0,
+              "reason": "overlap",
+              "after": [
+                1.0772442065268268,
+                1.5567839105178227
+              ]
+            },
+            {
+              "pressure": 5000.0,
+              "reason": null,
+              "after": [
+                1.0766853387327135,
+                1.4743055350211234
+              ]
+            }
+          ]
+        },
+        {
+          "candidate": 87,
+          "strength": 0.15,
+          "limits": [
+            1.238372040976022,
+            1.4892107118360243
+          ],
+          "before": [
+            1.0737748084668264,
+            1.7644053058592297
+          ],
+          "attempts": [
+            {
+              "pressure": 500.0,
+              "reason": "overlap",
+              "after": [
+                1.0765454891313784,
+                1.5573627908506258
+              ]
+            },
+            {
+              "pressure": 5000.0,
+              "reason": "overlap",
+              "after": [
+                1.076190177015875,
+                1.4741824427195882
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "scope": "body",
+  "edge_only": false,
+  "pair_nonmanifold": false,
+  "long_first": false,
+  "limit": 2.0,
+  "recut": false,
+  "group_size": 2,
+  "small_first": false,
+  "boundary_weld": false,
+  "stretch_delta": 0.05,
+  "tail_slits": false,
+  "slit_rounds": 0,
+  "local_slit": false,
+  "arap": true,
+  "geometry": "FAIL_GEOM",
+  "semantic": "PASS",
+  "reasons": [
+    "片数 377>200"
+  ],
+  "crown_relocate": 48,
+  "crease_path": 8,
+  "path_init": "safe-tail",
+  "arap_multi": 1,
+  "directions": {
+    "cap": [
+      {
+        "samples": 5027,
+        "error_deg": 19.986821535936347,
+        "rev90": 0.022322556642849926,
+        "rev120": 0.009900869455504469
+      },
+      {
+        "samples": 5027,
+        "error_deg": 19.98682074936144,
+        "rev90": 0.022322556642849926,
+        "rev120": 0.009900869455504469
+      }
+    ],
+    "tail": [
+      {
+        "samples": 3415,
+        "error_deg": 21.477930594074635,
+        "rev90": 0.012750281495571603,
+        "rev120": 0.003262169931672864
+      },
+      {
+        "samples": 3415,
+        "error_deg": 21.4779304116421,
+        "rev90": 0.012750281495571603,
+        "rev120": 0.003262169931672864
+      }
+    ],
+    "fringe": [
+      {
+        "samples": 60,
+        "error_deg": 7.570157971823982,
+        "rev90": 0.0,
+        "rev120": 0.0
+      },
+      {
+        "samples": 60,
+        "error_deg": 7.570159249727229,
+        "rev90": 0.0,
+        "rev120": 0.0
+      }
+    ]
+  }
+}

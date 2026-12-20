@@ -1,0 +1,607 @@
+{
+  "source": "朝武芳乃-居家服-v1.obj",
+  "faces": 50246,
+  "objectives": [
+    "uv_gap_len_mm",
+    "uv_gap_vis_mm",
+    "dist_p95",
+    "error_deg",
+    "charts"
+  ],
+  "explore": false,
+  "parts": {
+    "tail": {
+      "faces": 8227,
+      "seed_face": 2150,
+      "candidates": [
+        {
+          "name": "tail_00",
+          "parameters": {
+            "root_fraction": 0.12,
+            "strength": 16,
+            "bias": 2.0,
+            "crease": 1.5
+          },
+          "error": "non-manifold edge in strand"
+        },
+        {
+          "name": "tail_01",
+          "parameters": {
+            "root_fraction": 0.04,
+            "strength": 16,
+            "bias": 2.0,
+            "crease": 1.5
+          },
+          "error": "non-manifold edge in strand"
+        },
+        {
+          "name": "tail_02",
+          "parameters": {
+            "root_fraction": 0.04,
+            "root_vertices": [
+              79,
+              80,
+              81
+            ],
+            "strength": 20,
+            "bias": 2.0,
+            "crease": 1.5
+          },
+          "error": "non-manifold edge in strand"
+        },
+        {
+          "name": "tail_03",
+          "parameters": {
+            "root_fraction": 0.04,
+            "root_vertices": [
+              79,
+              80,
+              81,
+              74,
+              76,
+              911,
+              75,
+              82,
+              70
+            ],
+            "strength": 20,
+            "bias": 2.0,
+            "crease": 1.5
+          },
+          "error": "non-manifold edge in strand"
+        },
+        {
+          "name": "tail_04",
+          "parameters": {
+            "root_fraction": 0.12,
+            "strength": 16,
+            "bias": 1.0,
+            "crease": 0.0
+          },
+          "error": "non-manifold edge in strand"
+        }
+      ],
+      "frontier": [],
+      "winner": null
+    },
+    "cap": {
+      "faces": 6213,
+      "seed_face": 2098,
+      "candidates": [
+        {
+          "name": "cap_00",
+          "parameters": {
+            "root_fraction": 0.12,
+            "strength": 16,
+            "bias": 2.0,
+            "crease": 1.5
+          },
+          "error": "non-manifold edge in strand"
+        },
+        {
+          "name": "cap_01",
+          "parameters": {
+            "root_fraction": 0.04,
+            "strength": 16,
+            "bias": 2.0,
+            "crease": 1.5
+          },
+          "error": "non-manifold edge in strand"
+        },
+        {
+          "name": "cap_02",
+          "parameters": {
+            "root_fraction": 0.04,
+            "root_vertices": [
+              2031,
+              2030,
+              2026
+            ],
+            "strength": 20,
+            "bias": 2.0,
+            "crease": 1.5
+          },
+          "error": "non-manifold edge in strand"
+        },
+        {
+          "name": "cap_03",
+          "parameters": {
+            "root_fraction": 0.04,
+            "root_vertices": [
+              2031,
+              2030,
+              2026,
+              2032,
+              2033,
+              2029,
+              2025,
+              2027,
+              2028
+            ],
+            "strength": 20,
+            "bias": 2.0,
+            "crease": 1.5
+          },
+          "error": "non-manifold edge in strand"
+        },
+        {
+          "name": "cap_04",
+          "parameters": {
+            "root_fraction": 0.12,
+            "strength": 16,
+            "bias": 1.0,
+            "crease": 0.0
+          },
+          "error": "non-manifold edge in strand"
+        },
+        {
+          "name": "cap_05",
+          "parameters": {
+            "root_fraction": 0.04,
+            "root_vertices": [
+              2031,
+              2030,
+              2026,
+              2032,
+              2033,
+              2029,
+              2025,
+              2027,
+              2028
+            ],
+            "strength": 28,
+            "bias": 2.0,
+            "crease": 1.5
+          },
+          "error": "non-manifold edge in strand"
+        }
+      ],
+      "frontier": [],
+      "winner": null
+    },
+    "fringe": {
+      "faces": 90,
+      "seed_face": 2795,
+      "candidates": [
+        {
+          "name": "fringe_00",
+          "parameters": {
+            "root_fraction": 0.12,
+            "strength": 16,
+            "bias": 2.0,
+            "crease": 1.5
+          },
+          "plan": {
+            "seeds": 5,
+            "guide_edges": 13,
+            "guide_mm": 52.924430065701884,
+            "extra_mm": 0.0,
+            "axis": 1,
+            "root_fraction": 0.12,
+            "root_seeds": 5
+          },
+          "geometry": "SEAM_CLEAN",
+          "semantic": "PASS",
+          "reasons": [],
+          "metrics": {
+            "label": "",
+            "faces": 90,
+            "charts": 1,
+            "area_mm2": 130.9,
+            "seam_len_mm": 0.0,
+            "seam_per_sqrt_area": 0.0,
+            "seam_edges": 0,
+            "uv_gap_len_mm": 52.9,
+            "uv_gap_per_sqrt_area": 4.6255,
+            "uv_gap_edges": 13,
+            "uv_gap_on_crease_mm": 52.9,
+            "uv_gap_on_crease_frac": 1.0,
+            "uv_gap_vis_mm": 0.0,
+            "dist_p50": 1.008,
+            "dist_p95": 1.027,
+            "dist_p99": 1.037,
+            "dist_max": 1.054,
+            "seam_on_crease_frac": 0.0,
+            "seam_on_crease_mm": 0.0,
+            "crease_edges": 62,
+            "front_area_frac": 0.389,
+            "seam_front_mm": 0.0,
+            "seam_front_frac": 0.0,
+            "seam_front_enrich": 0.0,
+            "vis_area_frac": 0.399,
+            "seam_vis_mm": 0.0,
+            "seam_vis_frac": 0.0,
+            "seam_vis_enrich": 0.0,
+            "overlap_pairs": 0,
+            "degenerate_triangles": 0,
+            "canonical_flipped_faces": 0,
+            "flipped_faces": 0,
+            "samples": 90,
+            "error_deg": 5.757810169134081,
+            "rev90": 0.0,
+            "rev120": 0.0
+          }
+        },
+        {
+          "name": "fringe_01",
+          "parameters": {
+            "root_fraction": 0.04,
+            "strength": 16,
+            "bias": 2.0,
+            "crease": 1.5
+          },
+          "plan": {
+            "seeds": 1,
+            "guide_edges": 13,
+            "guide_mm": 52.924430065701884,
+            "extra_mm": 0.0,
+            "axis": 1,
+            "root_fraction": 0.04,
+            "root_seeds": 1
+          },
+          "geometry": "SEAM_CLEAN",
+          "semantic": "PASS",
+          "reasons": [],
+          "metrics": {
+            "label": "",
+            "faces": 90,
+            "charts": 1,
+            "area_mm2": 130.9,
+            "seam_len_mm": 0.0,
+            "seam_per_sqrt_area": 0.0,
+            "seam_edges": 0,
+            "uv_gap_len_mm": 52.9,
+            "uv_gap_per_sqrt_area": 4.6255,
+            "uv_gap_edges": 13,
+            "uv_gap_on_crease_mm": 52.9,
+            "uv_gap_on_crease_frac": 1.0,
+            "uv_gap_vis_mm": 0.0,
+            "dist_p50": 1.008,
+            "dist_p95": 1.027,
+            "dist_p99": 1.037,
+            "dist_max": 1.054,
+            "seam_on_crease_frac": 0.0,
+            "seam_on_crease_mm": 0.0,
+            "crease_edges": 62,
+            "front_area_frac": 0.389,
+            "seam_front_mm": 0.0,
+            "seam_front_frac": 0.0,
+            "seam_front_enrich": 0.0,
+            "vis_area_frac": 0.399,
+            "seam_vis_mm": 0.0,
+            "seam_vis_frac": 0.0,
+            "seam_vis_enrich": 0.0,
+            "overlap_pairs": 0,
+            "degenerate_triangles": 0,
+            "canonical_flipped_faces": 0,
+            "flipped_faces": 0,
+            "samples": 90,
+            "error_deg": 5.757329302306375,
+            "rev90": 0.0,
+            "rev120": 0.0
+          }
+        },
+        {
+          "name": "fringe_02",
+          "parameters": {
+            "root_fraction": 0.04,
+            "root_vertices": [
+              11,
+              14,
+              12
+            ],
+            "strength": 20,
+            "bias": 2.0,
+            "crease": 1.5
+          },
+          "plan": {
+            "seeds": 3,
+            "guide_edges": 12,
+            "guide_mm": 47.6874617473828,
+            "extra_mm": 0.0,
+            "axis": 1,
+            "root_fraction": 0.04,
+            "root_seeds": 3
+          },
+          "geometry": "FAIL_GEOM",
+          "semantic": "PASS",
+          "reasons": [
+            "p99 209.230>3.00"
+          ],
+          "metrics": {
+            "label": "",
+            "faces": 90,
+            "charts": 1,
+            "area_mm2": 130.9,
+            "seam_len_mm": 0.0,
+            "seam_per_sqrt_area": 0.0,
+            "seam_edges": 0,
+            "uv_gap_len_mm": 47.7,
+            "uv_gap_per_sqrt_area": 4.1678,
+            "uv_gap_edges": 12,
+            "uv_gap_on_crease_mm": 47.7,
+            "uv_gap_on_crease_frac": 1.0,
+            "uv_gap_vis_mm": 0.0,
+            "dist_p50": 1.639,
+            "dist_p95": 33.297,
+            "dist_p99": 209.23,
+            "dist_max": 222.051,
+            "seam_on_crease_frac": 0.0,
+            "seam_on_crease_mm": 0.0,
+            "crease_edges": 62,
+            "front_area_frac": 0.389,
+            "seam_front_mm": 0.0,
+            "seam_front_frac": 0.0,
+            "seam_front_enrich": 0.0,
+            "vis_area_frac": 0.399,
+            "seam_vis_mm": 0.0,
+            "seam_vis_frac": 0.0,
+            "seam_vis_enrich": 0.0,
+            "overlap_pairs": 0,
+            "degenerate_triangles": 0,
+            "canonical_flipped_faces": 0,
+            "flipped_faces": 0,
+            "samples": 90,
+            "error_deg": 41.41336471553183,
+            "rev90": 0.051503694320278126,
+            "rev120": 0.042523356753584
+          }
+        },
+        {
+          "name": "fringe_03",
+          "parameters": {
+            "root_fraction": 0.04,
+            "root_vertices": [
+              11,
+              14,
+              12,
+              15,
+              13,
+              45,
+              46,
+              44,
+              10
+            ],
+            "strength": 20,
+            "bias": 2.0,
+            "crease": 1.5
+          },
+          "plan": {
+            "seeds": 9,
+            "guide_edges": 13,
+            "guide_mm": 48.506901659588245,
+            "extra_mm": 0.0,
+            "axis": 1,
+            "root_fraction": 0.04,
+            "root_seeds": 9
+          },
+          "geometry": "FAIL_GEOM",
+          "semantic": "PASS",
+          "reasons": [
+            "p99 146.763>3.00"
+          ],
+          "metrics": {
+            "label": "",
+            "faces": 90,
+            "charts": 1,
+            "area_mm2": 130.9,
+            "seam_len_mm": 0.0,
+            "seam_per_sqrt_area": 0.0,
+            "seam_edges": 0,
+            "uv_gap_len_mm": 48.5,
+            "uv_gap_per_sqrt_area": 4.2394,
+            "uv_gap_edges": 13,
+            "uv_gap_on_crease_mm": 48.0,
+            "uv_gap_on_crease_frac": 0.99,
+            "uv_gap_vis_mm": 0.5,
+            "dist_p50": 1.4,
+            "dist_p95": 5.074,
+            "dist_p99": 146.763,
+            "dist_max": 397.144,
+            "seam_on_crease_frac": 0.0,
+            "seam_on_crease_mm": 0.0,
+            "crease_edges": 62,
+            "front_area_frac": 0.389,
+            "seam_front_mm": 0.0,
+            "seam_front_frac": 0.0,
+            "seam_front_enrich": 0.0,
+            "vis_area_frac": 0.399,
+            "seam_vis_mm": 0.0,
+            "seam_vis_frac": 0.0,
+            "seam_vis_enrich": 0.0,
+            "overlap_pairs": 0,
+            "degenerate_triangles": 0,
+            "canonical_flipped_faces": 0,
+            "flipped_faces": 0,
+            "samples": 90,
+            "error_deg": 34.338989885358416,
+            "rev90": 0.0,
+            "rev120": 0.0
+          }
+        },
+        {
+          "name": "fringe_04",
+          "parameters": {
+            "root_fraction": 0.12,
+            "strength": 16,
+            "bias": 1.0,
+            "crease": 0.0
+          },
+          "plan": {
+            "seeds": 5,
+            "guide_edges": 13,
+            "guide_mm": 52.420653904901876,
+            "extra_mm": 0.0,
+            "axis": 1,
+            "root_fraction": 0.12,
+            "root_seeds": 5
+          },
+          "geometry": "SEAM_CLEAN",
+          "semantic": "PASS",
+          "reasons": [],
+          "metrics": {
+            "label": "",
+            "faces": 90,
+            "charts": 1,
+            "area_mm2": 130.9,
+            "seam_len_mm": 0.0,
+            "seam_per_sqrt_area": 0.0,
+            "seam_edges": 0,
+            "uv_gap_len_mm": 52.4,
+            "uv_gap_per_sqrt_area": 4.5815,
+            "uv_gap_edges": 13,
+            "uv_gap_on_crease_mm": 52.4,
+            "uv_gap_on_crease_frac": 1.0,
+            "uv_gap_vis_mm": 0.0,
+            "dist_p50": 1.013,
+            "dist_p95": 1.047,
+            "dist_p99": 1.064,
+            "dist_max": 1.065,
+            "seam_on_crease_frac": 0.0,
+            "seam_on_crease_mm": 0.0,
+            "crease_edges": 62,
+            "front_area_frac": 0.389,
+            "seam_front_mm": 0.0,
+            "seam_front_frac": 0.0,
+            "seam_front_enrich": 0.0,
+            "vis_area_frac": 0.399,
+            "seam_vis_mm": 0.0,
+            "seam_vis_frac": 0.0,
+            "seam_vis_enrich": 0.0,
+            "overlap_pairs": 0,
+            "degenerate_triangles": 0,
+            "canonical_flipped_faces": 0,
+            "flipped_faces": 0,
+            "samples": 90,
+            "error_deg": 7.569903937892239,
+            "rev90": 0.0,
+            "rev120": 0.0
+          }
+        }
+      ],
+      "frontier": [
+        "fringe_01",
+        "fringe_04"
+      ],
+      "winner": "fringe_01"
+    }
+  },
+  "whole": {
+    "baseline": {
+      "label": "",
+      "faces": 50246,
+      "charts": 1130,
+      "area_mm2": 1856906.5,
+      "seam_len_mm": 73176.3,
+      "seam_per_sqrt_area": 53.7001,
+      "seam_edges": 9218,
+      "uv_gap_len_mm": 73176.3,
+      "uv_gap_per_sqrt_area": 53.7001,
+      "uv_gap_edges": 9218,
+      "uv_gap_on_crease_mm": 35407.2,
+      "uv_gap_on_crease_frac": 0.484,
+      "uv_gap_vis_mm": 10248.7,
+      "dist_p50": 1.054,
+      "dist_p95": 1.292,
+      "dist_p99": 1.574,
+      "dist_max": 5.452,
+      "seam_on_crease_frac": 0.484,
+      "seam_on_crease_mm": 35407.2,
+      "crease_edges": 13584,
+      "front_area_frac": 0.334,
+      "seam_front_mm": 23652.8,
+      "seam_front_frac": 0.323,
+      "seam_front_enrich": 0.97,
+      "vis_area_frac": 0.248,
+      "seam_vis_mm": 10248.7,
+      "seam_vis_frac": 0.14,
+      "seam_vis_enrich": 0.57,
+      "regions": {
+        "other": 943,
+        "sleeve": 130,
+        "torso": 68
+      },
+      "overlap_pairs": 998,
+      "degenerate_triangles": 16,
+      "canonical_flipped_faces": 501,
+      "flipped_faces": 2
+    },
+    "candidate": {
+      "label": "",
+      "faces": 50246,
+      "charts": 1129,
+      "area_mm2": 1856906.5,
+      "seam_len_mm": 73079.1,
+      "seam_per_sqrt_area": 53.6288,
+      "seam_edges": 9193,
+      "uv_gap_len_mm": 73132.1,
+      "uv_gap_per_sqrt_area": 53.6677,
+      "uv_gap_edges": 9206,
+      "uv_gap_on_crease_mm": 35364.0,
+      "uv_gap_on_crease_frac": 0.484,
+      "uv_gap_vis_mm": 10248.7,
+      "dist_p50": 1.054,
+      "dist_p95": 1.292,
+      "dist_p99": 1.574,
+      "dist_max": 5.451,
+      "seam_on_crease_frac": 0.483,
+      "seam_on_crease_mm": 35311.1,
+      "crease_edges": 13584,
+      "front_area_frac": 0.334,
+      "seam_front_mm": 23615.4,
+      "seam_front_frac": 0.323,
+      "seam_front_enrich": 0.97,
+      "vis_area_frac": 0.248,
+      "seam_vis_mm": 10248.7,
+      "seam_vis_frac": 0.14,
+      "seam_vis_enrich": 0.57,
+      "regions": {
+        "other": 942,
+        "sleeve": 130,
+        "torso": 68
+      },
+      "overlap_pairs": 999,
+      "degenerate_triangles": 16,
+      "canonical_flipped_faces": 502,
+      "flipped_faces": 3
+    },
+    "parts": [
+      "fringe"
+    ],
+    "geometry": "FAIL_GEOM",
+    "semantic": "FAIL",
+    "reasons": [
+      "翻面 3 面",
+      "片数 1129>200",
+      "硬非法：bad_charts=67 whole_pairs=999 cross_chart_pairs=0（精确审计 audit_legal=False）",
+      "灰区/休眠重叠：17 对（高危 1 对 >0.25×tol，跨 chart 0；最大 0.489×tol）；不可再变换：均匀放大 1.430× 就越过 area_tol",
+      "针状面：aspect>1000 共 3 个（>100 共 6，>10000 共 0；最长边 71.0 px；aspect>100 的 UV 面积占比 5.92e-07）——上游退化三角"
+    ],
+    "regressions": [
+      "overlap_pairs",
+      "canonical_flipped_faces",
+      "flipped_faces"
+    ],
+    "selected": "base"
+  }
+}

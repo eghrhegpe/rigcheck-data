@@ -1,0 +1,141 @@
+{
+  "source": "rigcheck-assets\\千恋万花-丛雨\\.work\\xmodel_01\\crown.obj",
+  "before": {
+    "label": "",
+    "faces": 49692,
+    "charts": 2328,
+    "area_mm2": 1554046.8,
+    "seam_len_mm": 91921.4,
+    "seam_per_sqrt_area": 73.7368,
+    "seam_edges": 14219,
+    "uv_gap_len_mm": 92502.3,
+    "uv_gap_per_sqrt_area": 74.2028,
+    "uv_gap_edges": 14336,
+    "uv_gap_on_crease_mm": 37585.4,
+    "uv_gap_on_crease_frac": 0.406,
+    "uv_gap_vis_mm": 12159.5,
+    "dist_p50": 1.039,
+    "dist_p95": 1.263,
+    "dist_p99": 1.486,
+    "dist_max": 3.292,
+    "seam_on_crease_frac": 0.403,
+    "seam_on_crease_mm": 37070.0,
+    "crease_edges": 14598,
+    "front_area_frac": 0.336,
+    "seam_front_mm": 26812.8,
+    "seam_front_frac": 0.292,
+    "seam_front_enrich": 0.87,
+    "vis_area_frac": 0.246,
+    "seam_vis_mm": 12116.9,
+    "seam_vis_frac": 0.132,
+    "seam_vis_enrich": 0.54,
+    "regions": {
+      "other": 2299,
+      "skirt": 29
+    },
+    "overlap_pairs": 370,
+    "degenerate_triangles": 14,
+    "canonical_flipped_faces": 11,
+    "flipped_faces": 0
+  },
+  "after": {
+    "label": "",
+    "faces": 49692,
+    "charts": 2328,
+    "area_mm2": 1554046.8,
+    "seam_len_mm": 91921.4,
+    "seam_per_sqrt_area": 73.7368,
+    "seam_edges": 14219,
+    "uv_gap_len_mm": 92502.3,
+    "uv_gap_per_sqrt_area": 74.2028,
+    "uv_gap_edges": 14336,
+    "uv_gap_on_crease_mm": 37585.4,
+    "uv_gap_on_crease_frac": 0.406,
+    "uv_gap_vis_mm": 12159.5,
+    "dist_p50": 1.039,
+    "dist_p95": 1.263,
+    "dist_p99": 1.486,
+    "dist_max": 3.291,
+    "seam_on_crease_frac": 0.403,
+    "seam_on_crease_mm": 37070.0,
+    "crease_edges": 14598,
+    "front_area_frac": 0.336,
+    "seam_front_mm": 26812.8,
+    "seam_front_frac": 0.292,
+    "seam_front_enrich": 0.87,
+    "vis_area_frac": 0.246,
+    "seam_vis_mm": 12116.9,
+    "seam_vis_frac": 0.132,
+    "seam_vis_enrich": 0.54,
+    "regions": {
+      "other": 2299,
+      "skirt": 29
+    },
+    "overlap_pairs": 370,
+    "degenerate_triangles": 14,
+    "canonical_flipped_faces": 11,
+    "flipped_faces": 0
+  },
+  "history": [
+    {
+      "accepted": 0,
+      "trials": 0,
+      "picks": [],
+      "rejected": {}
+    }
+  ],
+  "scope": "body",
+  "edge_only": false,
+  "pair_nonmanifold": false,
+  "long_first": false,
+  "limit": 2.0,
+  "recut": false,
+  "group_size": 2,
+  "small_first": false,
+  "boundary_weld": false,
+  "stretch_delta": 0.05,
+  "tail_slits": false,
+  "slit_rounds": 0,
+  "local_slit": false,
+  "arap": true,
+  "geometry": "FAIL_GEOM",
+  "semantic": "FAIL",
+  "reasons": [
+    "片数 2328>200",
+    "硬非法：bad_charts=30 whole_pairs=370 cross_chart_pairs=0（精确审计 audit_legal=False）",
+    "灰区/休眠重叠：3 对（高危 0 对 >0.25×tol，跨 chart 0；最大 0.105×tol）；不可再变换：均匀放大 3.087× 就越过 area_tol"
+  ],
+  "crown_relocate": 48,
+  "crease_path": 8,
+  "arap_multi": 1,
+  "directions": {
+    "tail": [
+      {
+        "samples": 5907,
+        "error_deg": 103.59999025674541,
+        "rev90": 0.5968840945836642,
+        "rev120": 0.3861330815747487
+      },
+      {
+        "samples": 5907,
+        "error_deg": 103.5999877402974,
+        "rev90": 0.5968840945836642,
+        "rev120": 0.3861330815747487
+      }
+    ],
+    "cap": [
+      {
+        "samples": 3155,
+        "error_deg": 27.473949589907523,
+        "rev90": 0.03491051746847077,
+        "rev120": 0.010737281917258727
+      },
+      {
+        "samples": 3155,
+        "error_deg": 27.473936058222936,
+        "rev90": 0.03491051746847077,
+        "rev120": 0.010737281917258727
+      }
+    ]
+  }
+}
