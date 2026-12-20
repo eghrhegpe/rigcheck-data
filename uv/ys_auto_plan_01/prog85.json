@@ -1,0 +1,2226 @@
+{
+  "source": "rigcheck-assets\\永不枯萎的世界与终焉之花-雪菜\\.work\\foot_group_17\\flex65.obj",
+  "before": {
+    "label": "",
+    "faces": 52267,
+    "charts": 377,
+    "area_mm2": 1138838.6,
+    "seam_len_mm": 14023.7,
+    "seam_per_sqrt_area": 13.1411,
+    "seam_edges": 2210,
+    "uv_gap_len_mm": 24890.1,
+    "uv_gap_per_sqrt_area": 23.3236,
+    "uv_gap_edges": 3986,
+    "uv_gap_on_crease_mm": 13557.4,
+    "uv_gap_on_crease_frac": 0.545,
+    "uv_gap_vis_mm": 2469.3,
+    "dist_p50": 1.079,
+    "dist_p95": 1.531,
+    "dist_p99": 1.992,
+    "dist_max": 5.574,
+    "seam_on_crease_frac": 0.475,
+    "seam_on_crease_mm": 6657.5,
+    "crease_edges": 14602,
+    "front_area_frac": 0.307,
+    "seam_front_mm": 3340.4,
+    "seam_front_frac": 0.238,
+    "seam_front_enrich": 0.78,
+    "vis_area_frac": 0.272,
+    "seam_vis_mm": 1585.5,
+    "seam_vis_frac": 0.113,
+    "seam_vis_enrich": 0.42,
+    "regions": {
+      "other": 342,
+      "skirt": 26,
+      "sleeve": 6,
+      "torso": 3
+    },
+    "overlap_pairs": 0,
+    "degenerate_triangles": 0,
+    "canonical_flipped_faces": 199,
+    "flipped_faces": 0
+  },
+  "after": {
+    "label": "",
+    "faces": 52267,
+    "charts": 377,
+    "area_mm2": 1138838.6,
+    "seam_len_mm": 14023.7,
+    "seam_per_sqrt_area": 13.1411,
+    "seam_edges": 2210,
+    "uv_gap_len_mm": 24890.1,
+    "uv_gap_per_sqrt_area": 23.3236,
+    "uv_gap_edges": 3986,
+    "uv_gap_on_crease_mm": 13557.4,
+    "uv_gap_on_crease_frac": 0.545,
+    "uv_gap_vis_mm": 2469.3,
+    "dist_p50": 1.079,
+    "dist_p95": 1.531,
+    "dist_p99": 1.992,
+    "dist_max": 5.574,
+    "seam_on_crease_frac": 0.475,
+    "seam_on_crease_mm": 6657.5,
+    "crease_edges": 14602,
+    "front_area_frac": 0.307,
+    "seam_front_mm": 3340.4,
+    "seam_front_frac": 0.238,
+    "seam_front_enrich": 0.78,
+    "vis_area_frac": 0.272,
+    "seam_vis_mm": 1585.5,
+    "seam_vis_frac": 0.113,
+    "seam_vis_enrich": 0.42,
+    "regions": {
+      "other": 342,
+      "skirt": 26,
+      "sleeve": 6,
+      "torso": 3
+    },
+    "overlap_pairs": 0,
+    "degenerate_triangles": 0,
+    "canonical_flipped_faces": 199,
+    "flipped_faces": 0
+  },
+  "history": [
+    {
+      "accepted": 0,
+      "trials": 122,
+      "picks": [],
+      "rejected": {
+        "continuation": 1
+      },
+      "path_2": 58,
+      "skipped": 121,
+      "path_3": 28,
+      "path_4": 14,
+      "path_5": 10,
+      "path_6": 4,
+      "path_7": 3,
+      "path_8": 5,
+      "progressive": [
+        {
+          "candidate": 87,
+          "gain_mm": 2.526960217130721,
+          "runs": [
+            {
+              "area_floor": 0.16,
+              "tangent": 0.002,
+              "independent": true,
+              "path": [
+                {
+                  "progress": 0.24999999999999997,
+                  "min_area2": 3.309544586743483e-07,
+                  "max_turn": 13.804348216561374,
+                  "min_ratio": 0.5104751653007908,
+                  "active": 0,
+                  "worst_gap": 0.7500000000000011,
+                  "weakest_face": 37717
+                },
+                {
+                  "progress": 0.49999999999999967,
+                  "min_area2": 2.0799504848336633e-07,
+                  "max_turn": 14.35333192577639,
+                  "min_ratio": 0.3170319710948892,
+                  "active": 0,
+                  "worst_gap": 0.5,
+                  "weakest_face": 37718
+                },
+                {
+                  "progress": 0.7499999999999996,
+                  "min_area2": 1.6375788229189936e-07,
+                  "max_turn": 14.14538254436476,
+                  "min_ratio": 0.19247592561581697,
+                  "active": 4,
+                  "worst_gap": 0.25000000000000117,
+                  "weakest_face": 37721
+                },
+                {
+                  "progress": 0.8107053132899106,
+                  "min_area2": 1.9836338944338574e-07,
+                  "max_turn": 14.245947922892016,
+                  "min_ratio": 0.17113549966943797,
+                  "active": 4,
+                  "worst_gap": 0.18929468671009048,
+                  "weakest_face": 3751
+                },
+                {
+                  "progress": 0.8547690309352884,
+                  "min_area2": 1.6258481191862346e-07,
+                  "max_turn": 14.168668441801719,
+                  "min_ratio": 0.1670701850773265,
+                  "active": 4,
+                  "worst_gap": 0.14523096906471272,
+                  "weakest_face": 3751
+                },
+                {
+                  "progress": 0.8789199331527896,
+                  "min_area2": 1.3871492527187097e-07,
+                  "max_turn": 14.158972359298824,
+                  "min_ratio": 0.1667905135889934,
+                  "active": 4,
+                  "worst_gap": 0.12108006684721204,
+                  "weakest_face": 3751
+                },
+                {
+                  "progress": 0.8938268322362749,
+                  "min_area2": 1.4162992927264388e-07,
+                  "max_turn": 14.134161176743937,
+                  "min_ratio": 0.16768338522067033,
+                  "active": 1,
+                  "worst_gap": 0.1061731677637269,
+                  "weakest_face": 3751
+                },
+                {
+                  "progress": 0.9004922711374374,
+                  "min_area2": 1.4121380187947497e-07,
+                  "max_turn": 14.164785962757906,
+                  "min_ratio": 0.16344679717446192,
+                  "active": 0,
+                  "worst_gap": 0.09950772886256434,
+                  "weakest_face": 37727
+                },
+                {
+                  "progress": 0.9032800877162381,
+                  "min_area2": 1.4084853508405238e-07,
+                  "max_turn": 14.17689248708577,
+                  "min_ratio": 0.16072279684943167,
+                  "active": 0,
+                  "worst_gap": 0.09671991228376367,
+                  "weakest_face": 37727
+                },
+                {
+                  "progress": 0.904671126457154,
+                  "min_area2": 1.4063557286341096e-07,
+                  "max_turn": 14.182825656207473,
+                  "min_ratio": 0.16017689826396936,
+                  "active": 0,
+                  "worst_gap": 0.09532887354284798,
+                  "weakest_face": 37727
+                },
+                {
+                  "progress": 0.9330537776277457,
+                  "min_area2": 1.4654343933457986e-07,
+                  "max_turn": 14.302835648689708,
+                  "min_ratio": 0.16382117682101618,
+                  "active": 0,
+                  "worst_gap": 0.06694622237225654,
+                  "weakest_face": 3752
+                },
+                {
+                  "progress": 0.9396630669483256,
+                  "min_area2": 1.4299528712282515e-07,
+                  "max_turn": 14.302835648689708,
+                  "min_ratio": 0.16409311208398725,
+                  "active": 0,
+                  "worst_gap": 0.060336933051676214,
+                  "weakest_face": 3752
+                },
+                {
+                  "progress": 0.9413357995723323,
+                  "min_area2": 1.4189543823211052e-07,
+                  "max_turn": 14.302106917604313,
+                  "min_ratio": 0.1648260945015674,
+                  "active": 0,
+                  "worst_gap": 0.0586642004276686,
+                  "weakest_face": 37727
+                },
+                {
+                  "progress": 0.9423582888600843,
+                  "min_area2": 1.411947976724861e-07,
+                  "max_turn": 14.313704388371432,
+                  "min_ratio": 0.16182565311940736,
+                  "active": 0,
+                  "worst_gap": 0.05764171113991587,
+                  "weakest_face": 37727
+                },
+                {
+                  "progress": 0.9431740497263984,
+                  "min_area2": 1.406143514190496e-07,
+                  "max_turn": 14.323736524848169,
+                  "min_ratio": 0.161120419217686,
+                  "active": 0,
+                  "worst_gap": 0.05682595027360208,
+                  "weakest_face": 37727
+                },
+                {
+                  "progress": 0.9439316262587727,
+                  "min_area2": 1.400513565524328e-07,
+                  "max_turn": 14.333383676629605,
+                  "min_ratio": 0.16098342939715324,
+                  "active": 0,
+                  "worst_gap": 0.05606837374122904,
+                  "weakest_face": 37727
+                },
+                {
+                  "progress": 0.9446767881096804,
+                  "min_area2": 1.3946828429187926e-07,
+                  "max_turn": 14.343015116208655,
+                  "min_ratio": 0.1610051236611396,
+                  "active": 0,
+                  "worst_gap": 0.05532321189032153,
+                  "weakest_face": 37727
+                },
+                {
+                  "progress": 0.9454235407991599,
+                  "min_area2": 1.3884650658517838e-07,
+                  "max_turn": 14.35257591547943,
+                  "min_ratio": 0.16108501736602115,
+                  "active": 0,
+                  "worst_gap": 0.054576459200843544,
+                  "weakest_face": 37727
+                },
+                {
+                  "progress": 0.9461285731533072,
+                  "min_area2": 1.3821726817188082e-07,
+                  "max_turn": 14.363851262020091,
+                  "min_ratio": 0.16114410450727304,
+                  "active": 0,
+                  "worst_gap": 0.053871426846695165,
+                  "weakest_face": 37727
+                },
+                {
+                  "progress": 0.9467844976132687,
+                  "min_area2": 1.3758487423573482e-07,
+                  "max_turn": 14.375653655728483,
+                  "min_ratio": 0.1611971376582984,
+                  "active": 0,
+                  "worst_gap": 0.05321550238673279,
+                  "weakest_face": 37727
+                },
+                {
+                  "progress": 0.9470065959468227,
+                  "min_area2": 1.3737220508588898e-07,
+                  "max_turn": 14.379846882133592,
+                  "min_ratio": 0.16026924116941066,
+                  "active": 0,
+                  "worst_gap": 0.052993404053180836,
+                  "weakest_face": 37727
+                },
+                {
+                  "progress": 0.9471316291101873,
+                  "min_area2": 1.3725145879668656e-07,
+                  "max_turn": 14.382244348767154,
+                  "min_ratio": 0.1600768631653109,
+                  "active": 0,
+                  "worst_gap": 0.05286837088981383,
+                  "weakest_face": 37727
+                },
+                {
+                  "progress": 0.9472203426886296,
+                  "min_area2": 1.3716491703456862e-07,
+                  "max_turn": 14.383963783405454,
+                  "min_ratio": 0.16003355043452977,
+                  "active": 0,
+                  "worst_gap": 0.0527796573113751,
+                  "weakest_face": 37727
+                },
+                {
+                  "progress": 0.947297224718924,
+                  "min_area2": 1.3708904097298392e-07,
+                  "max_turn": 14.38546508572173,
+                  "min_ratio": 0.16002319395745876,
+                  "active": 0,
+                  "worst_gap": 0.052702775281079486,
+                  "weakest_face": 37727
+                },
+                {
+                  "progress": 0.9473707937377487,
+                  "min_area2": 1.3701551668209322e-07,
+                  "max_turn": 14.386911042932214,
+                  "min_ratio": 0.16002083250035734,
+                  "active": 0,
+                  "worst_gap": 0.05262920626225623,
+                  "weakest_face": 37727
+                },
+                {
+                  "progress": 0.9474435277558466,
+                  "min_area2": 1.3694186332112892e-07,
+                  "max_turn": 14.388349768470235,
+                  "min_ratio": 0.16002052107064507,
+                  "active": 0,
+                  "worst_gap": 0.05255647224415787,
+                  "weakest_face": 37727
+                },
+                {
+                  "progress": 0.9475160834925381,
+                  "min_area2": 1.3686737912284223e-07,
+                  "max_turn": 14.389794462648755,
+                  "min_ratio": 0.16002075493057374,
+                  "active": 0,
+                  "worst_gap": 0.05248391650746605,
+                  "weakest_face": 37727
+                },
+                {
+                  "progress": 0.9475886265724358,
+                  "min_area2": 1.367918452965329e-07,
+                  "max_turn": 14.391248877782665,
+                  "min_ratio": 0.16002114564700354,
+                  "active": 0,
+                  "worst_gap": 0.05241137342756723,
+                  "weakest_face": 37727
+                },
+                {
+                  "progress": 0.9476611943385744,
+                  "min_area2": 1.3671516763644268e-07,
+                  "max_turn": 14.39271432021341,
+                  "min_ratio": 0.16002159317440362,
+                  "active": 0,
+                  "worst_gap": 0.05233880566142809,
+                  "weakest_face": 37727
+                },
+                {
+                  "progress": 0.9477337904370164,
+                  "min_area2": 1.3663728156002144e-07,
+                  "max_turn": 14.39419148852053,
+                  "min_ratio": 0.16002207264983712,
+                  "active": 0,
+                  "worst_gap": 0.052266209562985604,
+                  "weakest_face": 37727
+                },
+                {
+                  "progress": 0.9478064090442266,
+                  "min_area2": 1.365581270550406e-07,
+                  "max_turn": 14.395680951657033,
+                  "min_ratio": 0.16002257894940397,
+                  "active": 0,
+                  "worst_gap": 0.05219359095577624,
+                  "weakest_face": 37727
+                },
+                {
+                  "progress": 0.9478790409552946,
+                  "min_area2": 1.3647764182631246e-07,
+                  "max_turn": 14.397183275076795,
+                  "min_ratio": 0.16002311225010632,
+                  "active": 0,
+                  "worst_gap": 0.05212095904470876,
+                  "weakest_face": 37727
+                }
+              ],
+              "stop": "step limit"
+            },
+            {
+              "area_floor": 0.05,
+              "tangent": 0.002,
+              "independent": true,
+              "path": [
+                {
+                  "progress": 0.24999999999999997,
+                  "min_area2": 2.8155320617731275e-07,
+                  "max_turn": 13.804348216561374,
+                  "min_ratio": 0.4342770302597871,
+                  "active": 0,
+                  "worst_gap": 0.7500000000000011,
+                  "weakest_face": 37717
+                },
+                {
+                  "progress": 0.49999999999999994,
+                  "min_area2": 1.580296029948401e-07,
+                  "max_turn": 14.390047489022843,
+                  "min_ratio": 0.2104000000000013,
+                  "active": 0,
+                  "worst_gap": 0.5,
+                  "weakest_face": 37724
+                },
+                {
+                  "progress": 0.7499999999999999,
+                  "min_area2": 1.0049634026444889e-07,
+                  "max_turn": 14.390047489022843,
+                  "min_ratio": 0.1201362944847545,
+                  "active": 3,
+                  "worst_gap": 0.25000000000000117,
+                  "weakest_face": 37724
+                },
+                {
+                  "progress": 0.8345396936756315,
+                  "min_area2": 9.159398268479674e-08,
+                  "max_turn": 14.390047489022843,
+                  "min_ratio": 0.06102481610411369,
+                  "active": 8,
+                  "worst_gap": 0.16546030632437025,
+                  "weakest_face": 37724
+                },
+                {
+                  "progress": 0.9000527403000266,
+                  "min_area2": 1.1233497133322118e-07,
+                  "max_turn": 14.390047489022843,
+                  "min_ratio": 0.06970513691246094,
+                  "active": 8,
+                  "worst_gap": 0.09994725969997552,
+                  "weakest_face": 37724
+                },
+                {
+                  "progress": 0.9212063324266111,
+                  "min_area2": 9.475622131657707e-08,
+                  "max_turn": 14.390047489022843,
+                  "min_ratio": 0.06511019063512433,
+                  "active": 3,
+                  "worst_gap": 0.07879366757339135,
+                  "weakest_face": 37718
+                },
+                {
+                  "progress": 0.931965490362738,
+                  "min_area2": 8.82110343872568e-08,
+                  "max_turn": 14.390047489022843,
+                  "min_ratio": 0.06225663828132215,
+                  "active": 3,
+                  "worst_gap": 0.06803450963726572,
+                  "weakest_face": 37727
+                },
+                {
+                  "progress": 0.9472996472586072,
+                  "min_area2": 7.792221634804494e-08,
+                  "max_turn": 14.390047489022843,
+                  "min_ratio": 0.06274878339639518,
+                  "active": 3,
+                  "worst_gap": 0.05270035274139702,
+                  "weakest_face": 37724
+                },
+                {
+                  "progress": 0.9512313721626345,
+                  "min_area2": 7.43466533353864e-08,
+                  "max_turn": 14.390047489022843,
+                  "min_ratio": 0.06226859833092793,
+                  "active": 3,
+                  "worst_gap": 0.04876862783737006,
+                  "weakest_face": 37724
+                },
+                {
+                  "progress": 0.9528178738545943,
+                  "min_area2": 7.276796833796432e-08,
+                  "max_turn": 14.390047489022843,
+                  "min_ratio": 0.05508879109832703,
+                  "active": 3,
+                  "worst_gap": 0.04718212614540845,
+                  "weakest_face": 37727
+                },
+                {
+                  "progress": 0.9535660099018166,
+                  "min_area2": 7.19919173881557e-08,
+                  "max_turn": 14.390047489022843,
+                  "min_ratio": 0.051142902145426,
+                  "active": 3,
+                  "worst_gap": 0.04643399009818839,
+                  "weakest_face": 37727
+                },
+                {
+                  "progress": 0.9539857422538434,
+                  "min_area2": 7.15466518658325e-08,
+                  "max_turn": 14.390047489022843,
+                  "min_ratio": 0.050313842332104675,
+                  "active": 3,
+                  "worst_gap": 0.04601425774615933,
+                  "weakest_face": 37727
+                },
+                {
+                  "progress": 0.9542733920959324,
+                  "min_area2": 7.123704470851277e-08,
+                  "max_turn": 14.390047489022843,
+                  "min_ratio": 0.0501269202081151,
+                  "active": 3,
+                  "worst_gap": 0.045726607904071355,
+                  "weakest_face": 37727
+                },
+                {
+                  "progress": 0.9545172976373062,
+                  "min_area2": 7.09713795292372e-08,
+                  "max_turn": 14.390047489022843,
+                  "min_ratio": 0.050082260762154336,
+                  "active": 3,
+                  "worst_gap": 0.04548270236269591,
+                  "weakest_face": 37727
+                },
+                {
+                  "progress": 0.9547494865224307,
+                  "min_area2": 7.07157000474817e-08,
+                  "max_turn": 14.390047489022843,
+                  "min_ratio": 0.05007203793569776,
+                  "active": 3,
+                  "worst_gap": 0.045250513477572946,
+                  "weakest_face": 37727
+                },
+                {
+                  "progress": 0.9549797255836994,
+                  "min_area2": 7.045935151117451e-08,
+                  "max_turn": 14.390047489022843,
+                  "min_ratio": 0.05007070448468168,
+                  "active": 3,
+                  "worst_gap": 0.045020274416304344,
+                  "weakest_face": 37727
+                },
+                {
+                  "progress": 0.9552107212624517,
+                  "min_area2": 7.019920354838406e-08,
+                  "max_turn": 14.390047489022843,
+                  "min_ratio": 0.05007177844747467,
+                  "active": 3,
+                  "worst_gap": 0.04478927873755554,
+                  "weakest_face": 37727
+                },
+                {
+                  "progress": 0.9554456353941537,
+                  "min_area2": 6.993144863005261e-08,
+                  "max_turn": 14.390047489022843,
+                  "min_ratio": 0.0500741965710218,
+                  "active": 3,
+                  "worst_gap": 0.044554364605850556,
+                  "weakest_face": 37727
+                },
+                {
+                  "progress": 0.9556528510107233,
+                  "min_area2": 6.96925207278133e-08,
+                  "max_turn": 14.390047489022843,
+                  "min_ratio": 0.050081420284826234,
+                  "active": 3,
+                  "worst_gap": 0.04434714898928483,
+                  "weakest_face": 37712
+                },
+                {
+                  "progress": 0.9558921408215536,
+                  "min_area2": 6.94129724746548e-08,
+                  "max_turn": 14.390047489022843,
+                  "min_ratio": 0.05002501601706538,
+                  "active": 3,
+                  "worst_gap": 0.0441078591784518,
+                  "weakest_face": 37712
+                },
+                {
+                  "progress": 0.9560643255905409,
+                  "min_area2": 6.920961322473136e-08,
+                  "max_turn": 14.390047489022843,
+                  "min_ratio": 0.05001182210391038,
+                  "active": 3,
+                  "worst_gap": 0.04393567440946439,
+                  "weakest_face": 37712
+                },
+                {
+                  "progress": 0.9562120329265612,
+                  "min_area2": 6.903356860828941e-08,
+                  "max_turn": 14.390047489022843,
+                  "min_ratio": 0.0500084230231783,
+                  "active": 3,
+                  "worst_gap": 0.04378796707344708,
+                  "weakest_face": 37712
+                },
+                {
+                  "progress": 0.9563517537090351,
+                  "min_area2": 6.886561717340747e-08,
+                  "max_turn": 14.390047489022843,
+                  "min_ratio": 0.05000753363280551,
+                  "active": 3,
+                  "worst_gap": 0.04364824629097398,
+                  "weakest_face": 37712
+                },
+                {
+                  "progress": 0.9567860475099892,
+                  "min_area2": 6.834632771136722e-08,
+                  "max_turn": 14.390047489022843,
+                  "min_ratio": 0.05002002266707668,
+                  "active": 3,
+                  "worst_gap": 0.04321395249002147,
+                  "weakest_face": 37712
+                },
+                {
+                  "progress": 0.9569334396873002,
+                  "min_area2": 6.816685693635346e-08,
+                  "max_turn": 14.390047489022843,
+                  "min_ratio": 0.0500102892563179,
+                  "active": 3,
+                  "worst_gap": 0.04306656031270934,
+                  "weakest_face": 37712
+                },
+                {
+                  "progress": 0.957368649763524,
+                  "min_area2": 6.764014470487577e-08,
+                  "max_turn": 14.390047489022843,
+                  "min_ratio": 0.05002128592889955,
+                  "active": 3,
+                  "worst_gap": 0.042631350236486766,
+                  "weakest_face": 37712
+                },
+                {
+                  "progress": 0.9575085251580792,
+                  "min_area2": 6.746756577283623e-08,
+                  "max_turn": 14.390047489022843,
+                  "min_ratio": 0.05001044193003104,
+                  "active": 3,
+                  "worst_gap": 0.042491474841931554,
+                  "weakest_face": 37712
+                },
+                {
+                  "progress": 0.957966178360562,
+                  "min_area2": 6.69067177491723e-08,
+                  "max_turn": 14.390047489022843,
+                  "min_ratio": 0.05002310532089284,
+                  "active": 3,
+                  "worst_gap": 0.042033821639449104,
+                  "weakest_face": 37712
+                },
+                {
+                  "progress": 0.9580985588020368,
+                  "min_area2": 6.674118852472927e-08,
+                  "max_turn": 14.390047489022843,
+                  "min_ratio": 0.0500106956781619,
+                  "active": 3,
+                  "worst_gap": 0.041901441197971526,
+                  "weakest_face": 37712
+                },
+                {
+                  "progress": 0.9585645756821616,
+                  "min_area2": 6.616221183658693e-08,
+                  "max_turn": 14.390047489022843,
+                  "min_ratio": 0.050024442643437264,
+                  "active": 3,
+                  "worst_gap": 0.04143542431784716,
+                  "weakest_face": 37712
+                },
+                {
+                  "progress": 0.9586888473587073,
+                  "min_area2": 6.60047452758064e-08,
+                  "max_turn": 14.390047489022843,
+                  "min_ratio": 0.050010816235432964,
+                  "active": 3,
+                  "worst_gap": 0.04131115264130152,
+                  "weakest_face": 37712
+                },
+                {
+                  "progress": 0.9591869806405232,
+                  "min_area2": 6.537678156028165e-08,
+                  "max_turn": 14.390047489022843,
+                  "min_ratio": 0.050027066963244556,
+                  "active": 3,
+                  "worst_gap": 0.04081301935948969,
+                  "weakest_face": 37712
+                }
+              ],
+              "stop": "step limit"
+            },
+            {
+              "area_floor": 0.01,
+              "tangent": 0.002,
+              "independent": true,
+              "path": [
+                {
+                  "progress": 0.24999999999999997,
+                  "min_area2": 2.626457037664893e-07,
+                  "max_turn": 13.818941937204634,
+                  "min_ratio": 0.4051134696380299,
+                  "active": 0,
+                  "worst_gap": 0.7500000000000011,
+                  "weakest_face": 37717
+                },
+                {
+                  "progress": 0.4999999999999999,
+                  "min_area2": 1.3751582919083172e-07,
+                  "max_turn": 14.353331925776688,
+                  "min_ratio": 0.17008000000000095,
+                  "active": 0,
+                  "worst_gap": 0.5,
+                  "weakest_face": 37724
+                },
+                {
+                  "progress": 0.7499999999999999,
+                  "min_area2": 6.502896301575991e-08,
+                  "max_turn": 14.395033818491914,
+                  "min_ratio": 0.07365469884177248,
+                  "active": 3,
+                  "worst_gap": 0.25000000000000117,
+                  "weakest_face": 37721
+                },
+                {
+                  "progress": 0.8625628838313548,
+                  "min_area2": 5.255462170131617e-08,
+                  "max_turn": 14.395033818491914,
+                  "min_ratio": 0.01938002419454937,
+                  "active": 9,
+                  "worst_gap": 0.13743711616864587,
+                  "weakest_face": 37721
+                },
+                {
+                  "progress": 0.9390575398540092,
+                  "min_area2": 4.458270139916827e-08,
+                  "max_turn": 14.395033818491914,
+                  "min_ratio": 0.014882325201374997,
+                  "active": 8,
+                  "worst_gap": 0.06094246014599141,
+                  "weakest_face": 37721
+                },
+                {
+                  "progress": 0.9613279931609671,
+                  "min_area2": 2.4528221986588177e-08,
+                  "max_turn": 14.395033818491914,
+                  "min_ratio": 0.012900575763029408,
+                  "active": 7,
+                  "worst_gap": 0.03867200683903322,
+                  "weakest_face": 3752
+                },
+                {
+                  "progress": 0.9677365235427947,
+                  "min_area2": 2.003766318699247e-08,
+                  "max_turn": 14.395033818491914,
+                  "min_ratio": 0.010538774159790522,
+                  "active": 4,
+                  "worst_gap": 0.032263476457205446,
+                  "weakest_face": 3752
+                },
+                {
+                  "progress": 0.9705001883471545,
+                  "min_area2": 1.923260209088823e-08,
+                  "max_turn": 14.395033818491914,
+                  "min_ratio": 0.01011535367420305,
+                  "active": 4,
+                  "worst_gap": 0.029499811652845556,
+                  "weakest_face": 3752
+                },
+                {
+                  "progress": 0.972244890469937,
+                  "min_area2": 1.908037234029629e-08,
+                  "max_turn": 14.395033818491914,
+                  "min_ratio": 0.010035288701210851,
+                  "active": 4,
+                  "worst_gap": 0.027755109530063115,
+                  "weakest_face": 3752
+                },
+                {
+                  "progress": 0.9735966912421204,
+                  "min_area2": 1.9050430071823037e-08,
+                  "max_turn": 14.395033818491914,
+                  "min_ratio": 0.010019540617098812,
+                  "active": 4,
+                  "worst_gap": 0.026403308757880016,
+                  "weakest_face": 3752
+                },
+                {
+                  "progress": 0.9748838489922025,
+                  "min_area2": 1.904782251877981e-08,
+                  "max_turn": 14.395033818491914,
+                  "min_ratio": 0.010018169179103262,
+                  "active": 4,
+                  "worst_gap": 0.025116151007798182,
+                  "weakest_face": 3752
+                },
+                {
+                  "progress": 0.9821727217256604,
+                  "min_area2": 1.6403689353858138e-08,
+                  "max_turn": 14.395033818491914,
+                  "min_ratio": 0.010099837148527647,
+                  "active": 4,
+                  "worst_gap": 0.01782727827434069,
+                  "weakest_face": 3752
+                },
+                {
+                  "progress": 0.9844588037170896,
+                  "min_area2": 1.0840238982916034e-08,
+                  "max_turn": 14.443974151601036,
+                  "min_ratio": 0.010101508194382283,
+                  "active": 4,
+                  "worst_gap": 0.01554119628291157,
+                  "weakest_face": 3752
+                },
+                {
+                  "progress": 0.9864040714900574,
+                  "min_area2": 9.212523096151845e-09,
+                  "max_turn": 14.472702616502003,
+                  "min_ratio": 0.010113797036309904,
+                  "active": 4,
+                  "worst_gap": 0.013595928509943952,
+                  "weakest_face": 3752
+                },
+                {
+                  "progress": 0.9870403802641567,
+                  "min_area2": 8.435554093972143e-09,
+                  "max_turn": 14.476319622505361,
+                  "min_ratio": 0.010107419923233938,
+                  "active": 4,
+                  "worst_gap": 0.012959619735844858,
+                  "weakest_face": 3752
+                },
+                {
+                  "progress": 0.9872790709082531,
+                  "min_area2": 7.644248300126185e-09,
+                  "max_turn": 14.395033818491914,
+                  "min_ratio": 0.01010369181117045,
+                  "active": 4,
+                  "worst_gap": 0.012720929091748538,
+                  "weakest_face": 3752
+                },
+                {
+                  "progress": 0.9876624432342102,
+                  "min_area2": 7.510077864601993e-09,
+                  "max_turn": 14.416567712688064,
+                  "min_ratio": 0.010104074006066778,
+                  "active": 4,
+                  "worst_gap": 0.012337556765791121,
+                  "weakest_face": 3752
+                }
+              ],
+              "stop": "stalled"
+            },
+            {
+              "area_floor": 0.01,
+              "tangent": 0.002,
+              "independent": false,
+              "path": [
+                {
+                  "progress": 0.24999999999999997,
+                  "min_area2": 2.5879449561842723e-07,
+                  "max_turn": 12.898085814502043,
+                  "min_ratio": 0.3991732380911747,
+                  "active": 0,
+                  "worst_gap": 0.7500000000000006,
+                  "weakest_face": 37717
+                },
+                {
+                  "progress": 0.5,
+                  "min_area2": 1.1061255209985874e-07,
+                  "max_turn": 14.156991762831163,
+                  "min_ratio": 0.16219521521726082,
+                  "active": 0,
+                  "worst_gap": 0.5,
+                  "weakest_face": 37719
+                },
+                {
+                  "progress": 0.7499999999999999,
+                  "min_area2": 5.350587631593372e-08,
+                  "max_turn": 14.083675662774516,
+                  "min_ratio": 0.06464852366366261,
+                  "active": 1,
+                  "worst_gap": 0.2500000000000005,
+                  "weakest_face": 37724
+                },
+                {
+                  "progress": 0.8744438230459863,
+                  "min_area2": 2.049435457904056e-08,
+                  "max_turn": 14.226035144211203,
+                  "min_ratio": 0.01959953349139387,
+                  "active": 7,
+                  "worst_gap": 0.1255561769540143,
+                  "weakest_face": 37718
+                },
+                {
+                  "progress": 0.9123387816280576,
+                  "min_area2": 1.3926236523410885e-08,
+                  "max_turn": 14.383582482402899,
+                  "min_ratio": 0.01517347217903176,
+                  "active": 6,
+                  "worst_gap": 0.08766121837194282,
+                  "weakest_face": 37718
+                },
+                {
+                  "progress": 0.933304903376159,
+                  "min_area2": 1.058614580683658e-08,
+                  "max_turn": 14.359101749145696,
+                  "min_ratio": 0.01260369351542384,
+                  "active": 14,
+                  "worst_gap": 0.06669509662384172,
+                  "weakest_face": 37718
+                },
+                {
+                  "progress": 0.9464009472113403,
+                  "min_area2": 9.421052159965761e-09,
+                  "max_turn": 14.433818761439733,
+                  "min_ratio": 0.012037726181272862,
+                  "active": 15,
+                  "worst_gap": 0.05359905278866013,
+                  "weakest_face": 37718
+                },
+                {
+                  "progress": 0.9541984210517729,
+                  "min_area2": 8.599184310921845e-09,
+                  "max_turn": 14.438793115073548,
+                  "min_ratio": 0.011315446319009732,
+                  "active": 18,
+                  "worst_gap": 0.045801578948227395,
+                  "weakest_face": 37718
+                },
+                {
+                  "progress": 0.9583044945509062,
+                  "min_area2": 8.370308104572216e-09,
+                  "max_turn": 14.436474622041025,
+                  "min_ratio": 0.01171101016098623,
+                  "active": 20,
+                  "worst_gap": 0.04169550544909428,
+                  "weakest_face": 37718
+                },
+                {
+                  "progress": 0.9604037997200313,
+                  "min_area2": 8.06437599649842e-09,
+                  "max_turn": 14.439988540626313,
+                  "min_ratio": 0.011349274540204308,
+                  "active": 19,
+                  "worst_gap": 0.03959620027996941,
+                  "weakest_face": 37718
+                },
+                {
+                  "progress": 0.9613131165109569,
+                  "min_area2": 8.061104387148155e-09,
+                  "max_turn": 14.434430314948973,
+                  "min_ratio": 0.011253222166390782,
+                  "active": 21,
+                  "worst_gap": 0.03868688348904394,
+                  "weakest_face": 37720
+                },
+                {
+                  "progress": 0.961791043697849,
+                  "min_area2": 7.978956186195799e-09,
+                  "max_turn": 14.434430314948944,
+                  "min_ratio": 0.011051067790019917,
+                  "active": 19,
+                  "worst_gap": 0.03820895630215223,
+                  "weakest_face": 37720
+                },
+                {
+                  "progress": 0.9619221058452793,
+                  "min_area2": 7.970190911520891e-09,
+                  "max_turn": 14.437486486755134,
+                  "min_ratio": 0.01096531046344973,
+                  "active": 21,
+                  "worst_gap": 0.038077894154721785,
+                  "weakest_face": 37720
+                },
+                {
+                  "progress": 0.9620563566341669,
+                  "min_area2": 7.949684861845087e-09,
+                  "max_turn": 14.428779032843307,
+                  "min_ratio": 0.010921959561912546,
+                  "active": 19,
+                  "worst_gap": 0.03794364336583414,
+                  "weakest_face": 37720
+                }
+              ],
+              "stop": "stalled"
+            },
+            {
+              "area_floor": 0.01,
+              "tangent": 0.0,
+              "independent": true,
+              "path": [
+                {
+                  "progress": 0.24999999999999997,
+                  "min_area2": 2.626457037664893e-07,
+                  "max_turn": 13.818941937204634,
+                  "min_ratio": 0.4051134696380299,
+                  "active": 0,
+                  "worst_gap": 0.7500000000000011,
+                  "weakest_face": 37717
+                },
+                {
+                  "progress": 0.4999999999999981,
+                  "min_area2": 1.367178009539898e-07,
+                  "max_turn": 14.466082366616916,
+                  "min_ratio": 0.17008000000000048,
+                  "active": 0,
+                  "worst_gap": 0.5000000000000023,
+                  "weakest_face": 37724
+                },
+                {
+                  "progress": 0.7499999999998179,
+                  "min_area2": 6.518141006448729e-08,
+                  "max_turn": 14.494921636048087,
+                  "min_ratio": 0.07497699649003901,
+                  "active": 0,
+                  "worst_gap": 0.2500000000001827,
+                  "weakest_face": 37724
+                },
+                {
+                  "progress": 0.8589615971700809,
+                  "min_area2": 5.2893486816343e-08,
+                  "max_turn": 14.496812726210898,
+                  "min_ratio": 0.019518209944081422,
+                  "active": 0,
+                  "worst_gap": 0.1410384028299199,
+                  "weakest_face": 37718
+                },
+                {
+                  "progress": 0.9373527675517365,
+                  "min_area2": 4.472209514653664e-08,
+                  "max_turn": 14.498750244098531,
+                  "min_ratio": 0.016502887118033136,
+                  "active": 0,
+                  "worst_gap": 0.06264723244826403,
+                  "weakest_face": 37718
+                },
+                {
+                  "progress": 0.9570864045194794,
+                  "min_area2": 2.4610022057788496e-08,
+                  "max_turn": 14.499205395887293,
+                  "min_ratio": 0.012943598368439245,
+                  "active": 0,
+                  "worst_gap": 0.04291359548052076,
+                  "weakest_face": 3752
+                },
+                {
+                  "progress": 0.9654645320127726,
+                  "min_area2": 2.0047528779492003e-08,
+                  "max_turn": 14.499549139569583,
+                  "min_ratio": 0.010543962951035012,
+                  "active": 0,
+                  "worst_gap": 0.034535467987227265,
+                  "weakest_face": 3752
+                },
+                {
+                  "progress": 0.9690880711943684,
+                  "min_area2": 1.9238347677532395e-08,
+                  "max_turn": 14.499676207518087,
+                  "min_ratio": 0.01011837555552162,
+                  "active": 0,
+                  "worst_gap": 0.030911928805631688,
+                  "weakest_face": 3752
+                },
+                {
+                  "progress": 0.9710731811878726,
+                  "min_area2": 1.908163630219519e-08,
+                  "max_turn": 14.49973958545685,
+                  "min_ratio": 0.010035953479776663,
+                  "active": 0,
+                  "worst_gap": 0.028926818812128125,
+                  "weakest_face": 3752
+                },
+                {
+                  "progress": 0.9725313373058394,
+                  "min_area2": 1.9049475303284537e-08,
+                  "max_turn": 14.499783155894457,
+                  "min_ratio": 0.010019038458244294,
+                  "active": 0,
+                  "worst_gap": 0.02746866269416237,
+                  "weakest_face": 3752
+                },
+                {
+                  "progress": 0.9738366811867134,
+                  "min_area2": 1.9044568286287188e-08,
+                  "max_turn": 14.499820013286072,
+                  "min_ratio": 0.01001645762117496,
+                  "active": 0,
+                  "worst_gap": 0.026163318813290575,
+                  "weakest_face": 3752
+                },
+                {
+                  "progress": 0.9818863542157635,
+                  "min_area2": 1.934252311802699e-08,
+                  "max_turn": 14.499938723083297,
+                  "min_ratio": 0.010173166447559539,
+                  "active": 0,
+                  "worst_gap": 0.018113645784241676,
+                  "weakest_face": 3752
+                },
+                {
+                  "progress": 0.98613603086972,
+                  "min_area2": 1.4260619733205294e-08,
+                  "max_turn": 14.499995854706993,
+                  "min_ratio": 0.01040740442120369,
+                  "active": 0,
+                  "worst_gap": 0.013863969130284542,
+                  "weakest_face": 3752
+                },
+                {
+                  "progress": 0.9877990278493771,
+                  "min_area2": 7.875473272280306e-09,
+                  "max_turn": 14.499999820601625,
+                  "min_ratio": 0.010369722603862682,
+                  "active": 0,
+                  "worst_gap": 0.012200972150626987,
+                  "weakest_face": 3752
+                },
+                {
+                  "progress": 0.9888358514376602,
+                  "min_area2": 7.409800136748328e-09,
+                  "max_turn": 14.499999987242484,
+                  "min_ratio": 0.01017788902144406,
+                  "active": 1,
+                  "worst_gap": 0.011164148562343776,
+                  "weakest_face": 3752
+                }
+              ],
+              "stop": "stalled"
+            },
+            {
+              "area_floor": 0.005,
+              "tangent": 0.001,
+              "independent": true,
+              "path": [
+                {
+                  "progress": 0.24999999999999997,
+                  "min_area2": 2.6028470761369064e-07,
+                  "max_turn": 13.804348216561374,
+                  "min_ratio": 0.40147179064025473,
+                  "active": 0,
+                  "worst_gap": 0.7500000000000011,
+                  "weakest_face": 37717
+                },
+                {
+                  "progress": 0.49999999999999983,
+                  "min_area2": 1.3764740512728243e-07,
+                  "max_turn": 14.446358570868256,
+                  "min_ratio": 0.16503999999999933,
+                  "active": 0,
+                  "worst_gap": 0.5,
+                  "weakest_face": 37724
+                },
+                {
+                  "progress": 0.7499999999999998,
+                  "min_area2": 6.309685939669849e-08,
+                  "max_turn": 14.446358570868256,
+                  "min_ratio": 0.07146841054782559,
+                  "active": 4,
+                  "worst_gap": 0.25000000000000117,
+                  "weakest_face": 37724
+                },
+                {
+                  "progress": 0.8706298119533296,
+                  "min_area2": 4.074945738866575e-08,
+                  "max_turn": 14.446358570868256,
+                  "min_ratio": 0.014522763814309942,
+                  "active": 8,
+                  "worst_gap": 0.12937018804667136,
+                  "weakest_face": 37724
+                },
+                {
+                  "progress": 0.9479247727183302,
+                  "min_area2": 2.4526395738583e-08,
+                  "max_turn": 14.446358570868256,
+                  "min_ratio": 0.011464727171952132,
+                  "active": 8,
+                  "worst_gap": 0.05207522728167047,
+                  "weakest_face": 37724
+                },
+                {
+                  "progress": 0.967931865192275,
+                  "min_area2": 1.5282907405527656e-08,
+                  "max_turn": 14.446358570868256,
+                  "min_ratio": 0.008038018612689204,
+                  "active": 7,
+                  "worst_gap": 0.03206813480772497,
+                  "weakest_face": 3752
+                },
+                {
+                  "progress": 0.9748168280247961,
+                  "min_area2": 1.0529766030864357e-08,
+                  "max_turn": 14.446358570868256,
+                  "min_ratio": 0.0055381121600421674,
+                  "active": 4,
+                  "worst_gap": 0.025183171975204092,
+                  "weakest_face": 3752
+                },
+                {
+                  "progress": 0.9776607177403004,
+                  "min_area2": 9.712829641558288e-09,
+                  "max_turn": 14.446358570868256,
+                  "min_ratio": 0.005108445884615454,
+                  "active": 4,
+                  "worst_gap": 0.02233928225969952,
+                  "weakest_face": 3752
+                },
+                {
+                  "progress": 0.9827748570872777,
+                  "min_area2": 9.624751912783549e-09,
+                  "max_turn": 14.446358570868256,
+                  "min_ratio": 0.005062121556104704,
+                  "active": 4,
+                  "worst_gap": 0.01722514291272238,
+                  "weakest_face": 3752
+                },
+                {
+                  "progress": 0.9851336857552573,
+                  "min_area2": 8.91065830355478e-09,
+                  "max_turn": 14.446358570868256,
+                  "min_ratio": 0.005221282736497594,
+                  "active": 4,
+                  "worst_gap": 0.014866314244742761,
+                  "weakest_face": 3752
+                },
+                {
+                  "progress": 0.9860002462159694,
+                  "min_area2": 8.258271211729164e-09,
+                  "max_turn": 14.446358570868256,
+                  "min_ratio": 0.005305640752225075,
+                  "active": 4,
+                  "worst_gap": 0.01399975378403063,
+                  "weakest_face": 3752
+                },
+                {
+                  "progress": 0.9864895493210097,
+                  "min_area2": 7.880840791788603e-09,
+                  "max_turn": 14.446358570868256,
+                  "min_ratio": 0.00535874925950187,
+                  "active": 4,
+                  "worst_gap": 0.01351045067899034,
+                  "weakest_face": 3752
+                },
+                {
+                  "progress": 0.9873742079144927,
+                  "min_area2": 7.187520060459607e-09,
+                  "max_turn": 14.449497801666224,
+                  "min_ratio": 0.005081966530023529,
+                  "active": 4,
+                  "worst_gap": 0.012625792085507008,
+                  "weakest_face": 37712
+                },
+                {
+                  "progress": 0.9875655155245415,
+                  "min_area2": 7.02803145524511e-09,
+                  "max_turn": 14.455948003233225,
+                  "min_ratio": 0.005019895616009587,
+                  "active": 4,
+                  "worst_gap": 0.012434484475459187,
+                  "weakest_face": 37712
+                },
+                {
+                  "progress": 0.9880237174331566,
+                  "min_area2": 6.659277824285123e-09,
+                  "max_turn": 14.46396264125714,
+                  "min_ratio": 0.005016048509662434,
+                  "active": 4,
+                  "worst_gap": 0.011976282566845015,
+                  "weakest_face": 37712
+                },
+                {
+                  "progress": 0.9897566811649382,
+                  "min_area2": 3.893264919627285e-09,
+                  "max_turn": 14.492490641847219,
+                  "min_ratio": 0.005150854315490411,
+                  "active": 4,
+                  "worst_gap": 0.010243318835062968,
+                  "weakest_face": 3752
+                },
+                {
+                  "progress": 0.9910346258240048,
+                  "min_area2": 3.7209737191298443e-09,
+                  "max_turn": 14.495318287263466,
+                  "min_ratio": 0.0050743803870800875,
+                  "active": 4,
+                  "worst_gap": 0.008965374175996028,
+                  "weakest_face": 3752
+                },
+                {
+                  "progress": 0.9913800388798004,
+                  "min_area2": 3.675353399459231e-09,
+                  "max_turn": 14.446358570868256,
+                  "min_ratio": 0.00505936147054365,
+                  "active": 4,
+                  "worst_gap": 0.008619961120200838,
+                  "weakest_face": 3752
+                },
+                {
+                  "progress": 0.9913909833276935,
+                  "min_area2": 3.6160345788785024e-09,
+                  "max_turn": 14.446358570868256,
+                  "min_ratio": 0.005046125263804646,
+                  "active": 5,
+                  "worst_gap": 0.008609016672309866,
+                  "weakest_face": 3752
+                },
+                {
+                  "progress": 0.991572157554483,
+                  "min_area2": 3.6228800481702424e-09,
+                  "max_turn": 14.446358570868256,
+                  "min_ratio": 0.005053856751395922,
+                  "active": 5,
+                  "worst_gap": 0.008427842445520674,
+                  "weakest_face": 3752
+                }
+              ],
+              "stop": "stalled"
+            },
+            {
+              "area_floor": 0.002,
+              "tangent": 0.0005,
+              "independent": true,
+              "path": [
+                {
+                  "progress": 0.24999999999999997,
+                  "min_area2": 2.588683703645274e-07,
+                  "max_turn": 13.804348216561374,
+                  "min_ratio": 0.3992871849567891,
+                  "active": 0,
+                  "worst_gap": 0.7500000000000011,
+                  "weakest_face": 37717
+                },
+                {
+                  "progress": 0.49999999999999833,
+                  "min_area2": 1.131153031332832e-07,
+                  "max_turn": 14.465321486675714,
+                  "min_ratio": 0.16201600000000382,
+                  "active": 0,
+                  "worst_gap": 0.500000000000002,
+                  "weakest_face": 37724
+                },
+                {
+                  "progress": 0.7499999999999977,
+                  "min_area2": 6.054882344341843e-08,
+                  "max_turn": 14.465321486675714,
+                  "min_ratio": 0.06814391825376313,
+                  "active": 0,
+                  "worst_gap": 0.25000000000000255,
+                  "weakest_face": 37724
+                },
+                {
+                  "progress": 0.872645448893175,
+                  "min_area2": 3.218305724829257e-08,
+                  "max_turn": 14.472033443795445,
+                  "min_ratio": 0.011422864135140267,
+                  "active": 4,
+                  "worst_gap": 0.12735455110682534,
+                  "weakest_face": 37724
+                },
+                {
+                  "progress": 0.9508761965762401,
+                  "min_area2": 2.571410862242614e-08,
+                  "max_turn": 14.472033443795445,
+                  "min_ratio": 0.008245246491586557,
+                  "active": 4,
+                  "worst_gap": 0.04912380342376023,
+                  "weakest_face": 37724
+                },
+                {
+                  "progress": 0.9711818760232992,
+                  "min_area2": 9.333513119063386e-09,
+                  "max_turn": 14.472233880793496,
+                  "min_ratio": 0.004908945018254498,
+                  "active": 3,
+                  "worst_gap": 0.0288181239767009,
+                  "weakest_face": 3752
+                },
+                {
+                  "progress": 0.9765890238282425,
+                  "min_area2": 4.776965833268773e-09,
+                  "max_turn": 14.472309963487655,
+                  "min_ratio": 0.0025124368852819682,
+                  "active": 2,
+                  "worst_gap": 0.023410976171758198,
+                  "weakest_face": 3752
+                },
+                {
+                  "progress": 0.9787397883040454,
+                  "min_area2": 3.985576866976393e-09,
+                  "max_turn": 14.472345663626609,
+                  "min_ratio": 0.002096207232628804,
+                  "active": 2,
+                  "worst_gap": 0.021260211695955076,
+                  "weakest_face": 3752
+                },
+                {
+                  "progress": 0.9806659567512922,
+                  "min_area2": 3.844008190335004e-09,
+                  "max_turn": 14.472345663626609,
+                  "min_ratio": 0.0020217494329690506,
+                  "active": 2,
+                  "worst_gap": 0.019334043248708604,
+                  "weakest_face": 3752
+                },
+                {
+                  "progress": 0.9820414549221325,
+                  "min_area2": 3.817399065024975e-09,
+                  "max_turn": 14.472345663626609,
+                  "min_ratio": 0.0020077544097162428,
+                  "active": 2,
+                  "worst_gap": 0.017958545077868197,
+                  "weakest_face": 3752
+                },
+                {
+                  "progress": 0.983382084428233,
+                  "min_area2": 3.813348023132333e-09,
+                  "max_turn": 14.472376116357227,
+                  "min_ratio": 0.002005623771266971,
+                  "active": 2,
+                  "worst_gap": 0.016617915571767623,
+                  "weakest_face": 3752
+                },
+                {
+                  "progress": 0.9849671330052711,
+                  "min_area2": 3.815408967968095e-09,
+                  "max_turn": 14.472376116357227,
+                  "min_ratio": 0.0020067077216247694,
+                  "active": 2,
+                  "worst_gap": 0.015032866994729562,
+                  "weakest_face": 3752
+                },
+                {
+                  "progress": 0.9870758503111704,
+                  "min_area2": 3.822052546330696e-09,
+                  "max_turn": 14.472376116357227,
+                  "min_ratio": 0.0020102019001286523,
+                  "active": 2,
+                  "worst_gap": 0.01292414968883023,
+                  "weakest_face": 3752
+                },
+                {
+                  "progress": 0.9884012416603531,
+                  "min_area2": 4.0794953812418925e-09,
+                  "max_turn": 14.472376116357227,
+                  "min_ratio": 0.002145603512126255,
+                  "active": 2,
+                  "worst_gap": 0.011598758339647727,
+                  "weakest_face": 3752
+                },
+                {
+                  "progress": 0.9893423633488047,
+                  "min_area2": 4.209583481483819e-09,
+                  "max_turn": 14.472376116357227,
+                  "min_ratio": 0.0022140231225635937,
+                  "active": 2,
+                  "worst_gap": 0.01065763665119618,
+                  "weakest_face": 3752
+                },
+                {
+                  "progress": 0.9898974325853326,
+                  "min_area2": 4.003414963298842e-09,
+                  "max_turn": 14.480307061943451,
+                  "min_ratio": 0.0022363187011707497,
+                  "active": 2,
+                  "worst_gap": 0.010102567414668565,
+                  "weakest_face": 3752
+                },
+                {
+                  "progress": 0.9902027030483581,
+                  "min_area2": 3.82745017252019e-09,
+                  "max_turn": 14.483879718909217,
+                  "min_ratio": 0.0020620044013280694,
+                  "active": 2,
+                  "worst_gap": 0.00979729695164339,
+                  "weakest_face": 37712
+                },
+                {
+                  "progress": 0.9904194683919588,
+                  "min_area2": 3.716806207949866e-09,
+                  "max_turn": 14.485886776027822,
+                  "min_ratio": 0.00201366756495924,
+                  "active": 2,
+                  "worst_gap": 0.009580531608043756,
+                  "weakest_face": 37712
+                },
+                {
+                  "progress": 0.9905330352957469,
+                  "min_area2": 3.653289155168823e-09,
+                  "max_turn": 14.486829774083686,
+                  "min_ratio": 0.002003777820076911,
+                  "active": 2,
+                  "worst_gap": 0.009466964704255829,
+                  "weakest_face": 37712
+                },
+                {
+                  "progress": 0.9906181015579575,
+                  "min_area2": 3.605993925185313e-09,
+                  "max_turn": 14.487496768391617,
+                  "min_ratio": 0.002001648292704394,
+                  "active": 2,
+                  "worst_gap": 0.009381898442044604,
+                  "weakest_face": 37712
+                },
+                {
+                  "progress": 0.9906948500031826,
+                  "min_area2": 3.563517347982112e-09,
+                  "max_turn": 14.488075810421702,
+                  "min_ratio": 0.002001173738595942,
+                  "active": 2,
+                  "worst_gap": 0.009305149996819384,
+                  "weakest_face": 37712
+                },
+                {
+                  "progress": 0.990778095077899,
+                  "min_area2": 3.5180891339126555e-09,
+                  "max_turn": 14.488680224864888,
+                  "min_ratio": 0.0020011740687624867,
+                  "active": 2,
+                  "worst_gap": 0.009221904922103539,
+                  "weakest_face": 37712
+                },
+                {
+                  "progress": 0.99086540687906,
+                  "min_area2": 3.4708032534523572e-09,
+                  "max_turn": 14.4892871328306,
+                  "min_ratio": 0.0020012395435853557,
+                  "active": 2,
+                  "worst_gap": 0.009134593120942926,
+                  "weakest_face": 37712
+                },
+                {
+                  "progress": 0.9909568648343418,
+                  "min_area2": 3.4216898428408593e-09,
+                  "max_turn": 14.489895901985506,
+                  "min_ratio": 0.002001321664202043,
+                  "active": 2,
+                  "worst_gap": 0.009043135165659952,
+                  "weakest_face": 37712
+                },
+                {
+                  "progress": 0.9910534430434416,
+                  "min_area2": 3.3701336989556664e-09,
+                  "max_turn": 14.4905060546111,
+                  "min_ratio": 0.0020014227914929654,
+                  "active": 2,
+                  "worst_gap": 0.008946556956560065,
+                  "weakest_face": 37712
+                },
+                {
+                  "progress": 0.9911581973464709,
+                  "min_area2": 3.3143678514407105e-09,
+                  "max_turn": 14.491124821881785,
+                  "min_ratio": 0.0020015710259576164,
+                  "active": 2,
+                  "worst_gap": 0.008841802653531319,
+                  "weakest_face": 37712
+                },
+                {
+                  "progress": 0.9912679591898703,
+                  "min_area2": 3.256024484960112e-09,
+                  "max_turn": 14.491736441208428,
+                  "min_ratio": 0.0020016975517480975,
+                  "active": 2,
+                  "worst_gap": 0.008732040810132121,
+                  "weakest_face": 37712
+                },
+                {
+                  "progress": 0.9915924655386016,
+                  "min_area2": 3.0852350079820047e-09,
+                  "max_turn": 14.493032068293767,
+                  "min_ratio": 0.0020045890519512096,
+                  "active": 2,
+                  "worst_gap": 0.00840753446140105,
+                  "weakest_face": 37712
+                },
+                {
+                  "progress": 0.9919751134105501,
+                  "min_area2": 2.8801466805557292e-09,
+                  "max_turn": 14.49444087862579,
+                  "min_ratio": 0.002006468872955551,
+                  "active": 2,
+                  "worst_gap": 0.00802488658945232,
+                  "weakest_face": 37712
+                },
+                {
+                  "progress": 0.9932086856481072,
+                  "min_area2": 2.400477131277697e-09,
+                  "max_turn": 14.49853197705245,
+                  "min_ratio": 0.002061175799851516,
+                  "active": 2,
+                  "worst_gap": 0.00679131435189449,
+                  "weakest_face": 3752
+                },
+                {
+                  "progress": 0.9941606845492144,
+                  "min_area2": 1.8977386466277067e-09,
+                  "max_turn": 14.491029235254398,
+                  "min_ratio": 0.0020307281515478228,
+                  "active": 2,
+                  "worst_gap": 0.005839315450787148,
+                  "weakest_face": 3752
+                },
+                {
+                  "progress": 0.9944479931494145,
+                  "min_area2": 1.6936537885223001e-09,
+                  "max_turn": 14.49778854045826,
+                  "min_ratio": 0.0020245965013271643,
+                  "active": 2,
+                  "worst_gap": 0.005552006850587042,
+                  "weakest_face": 3752
+                },
+                {
+                  "progress": 0.9945853201730294,
+                  "min_area2": 1.5167408376483957e-09,
+                  "max_turn": 14.496675167866966,
+                  "min_ratio": 0.0020206587181167556,
+                  "active": 3,
+                  "worst_gap": 0.005414679826973534,
+                  "weakest_face": 3752
+                },
+                {
+                  "progress": 0.9947232892127363,
+                  "min_area2": 1.4857966868341535e-09,
+                  "max_turn": 14.498606258064655,
+                  "min_ratio": 0.002022651168562564,
+                  "active": 4,
+                  "worst_gap": 0.00527671078726734,
+                  "weakest_face": 3752
+                }
+              ],
+              "stop": "stalled"
+            },
+            {
+              "area_floor": 0.001,
+              "tangent": 0.0005,
+              "independent": true,
+              "path": [
+                {
+                  "progress": 0.24999999999999997,
+                  "min_area2": 2.5839630135521233e-07,
+                  "max_turn": 13.562981532086017,
+                  "min_ratio": 0.398559050014813,
+                  "active": 0,
+                  "worst_gap": 0.7500000000000011,
+                  "weakest_face": 37717
+                },
+                {
+                  "progress": 0.4999999999999981,
+                  "min_area2": 1.3248268963585714e-07,
+                  "max_turn": 14.452516124470451,
+                  "min_ratio": 0.16100800000000123,
+                  "active": 0,
+                  "worst_gap": 0.5000000000000023,
+                  "weakest_face": 37724
+                },
+                {
+                  "progress": 0.7499999999999978,
+                  "min_area2": 5.747401782476078e-08,
+                  "max_turn": 14.442101633729338,
+                  "min_ratio": 0.06483123060786464,
+                  "active": 0,
+                  "worst_gap": 0.2500000000000035,
+                  "weakest_face": 37724
+                },
+                {
+                  "progress": 0.870700684250293,
+                  "min_area2": 2.85302059459065e-08,
+                  "max_turn": 14.361241686670198,
+                  "min_ratio": 0.010270736669944673,
+                  "active": 6,
+                  "worst_gap": 0.12929931574970827,
+                  "weakest_face": 37724
+                },
+                {
+                  "progress": 0.9491847570006007,
+                  "min_area2": 1.987650396991902e-08,
+                  "max_turn": 14.33080999265566,
+                  "min_ratio": 0.006368287369675228,
+                  "active": 6,
+                  "worst_gap": 0.05081524299939962,
+                  "weakest_face": 37721
+                },
+                {
+                  "progress": 0.968237859724815,
+                  "min_area2": 6.921051049993008e-09,
+                  "max_turn": 14.304688383135092,
+                  "min_ratio": 0.0036401147820273295,
+                  "active": 4,
+                  "worst_gap": 0.03176214027518489,
+                  "weakest_face": 3752
+                },
+                {
+                  "progress": 0.9728772990721424,
+                  "min_area2": 2.8097288017047886e-09,
+                  "max_turn": 14.326499209652242,
+                  "min_ratio": 0.0014777719844421679,
+                  "active": 3,
+                  "worst_gap": 0.027122700927857714,
+                  "weakest_face": 3752
+                },
+                {
+                  "progress": 0.9748743439939284,
+                  "min_area2": 2.0705817181310846e-09,
+                  "max_turn": 14.342093171446463,
+                  "min_ratio": 0.0010890188592920073,
+                  "active": 2,
+                  "worst_gap": 0.025125656006071872,
+                  "weakest_face": 3752
+                },
+                {
+                  "progress": 0.9757267204265356,
+                  "min_area2": 1.9341755079870184e-09,
+                  "max_turn": 14.34914341296735,
+                  "min_ratio": 0.0010172762499225292,
+                  "active": 2,
+                  "worst_gap": 0.024273279573464465,
+                  "weakest_face": 3752
+                },
+                {
+                  "progress": 0.9761166154422692,
+                  "min_area2": 1.9081376878638928e-09,
+                  "max_turn": 14.352451444799508,
+                  "min_ratio": 0.001003581703640757,
+                  "active": 2,
+                  "worst_gap": 0.023883384557731008,
+                  "weakest_face": 3752
+                },
+                {
+                  "progress": 0.976314876052431,
+                  "min_area2": 1.902946693273692e-09,
+                  "max_turn": 14.354152982892042,
+                  "min_ratio": 0.0010008515090498386,
+                  "active": 2,
+                  "worst_gap": 0.023685123947569026,
+                  "weakest_face": 3752
+                },
+                {
+                  "progress": 0.9764351151085248,
+                  "min_area2": 1.901839931653387e-09,
+                  "max_turn": 14.35519008830762,
+                  "min_ratio": 0.0010002694096974052,
+                  "active": 2,
+                  "worst_gap": 0.023564884891475145,
+                  "weakest_face": 3752
+                },
+                {
+                  "progress": 0.9765265102225218,
+                  "min_area2": 1.9015832808766804e-09,
+                  "max_turn": 14.355980017923407,
+                  "min_ratio": 0.0010001344246672928,
+                  "active": 2,
+                  "worst_gap": 0.023473489777478054,
+                  "weakest_face": 3752
+                },
+                {
+                  "progress": 0.9766089215693374,
+                  "min_area2": 1.9015206515231618e-09,
+                  "max_turn": 14.356692895870951,
+                  "min_ratio": 0.0010001014848672672,
+                  "active": 2,
+                  "worst_gap": 0.023391078430662463,
+                  "weakest_face": 3752
+                },
+                {
+                  "progress": 0.976688996282881,
+                  "min_area2": 1.9015061071848283e-09,
+                  "max_turn": 14.357385871594355,
+                  "min_ratio": 0.0010000938352975881,
+                  "active": 2,
+                  "worst_gap": 0.023311003717120252,
+                  "weakest_face": 3752
+                },
+                {
+                  "progress": 0.9767686357792862,
+                  "min_area2": 1.901503984207553e-09,
+                  "max_turn": 14.358075331094584,
+                  "min_ratio": 0.0010000927187212877,
+                  "active": 2,
+                  "worst_gap": 0.02323136422071588,
+                  "weakest_face": 3752
+                },
+                {
+                  "progress": 0.9768483490665929,
+                  "min_area2": 1.9015051401488435e-09,
+                  "max_turn": 14.358765684644887,
+                  "min_ratio": 0.001000093326686883,
+                  "active": 2,
+                  "worst_gap": 0.02315165093340976,
+                  "weakest_face": 3752
+                },
+                {
+                  "progress": 0.9769282704668676,
+                  "min_area2": 1.901507195173102e-09,
+                  "max_turn": 14.359458119647623,
+                  "min_ratio": 0.0010000944075231838,
+                  "active": 2,
+                  "worst_gap": 0.023071729533135826,
+                  "weakest_face": 3752
+                },
+                {
+                  "progress": 0.977008436123076,
+                  "min_area2": 1.901509528253017e-09,
+                  "max_turn": 14.360152980166953,
+                  "min_ratio": 0.001000095634602412,
+                  "active": 2,
+                  "worst_gap": 0.022991563876927672,
+                  "weakest_face": 3752
+                },
+                {
+                  "progress": 0.9770994740169492,
+                  "min_area2": 1.9015316982854563e-09,
+                  "max_turn": 14.360787211196367,
+                  "min_ratio": 0.001000107294892527,
+                  "active": 2,
+                  "worst_gap": 0.02290052598305434,
+                  "weakest_face": 3752
+                },
+                {
+                  "progress": 0.9771918616444539,
+                  "min_area2": 1.901540246596061e-09,
+                  "max_turn": 14.36142976973293,
+                  "min_ratio": 0.0010001117908616552,
+                  "active": 2,
+                  "worst_gap": 0.022808138355549436,
+                  "weakest_face": 3752
+                },
+                {
+                  "progress": 0.9773351871107427,
+                  "min_area2": 1.901640382598199e-09,
+                  "max_turn": 14.361714308280638,
+                  "min_ratio": 0.001000164457218336,
+                  "active": 2,
+                  "worst_gap": 0.022664812889258947,
+                  "weakest_face": 3752
+                },
+                {
+                  "progress": 0.9774829531387408,
+                  "min_area2": 1.901671322773656e-09,
+                  "max_turn": 14.362020555085051,
+                  "min_ratio": 0.0010001807301498664,
+                  "active": 2,
+                  "worst_gap": 0.022517046861259344,
+                  "weakest_face": 3752
+                },
+                {
+                  "progress": 0.977632341642464,
+                  "min_area2": 1.9016841046943745e-09,
+                  "max_turn": 14.362343834768797,
+                  "min_ratio": 0.001000187452779143,
+                  "active": 2,
+                  "worst_gap": 0.0223676583575376,
+                  "weakest_face": 3752
+                },
+                {
+                  "progress": 0.9777826554526056,
+                  "min_area2": 1.901692311630113e-09,
+                  "max_turn": 14.362683259953823,
+                  "min_ratio": 0.00100019176920257,
+                  "active": 2,
+                  "worst_gap": 0.022217344547396396,
+                  "weakest_face": 3752
+                },
+                {
+                  "progress": 0.9780244010461399,
+                  "min_area2": 1.9018803471186852e-09,
+                  "max_turn": 14.362208949114256,
+                  "min_ratio": 0.0010002906661411848,
+                  "active": 2,
+                  "worst_gap": 0.021975598953860614,
+                  "weakest_face": 3752
+                },
+                {
+                  "progress": 0.9782798450722382,
+                  "min_area2": 1.901952695941264e-09,
+                  "max_turn": 14.361688936698966,
+                  "min_ratio": 0.001000328717878766,
+                  "active": 2,
+                  "worst_gap": 0.021720154927761512,
+                  "weakest_face": 3752
+                },
+                {
+                  "progress": 0.9785451724631808,
+                  "min_area2": 1.9019971705480666e-09,
+                  "max_turn": 14.361127359440143,
+                  "min_ratio": 0.001000352109221045,
+                  "active": 2,
+                  "worst_gap": 0.021454827536818398,
+                  "weakest_face": 3752
+                },
+                {
+                  "progress": 0.9788200249900592,
+                  "min_area2": 1.9020372066052346e-09,
+                  "max_turn": 14.360521582290273,
+                  "min_ratio": 0.001000373166115705,
+                  "active": 2,
+                  "worst_gap": 0.021179975009940424,
+                  "weakest_face": 3752
+                },
+                {
+                  "progress": 0.9791049818583742,
+                  "min_area2": 1.902079332891768e-09,
+                  "max_turn": 14.359866569675013,
+                  "min_ratio": 0.0010003953223628897,
+                  "active": 2,
+                  "worst_gap": 0.020895018141625303,
+                  "weakest_face": 3752
+                },
+                {
+                  "progress": 0.9794009636712391,
+                  "min_area2": 1.902125804419529e-09,
+                  "max_turn": 14.359155813036388,
+                  "min_ratio": 0.0010004197639824136,
+                  "active": 2,
+                  "worst_gap": 0.020599036328760322,
+                  "weakest_face": 3752
+                },
+                {
+                  "progress": 0.9797091075217198,
+                  "min_area2": 1.902177916038248e-09,
+                  "max_turn": 14.358381343502849,
+                  "min_ratio": 0.0010004471719977368,
+                  "active": 2,
+                  "worst_gap": 0.02029089247827932,
+                  "weakest_face": 3752
+                },
+                {
+                  "progress": 0.9800307673535844,
+                  "min_area2": 1.9022369040015488e-09,
+                  "max_turn": 14.357533427888583,
+                  "min_ratio": 0.0010004781966146251,
+                  "active": 2,
+                  "worst_gap": 0.019969232646414623,
+                  "weakest_face": 3752
+                },
+                {
+                  "progress": 0.9803675562146651,
+                  "min_area2": 1.9023042436985894e-09,
+                  "max_turn": 14.356600067007331,
+                  "min_ratio": 0.0010005136138112511,
+                  "active": 2,
+                  "worst_gap": 0.019632443785333572,
+                  "weakest_face": 3752
+                },
+                {
+                  "progress": 0.9807214137803616,
+                  "min_area2": 1.9023818213004727e-09,
+                  "max_turn": 14.355566272617471,
+                  "min_ratio": 0.0010005544156162878,
+                  "active": 2,
+                  "worst_gap": 0.01927858621963739,
+                  "weakest_face": 3752
+                },
+                {
+                  "progress": 0.9810947016229519,
+                  "min_area2": 1.902472118547416e-09,
+                  "max_turn": 14.354413029753525,
+                  "min_ratio": 0.0010006019072964776,
+                  "active": 2,
+                  "worst_gap": 0.018905298377047592,
+                  "weakest_face": 3752
+                },
+                {
+                  "progress": 0.9814903372858073,
+                  "min_area2": 1.902578473522915e-09,
+                  "max_turn": 14.353115777118026,
+                  "min_ratio": 0.0010006578445113617,
+                  "active": 2,
+                  "worst_gap": 0.018509662714192597,
+                  "weakest_face": 3752
+                },
+                {
+                  "progress": 0.9819119868057148,
+                  "min_area2": 1.9027054819035606e-09,
+                  "max_turn": 14.351642118896894,
+                  "min_ratio": 0.0010007246443484953,
+                  "active": 2,
+                  "worst_gap": 0.018088013194284668,
+                  "weakest_face": 3752
+                },
+                {
+                  "progress": 0.9823643488698874,
+                  "min_area2": 1.9028596410401046e-09,
+                  "max_turn": 14.349948262671582,
+                  "min_ratio": 0.00100080572407869,
+                  "active": 2,
+                  "worst_gap": 0.017635651130112243,
+                  "weakest_face": 3752
+                },
+                {
+                  "progress": 0.9828535881216872,
+                  "min_area2": 1.903050427089364e-09,
+                  "max_turn": 14.347973252380065,
+                  "min_ratio": 0.0010009060676701613,
+                  "active": 2,
+                  "worst_gap": 0.017146411878312142,
+                  "weakest_face": 3752
+                },
+                {
+                  "progress": 0.9833880217241227,
+                  "min_area2": 1.9032921822932955e-09,
+                  "max_turn": 14.350537323796274,
+                  "min_ratio": 0.00100103321839967,
+                  "active": 2,
+                  "worst_gap": 0.016611978275876974,
+                  "weakest_face": 3752
+                },
+                {
+                  "progress": 0.9839792576827986,
+                  "min_area2": 1.90360760671479e-09,
+                  "max_turn": 14.360787092648899,
+                  "min_ratio": 0.0010011991153264,
+                  "active": 2,
+                  "worst_gap": 0.016020742317201155,
+                  "weakest_face": 3752
+                },
+                {
+                  "progress": 0.9846441868866334,
+                  "min_area2": 1.9040346567188104e-09,
+                  "max_turn": 14.3719923061798,
+                  "min_ratio": 0.0010014237215348245,
+                  "active": 2,
+                  "worst_gap": 0.015355813113366673,
+                  "weakest_face": 3752
+                },
+                {
+                  "progress": 0.9854113584857042,
+                  "min_area2": 1.9046511673989464e-09,
+                  "max_turn": 14.384461157577807,
+                  "min_ratio": 0.0010017479742562463,
+                  "active": 2,
+                  "worst_gap": 0.01458864151429606,
+                  "weakest_face": 3752
+                },
+                {
+                  "progress": 0.986085727297118,
+                  "min_area2": 1.9047248158716586e-09,
+                  "max_turn": 14.395231593799673,
+                  "min_ratio": 0.0010017867095428094,
+                  "active": 2,
+                  "worst_gap": 0.013914272702882,
+                  "weakest_face": 3752
+                },
+                {
+                  "progress": 0.9880953110222516,
+                  "min_area2": 2.507470977007605e-09,
+                  "max_turn": 14.453653149352304,
+                  "min_ratio": 0.0013188000063833328,
+                  "active": 2,
+                  "worst_gap": 0.011904688977748032,
+                  "weakest_face": 3752
+                },
+                {
+                  "progress": 0.9899540069366385,
+                  "min_area2": 2.8118895829496765e-09,
+                  "max_turn": 14.482286185309814,
+                  "min_ratio": 0.0014789084435858628,
+                  "active": 2,
+                  "worst_gap": 0.010045993063361135,
+                  "weakest_face": 3752
+                },
+                {
+                  "progress": 0.9910335394804779,
+                  "min_area2": 2.7257295896953927e-09,
+                  "max_turn": 14.490480339085911,
+                  "min_ratio": 0.0014335927447420682,
+                  "active": 2,
+                  "worst_gap": 0.00896646051952157,
+                  "weakest_face": 3752
+                },
+                {
+                  "progress": 0.9918102118009889,
+                  "min_area2": 2.6334363603505694e-09,
+                  "max_turn": 14.493905405736378,
+                  "min_ratio": 0.0012023228040533383,
+                  "active": 2,
+                  "worst_gap": 0.008189788199010948,
+                  "weakest_face": 37727
+                },
+                {
+                  "progress": 0.9923630827368337,
+                  "min_area2": 2.4266534263075955e-09,
+                  "max_turn": 14.495626816214434,
+                  "min_ratio": 0.0010643735691692501,
+                  "active": 2,
+                  "worst_gap": 0.0076369172631661954,
+                  "weakest_face": 37727
+                },
+                {
+                  "progress": 0.9928654109321772,
+                  "min_area2": 2.1672738562641533e-09,
+                  "max_turn": 14.496828785266862,
+                  "min_ratio": 0.0010358113449613789,
+                  "active": 2,
+                  "worst_gap": 0.007134589067822742,
+                  "weakest_face": 37727
+                },
+                {
+                  "progress": 0.993870793132509,
+                  "min_area2": 2.0076874329945535e-09,
+                  "max_turn": 14.498567313994707,
+                  "min_ratio": 0.0010559397192340502,
+                  "active": 2,
+                  "worst_gap": 0.006129206867491097,
+                  "weakest_face": 3752
+                },
+                {
+                  "progress": 0.9950564639169245,
+                  "min_area2": 1.3070681733147555e-09,
+                  "max_turn": 14.499398599856166,
+                  "min_ratio": 0.0010610833587774815,
+                  "active": 2,
+                  "worst_gap": 0.004943536083076317,
+                  "weakest_face": 37727
+                },
+                {
+                  "progress": 0.9955806542965483,
+                  "min_area2": 9.888369553574637e-10,
+                  "max_turn": 14.499392695453988,
+                  "min_ratio": 0.001024019493005149,
+                  "active": 15,
+                  "worst_gap": 0.004419345703452511,
+                  "weakest_face": 3752
+                },
+                {
+                  "progress": 0.9960374548385674,
+                  "min_area2": 7.311358923164181e-10,
+                  "max_turn": 14.499335666319434,
+                  "min_ratio": 0.0010206383238344997,
+                  "active": 38,
+                  "worst_gap": 0.003962545161433446,
+                  "weakest_face": 3752
+                },
+                {
+                  "progress": 0.996157113800101,
+                  "min_area2": 7.275500597193515e-10,
+                  "max_turn": 14.499380574459286,
+                  "min_ratio": 0.001012662776250819,
+                  "active": 28,
+                  "worst_gap": 0.003842886199899976,
+                  "weakest_face": 3752
+                }
+              ],
+              "stop": "stalled"
+            }
+          ],
+          "stop": "no closure"
+        }
+      ]
+    }
+  ],
+  "scope": "body",
+  "edge_only": false,
+  "pair_nonmanifold": false,
+  "long_first": false,
+  "limit": 2.0,
+  "recut": false,
+  "group_size": 2,
+  "small_first": false,
+  "boundary_weld": false,
+  "stretch_delta": 0.05,
+  "tail_slits": false,
+  "slit_rounds": 0,
+  "local_slit": false,
+  "arap": true,
+  "geometry": "FAIL_GEOM",
+  "semantic": "PASS",
+  "reasons": [
+    "片数 377>200"
+  ],
+  "crown_relocate": 48,
+  "crease_path": 8,
+  "path_init": "sliding",
+  "path_candidate": 87,
+  "arap_multi": 1,
+  "directions": {
+    "cap": [
+      {
+        "samples": 5027,
+        "error_deg": 19.986821535936347,
+        "rev90": 0.022322556642849926,
+        "rev120": 0.009900869455504469
+      },
+      {
+        "samples": 5027,
+        "error_deg": 19.98682074936144,
+        "rev90": 0.022322556642849926,
+        "rev120": 0.009900869455504469
+      }
+    ],
+    "tail": [
+      {
+        "samples": 3415,
+        "error_deg": 21.477930594074635,
+        "rev90": 0.012750281495571603,
+        "rev120": 0.003262169931672864
+      },
+      {
+        "samples": 3415,
+        "error_deg": 21.4779304116421,
+        "rev90": 0.012750281495571603,
+        "rev120": 0.003262169931672864
+      }
+    ],
+    "fringe": [
+      {
+        "samples": 60,
+        "error_deg": 7.570157971823982,
+        "rev90": 0.0,
+        "rev120": 0.0
+      },
+      {
+        "samples": 60,
+        "error_deg": 7.570159249727229,
+        "rev90": 0.0,
+        "rev120": 0.0
+      }
+    ]
+  },
+  "tool": "uv_island_coarsen",
+  "tool_rev": "9841d7ba",
+  "src_sha256": "50faab031168adcd9aba5d8ecde7360deab2983f8e96076d8ab5589a217c18fb",
+  "replay_args": "--rounds 0 --arap-multi 1 --crown-relocate 48 --crease-path 8 --path-init sliding --path-candidate 87 --stretch-delta 0.05"
+}
