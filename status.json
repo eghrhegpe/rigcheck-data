@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19T21:39:53+08:00",
+ "generated": "2026-12-21T17:28:42+08:00",
  "root": ".",
  "invar": false,
  "binding_root": "rigcheck-dist",
@@ -7,21 +7,6 @@
   {
    "dir": "千恋万花-丛雨",
    "flags": [
-    {
-     "level": "red",
-     "code": "DELIVERABLE_MISSING",
-     "msg": "files.blend → rigcheck-dist/千恋万花-丛雨/私服/绑定工作区（tripo-p2.0）/congyu_sym_animated.blend 不存在（asset.json 2026-11-29T13:34:40+08:00 固化）"
-    },
-    {
-     "level": "red",
-     "code": "DELIVERABLE_MISSING",
-     "msg": "files.outfits.制服.blend → rigcheck-dist/千恋万花-丛雨/制服/绑定工作区（tripo-p2.0）/congyu_school_v4.blend 不存在（asset.json 2026-11-29T13:34:40+08:00 固化）"
-    },
-    {
-     "level": "red",
-     "code": "DELIVERABLE_MISSING",
-     "msg": "files.outfits.刀服.blend → rigcheck-dist/千恋万花-丛雨/刀服/绑定工作区（tripo-p2.0）/congyu_jindoufu_v4.blend 不存在（asset.json 2026-11-29T13:34:40+08:00 固化）"
-    },
     {
      "level": "yellow",
      "code": "STALE_FREEZE",
@@ -66,6 +51,21 @@
      "level": "yellow",
      "code": "DEFORM_SOURCE_UNRECORDED",
      "msg": "形变段没记读数出处（measured_from）：分不清 over_total/peak_mm 量的是 .blend 工程还是交付 GLB——修改器栈不导出、每顶点>4 骨被裁剪归一，两边实测可差 2 倍（AGENTS 硬规矩「交付数字只认 GLB」）。补法：重跑 deliver，固化后带 measured_from=glb"
+    },
+    {
+     "level": "yellow",
+     "code": "GLB_REBUILDABLE",
+     "msg": "files.glb → rigcheck-dist/千恋万花-丛雨/私服/绑定工作区（tripo-p2.0）/congyu_sym_animated.glb 不存在但 blend 工程源在库：glb 为派生件，重建 python _rigcheck\\run.py glb-export <blend> <该路径>；交付验收前需重建并复核指针 sha"
+    },
+    {
+     "level": "yellow",
+     "code": "GLB_REBUILDABLE",
+     "msg": "files.outfits.制服.glb → rigcheck-dist/千恋万花-丛雨/制服/绑定工作区（tripo-p2.0）/congyu_school_v4.glb 不存在但 blend 工程源在库：glb 为派生件，重建 python _rigcheck\\run.py glb-export <blend> <该路径>；交付验收前需重建并复核指针 sha"
+    },
+    {
+     "level": "yellow",
+     "code": "GLB_REBUILDABLE",
+     "msg": "files.outfits.刀服.glb → rigcheck-dist/千恋万花-丛雨/刀服/绑定工作区（tripo-p2.0）/congyu_jindoufu_v4.glb 不存在但 blend 工程源在库：glb 为派生件，重建 python _rigcheck\\run.py glb-export <blend> <该路径>；交付验收前需重建并复核指针 sha"
     }
    ],
    "actions": [
@@ -123,11 +123,14 @@
    "files": {
     "blend": {
      "raw": "千恋万花-丛雨/私服/绑定工作区（tripo-p2.0）/congyu_sym_animated.blend",
-     "exists": false,
-     "mb": null,
-     "mtime": null,
+     "exists": true,
+     "mb": 2.9,
+     "mtime": "2026-12-21T15:32:24+08:00",
      "path": "rigcheck-dist/千恋万花-丛雨/私服/绑定工作区（tripo-p2.0）/congyu_sym_animated.blend",
-     "stale": null
+     "stale": "copy_only",
+     "freeze_sha": "c7d339ff334f9e0a443874e515b44ca699c4b67ba31a28d4e5e2ea7cdfbfa997",
+     "sha_src": "relink",
+     "stale_baseline": "freeze"
     },
     "glb": {
      "raw": "千恋万花-丛雨/私服/绑定工作区（tripo-p2.0）/congyu_sym_animated.glb",
@@ -153,11 +156,14 @@
      "制服": {
       "blend": {
        "raw": "千恋万花-丛雨/制服/绑定工作区（tripo-p2.0）/congyu_school_v4.blend",
-       "exists": false,
-       "mb": null,
-       "mtime": null,
+       "exists": true,
+       "mb": 2.0,
+       "mtime": "2026-12-21T15:32:24+08:00",
        "path": "rigcheck-dist/千恋万花-丛雨/制服/绑定工作区（tripo-p2.0）/congyu_school_v4.blend",
-       "stale": null
+       "stale": "copy_only",
+       "freeze_sha": "31c0b75f9a82420956cfc0a79fae3137667ebc2749d943cc6972061fc6941a7c",
+       "sha_src": "relink",
+       "stale_baseline": "freeze"
       },
       "glb": {
        "raw": "千恋万花-丛雨/制服/绑定工作区（tripo-p2.0）/congyu_school_v4.glb",
@@ -183,11 +189,14 @@
      "刀服": {
       "blend": {
        "raw": "千恋万花-丛雨/刀服/绑定工作区（tripo-p2.0）/congyu_jindoufu_v4.blend",
-       "exists": false,
-       "mb": null,
-       "mtime": null,
+       "exists": true,
+       "mb": 2.1,
+       "mtime": "2026-12-21T15:32:24+08:00",
        "path": "rigcheck-dist/千恋万花-丛雨/刀服/绑定工作区（tripo-p2.0）/congyu_jindoufu_v4.blend",
-       "stale": null
+       "stale": "copy_only",
+       "freeze_sha": "66e9ff6f06cbff4a5fd40a267bdba05b2d4ee34a85c9f560e51e655f3fd130c3",
+       "sha_src": "relink",
+       "stale_baseline": "freeze"
       },
       "glb": {
        "raw": "千恋万花-丛雨/刀服/绑定工作区（tripo-p2.0）/congyu_jindoufu_v4.glb",
@@ -216,11 +225,14 @@
     "制服": {
      "blend": {
       "raw": "千恋万花-丛雨/制服/绑定工作区（tripo-p2.0）/congyu_school_v4.blend",
-      "exists": false,
-      "mb": null,
-      "mtime": null,
+      "exists": true,
+      "mb": 2.0,
+      "mtime": "2026-12-21T15:32:24+08:00",
       "path": "rigcheck-dist/千恋万花-丛雨/制服/绑定工作区（tripo-p2.0）/congyu_school_v4.blend",
-      "stale": null
+      "stale": "copy_only",
+      "freeze_sha": "31c0b75f9a82420956cfc0a79fae3137667ebc2749d943cc6972061fc6941a7c",
+      "sha_src": "relink",
+      "stale_baseline": "freeze"
      },
      "glb": {
       "raw": "千恋万花-丛雨/制服/绑定工作区（tripo-p2.0）/congyu_school_v4.glb",
@@ -246,11 +258,14 @@
     "刀服": {
      "blend": {
       "raw": "千恋万花-丛雨/刀服/绑定工作区（tripo-p2.0）/congyu_jindoufu_v4.blend",
-      "exists": false,
-      "mb": null,
-      "mtime": null,
+      "exists": true,
+      "mb": 2.1,
+      "mtime": "2026-12-21T15:32:24+08:00",
       "path": "rigcheck-dist/千恋万花-丛雨/刀服/绑定工作区（tripo-p2.0）/congyu_jindoufu_v4.blend",
-      "stale": null
+      "stale": "copy_only",
+      "freeze_sha": "66e9ff6f06cbff4a5fd40a267bdba05b2d4ee34a85c9f560e51e655f3fd130c3",
+      "sha_src": "relink",
+      "stale_baseline": "freeze"
      },
      "glb": {
       "raw": "千恋万花-丛雨/刀服/绑定工作区（tripo-p2.0）/congyu_jindoufu_v4.glb",
@@ -681,26 +696,437 @@
      }
     ]
    },
-   "verdict": "SPLIT_BLOCKED"
+   "verdict": "SPLIT_BLOCKED",
+   "pose_evidence": {
+    "schema": "pose_evidence_v1",
+    "tool_rev": 2,
+    "generated_at": "2026-12-21T15:34:33",
+    "asset": {
+     "id": "congyu_private",
+     "label": "丛雨-私服",
+     "dir": "千恋万花-丛雨",
+     "version": {
+      "source_file": "congyu_sym_animated.blend",
+      "source_sha256": "c7d339ff334f9e0a443874e515b44ca699c4b67ba31a28d4e5e2ea7cdfbfa997",
+      "source_kind": "blend",
+      "geo_hash": "37341723ea818fe6"
+     }
+    },
+    "formal": {
+     "verdict": "FAIL SKIN",
+     "raw": "FAIL SKIN",
+     "is_formal_authority": true,
+     "worst": {
+      "skin": {
+       "p999": 3.659,
+       "max": 7.65,
+       "part": "Body"
+      },
+      "hair": null,
+      "cloth": null
+     }
+    },
+    "shadow": {
+     "enabled": true,
+     "observation_only": true,
+     "mode": "risk",
+     "verdict_shadow": "FAIL SKIN",
+     "new_class_fail": [],
+     "delta_p999": {
+      "skin": 0.0,
+      "hair": null,
+      "cloth": null
+     },
+     "extra_poses": 12,
+     "extra_cells": 12,
+     "poses_scanned": 72,
+     "elapsed_s": 1.633,
+     "impact": "observation_only_never_changes_formal_verdict_or_exit_code"
+    },
+    "localization": [
+     {
+      "part": "Body",
+      "class": "skin",
+      "p999": 3.659,
+      "spike_rate": 0.00182,
+      "bone": "DEF-forearm.L",
+      "deg": -60.0,
+      "deg_z": 60,
+      "target": {
+       "schema": "pose_localization_v1",
+       "space": "gltf_yup_world",
+       "mesh_id": "Body",
+       "mesh_source_hash": "1cad1897cf850ef80ee185e5f1a192ca63812684c593005a25d83de344f4de14",
+       "mesh_scope_source_hash": "99fd674d9f95ce9ffc0431784efa33f14893e11229b4d75f6416aa30662fc070",
+       "face_order_hash": "96b1412fc6e5f02452a1a5373bd3c36dc1f136cf6a2a900b447657fe2ab83366",
+       "vertex_offset": 0,
+       "vertex_count": 25901,
+       "vertex_ids": [
+        6488,
+        6490
+       ],
+       "face_ids": [
+        11737,
+        11740
+       ],
+       "bone": "DEF-forearm.L",
+       "pose_deg": -60.0,
+       "mesh_part": "accessories",
+       "class": "skin"
+      }
+     }
+    ],
+    "localization_target_coverage": {
+     "rows": 1,
+     "with_target": 1,
+     "rate": 1.0
+    },
+    "shadow_localization": [
+     {
+      "part": "Body",
+      "class": "skin",
+      "p999": 3.659,
+      "max": 7.65,
+      "bone": "DEF-forearm.L",
+      "x": -60.0,
+      "z": 60
+     }
+    ],
+    "isolation": {
+     "formal_equal_when_shadow_on": true,
+     "shadow_never_changes_formal_verdict": true,
+     "layers": [
+      "formal",
+      "shadow",
+      "localization",
+      "shadow_localization"
+     ]
+    }
+   },
+   "pose_evidences": {
+    "congyu_jindoufu": {
+     "schema": "pose_evidence_v1",
+     "tool_rev": 2,
+     "generated_at": "2026-12-21T15:34:33",
+     "asset": {
+      "id": "congyu_jindoufu",
+      "label": "丛雨-金团子",
+      "dir": "千恋万花-丛雨",
+      "version": {
+       "source_file": "congyu_jindoufu_v4.blend",
+       "source_sha256": "66e9ff6f06cbff4a5fd40a267bdba05b2d4ee34a85c9f560e51e655f3fd130c3",
+       "source_kind": "blend",
+       "geo_hash": "a0f2541ee1fd1dd7"
+      }
+     },
+     "formal": {
+      "verdict": "FAIL SKIN",
+      "raw": "FAIL SKIN",
+      "is_formal_authority": true,
+      "worst": {
+       "skin": {
+        "p999": 3.224,
+        "max": 7.299,
+        "part": "Body"
+       },
+       "hair": null,
+       "cloth": null
+      }
+     },
+     "shadow": {
+      "enabled": true,
+      "observation_only": true,
+      "mode": "risk",
+      "verdict_shadow": "FAIL SKIN",
+      "new_class_fail": [],
+      "delta_p999": {
+       "skin": 0.0,
+       "hair": null,
+       "cloth": null
+      },
+      "extra_poses": 12,
+      "extra_cells": 12,
+      "poses_scanned": 72,
+      "elapsed_s": 1.402,
+      "impact": "observation_only_never_changes_formal_verdict_or_exit_code"
+     },
+     "localization": [
+      {
+       "part": "Body",
+       "class": "skin",
+       "p999": 3.224,
+       "spike_rate": 0.0027,
+       "bone": "DEF-spine.005",
+       "deg": -60.0,
+       "deg_z": 60,
+       "target": {
+        "schema": "pose_localization_v1",
+        "space": "gltf_yup_world",
+        "mesh_id": "Body",
+        "mesh_source_hash": "e0e9245b3f66d43648f0e3e62034173f650ac451813bfc92ce790528bb8983c8",
+        "mesh_scope_source_hash": "d618536e9db4f2272bf12191da117b029718508ea46f0304a888ccfb8131f935",
+        "face_order_hash": "20246c84974f92b6f23595887bd2c2412de897f60cf5279806d08ad9f7745f06",
+        "vertex_offset": 0,
+        "vertex_count": 26898,
+        "vertex_ids": [
+         1267,
+         1268
+        ],
+        "face_ids": [
+         1558,
+         1735
+        ],
+        "bone": "DEF-spine.005",
+        "pose_deg": -60.0,
+        "mesh_part": "accessories",
+        "class": "skin"
+       }
+      }
+     ],
+     "localization_target_coverage": {
+      "rows": 1,
+      "with_target": 1,
+      "rate": 1.0
+     },
+     "shadow_localization": [
+      {
+       "part": "Body",
+       "class": "skin",
+       "p999": 3.224,
+       "max": 7.299,
+       "bone": "DEF-spine.005",
+       "x": -60.0,
+       "z": 60
+      }
+     ],
+     "isolation": {
+      "formal_equal_when_shadow_on": true,
+      "shadow_never_changes_formal_verdict": true,
+      "layers": [
+       "formal",
+       "shadow",
+       "localization",
+       "shadow_localization"
+      ]
+     }
+    },
+    "congyu_private": {
+     "schema": "pose_evidence_v1",
+     "tool_rev": 2,
+     "generated_at": "2026-12-21T15:34:33",
+     "asset": {
+      "id": "congyu_private",
+      "label": "丛雨-私服",
+      "dir": "千恋万花-丛雨",
+      "version": {
+       "source_file": "congyu_sym_animated.blend",
+       "source_sha256": "c7d339ff334f9e0a443874e515b44ca699c4b67ba31a28d4e5e2ea7cdfbfa997",
+       "source_kind": "blend",
+       "geo_hash": "37341723ea818fe6"
+      }
+     },
+     "formal": {
+      "verdict": "FAIL SKIN",
+      "raw": "FAIL SKIN",
+      "is_formal_authority": true,
+      "worst": {
+       "skin": {
+        "p999": 3.659,
+        "max": 7.65,
+        "part": "Body"
+       },
+       "hair": null,
+       "cloth": null
+      }
+     },
+     "shadow": {
+      "enabled": true,
+      "observation_only": true,
+      "mode": "risk",
+      "verdict_shadow": "FAIL SKIN",
+      "new_class_fail": [],
+      "delta_p999": {
+       "skin": 0.0,
+       "hair": null,
+       "cloth": null
+      },
+      "extra_poses": 12,
+      "extra_cells": 12,
+      "poses_scanned": 72,
+      "elapsed_s": 1.633,
+      "impact": "observation_only_never_changes_formal_verdict_or_exit_code"
+     },
+     "localization": [
+      {
+       "part": "Body",
+       "class": "skin",
+       "p999": 3.659,
+       "spike_rate": 0.00182,
+       "bone": "DEF-forearm.L",
+       "deg": -60.0,
+       "deg_z": 60,
+       "target": {
+        "schema": "pose_localization_v1",
+        "space": "gltf_yup_world",
+        "mesh_id": "Body",
+        "mesh_source_hash": "1cad1897cf850ef80ee185e5f1a192ca63812684c593005a25d83de344f4de14",
+        "mesh_scope_source_hash": "99fd674d9f95ce9ffc0431784efa33f14893e11229b4d75f6416aa30662fc070",
+        "face_order_hash": "96b1412fc6e5f02452a1a5373bd3c36dc1f136cf6a2a900b447657fe2ab83366",
+        "vertex_offset": 0,
+        "vertex_count": 25901,
+        "vertex_ids": [
+         6488,
+         6490
+        ],
+        "face_ids": [
+         11737,
+         11740
+        ],
+        "bone": "DEF-forearm.L",
+        "pose_deg": -60.0,
+        "mesh_part": "accessories",
+        "class": "skin"
+       }
+      }
+     ],
+     "localization_target_coverage": {
+      "rows": 1,
+      "with_target": 1,
+      "rate": 1.0
+     },
+     "shadow_localization": [
+      {
+       "part": "Body",
+       "class": "skin",
+       "p999": 3.659,
+       "max": 7.65,
+       "bone": "DEF-forearm.L",
+       "x": -60.0,
+       "z": 60
+      }
+     ],
+     "isolation": {
+      "formal_equal_when_shadow_on": true,
+      "shadow_never_changes_formal_verdict": true,
+      "layers": [
+       "formal",
+       "shadow",
+       "localization",
+       "shadow_localization"
+      ]
+     }
+    },
+    "congyu_school": {
+     "schema": "pose_evidence_v1",
+     "tool_rev": 2,
+     "generated_at": "2026-12-21T15:34:33",
+     "asset": {
+      "id": "congyu_school",
+      "label": "丛雨-校服",
+      "dir": "千恋万花-丛雨",
+      "version": {
+       "source_file": "congyu_school_v4.blend",
+       "source_sha256": "31c0b75f9a82420956cfc0a79fae3137667ebc2749d943cc6972061fc6941a7c",
+       "source_kind": "blend",
+       "geo_hash": "3dfda69bbad1f381"
+      }
+     },
+     "formal": {
+      "verdict": "FAIL SKIN",
+      "raw": "FAIL SKIN",
+      "is_formal_authority": true,
+      "worst": {
+       "skin": {
+        "p999": 3.507,
+        "max": 7.352,
+        "part": "Body"
+       },
+       "hair": null,
+       "cloth": null
+      }
+     },
+     "shadow": {
+      "enabled": true,
+      "observation_only": true,
+      "mode": "risk",
+      "verdict_shadow": "FAIL SKIN",
+      "new_class_fail": [],
+      "delta_p999": {
+       "skin": 0.0,
+       "hair": null,
+       "cloth": null
+      },
+      "extra_poses": 12,
+      "extra_cells": 12,
+      "poses_scanned": 72,
+      "elapsed_s": 1.482,
+      "impact": "observation_only_never_changes_formal_verdict_or_exit_code"
+     },
+     "localization": [
+      {
+       "part": "Body",
+       "class": "skin",
+       "p999": 3.507,
+       "spike_rate": 0.00172,
+       "bone": "DEF-spine.005",
+       "deg": -60.0,
+       "deg_z": 60,
+       "target": {
+        "schema": "pose_localization_v1",
+        "space": "gltf_yup_world",
+        "mesh_id": "Body",
+        "mesh_source_hash": "cbba0b972506194199bec80fd0cdca44704c2d59b45587e1a098bf9758c89471",
+        "mesh_scope_source_hash": "9fd9cba27cbd4ba0e55fa554ec1523af98ac484e6a3520c5a3bcbc2dba688a25",
+        "face_order_hash": "a95c43c984cea9f552524843e24afb2decd6199044ac24ff60ef0ccb836589da",
+        "vertex_offset": 0,
+        "vertex_count": 25431,
+        "vertex_ids": [
+         5784,
+         5786
+        ],
+        "face_ids": [
+         11015,
+         11021
+        ],
+        "bone": "DEF-spine.005",
+        "pose_deg": -60.0,
+        "mesh_part": "accessories",
+        "class": "skin"
+       }
+      }
+     ],
+     "localization_target_coverage": {
+      "rows": 1,
+      "with_target": 1,
+      "rate": 1.0
+     },
+     "shadow_localization": [
+      {
+       "part": "Body",
+       "class": "skin",
+       "p999": 3.507,
+       "max": 7.352,
+       "bone": "DEF-spine.005",
+       "x": -60.0,
+       "z": 60
+      }
+     ],
+     "isolation": {
+      "formal_equal_when_shadow_on": true,
+      "shadow_never_changes_formal_verdict": true,
+      "layers": [
+       "formal",
+       "shadow",
+       "localization",
+       "shadow_localization"
+      ]
+     }
+    }
+   }
   },
   {
    "dir": "千恋万花-常陆茉子",
    "flags": [
-    {
-     "level": "red",
-     "code": "DELIVERABLE_MISSING",
-     "msg": "files.blend → rigcheck-dist/千恋万花-常陆茉子/制服/绑定工作区（tripo-p2.0）/matsuri_tripo_animated.blend 不存在（asset.json 2026-11-29T02:11:55+08:00 固化）"
-    },
-    {
-     "level": "red",
-     "code": "DELIVERABLE_MISSING",
-     "msg": "files.outfits.忍者服.blend → rigcheck-dist/千恋万花-常陆茉子/忍者服/绑定工作区（tripo-p2.0）/matsuri_ninja_v4_rigged.blend 不存在（asset.json 2026-11-29T02:11:55+08:00 固化）"
-    },
-    {
-     "level": "red",
-     "code": "DELIVERABLE_MISSING",
-     "msg": "files.outfits.私服2.blend → rigcheck-dist/千恋万花-常陆茉子/私服2/绑定工作区（tripo-p2.0）/matsuri_casual_tripo.blend 不存在（asset.json 2026-11-29T02:11:55+08:00 固化）"
-    },
     {
      "level": "yellow",
      "code": "STALE_FREEZE",
@@ -750,6 +1176,21 @@
      "level": "yellow",
      "code": "DEFORM_SOURCE_UNRECORDED",
      "msg": "形变段没记读数出处（measured_from）：分不清 over_total/peak_mm 量的是 .blend 工程还是交付 GLB——修改器栈不导出、每顶点>4 骨被裁剪归一，两边实测可差 2 倍（AGENTS 硬规矩「交付数字只认 GLB」）。补法：重跑 deliver，固化后带 measured_from=glb"
+    },
+    {
+     "level": "yellow",
+     "code": "GLB_REBUILDABLE",
+     "msg": "files.glb → rigcheck-dist/千恋万花-常陆茉子/制服/绑定工作区（tripo-p2.0）/matsuri_tripo_animated.glb 不存在但 blend 工程源在库：glb 为派生件，重建 python _rigcheck\\run.py glb-export <blend> <该路径>；交付验收前需重建并复核指针 sha"
+    },
+    {
+     "level": "yellow",
+     "code": "GLB_REBUILDABLE",
+     "msg": "files.outfits.忍者服.glb → rigcheck-dist/千恋万花-常陆茉子/忍者服/绑定工作区（tripo-p2.0）/matsuri_ninja_v4_rigged.glb 不存在但 blend 工程源在库：glb 为派生件，重建 python _rigcheck\\run.py glb-export <blend> <该路径>；交付验收前需重建并复核指针 sha"
+    },
+    {
+     "level": "yellow",
+     "code": "GLB_REBUILDABLE",
+     "msg": "files.outfits.私服2.glb → rigcheck-dist/千恋万花-常陆茉子/私服2/绑定工作区（tripo-p2.0）/matsuri_casual_tripo.glb 不存在但 blend 工程源在库：glb 为派生件，重建 python _rigcheck\\run.py glb-export <blend> <该路径>；交付验收前需重建并复核指针 sha"
     }
    ],
    "actions": [
@@ -806,11 +1247,14 @@
    "files": {
     "blend": {
      "raw": "千恋万花-常陆茉子/制服/绑定工作区（tripo-p2.0）/matsuri_tripo_animated.blend",
-     "exists": false,
-     "mb": null,
-     "mtime": null,
+     "exists": true,
+     "mb": 10.0,
+     "mtime": "2026-12-21T15:32:24+08:00",
      "path": "rigcheck-dist/千恋万花-常陆茉子/制服/绑定工作区（tripo-p2.0）/matsuri_tripo_animated.blend",
-     "stale": null
+     "stale": "copy_only",
+     "freeze_sha": "2db98d1e41997aee13776da0d0af46f96b50a4d2b57273769cc2b644ee6b6ea6",
+     "sha_src": "relink",
+     "stale_baseline": "freeze"
     },
     "glb": {
      "raw": "千恋万花-常陆茉子/制服/绑定工作区（tripo-p2.0）/matsuri_tripo_animated.glb",
@@ -836,11 +1280,14 @@
      "忍者服": {
       "blend": {
        "raw": "千恋万花-常陆茉子/忍者服/绑定工作区（tripo-p2.0）/matsuri_ninja_v4_rigged.blend",
-       "exists": false,
-       "mb": null,
-       "mtime": null,
+       "exists": true,
+       "mb": 1.9,
+       "mtime": "2026-12-21T15:32:24+08:00",
        "path": "rigcheck-dist/千恋万花-常陆茉子/忍者服/绑定工作区（tripo-p2.0）/matsuri_ninja_v4_rigged.blend",
-       "stale": null
+       "stale": "copy_only",
+       "freeze_sha": "9bde1eaff17293260315c0464b6c5a6429ecff4b3ea11ad22f898c32c1ca20da",
+       "sha_src": "relink",
+       "stale_baseline": "freeze"
       },
       "glb": {
        "raw": "千恋万花-常陆茉子/忍者服/绑定工作区（tripo-p2.0）/matsuri_ninja_v4_rigged.glb",
@@ -865,11 +1312,14 @@
      "私服2": {
       "blend": {
        "raw": "千恋万花-常陆茉子/私服2/绑定工作区（tripo-p2.0）/matsuri_casual_tripo.blend",
-       "exists": false,
-       "mb": null,
-       "mtime": null,
+       "exists": true,
+       "mb": 2.0,
+       "mtime": "2026-12-21T15:32:24+08:00",
        "path": "rigcheck-dist/千恋万花-常陆茉子/私服2/绑定工作区（tripo-p2.0）/matsuri_casual_tripo.blend",
-       "stale": null
+       "stale": "copy_only",
+       "freeze_sha": "4c65379e3e402c498af99abec5289efcbf6826736429a375b4da8ddbd4304ccc",
+       "sha_src": "relink",
+       "stale_baseline": "freeze"
       },
       "glb": {
        "raw": "千恋万花-常陆茉子/私服2/绑定工作区（tripo-p2.0）/matsuri_casual_tripo.glb",
@@ -898,11 +1348,14 @@
     "忍者服": {
      "blend": {
       "raw": "千恋万花-常陆茉子/忍者服/绑定工作区（tripo-p2.0）/matsuri_ninja_v4_rigged.blend",
-      "exists": false,
-      "mb": null,
-      "mtime": null,
+      "exists": true,
+      "mb": 1.9,
+      "mtime": "2026-12-21T15:32:24+08:00",
       "path": "rigcheck-dist/千恋万花-常陆茉子/忍者服/绑定工作区（tripo-p2.0）/matsuri_ninja_v4_rigged.blend",
-      "stale": null
+      "stale": "copy_only",
+      "freeze_sha": "9bde1eaff17293260315c0464b6c5a6429ecff4b3ea11ad22f898c32c1ca20da",
+      "sha_src": "relink",
+      "stale_baseline": "freeze"
      },
      "glb": {
       "raw": "千恋万花-常陆茉子/忍者服/绑定工作区（tripo-p2.0）/matsuri_ninja_v4_rigged.glb",
@@ -927,11 +1380,14 @@
     "私服2": {
      "blend": {
       "raw": "千恋万花-常陆茉子/私服2/绑定工作区（tripo-p2.0）/matsuri_casual_tripo.blend",
-      "exists": false,
-      "mb": null,
-      "mtime": null,
+      "exists": true,
+      "mb": 2.0,
+      "mtime": "2026-12-21T15:32:24+08:00",
       "path": "rigcheck-dist/千恋万花-常陆茉子/私服2/绑定工作区（tripo-p2.0）/matsuri_casual_tripo.blend",
-      "stale": null
+      "stale": "copy_only",
+      "freeze_sha": "4c65379e3e402c498af99abec5289efcbf6826736429a375b4da8ddbd4304ccc",
+      "sha_src": "relink",
+      "stale_baseline": "freeze"
      },
      "glb": {
       "raw": "千恋万花-常陆茉子/私服2/绑定工作区（tripo-p2.0）/matsuri_casual_tripo.glb",
@@ -1056,7 +1512,7 @@
     }
    ],
    "upstream_glb": 4,
-   "has_work": false,
+   "has_work": true,
    "views": [],
    "pointer": 5,
    "pointer_src": "当前 S5 完",
@@ -1352,26 +1808,225 @@
     "verdict": "DEFORM_FAIL_KNOWN"
    },
    "split": null,
-   "verdict": "DEFORM_FAIL_KNOWN"
+   "verdict": "DEFORM_FAIL_KNOWN",
+   "pose_evidence": {
+    "schema": "pose_evidence_v1",
+    "tool_rev": 2,
+    "generated_at": "2026-12-21T15:34:34",
+    "asset": {
+     "id": "moko_uniform",
+     "label": "茉子-制服",
+     "dir": "千恋万花-常陆茉子",
+     "version": {
+      "source_file": "matsuri_tripo_animated.blend",
+      "source_sha256": "2db98d1e41997aee13776da0d0af46f96b50a4d2b57273769cc2b644ee6b6ea6",
+      "source_kind": "blend",
+      "geo_hash": "3b511ed1831ff546"
+     }
+    },
+    "formal": {
+     "verdict": "FAIL SKIN",
+     "raw": "FAIL SKIN",
+     "is_formal_authority": true,
+     "worst": {
+      "skin": {
+       "p999": 45.963,
+       "max": 80.805,
+       "part": "Matsuri_Tripo_Body"
+      },
+      "hair": null,
+      "cloth": null
+     }
+    },
+    "shadow": {
+     "enabled": true,
+     "observation_only": true,
+     "mode": "risk",
+     "verdict_shadow": "FAIL SKIN",
+     "new_class_fail": [],
+     "delta_p999": {
+      "skin": 0.0,
+      "hair": null,
+      "cloth": null
+     },
+     "extra_poses": 12,
+     "extra_cells": 12,
+     "poses_scanned": 72,
+     "elapsed_s": 1.255,
+     "impact": "observation_only_never_changes_formal_verdict_or_exit_code"
+    },
+    "localization": [
+     {
+      "part": "Matsuri_Tripo_Body",
+      "class": "skin",
+      "p999": 45.963,
+      "spike_rate": 0.01688,
+      "bone": "DEF-forearm.R",
+      "deg": -60.0,
+      "deg_z": -60,
+      "target": {
+       "schema": "pose_localization_v1",
+       "space": "gltf_yup_world",
+       "mesh_id": "Matsuri_Tripo_Body",
+       "mesh_source_hash": "b9a6430a88cbf704ead9310f2bf7731b38f1a98517026f0978060b834879358e",
+       "mesh_scope_source_hash": "60f24a7f488cb7c841ba2170fcd02d3d26fb1aee2052219cf6099b3db227c018",
+       "face_order_hash": "fa5c1f25d3f192e6a9c13e63f1cecbf182df70da4aa98993f17848f71c66aa3a",
+       "vertex_offset": 0,
+       "vertex_count": 25817,
+       "vertex_ids": [
+        20227,
+        20231
+       ],
+       "face_ids": [
+        22749,
+        45262
+       ],
+       "bone": "DEF-forearm.R",
+       "pose_deg": -60.0,
+       "mesh_part": "accessories",
+       "class": "skin"
+      }
+     }
+    ],
+    "localization_target_coverage": {
+     "rows": 1,
+     "with_target": 1,
+     "rate": 1.0
+    },
+    "shadow_localization": [
+     {
+      "part": "Matsuri_Tripo_Body",
+      "class": "skin",
+      "p999": 45.963,
+      "max": 80.805,
+      "bone": "DEF-forearm.R",
+      "x": -60.0,
+      "z": -60
+     }
+    ],
+    "isolation": {
+     "formal_equal_when_shadow_on": true,
+     "shadow_never_changes_formal_verdict": true,
+     "layers": [
+      "formal",
+      "shadow",
+      "localization",
+      "shadow_localization"
+     ]
+    }
+   },
+   "pose_evidences": {
+    "moko_uniform": {
+     "schema": "pose_evidence_v1",
+     "tool_rev": 2,
+     "generated_at": "2026-12-21T15:34:34",
+     "asset": {
+      "id": "moko_uniform",
+      "label": "茉子-制服",
+      "dir": "千恋万花-常陆茉子",
+      "version": {
+       "source_file": "matsuri_tripo_animated.blend",
+       "source_sha256": "2db98d1e41997aee13776da0d0af46f96b50a4d2b57273769cc2b644ee6b6ea6",
+       "source_kind": "blend",
+       "geo_hash": "3b511ed1831ff546"
+      }
+     },
+     "formal": {
+      "verdict": "FAIL SKIN",
+      "raw": "FAIL SKIN",
+      "is_formal_authority": true,
+      "worst": {
+       "skin": {
+        "p999": 45.963,
+        "max": 80.805,
+        "part": "Matsuri_Tripo_Body"
+       },
+       "hair": null,
+       "cloth": null
+      }
+     },
+     "shadow": {
+      "enabled": true,
+      "observation_only": true,
+      "mode": "risk",
+      "verdict_shadow": "FAIL SKIN",
+      "new_class_fail": [],
+      "delta_p999": {
+       "skin": 0.0,
+       "hair": null,
+       "cloth": null
+      },
+      "extra_poses": 12,
+      "extra_cells": 12,
+      "poses_scanned": 72,
+      "elapsed_s": 1.255,
+      "impact": "observation_only_never_changes_formal_verdict_or_exit_code"
+     },
+     "localization": [
+      {
+       "part": "Matsuri_Tripo_Body",
+       "class": "skin",
+       "p999": 45.963,
+       "spike_rate": 0.01688,
+       "bone": "DEF-forearm.R",
+       "deg": -60.0,
+       "deg_z": -60,
+       "target": {
+        "schema": "pose_localization_v1",
+        "space": "gltf_yup_world",
+        "mesh_id": "Matsuri_Tripo_Body",
+        "mesh_source_hash": "b9a6430a88cbf704ead9310f2bf7731b38f1a98517026f0978060b834879358e",
+        "mesh_scope_source_hash": "60f24a7f488cb7c841ba2170fcd02d3d26fb1aee2052219cf6099b3db227c018",
+        "face_order_hash": "fa5c1f25d3f192e6a9c13e63f1cecbf182df70da4aa98993f17848f71c66aa3a",
+        "vertex_offset": 0,
+        "vertex_count": 25817,
+        "vertex_ids": [
+         20227,
+         20231
+        ],
+        "face_ids": [
+         22749,
+         45262
+        ],
+        "bone": "DEF-forearm.R",
+        "pose_deg": -60.0,
+        "mesh_part": "accessories",
+        "class": "skin"
+       }
+      }
+     ],
+     "localization_target_coverage": {
+      "rows": 1,
+      "with_target": 1,
+      "rate": 1.0
+     },
+     "shadow_localization": [
+      {
+       "part": "Matsuri_Tripo_Body",
+       "class": "skin",
+       "p999": 45.963,
+       "max": 80.805,
+       "bone": "DEF-forearm.R",
+       "x": -60.0,
+       "z": -60
+      }
+     ],
+     "isolation": {
+      "formal_equal_when_shadow_on": true,
+      "shadow_never_changes_formal_verdict": true,
+      "layers": [
+       "formal",
+       "shadow",
+       "localization",
+       "shadow_localization"
+      ]
+     }
+    }
+   }
   },
   {
    "dir": "千恋万花-朝武芳乃",
    "flags": [
-    {
-     "level": "red",
-     "code": "DELIVERABLE_MISSING",
-     "msg": "files.blend → rigcheck-dist/千恋万花-朝武芳乃/制服/绑定工作区（tripo-p2.0）/fangnai_sym_animated.blend 不存在（asset.json 2026-11-29T20:12:15+08:00 固化）"
-    },
-    {
-     "level": "red",
-     "code": "DELIVERABLE_MISSING",
-     "msg": "files.outfits.私服.blend → rigcheck-dist/千恋万花-朝武芳乃/私服/绑定工作区（tripo-p2.0）/朝武芳乃-私服-v4-4k_rigged.blend 不存在（asset.json 2026-11-29T20:12:15+08:00 固化）"
-    },
-    {
-     "level": "red",
-     "code": "DELIVERABLE_MISSING",
-     "msg": "files.outfits.寝衣装.blend → rigcheck-dist/千恋万花-朝武芳乃/寝衣装/绑定工作区（tripo-p2.0）/朝武芳乃-居家服-v4-4k_rigged.blend 不存在（asset.json 2026-11-29T20:12:15+08:00 固化）"
-    },
     {
      "level": "yellow",
      "code": "STALE_FREEZE",
@@ -1426,6 +2081,21 @@
      "level": "yellow",
      "code": "DEFORM_SOURCE_UNRECORDED",
      "msg": "形变段没记读数出处（measured_from）：分不清 over_total/peak_mm 量的是 .blend 工程还是交付 GLB——修改器栈不导出、每顶点>4 骨被裁剪归一，两边实测可差 2 倍（AGENTS 硬规矩「交付数字只认 GLB」）。补法：重跑 deliver，固化后带 measured_from=glb"
+    },
+    {
+     "level": "yellow",
+     "code": "GLB_REBUILDABLE",
+     "msg": "files.glb → rigcheck-dist/千恋万花-朝武芳乃/制服/绑定工作区（tripo-p2.0）/fangnai_sym_animated.glb 不存在但 blend 工程源在库：glb 为派生件，重建 python _rigcheck\\run.py glb-export <blend> <该路径>；交付验收前需重建并复核指针 sha"
+    },
+    {
+     "level": "yellow",
+     "code": "GLB_REBUILDABLE",
+     "msg": "files.outfits.私服.glb → rigcheck-dist/千恋万花-朝武芳乃/私服/绑定工作区（tripo-p2.0）/朝武芳乃-私服-v4-4k_rigged.glb 不存在但 blend 工程源在库：glb 为派生件，重建 python _rigcheck\\run.py glb-export <blend> <该路径>；交付验收前需重建并复核指针 sha"
+    },
+    {
+     "level": "yellow",
+     "code": "GLB_REBUILDABLE",
+     "msg": "files.outfits.寝衣装.glb → rigcheck-dist/千恋万花-朝武芳乃/寝衣装/绑定工作区（tripo-p2.0）/朝武芳乃-居家服-v4-4k_rigged.glb 不存在但 blend 工程源在库：glb 为派生件，重建 python _rigcheck\\run.py glb-export <blend> <该路径>；交付验收前需重建并复核指针 sha"
     }
    ],
    "actions": [
@@ -1475,11 +2145,14 @@
    "files": {
     "blend": {
      "raw": "千恋万花-朝武芳乃/制服/绑定工作区（tripo-p2.0）/fangnai_sym_animated.blend",
-     "exists": false,
-     "mb": null,
-     "mtime": null,
+     "exists": true,
+     "mb": 2.9,
+     "mtime": "2026-12-21T15:32:24+08:00",
      "path": "rigcheck-dist/千恋万花-朝武芳乃/制服/绑定工作区（tripo-p2.0）/fangnai_sym_animated.blend",
-     "stale": null
+     "stale": "copy_only",
+     "freeze_sha": "e82b9c21a0e5a279cf9e51f233bd842085eea69c01c508b9db4ac60205271076",
+     "sha_src": "relink",
+     "stale_baseline": "freeze"
     },
     "glb": {
      "raw": "千恋万花-朝武芳乃/制服/绑定工作区（tripo-p2.0）/fangnai_sym_animated.glb",
@@ -1505,11 +2178,14 @@
      "私服": {
       "blend": {
        "raw": "千恋万花-朝武芳乃/私服/绑定工作区（tripo-p2.0）/朝武芳乃-私服-v4-4k_rigged.blend",
-       "exists": false,
-       "mb": null,
-       "mtime": null,
+       "exists": true,
+       "mb": 2.1,
+       "mtime": "2026-12-21T15:32:25+08:00",
        "path": "rigcheck-dist/千恋万花-朝武芳乃/私服/绑定工作区（tripo-p2.0）/朝武芳乃-私服-v4-4k_rigged.blend",
-       "stale": null
+       "stale": "copy_only",
+       "freeze_sha": "c279471316c481ecb51e4b86401cdc2dfc134939591449263c94a2423b99d1d0",
+       "sha_src": "relink",
+       "stale_baseline": "freeze"
       },
       "glb": {
        "raw": "千恋万花-朝武芳乃/私服/绑定工作区（tripo-p2.0）/朝武芳乃-私服-v4-4k_rigged.glb",
@@ -1534,11 +2210,14 @@
      "寝衣装": {
       "blend": {
        "raw": "千恋万花-朝武芳乃/寝衣装/绑定工作区（tripo-p2.0）/朝武芳乃-居家服-v4-4k_rigged.blend",
-       "exists": false,
-       "mb": null,
-       "mtime": null,
+       "exists": true,
+       "mb": 2.0,
+       "mtime": "2026-12-21T15:32:25+08:00",
        "path": "rigcheck-dist/千恋万花-朝武芳乃/寝衣装/绑定工作区（tripo-p2.0）/朝武芳乃-居家服-v4-4k_rigged.blend",
-       "stale": null
+       "stale": "copy_only",
+       "freeze_sha": "30299a13779a0b6d65db950bb037839a1519142adfc052e5b015fe77cd4d9ae9",
+       "sha_src": "relink",
+       "stale_baseline": "freeze"
       },
       "glb": {
        "raw": "千恋万花-朝武芳乃/寝衣装/绑定工作区（tripo-p2.0）/朝武芳乃-居家服-v4-4k_rigged.glb",
@@ -1574,11 +2253,14 @@
     "私服": {
      "blend": {
       "raw": "千恋万花-朝武芳乃/私服/绑定工作区（tripo-p2.0）/朝武芳乃-私服-v4-4k_rigged.blend",
-      "exists": false,
-      "mb": null,
-      "mtime": null,
+      "exists": true,
+      "mb": 2.1,
+      "mtime": "2026-12-21T15:32:25+08:00",
       "path": "rigcheck-dist/千恋万花-朝武芳乃/私服/绑定工作区（tripo-p2.0）/朝武芳乃-私服-v4-4k_rigged.blend",
-      "stale": null
+      "stale": "copy_only",
+      "freeze_sha": "c279471316c481ecb51e4b86401cdc2dfc134939591449263c94a2423b99d1d0",
+      "sha_src": "relink",
+      "stale_baseline": "freeze"
      },
      "glb": {
       "raw": "千恋万花-朝武芳乃/私服/绑定工作区（tripo-p2.0）/朝武芳乃-私服-v4-4k_rigged.glb",
@@ -1603,11 +2285,14 @@
     "寝衣装": {
      "blend": {
       "raw": "千恋万花-朝武芳乃/寝衣装/绑定工作区（tripo-p2.0）/朝武芳乃-居家服-v4-4k_rigged.blend",
-      "exists": false,
-      "mb": null,
-      "mtime": null,
+      "exists": true,
+      "mb": 2.0,
+      "mtime": "2026-12-21T15:32:25+08:00",
       "path": "rigcheck-dist/千恋万花-朝武芳乃/寝衣装/绑定工作区（tripo-p2.0）/朝武芳乃-居家服-v4-4k_rigged.blend",
-      "stale": null
+      "stale": "copy_only",
+      "freeze_sha": "30299a13779a0b6d65db950bb037839a1519142adfc052e5b015fe77cd4d9ae9",
+      "sha_src": "relink",
+      "stale_baseline": "freeze"
      },
      "glb": {
       "raw": "千恋万花-朝武芳乃/寝衣装/绑定工作区（tripo-p2.0）/朝武芳乃-居家服-v4-4k_rigged.glb",
@@ -2386,7 +3071,221 @@
      }
     ]
    },
-   "verdict": "SPLIT_BLOCKED"
+   "verdict": "SPLIT_BLOCKED",
+   "pose_evidence": {
+    "schema": "pose_evidence_v1",
+    "tool_rev": 2,
+    "generated_at": "2026-12-21T15:34:33",
+    "asset": {
+     "id": "fangnai_school",
+     "label": "芳乃-校服",
+     "dir": "千恋万花-朝武芳乃",
+     "version": {
+      "source_file": "fangnai_sym_animated.blend",
+      "source_sha256": "e82b9c21a0e5a279cf9e51f233bd842085eea69c01c508b9db4ac60205271076",
+      "source_kind": "blend",
+      "geo_hash": "bd5960358695eff1"
+     }
+    },
+    "formal": {
+     "verdict": "FAIL SKIN",
+     "raw": "FAIL SKIN",
+     "is_formal_authority": true,
+     "worst": {
+      "skin": {
+       "p999": 3.51,
+       "max": 4.366,
+       "part": "Fangnai_Sym_Body"
+      },
+      "hair": null,
+      "cloth": null
+     }
+    },
+    "shadow": {
+     "enabled": true,
+     "observation_only": true,
+     "mode": "risk",
+     "verdict_shadow": "FAIL SKIN",
+     "new_class_fail": [],
+     "delta_p999": {
+      "skin": 0.0,
+      "hair": null,
+      "cloth": null
+     },
+     "extra_poses": 12,
+     "extra_cells": 12,
+     "poses_scanned": 72,
+     "elapsed_s": 1.632,
+     "impact": "observation_only_never_changes_formal_verdict_or_exit_code"
+    },
+    "localization": [
+     {
+      "part": "Fangnai_Sym_Body",
+      "class": "skin",
+      "p999": 3.51,
+      "spike_rate": 0.00261,
+      "bone": "DEF-spine.005",
+      "deg": -60.0,
+      "deg_z": 60,
+      "target": {
+       "schema": "pose_localization_v1",
+       "space": "gltf_yup_world",
+       "mesh_id": "Fangnai_Sym_Body",
+       "mesh_source_hash": "8eb3b873f36c35b36dfd454113fe5d9560ec34293efe6ebf9b9b878c320864ac",
+       "mesh_scope_source_hash": "4b2f14e2bbe39b50cfcebb1629b985157a02a785e8ec8dc6ed23a0d8acacc955",
+       "face_order_hash": "5a2e53332ee89a6fbb70f1faa1332e576bf6763c5c3a3b3c3d50862da8da624a",
+       "vertex_offset": 0,
+       "vertex_count": 25966,
+       "vertex_ids": [
+        18889,
+        18891
+       ],
+       "face_ids": [
+        34811,
+        34812
+       ],
+       "bone": "DEF-spine.005",
+       "pose_deg": -60.0,
+       "mesh_part": "accessories",
+       "class": "skin"
+      }
+     }
+    ],
+    "localization_target_coverage": {
+     "rows": 1,
+     "with_target": 1,
+     "rate": 1.0
+    },
+    "shadow_localization": [
+     {
+      "part": "Fangnai_Sym_Body",
+      "class": "skin",
+      "p999": 3.51,
+      "max": 4.366,
+      "bone": "DEF-spine.005",
+      "x": -60.0,
+      "z": 60
+     }
+    ],
+    "isolation": {
+     "formal_equal_when_shadow_on": true,
+     "shadow_never_changes_formal_verdict": true,
+     "layers": [
+      "formal",
+      "shadow",
+      "localization",
+      "shadow_localization"
+     ]
+    }
+   },
+   "pose_evidences": {
+    "fangnai_school": {
+     "schema": "pose_evidence_v1",
+     "tool_rev": 2,
+     "generated_at": "2026-12-21T15:34:33",
+     "asset": {
+      "id": "fangnai_school",
+      "label": "芳乃-校服",
+      "dir": "千恋万花-朝武芳乃",
+      "version": {
+       "source_file": "fangnai_sym_animated.blend",
+       "source_sha256": "e82b9c21a0e5a279cf9e51f233bd842085eea69c01c508b9db4ac60205271076",
+       "source_kind": "blend",
+       "geo_hash": "bd5960358695eff1"
+      }
+     },
+     "formal": {
+      "verdict": "FAIL SKIN",
+      "raw": "FAIL SKIN",
+      "is_formal_authority": true,
+      "worst": {
+       "skin": {
+        "p999": 3.51,
+        "max": 4.366,
+        "part": "Fangnai_Sym_Body"
+       },
+       "hair": null,
+       "cloth": null
+      }
+     },
+     "shadow": {
+      "enabled": true,
+      "observation_only": true,
+      "mode": "risk",
+      "verdict_shadow": "FAIL SKIN",
+      "new_class_fail": [],
+      "delta_p999": {
+       "skin": 0.0,
+       "hair": null,
+       "cloth": null
+      },
+      "extra_poses": 12,
+      "extra_cells": 12,
+      "poses_scanned": 72,
+      "elapsed_s": 1.632,
+      "impact": "observation_only_never_changes_formal_verdict_or_exit_code"
+     },
+     "localization": [
+      {
+       "part": "Fangnai_Sym_Body",
+       "class": "skin",
+       "p999": 3.51,
+       "spike_rate": 0.00261,
+       "bone": "DEF-spine.005",
+       "deg": -60.0,
+       "deg_z": 60,
+       "target": {
+        "schema": "pose_localization_v1",
+        "space": "gltf_yup_world",
+        "mesh_id": "Fangnai_Sym_Body",
+        "mesh_source_hash": "8eb3b873f36c35b36dfd454113fe5d9560ec34293efe6ebf9b9b878c320864ac",
+        "mesh_scope_source_hash": "4b2f14e2bbe39b50cfcebb1629b985157a02a785e8ec8dc6ed23a0d8acacc955",
+        "face_order_hash": "5a2e53332ee89a6fbb70f1faa1332e576bf6763c5c3a3b3c3d50862da8da624a",
+        "vertex_offset": 0,
+        "vertex_count": 25966,
+        "vertex_ids": [
+         18889,
+         18891
+        ],
+        "face_ids": [
+         34811,
+         34812
+        ],
+        "bone": "DEF-spine.005",
+        "pose_deg": -60.0,
+        "mesh_part": "accessories",
+        "class": "skin"
+       }
+      }
+     ],
+     "localization_target_coverage": {
+      "rows": 1,
+      "with_target": 1,
+      "rate": 1.0
+     },
+     "shadow_localization": [
+      {
+       "part": "Fangnai_Sym_Body",
+       "class": "skin",
+       "p999": 3.51,
+       "max": 4.366,
+       "bone": "DEF-spine.005",
+       "x": -60.0,
+       "z": 60
+      }
+     ],
+     "isolation": {
+      "formal_equal_when_shadow_on": true,
+      "shadow_never_changes_formal_verdict": true,
+      "layers": [
+       "formal",
+       "shadow",
+       "localization",
+       "shadow_localization"
+      ]
+     }
+    }
+   }
   },
   {
    "dir": "千恋万花-蕾娜",
@@ -2605,31 +3504,6 @@
    "dir": "千恋万花-鞍马小春",
    "flags": [
     {
-     "level": "red",
-     "code": "DELIVERABLE_MISSING",
-     "msg": "files.blend → rigcheck-dist/千恋万花-鞍马小春/私服/绑定工作区（tripo-p2.0）/koharu_tripo_refit_final_anim.blend 不存在（asset.json 2026-12-05T07:02:45+08:00 固化）"
-    },
-    {
-     "level": "red",
-     "code": "DELIVERABLE_MISSING",
-     "msg": "files.outfits.甜品店服.blend → rigcheck-dist/千恋万花-鞍马小春/甜品店服/绑定工作区（tripo-p2.0）/koharu_dessert_2k_refit_bind.blend 不存在（asset.json 2026-12-05T07:02:45+08:00 固化）"
-    },
-    {
-     "level": "red",
-     "code": "DELIVERABLE_MISSING",
-     "msg": "files.outfits.甜品店服.glb → rigcheck-dist/千恋万花-鞍马小春/甜品店服/绑定工作区（tripo-p2.0）/koharu_dessert_2k_refit_bind.glb 不存在（asset.json 2026-12-05T07:02:45+08:00 固化）"
-    },
-    {
-     "level": "red",
-     "code": "DELIVERABLE_MISSING",
-     "msg": "files.outfits.制服.blend → rigcheck-dist/千恋万花-鞍马小春/制服/.work/noWeld/final14_walk.blend 不存在（asset.json 2026-12-05T07:02:45+08:00 固化）"
-    },
-    {
-     "level": "red",
-     "code": "DELIVERABLE_MISSING",
-     "msg": "files.outfits.制服.glb → rigcheck-dist/千恋万花-鞍马小春/制服/.work/noWeld/final14.glb 不存在（asset.json 2026-12-05T07:02:45+08:00 固化）"
-    },
-    {
      "level": "yellow",
      "code": "STALE_FREEZE",
      "msg": "files.glb 内容与 asset.json 的冻结指纹不一致（8f95c9c7→95afd672，指纹来源 relink，mtime 2026-12-05T07:02:14+08:00 vs 固化 2026-12-05T07:02:45+08:00）：探针读数测的不是现在这份交付件 → 重跑 glb_gate + manifest --note"
@@ -2663,6 +3537,16 @@
      "level": "yellow",
      "code": "ADR_PENDING",
      "msg": "ADR-004 状态待拍板且点名本资产（ADR-004 · 小春：PBR 版是否转正为主指针）：见 docs/decisions/ADR-004-小春PBR转正.md"
+    },
+    {
+     "level": "yellow",
+     "code": "GLB_REBUILDABLE",
+     "msg": "files.glb → rigcheck-dist/千恋万花-鞍马小春/私服/绑定工作区（tripo-p2.0）/koharu_tripo_refit_final_anim.glb 不存在但 blend 工程源在库：glb 为派生件，重建 python _rigcheck\\run.py glb-export <blend> <该路径>；交付验收前需重建并复核指针 sha"
+    },
+    {
+     "level": "yellow",
+     "code": "GLB_REBUILDABLE",
+     "msg": "files.outfits.制服.glb → rigcheck-dist/千恋万花-鞍马小春/制服/.work/noWeld/final14.glb 不存在但 blend 工程源在库：glb 为派生件，重建 python _rigcheck\\run.py glb-export <blend> <该路径>；交付验收前需重建并复核指针 sha"
     }
    ],
    "actions": [
@@ -2707,11 +3591,14 @@
    "files": {
     "blend": {
      "raw": "千恋万花-鞍马小春/私服/绑定工作区（tripo-p2.0）/koharu_tripo_refit_final_anim.blend",
-     "exists": false,
-     "mb": null,
-     "mtime": null,
+     "exists": true,
+     "mb": 2.6,
+     "mtime": "2026-12-21T15:32:25+08:00",
      "path": "rigcheck-dist/千恋万花-鞍马小春/私服/绑定工作区（tripo-p2.0）/koharu_tripo_refit_final_anim.blend",
-     "stale": null
+     "stale": "copy_only",
+     "freeze_sha": "fd24430fc211ee0645c2e9db0fe0aeded93fe179913fd9432637cba729a21b39",
+     "sha_src": "relink",
+     "stale_baseline": "freeze"
     },
     "glb": {
      "raw": "千恋万花-鞍马小春/私服/绑定工作区（tripo-p2.0）/koharu_tripo_refit_final_anim.glb",
@@ -2764,11 +3651,14 @@
      "制服": {
       "blend": {
        "raw": "千恋万花-鞍马小春/制服/.work/noWeld/final14_walk.blend",
-       "exists": false,
-       "mb": null,
-       "mtime": null,
+       "exists": true,
+       "mb": 2.9,
+       "mtime": "2026-12-21T16:56:03+08:00",
        "path": "rigcheck-dist/千恋万花-鞍马小春/制服/.work/noWeld/final14_walk.blend",
-       "stale": null
+       "stale": "copy_only",
+       "freeze_sha": "8c5fcae1374ab73bd353cfb695e8c0e37cc94f5d6f86d88a0962fe314240126e",
+       "sha_src": "freeze",
+       "stale_baseline": "freeze"
       },
       "glb": {
        "raw": "千恋万花-鞍马小春/制服/.work/noWeld/final14.glb",
@@ -2819,11 +3709,14 @@
     "制服": {
      "blend": {
       "raw": "千恋万花-鞍马小春/制服/.work/noWeld/final14_walk.blend",
-      "exists": false,
-      "mb": null,
-      "mtime": null,
+      "exists": true,
+      "mb": 2.9,
+      "mtime": "2026-12-21T16:56:03+08:00",
       "path": "rigcheck-dist/千恋万花-鞍马小春/制服/.work/noWeld/final14_walk.blend",
-      "stale": null
+      "stale": "copy_only",
+      "freeze_sha": "8c5fcae1374ab73bd353cfb695e8c0e37cc94f5d6f86d88a0962fe314240126e",
+      "sha_src": "freeze",
+      "stale_baseline": "freeze"
      },
      "glb": {
       "raw": "千恋万花-鞍马小春/制服/.work/noWeld/final14.glb",
@@ -2957,7 +3850,7 @@
     }
    ],
    "upstream_glb": 14,
-   "has_work": false,
+   "has_work": true,
    "views": [],
    "pointer": 4,
    "pointer_src": "当前 S4 完",
@@ -3206,16 +4099,225 @@
     "verdict": "DEFORM_FAIL_KNOWN"
    },
    "split": null,
-   "verdict": "BLOCKED"
+   "verdict": "BLOCKED",
+   "pose_evidence": {
+    "schema": "pose_evidence_v1",
+    "tool_rev": 2,
+    "generated_at": "2026-12-21T15:34:34",
+    "asset": {
+     "id": "koharu_private",
+     "label": "小春-私服",
+     "dir": "千恋万花-鞍马小春",
+     "version": {
+      "source_file": "koharu_tripo_refit_final_anim.blend",
+      "source_sha256": "fd24430fc211ee0645c2e9db0fe0aeded93fe179913fd9432637cba729a21b39",
+      "source_kind": "blend",
+      "geo_hash": "aa58ef71d71e7f8d"
+     }
+    },
+    "formal": {
+     "verdict": "FAIL SKIN",
+     "raw": "FAIL SKIN",
+     "is_formal_authority": true,
+     "worst": {
+      "skin": {
+       "p999": 3.204,
+       "max": 11.597,
+       "part": "Koharu_Refit_Body"
+      },
+      "hair": null,
+      "cloth": null
+     }
+    },
+    "shadow": {
+     "enabled": true,
+     "observation_only": true,
+     "mode": "risk",
+     "verdict_shadow": "FAIL SKIN",
+     "new_class_fail": [],
+     "delta_p999": {
+      "skin": 0.0,
+      "hair": null,
+      "cloth": null
+     },
+     "extra_poses": 12,
+     "extra_cells": 12,
+     "poses_scanned": 72,
+     "elapsed_s": 1.237,
+     "impact": "observation_only_never_changes_formal_verdict_or_exit_code"
+    },
+    "localization": [
+     {
+      "part": "Koharu_Refit_Body",
+      "class": "skin",
+      "p999": 3.204,
+      "spike_rate": 0.00178,
+      "bone": "DEF-spine.005",
+      "deg": -60.0,
+      "deg_z": -60,
+      "target": {
+       "schema": "pose_localization_v1",
+       "space": "gltf_yup_world",
+       "mesh_id": "Koharu_Refit_Body",
+       "mesh_source_hash": "48483903ac4d47fb739cbfef028e1c7522e17439c15996fe8259d3b6e7acf953",
+       "mesh_scope_source_hash": "5840e444e9cc6151693977b16652b18b4f387df5462dbbb936d77269876065c3",
+       "face_order_hash": "3bad3710114f79fe5dfe4fe1325c911aa7bf039a456e3643a57bbefc53b42810",
+       "vertex_offset": 0,
+       "vertex_count": 29912,
+       "vertex_ids": [
+        17183,
+        17201
+       ],
+       "face_ids": [
+        26588,
+        27296
+       ],
+       "bone": "DEF-spine.005",
+       "pose_deg": -60.0,
+       "mesh_part": "body",
+       "class": "skin"
+      }
+     }
+    ],
+    "localization_target_coverage": {
+     "rows": 1,
+     "with_target": 1,
+     "rate": 1.0
+    },
+    "shadow_localization": [
+     {
+      "part": "Koharu_Refit_Body",
+      "class": "skin",
+      "p999": 3.204,
+      "max": 11.597,
+      "bone": "DEF-spine.005",
+      "x": -60.0,
+      "z": -60
+     }
+    ],
+    "isolation": {
+     "formal_equal_when_shadow_on": true,
+     "shadow_never_changes_formal_verdict": true,
+     "layers": [
+      "formal",
+      "shadow",
+      "localization",
+      "shadow_localization"
+     ]
+    }
+   },
+   "pose_evidences": {
+    "koharu_private": {
+     "schema": "pose_evidence_v1",
+     "tool_rev": 2,
+     "generated_at": "2026-12-21T15:34:34",
+     "asset": {
+      "id": "koharu_private",
+      "label": "小春-私服",
+      "dir": "千恋万花-鞍马小春",
+      "version": {
+       "source_file": "koharu_tripo_refit_final_anim.blend",
+       "source_sha256": "fd24430fc211ee0645c2e9db0fe0aeded93fe179913fd9432637cba729a21b39",
+       "source_kind": "blend",
+       "geo_hash": "aa58ef71d71e7f8d"
+      }
+     },
+     "formal": {
+      "verdict": "FAIL SKIN",
+      "raw": "FAIL SKIN",
+      "is_formal_authority": true,
+      "worst": {
+       "skin": {
+        "p999": 3.204,
+        "max": 11.597,
+        "part": "Koharu_Refit_Body"
+       },
+       "hair": null,
+       "cloth": null
+      }
+     },
+     "shadow": {
+      "enabled": true,
+      "observation_only": true,
+      "mode": "risk",
+      "verdict_shadow": "FAIL SKIN",
+      "new_class_fail": [],
+      "delta_p999": {
+       "skin": 0.0,
+       "hair": null,
+       "cloth": null
+      },
+      "extra_poses": 12,
+      "extra_cells": 12,
+      "poses_scanned": 72,
+      "elapsed_s": 1.237,
+      "impact": "observation_only_never_changes_formal_verdict_or_exit_code"
+     },
+     "localization": [
+      {
+       "part": "Koharu_Refit_Body",
+       "class": "skin",
+       "p999": 3.204,
+       "spike_rate": 0.00178,
+       "bone": "DEF-spine.005",
+       "deg": -60.0,
+       "deg_z": -60,
+       "target": {
+        "schema": "pose_localization_v1",
+        "space": "gltf_yup_world",
+        "mesh_id": "Koharu_Refit_Body",
+        "mesh_source_hash": "48483903ac4d47fb739cbfef028e1c7522e17439c15996fe8259d3b6e7acf953",
+        "mesh_scope_source_hash": "5840e444e9cc6151693977b16652b18b4f387df5462dbbb936d77269876065c3",
+        "face_order_hash": "3bad3710114f79fe5dfe4fe1325c911aa7bf039a456e3643a57bbefc53b42810",
+        "vertex_offset": 0,
+        "vertex_count": 29912,
+        "vertex_ids": [
+         17183,
+         17201
+        ],
+        "face_ids": [
+         26588,
+         27296
+        ],
+        "bone": "DEF-spine.005",
+        "pose_deg": -60.0,
+        "mesh_part": "body",
+        "class": "skin"
+       }
+      }
+     ],
+     "localization_target_coverage": {
+      "rows": 1,
+      "with_target": 1,
+      "rate": 1.0
+     },
+     "shadow_localization": [
+      {
+       "part": "Koharu_Refit_Body",
+       "class": "skin",
+       "p999": 3.204,
+       "max": 11.597,
+       "bone": "DEF-spine.005",
+       "x": -60.0,
+       "z": -60
+      }
+     ],
+     "isolation": {
+      "formal_equal_when_shadow_on": true,
+      "shadow_never_changes_formal_verdict": true,
+      "layers": [
+       "formal",
+       "shadow",
+       "localization",
+       "shadow_localization"
+      ]
+     }
+    }
+   }
   },
   {
    "dir": "千恋万花-马庭芦花",
    "flags": [
-    {
-     "level": "red",
-     "code": "DELIVERABLE_MISSING",
-     "msg": "files.blend → rigcheck-dist/千恋万花-马庭芦花/私服/绑定工作区（tripo-p2.0）/luhua_sym_animated.blend 不存在（asset.json 2026-11-29T19:14:38+08:00 固化）"
-    },
     {
      "level": "yellow",
      "code": "STALE_FREEZE",
@@ -3250,6 +4352,11 @@
      "level": "yellow",
      "code": "DEFORM_SOURCE_UNRECORDED",
      "msg": "形变段没记读数出处（measured_from）：分不清 over_total/peak_mm 量的是 .blend 工程还是交付 GLB——修改器栈不导出、每顶点>4 骨被裁剪归一，两边实测可差 2 倍（AGENTS 硬规矩「交付数字只认 GLB」）。补法：重跑 deliver，固化后带 measured_from=glb"
+    },
+    {
+     "level": "yellow",
+     "code": "GLB_REBUILDABLE",
+     "msg": "files.glb → rigcheck-dist/千恋万花-马庭芦花/私服/绑定工作区（tripo-p2.0）/luhua_sym_animated.glb 不存在但 blend 工程源在库：glb 为派生件，重建 python _rigcheck\\run.py glb-export <blend> <该路径>；交付验收前需重建并复核指针 sha"
     }
    ],
    "actions": [
@@ -3280,11 +4387,14 @@
    "files": {
     "blend": {
      "raw": "千恋万花-马庭芦花/私服/绑定工作区（tripo-p2.0）/luhua_sym_animated.blend",
-     "exists": false,
-     "mb": null,
-     "mtime": null,
+     "exists": true,
+     "mb": 3.0,
+     "mtime": "2026-12-21T15:32:25+08:00",
      "path": "rigcheck-dist/千恋万花-马庭芦花/私服/绑定工作区（tripo-p2.0）/luhua_sym_animated.blend",
-     "stale": null
+     "stale": "copy_only",
+     "freeze_sha": "2d3e438c7ebb5750e39166325d0028d7fa0b20cbd9f576b9e74ef69bb2ed9230",
+     "sha_src": "relink",
+     "stale_baseline": "freeze"
     },
     "glb": {
      "raw": "千恋万花-马庭芦花/私服/绑定工作区（tripo-p2.0）/luhua_sym_animated.glb",
@@ -3582,7 +4692,221 @@
      }
     ]
    },
-   "verdict": "SPLIT_BLOCKED"
+   "verdict": "SPLIT_BLOCKED",
+   "pose_evidence": {
+    "schema": "pose_evidence_v1",
+    "tool_rev": 2,
+    "generated_at": "2026-12-21T15:34:34",
+    "asset": {
+     "id": "luhua_private",
+     "label": "芦花-私服",
+     "dir": "千恋万花-马庭芦花",
+     "version": {
+      "source_file": "luhua_sym_animated.blend",
+      "source_sha256": "2d3e438c7ebb5750e39166325d0028d7fa0b20cbd9f576b9e74ef69bb2ed9230",
+      "source_kind": "blend",
+      "geo_hash": "a1654d00ec9c90fb"
+     }
+    },
+    "formal": {
+     "verdict": "FAIL SKIN",
+     "raw": "FAIL SKIN",
+     "is_formal_authority": true,
+     "worst": {
+      "skin": {
+       "p999": 3.208,
+       "max": 3.799,
+       "part": "Body"
+      },
+      "hair": null,
+      "cloth": null
+     }
+    },
+    "shadow": {
+     "enabled": true,
+     "observation_only": true,
+     "mode": "risk",
+     "verdict_shadow": "FAIL SKIN",
+     "new_class_fail": [],
+     "delta_p999": {
+      "skin": 0.0,
+      "hair": null,
+      "cloth": null
+     },
+     "extra_poses": 12,
+     "extra_cells": 12,
+     "poses_scanned": 72,
+     "elapsed_s": 1.537,
+     "impact": "observation_only_never_changes_formal_verdict_or_exit_code"
+    },
+    "localization": [
+     {
+      "part": "Body",
+      "class": "skin",
+      "p999": 3.208,
+      "spike_rate": 0.00168,
+      "bone": "DEF-spine.005",
+      "deg": -60.0,
+      "deg_z": 60,
+      "target": {
+       "schema": "pose_localization_v1",
+       "space": "gltf_yup_world",
+       "mesh_id": "Body",
+       "mesh_source_hash": "6ddb1d64921b3fbc16b63f45e3c8d98d524aec9a87373a0d373730861c1c4b20",
+       "mesh_scope_source_hash": "aa834ffd257d62c90fb652f1878a018c53af362a780e5bf0c1786e5360f27e48",
+       "face_order_hash": "01594b8d5a397b37b65f53ca76aa589672283f8511482974b113cf5178125b9b",
+       "vertex_offset": 0,
+       "vertex_count": 27196,
+       "vertex_ids": [
+        15779,
+        15780
+       ],
+       "face_ids": [
+        30081,
+        30082
+       ],
+       "bone": "DEF-spine.005",
+       "pose_deg": -60.0,
+       "mesh_part": "accessories",
+       "class": "skin"
+      }
+     }
+    ],
+    "localization_target_coverage": {
+     "rows": 1,
+     "with_target": 1,
+     "rate": 1.0
+    },
+    "shadow_localization": [
+     {
+      "part": "Body",
+      "class": "skin",
+      "p999": 3.208,
+      "max": 3.799,
+      "bone": "DEF-spine.005",
+      "x": -60.0,
+      "z": 60
+     }
+    ],
+    "isolation": {
+     "formal_equal_when_shadow_on": true,
+     "shadow_never_changes_formal_verdict": true,
+     "layers": [
+      "formal",
+      "shadow",
+      "localization",
+      "shadow_localization"
+     ]
+    }
+   },
+   "pose_evidences": {
+    "luhua_private": {
+     "schema": "pose_evidence_v1",
+     "tool_rev": 2,
+     "generated_at": "2026-12-21T15:34:34",
+     "asset": {
+      "id": "luhua_private",
+      "label": "芦花-私服",
+      "dir": "千恋万花-马庭芦花",
+      "version": {
+       "source_file": "luhua_sym_animated.blend",
+       "source_sha256": "2d3e438c7ebb5750e39166325d0028d7fa0b20cbd9f576b9e74ef69bb2ed9230",
+       "source_kind": "blend",
+       "geo_hash": "a1654d00ec9c90fb"
+      }
+     },
+     "formal": {
+      "verdict": "FAIL SKIN",
+      "raw": "FAIL SKIN",
+      "is_formal_authority": true,
+      "worst": {
+       "skin": {
+        "p999": 3.208,
+        "max": 3.799,
+        "part": "Body"
+       },
+       "hair": null,
+       "cloth": null
+      }
+     },
+     "shadow": {
+      "enabled": true,
+      "observation_only": true,
+      "mode": "risk",
+      "verdict_shadow": "FAIL SKIN",
+      "new_class_fail": [],
+      "delta_p999": {
+       "skin": 0.0,
+       "hair": null,
+       "cloth": null
+      },
+      "extra_poses": 12,
+      "extra_cells": 12,
+      "poses_scanned": 72,
+      "elapsed_s": 1.537,
+      "impact": "observation_only_never_changes_formal_verdict_or_exit_code"
+     },
+     "localization": [
+      {
+       "part": "Body",
+       "class": "skin",
+       "p999": 3.208,
+       "spike_rate": 0.00168,
+       "bone": "DEF-spine.005",
+       "deg": -60.0,
+       "deg_z": 60,
+       "target": {
+        "schema": "pose_localization_v1",
+        "space": "gltf_yup_world",
+        "mesh_id": "Body",
+        "mesh_source_hash": "6ddb1d64921b3fbc16b63f45e3c8d98d524aec9a87373a0d373730861c1c4b20",
+        "mesh_scope_source_hash": "aa834ffd257d62c90fb652f1878a018c53af362a780e5bf0c1786e5360f27e48",
+        "face_order_hash": "01594b8d5a397b37b65f53ca76aa589672283f8511482974b113cf5178125b9b",
+        "vertex_offset": 0,
+        "vertex_count": 27196,
+        "vertex_ids": [
+         15779,
+         15780
+        ],
+        "face_ids": [
+         30081,
+         30082
+        ],
+        "bone": "DEF-spine.005",
+        "pose_deg": -60.0,
+        "mesh_part": "accessories",
+        "class": "skin"
+       }
+      }
+     ],
+     "localization_target_coverage": {
+      "rows": 1,
+      "with_target": 1,
+      "rate": 1.0
+     },
+     "shadow_localization": [
+      {
+       "part": "Body",
+       "class": "skin",
+       "p999": 3.208,
+       "max": 3.799,
+       "bone": "DEF-spine.005",
+       "x": -60.0,
+       "z": 60
+      }
+     ],
+     "isolation": {
+      "formal_equal_when_shadow_on": true,
+      "shadow_never_changes_formal_verdict": true,
+      "layers": [
+       "formal",
+       "shadow",
+       "localization",
+       "shadow_localization"
+      ]
+     }
+    }
+   }
   },
   {
    "dir": "战舰少女-独角兽",
@@ -4747,11 +6071,11 @@
      "raw": "永不枯萎的世界与终焉之花-莲/常服/绑定工作区（tripo3d-p2）/莲-常服-绑定基线v24.blend",
      "exists": true,
      "mb": 3.6,
-     "mtime": "2026-12-18T17:12:47+08:00",
+     "mtime": "2026-12-12T08:11:17+08:00",
      "path": "rigcheck-dist/永不枯萎的世界与终焉之花-莲/常服/绑定工作区（tripo3d-p2）/莲-常服-绑定基线v24.blend",
-     "stale": "copy_only",
+     "stale": null,
      "freeze_sha": "c4aabfdac5d6d3d87f4b78e9d48d31bbe2a880ebcb71c571df2a47d0ae82df0c",
-     "sha_src": "freeze",
+     "sha_src": "relink",
      "stale_baseline": "freeze"
     },
     "glb": {
@@ -4776,9 +6100,9 @@
        "raw": "rigcheck-dist/永不枯萎的世界与终焉之花-莲/常服/绑定工作区（tripo3d-p2）/莲-常服-绑定基线v24.blend",
        "exists": true,
        "mb": 3.6,
-       "mtime": "2026-12-18T17:12:47+08:00",
+       "mtime": "2026-12-12T08:11:17+08:00",
        "path": "rigcheck-dist/永不枯萎的世界与终焉之花-莲/常服/绑定工作区（tripo3d-p2）/莲-常服-绑定基线v24.blend",
-       "stale": "copy_only",
+       "stale": null,
        "freeze_sha": "c4aabfdac5d6d3d87f4b78e9d48d31bbe2a880ebcb71c571df2a47d0ae82df0c",
        "sha_src": "file",
        "stale_baseline": "freeze"
@@ -4808,9 +6132,9 @@
       "raw": "rigcheck-dist/永不枯萎的世界与终焉之花-莲/常服/绑定工作区（tripo3d-p2）/莲-常服-绑定基线v24.blend",
       "exists": true,
       "mb": 3.6,
-      "mtime": "2026-12-18T17:12:47+08:00",
+      "mtime": "2026-12-12T08:11:17+08:00",
       "path": "rigcheck-dist/永不枯萎的世界与终焉之花-莲/常服/绑定工作区（tripo3d-p2）/莲-常服-绑定基线v24.blend",
-      "stale": "copy_only",
+      "stale": null,
       "freeze_sha": "c4aabfdac5d6d3d87f4b78e9d48d31bbe2a880ebcb71c571df2a47d0ae82df0c",
       "sha_src": "file",
       "stale_baseline": "freeze"
@@ -4919,7 +6243,7 @@
     }
    ],
    "upstream_glb": 5,
-   "has_work": false,
+   "has_work": true,
    "views": [],
    "pointer": null,
    "pointer_src": null,
@@ -5597,7 +6921,221 @@
      }
     ]
    },
-   "verdict": "DEFORM_FAIL_KNOWN"
+   "verdict": "DEFORM_FAIL_KNOWN",
+   "pose_evidence": {
+    "schema": "pose_evidence_v1",
+    "tool_rev": 2,
+    "generated_at": "2026-12-21T13:06:49",
+    "asset": {
+     "id": "ren_uniform",
+     "label": "莲-常服v24",
+     "dir": "永不枯萎的世界与终焉之花-莲",
+     "version": {
+      "source_file": "莲-常服-绑定基线v24.blend",
+      "source_sha256": "c4aabfdac5d6d3d87f4b78e9d48d31bbe2a880ebcb71c571df2a47d0ae82df0c",
+      "source_kind": "blend",
+      "geo_hash": "66bf2c4b2335518a"
+     }
+    },
+    "formal": {
+     "verdict": "OK",
+     "raw": "OK",
+     "is_formal_authority": true,
+     "worst": {
+      "skin": null,
+      "hair": null,
+      "cloth": {
+       "p999": 1.54,
+       "max": 1.818,
+       "part": "tripo_part_0"
+      }
+     }
+    },
+    "shadow": {
+     "enabled": true,
+     "observation_only": true,
+     "mode": "risk",
+     "verdict_shadow": "OK",
+     "new_class_fail": [],
+     "delta_p999": {
+      "skin": null,
+      "hair": null,
+      "cloth": 0.0
+     },
+     "extra_poses": 12,
+     "extra_cells": 12,
+     "poses_scanned": 60,
+     "elapsed_s": 1.472,
+     "impact": "observation_only_never_changes_formal_verdict_or_exit_code"
+    },
+    "localization": [
+     {
+      "part": "tripo_part_0",
+      "class": "cloth",
+      "p999": 1.54,
+      "spike_rate": 0.0,
+      "bone": "DEF-thigh.L",
+      "deg": 60.0,
+      "deg_z": 60,
+      "target": {
+       "schema": "pose_localization_v1",
+       "space": "gltf_yup_world",
+       "mesh_id": "tripo_part_0",
+       "mesh_source_hash": "ad667bbcd8c643733689638226977d6eb5e9483a47cbf869770250f71889addd",
+       "mesh_scope_source_hash": "374218319f052c6ff80c588c860b56ee7d03b06cd73a79ce9b22e8a58fe3cd81",
+       "face_order_hash": "e4b45a7250ac5f5b0fae4d0feed2dab0fcd3648ec041718be0e097ff01a4e871",
+       "vertex_offset": 0,
+       "vertex_count": 77462,
+       "vertex_ids": [
+        36186,
+        36192
+       ],
+       "face_ids": [
+        38767,
+        38769
+       ],
+       "bone": "DEF-thigh.L",
+       "pose_deg": 60.0,
+       "mesh_part": "clothing",
+       "class": "cloth"
+      }
+     }
+    ],
+    "localization_target_coverage": {
+     "rows": 1,
+     "with_target": 1,
+     "rate": 1.0
+    },
+    "shadow_localization": [
+     {
+      "part": "tripo_part_0",
+      "class": "cloth",
+      "p999": 1.54,
+      "max": 1.818,
+      "bone": "DEF-thigh.L",
+      "x": 60.0,
+      "z": 60
+     }
+    ],
+    "isolation": {
+     "formal_equal_when_shadow_on": true,
+     "shadow_never_changes_formal_verdict": true,
+     "layers": [
+      "formal",
+      "shadow",
+      "localization",
+      "shadow_localization"
+     ]
+    }
+   },
+   "pose_evidences": {
+    "ren_uniform": {
+     "schema": "pose_evidence_v1",
+     "tool_rev": 2,
+     "generated_at": "2026-12-21T13:06:49",
+     "asset": {
+      "id": "ren_uniform",
+      "label": "莲-常服v24",
+      "dir": "永不枯萎的世界与终焉之花-莲",
+      "version": {
+       "source_file": "莲-常服-绑定基线v24.blend",
+       "source_sha256": "c4aabfdac5d6d3d87f4b78e9d48d31bbe2a880ebcb71c571df2a47d0ae82df0c",
+       "source_kind": "blend",
+       "geo_hash": "66bf2c4b2335518a"
+      }
+     },
+     "formal": {
+      "verdict": "OK",
+      "raw": "OK",
+      "is_formal_authority": true,
+      "worst": {
+       "skin": null,
+       "hair": null,
+       "cloth": {
+        "p999": 1.54,
+        "max": 1.818,
+        "part": "tripo_part_0"
+       }
+      }
+     },
+     "shadow": {
+      "enabled": true,
+      "observation_only": true,
+      "mode": "risk",
+      "verdict_shadow": "OK",
+      "new_class_fail": [],
+      "delta_p999": {
+       "skin": null,
+       "hair": null,
+       "cloth": 0.0
+      },
+      "extra_poses": 12,
+      "extra_cells": 12,
+      "poses_scanned": 60,
+      "elapsed_s": 1.472,
+      "impact": "observation_only_never_changes_formal_verdict_or_exit_code"
+     },
+     "localization": [
+      {
+       "part": "tripo_part_0",
+       "class": "cloth",
+       "p999": 1.54,
+       "spike_rate": 0.0,
+       "bone": "DEF-thigh.L",
+       "deg": 60.0,
+       "deg_z": 60,
+       "target": {
+        "schema": "pose_localization_v1",
+        "space": "gltf_yup_world",
+        "mesh_id": "tripo_part_0",
+        "mesh_source_hash": "ad667bbcd8c643733689638226977d6eb5e9483a47cbf869770250f71889addd",
+        "mesh_scope_source_hash": "374218319f052c6ff80c588c860b56ee7d03b06cd73a79ce9b22e8a58fe3cd81",
+        "face_order_hash": "e4b45a7250ac5f5b0fae4d0feed2dab0fcd3648ec041718be0e097ff01a4e871",
+        "vertex_offset": 0,
+        "vertex_count": 77462,
+        "vertex_ids": [
+         36186,
+         36192
+        ],
+        "face_ids": [
+         38767,
+         38769
+        ],
+        "bone": "DEF-thigh.L",
+        "pose_deg": 60.0,
+        "mesh_part": "clothing",
+        "class": "cloth"
+       }
+      }
+     ],
+     "localization_target_coverage": {
+      "rows": 1,
+      "with_target": 1,
+      "rate": 1.0
+     },
+     "shadow_localization": [
+      {
+       "part": "tripo_part_0",
+       "class": "cloth",
+       "p999": 1.54,
+       "max": 1.818,
+       "bone": "DEF-thigh.L",
+       "x": 60.0,
+       "z": 60
+      }
+     ],
+     "isolation": {
+      "formal_equal_when_shadow_on": true,
+      "shadow_never_changes_formal_verdict": true,
+      "layers": [
+       "formal",
+       "shadow",
+       "localization",
+       "shadow_localization"
+      ]
+     }
+    }
+   }
   },
   {
    "dir": "永不枯萎的世界与终焉之花-雪菜",
